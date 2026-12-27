@@ -4931,7 +4931,8 @@ body.saved-mode .compare-bar{display:none!important}
 .ab-rows>div{display:flex;flex-direction:column;gap:1px}
 .ab-rows dt{font-size:11.5px;font-weight:800;color:var(--sub);letter-spacing:.02em}
 .ab-rows dd{margin:0;font-size:12.5px;font-weight:600;line-height:1.45;color:var(--ink);overflow-wrap:anywhere}
-.ab-buy{margin-top:4px;min-height:44px;display:inline-flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;background:var(--accent-solid);color:#FFFFFF;border-color:var(--accent-solid)}
+.ab-buy{margin-top:4px;min-height:44px;display:inline-flex;align-items:center;justify-content:center;padding:0 6px;font-size:13px;font-weight:800;letter-spacing:-.03em;background:var(--accent-solid);color:#FFFFFF;border-color:var(--accent-solid)}
+@media (max-width:420px){.ab-buy{font-size:12px}}
 .ab-buy:hover,.ab-buy:focus-visible{background:var(--accent-solid);color:#FFFFFF;opacity:.94}
 .ab-sheet .modal-foot{padding:8px 16px 4px}
 
