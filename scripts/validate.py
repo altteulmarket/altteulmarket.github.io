@@ -1056,12 +1056,12 @@ def check_site(rep: Report, data: dict):
     else:
         hub_html = foot_hub_m.group(0)
         for need in ('전체 채널 모음', 'href="https://litt.ly/harupick_note"', 'target="_blank"',
-                     'rel="noopener noreferrer"', '리틀리 · 유튜브 쇼츠 · 스레드'):
+                     'rel="noopener noreferrer"', '유튜브 · 블로그'):
             if need not in hub_html:
                 rep.err(f"footer_hub: required footer link hook missing: {need}")
         if not re.search(r'<footer class="site-foot">.*?<a class="foot-tile foot-hub"', index_text, re.S):
             rep.err("footer_hub: .foot-hub tile must live inside footer.site-foot")
-        rep.ok("footer_hub: footer '전체 채널 모음' tile + '리틀리 · 유튜브 쇼츠 · 스레드' → https://litt.ly/harupick_note (target=_blank rel=noopener noreferrer)")
+        rep.ok("footer_hub: footer '전체 채널 모음' tile + '유튜브 · 블로그' → https://litt.ly/harupick_note (target=_blank rel=noopener noreferrer)")
 
     # v13.2 초슬림 푸터 4종 압축 (소개 1~2줄 · 3타일 · 11px 광고 안내 · 메타+링크 1줄)
     foot_slim_m = re.search(r'<footer class="site-foot">.*?</footer>', index_text, re.S)
@@ -1078,7 +1078,7 @@ def check_site(rep: Report, data: dict):
         for need in ('<p class="foot-about">', '원룸·자취 가성비 가전·생활용품을 가격·리뷰·스펙 기준으로 정리합니다.',
                      '제휴 링크가 없는 절약·경제 정보 글은',
                      '텔레그램 할인 알림', '가격 할인 소식·꿀팁',
-                     '전체 채널 모음', '리틀리 · 유튜브 쇼츠 · 스레드',
+                     '전체 채널 모음', '유튜브 · 블로그',
                      '고객센터 · 협업 문의', '오류·상품·제휴 제보',
                      'class="ft-arrow" aria-hidden="true">→</span>',
                      '하루픽은 판매자가 아니에요', '배송·반품은 구매처(쿠팡 등) 고객센터로',
@@ -1122,6 +1122,7 @@ def check_site(rep: Report, data: dict):
         rep.ok("slim_footer: v13.2 초슬림 푸터 — 소개 1~2줄 + 3타일(텔레그램·리틀리·고객센터) 3열(>640px)/1열(≤640px) + 11px 광고·제휴 안내(박스 제거) + 메타·링크 1줄 (#viewModeBtn 보존)")
 
     # v26.11: 공개 푸터 문구 정리 — '익명 운영'·구버전 '리틀리 · 유튜브·블로그' 잔존 0 (index/all/drops/p/guide/vs)
+    # v26.12: 푸터 채널 타일 문구 '리틀리 · 유튜브 쇼츠 · 스레드' → '유튜브 · 블로그' (구 문구 잔존 0)
     footer_files = [ROOT / "index.html", ROOT / "all" / "index.html", ROOT / "drops" / "index.html"]
     for _fam in ("p", "guide", "vs"):
         footer_files += sorted((ROOT / _fam).glob("*.html"))
@@ -1134,7 +1135,12 @@ def check_site(rep: Report, data: dict):
                 rep.err(f"footer_copy: public footer still says '익명 운영' in {_f.relative_to(ROOT)}")
         if '리틀리 · 유튜브·블로그' in _t:
             rep.err(f"footer_copy: outdated channel copy '리틀리 · 유튜브·블로그' still present in {_f.relative_to(ROOT)}")
-    rep.ok("footer_copy: 공개 푸터 '익명 운영' 0 · 구버전 '리틀리 · 유튜브·블로그' 0 · copyright '© 2026 하루픽' (index/all/drops/p/guide/vs)")
+        for _old in ('리틀리 · 유튜브 쇼츠 · 스레드', '유튜브 쇼츠 · 스레드'):
+            if _old in _t:
+                rep.err(f"footer_copy: outdated channel copy '{_old}' still present in {_f.relative_to(ROOT)}")
+    if '유튜브 · 블로그' not in index_text:
+        rep.err("footer_copy: new channel copy '유튜브 · 블로그' missing in index.html")
+    rep.ok("footer_copy: 공개 푸터 '익명 운영' 0 · 구버전 '리틀리 · 유튜브·블로그' 0 · 구 채널 문구 '리틀리 · 유튜브 쇼츠 · 스레드' 0 · 신 채널 문구 '유튜브 · 블로그' · copyright '© 2026 하루픽' (index/all/drops/p/guide/vs)")
 
     # v26.2.1: '하루픽이 처음이신가요?' — 초간단 3스텝 카드 온보딩 (열린 뒤에만 · 자동 팝업 0)
     for need in (
@@ -1423,12 +1429,12 @@ def check_site(rep: Report, data: dict):
                      'id="menuShareBtn"', '>하루픽 공유하기</span>', '>링크 복사 · 카톡·SNS</span>',
                      'id="menuInstallBtn"', '>앱으로 설치하기</span>',
                      'href="https://t.me/harupick_deals"', '>텔레그램 할인 알림</span>',
-                     'href="https://litt.ly/harupick_note"', '>전체 채널 모음 (리틀리)</span>',
+                     'href="https://litt.ly/harupick_note"', '>전체 채널 모음 (리틀리)</span>', '>유튜브 · 블로그</span>',
                      'href="https://forms.gle/VxDvQ4DoahFLjwPcA"', '>고객센터 · 오류 제보</span>',
                      'id="menuViewModeBtn"', 'data-menu-viewmode', 'data-close', 'sheet-close-btn'):
             if need not in mm_html:
                 rep.err(f"v15_1_menu: #menuModal markup missing: {need}")
-        for gone_copy in ('싫은 조건 빼고', '월 전기세 미리', '카테고리별 보기'):
+        for gone_copy in ('싫은 조건 빼고', '월 전기세 미리', '카테고리별 보기', '유튜브 쇼츠 · 스레드'):
             if gone_copy in mm_html:
                 rep.err(f"v25_menu: old/broken menu copy must be gone: {gone_copy}")
         # 2×4 대칭 8타일 · 고유 SVG 아이콘 8개 · 각 타일에 제목+부제
