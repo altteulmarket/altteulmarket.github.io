@@ -476,13 +476,37 @@ def drop_short_name(p: dict, max_len: int = 20) -> str:
     return s or name[:max_len]
 
 
+def drop_compare_pair(hist: dict) -> tuple[str, str] | None:
+    """가격 인하 비교에 쓸 (직전 관측일, 최신 관측일) 쌍.
+    v26.13: 관측일마다 스냅샷 크기가 다르다(어떤 날은 신규 1종만 적재). 최신 날짜 스냅샷이 직전 날짜와
+    겹치는 상품이 하나도 없으면 최신 두 날짜만 비교했을 때 인하 0건이 되므로, 최신 날짜부터 거슬러
+    올라가 두 스냅샷에 모두 실제 가격이 있는 상품이 하나 이상인 쌍을 고른다.
+    (예: 12/27 1종 스냅샷이 12/26과 겹치지 않으면 12/25→12/26 비교를 유지)"""
+    dates = sorted(d for d in (hist.get("dates") or []) if isinstance(d, str))
+    history = hist.get("history") or {}
+    for i in range(len(dates) - 1, 0, -1):
+        cur = history.get(dates[i])
+        prev = history.get(dates[i - 1])
+        if not isinstance(cur, dict) or not isinstance(prev, dict):
+            continue
+        for pid, rec_c in cur.items():
+            rec_p = prev.get(pid)
+            if not isinstance(rec_c, dict) or not isinstance(rec_p, dict):
+                continue
+            now_raw, was_raw = rec_c.get("price"), rec_p.get("price")
+            if (isinstance(now_raw, (int, float)) and not isinstance(now_raw, bool)
+                    and isinstance(was_raw, (int, float)) and not isinstance(was_raw, bool)):
+                return dates[i - 1], dates[i]
+    return None
+
+
 def drop_movers(data: dict, root: Path, hist: dict) -> dict:
     """직전 관측일 → 최신 관측일 스냅샷에서 가격이 내려간 광고 상품 목록(하락률 내림차순)."""
     out = {"prevDate": "", "date": "", "items": [], "total": 0, "rawTotal": 0}
-    dates = sorted(d for d in (hist.get("dates") or []) if isinstance(d, str))
-    if len(dates) < 2:
+    pair = drop_compare_pair(hist)
+    if not pair:
         return out
-    cur_date, prev_date = dates[-1], dates[-2]
+    prev_date, cur_date = pair
     history = hist.get("history") or {}
     cur = history.get(cur_date) or {}
     prev = history.get(prev_date) or {}
@@ -2856,6 +2880,105 @@ def inject_p_page_view(html: str, pid: str) -> str:
     return html.replace("<!-- BUILD:GA4_END -->", "<!-- BUILD:GA4_END -->\n" + tag, 1)
 
 
+# ---------------------------------------------------------------------------
+# v26.13: GA4 affiliate_click 위임 추적 — /p/·/vs/·/guide/·en·zh 138장 공통
+#   기존엔 홈(app.js)·/all/·/drops/ 만 제휴 클릭을 보냈고 /p/ 60 · /vs/ 65 · /guide/ 11 ·
+#   en · zh 에서는 쿠팡·토스를 눌러도 affiliate_click 이 0건이었다. 페이지 끝 </body> 직전에
+#   작은 위임 리스너 1개를 BUILD:AFF_TRACK 블록으로 주입/갱신(멱등).
+#   파라미터: { store: "coupang"|"toss", product_id, page_location: pathname, placement }
+#   placement: p_page | vs_page | guide_page | en_page | zh_page · PII 없음
+#   · gtag/hpTrack 이 없거나 차단돼도 조용히 무시 · 상품 id 는 이 페이지의 제휴 링크 URL→상품 id
+#     매핑(LINKS) → [data-id] 순으로 찾고, /p/ 는 페이지 상품 id(PID)로 확정한다.
+# ---------------------------------------------------------------------------
+AFF_TRACK_START = "<!-- BUILD:AFF_TRACK_START · v26.13 GA4 affiliate_click (p·vs·guide·en·zh 공통) · PII 없음 -->"
+AFF_TRACK_END = "<!-- BUILD:AFF_TRACK_END -->"
+AFF_TRACK_RE = re.compile(re.escape(AFF_TRACK_START) + r".*?" + re.escape(AFF_TRACK_END), re.S)
+
+
+def render_aff_track(placement: str, pid: str = "", linkmap: dict | None = None) -> str:
+    """제휴 링크 클릭 위임 리스너(작게). 링크가 없는 페이지에서도 무시되도록 가볍게 둔다."""
+    lm = json.dumps(linkmap or {}, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
+    js = (
+        "(function(){try{\n"
+        "  var PLACEMENT=" + json.dumps(placement) + ",PID=" + json.dumps(pid) + ",LINKS=" + lm + ";\n"
+        "  document.addEventListener(\"click\",function(e){\n"
+        "    var t=e.target;if(!t||!t.closest)return;\n"
+        "    var a=t.closest(\"a[href]\");if(!a)return;\n"
+        "    var href=a.getAttribute(\"href\")||\"\";\n"
+        "    var ds=a.getAttribute(\"data-store\")||\"\";\n"
+        "    var store=\"\";\n"
+        "    if(ds===\"coupang\"||href.indexOf(\"link.coupang.com\")>=0)store=\"coupang\";\n"
+        "    else if(ds===\"toss\"||href.indexOf(\"toss.shopping\")>=0)store=\"toss\";\n"
+        "    if(!store)return;\n"
+        "    var pid=LINKS[href]||LINKS[a.href]||a.getAttribute(\"data-id\")||\"\";\n"
+        "    if(!pid){var box=a.closest(\"[data-id]\");if(box)pid=box.getAttribute(\"data-id\")||\"\";}\n"
+        "    if(!pid)pid=PID;\n"
+        "    if(typeof window.hpTrack===\"function\")window.hpTrack(\"affiliate_click\","
+        "{store:store,product_id:pid||\"\",page_location:(location&&location.pathname)||\"\",placement:PLACEMENT});\n"
+        "  },true);\n"
+        "}catch(err){}})();"
+    )
+    return AFF_TRACK_START + "\n<script>\n" + js + "\n</script>\n" + AFF_TRACK_END
+
+
+def apply_aff_track(html: str, placement: str, pid: str = "", linkmap: dict | None = None) -> str:
+    block = render_aff_track(placement, pid=pid, linkmap=linkmap)
+    if AFF_TRACK_RE.search(html):
+        return AFF_TRACK_RE.sub(lambda m: block, html, count=1)
+    if "</body>" in html:
+        return html.replace("</body>", block + "\n</body>", 1)
+    return html
+
+
+def compute_aff_track_updates(root: Path) -> dict[Path, str]:
+    """v26.13: /p/ 60 · /vs/ 65 · /guide/ 11 · en · zh = 138장에 affiliate_click 위임 스니펫 주입(멱등)."""
+    data = load_data(root)
+    link_to_id: dict[str, str] = {}
+    for p in data["products"]:
+        if isinstance(p.get("link"), str) and p["link"]:
+            link_to_id[p["link"]] = p["id"]
+        toss = p.get("toss")
+        if isinstance(toss, dict) and isinstance(toss.get("url"), str) and toss["url"]:
+            link_to_id.setdefault(toss["url"], p["id"])
+    updates: dict[Path, str] = {}
+
+    def scan_links(text: str) -> dict[str, str]:
+        out: dict[str, str] = {}
+        for url in re.findall(r'href="(https://(?:link\.coupang\.com|toss\.shopping)/[^"]+)"', text):
+            pid_ = link_to_id.get(url)
+            if pid_:
+                out[url] = pid_
+        for m in re.finditer(r"<article\b[^>]*>", text):
+            tag = m.group(0)
+            idm = re.search(r'data-id="([^"]+)"', tag)
+            cm = re.search(r'data-coupang="([^"]+)"', tag)
+            if idm and cm:
+                out[cm.group(1).replace("&amp;", "&")] = idm.group(1)
+        return out
+
+    targets: list[tuple[Path, str, str]] = []
+    for f in sorted((root / "p").glob("*.html")):
+        if f.name != "index.html":
+            targets.append((f, "p_page", f.stem))
+    for f in sorted((root / "vs").glob("*.html")):
+        if f.name != "index.html":
+            targets.append((f, "vs_page", ""))
+    for f in sorted((root / "guide").glob("*.html")):
+        if f.name != "index.html":
+            targets.append((f, "guide_page", ""))
+    targets.append((root / "en" / "index.html", "en_page", ""))
+    targets.append((root / "zh" / "index.html", "zh_page", ""))
+    for f, placement, pid in targets:
+        if not f.is_file():
+            continue
+        src = f.read_text(encoding="utf-8")
+        lm = {} if placement == "p_page" else scan_links(src)
+        new = apply_aff_track(src, placement, pid=pid, linkmap=lm)
+        if new != src:
+            updates[f] = new
+    return updates
+
+
 def apply_count_placeholders(html: str, counts: dict) -> str:
     def repl(m):
         key = m.group(1)
@@ -2955,11 +3078,18 @@ def render_sitemap(data: dict, root: Path, p_ids: set[str] | None = None) -> str
         ("daily", "0.8", f"{SITE}/zh/", ""),
         ("daily", "0.8", f"{SITE}/guide/", ""),
         ("daily", "0.8", f"{SITE}/all/", ""),
+        ("daily", "0.8", f"{SITE}/drops/", ""),   # v26.13: 가격 인하 전용 페이지
+        ("weekly", "0.8", f"{SITE}/vs/", ""),     # v26.13: 오늘의 맞대결 모아보기
     ]
     for f in sorted((root / "guide").glob("*.html")):
         if f.name == "index.html":
             continue
         entries.append(("monthly", "0.7", f"{SITE}/guide/{f.name}", ""))
+    # v26.13: 실제 파일이 있는 /vs/<pair>.html 만 (삭제된 쌍은 파일이 없으니 자동 제외 · 404 0)
+    for f in sorted((root / "vs").glob("*.html")):
+        if f.name == "index.html":
+            continue
+        entries.append(("weekly", "0.7", f"{SITE}/vs/{f.name}", ""))
     entries.append(("weekly", "0.8", f"{SITE}/p/", ""))
 
     listed = set()
@@ -4129,6 +4259,12 @@ def build(root: Path = ROOT, check: bool = False) -> int:
         if not check:
             f.write_text(new, encoding="utf-8")
 
+    # v26.13: GA4 affiliate_click 위임 스니펫 — 앞선 갱신이 끝난 파일을 다시 읽어 /p/·/vs/·/guide/·en·zh 138장에 주입(멱등)
+    for f, new in compute_aff_track_updates(root).items():
+        changed.append(str(f.relative_to(root)))
+        if not check:
+            f.write_text(new, encoding="utf-8")
+
     counts = compute_counts(data)
     detail = detail_ids(root, data)
     tossn = len(toss_products(data))
@@ -4291,6 +4427,11 @@ def build_incremental(root: Path = ROOT, full: bool = False) -> int:
 
     # v27.0: /p/ 60종 상세 + /p/index.html — data/products.json 최신 값으로 전수 동기화(멱등)
     for f, new in compute_p_data_sync_updates(data, root).items():
+        changed.append(str(f.relative_to(root)))
+        f.write_text(new, encoding="utf-8")
+
+    # v26.13: GA4 affiliate_click 위임 스니펫 — 앞선 갱신이 끝난 파일을 다시 읽어 138장에 주입(멱등)
+    for f, new in compute_aff_track_updates(root).items():
         changed.append(str(f.relative_to(root)))
         f.write_text(new, encoding="utf-8")
 

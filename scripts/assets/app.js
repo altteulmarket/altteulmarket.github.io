@@ -2395,13 +2395,26 @@
         const hist = ph && ph.history;
         if(!hist) return out;
         const dates = (Array.isArray(ph.dates) && ph.dates.length) ? ph.dates.slice().sort() : Object.keys(hist).sort();
-        out.date = dates[dates.length - 1] || "";
-        out.prevDate = dates[dates.length - 2] || "";
         out.dates = dates;
         out.history = hist;
         if(dates.length < 2) return out;
-        const cur = hist[dates[dates.length - 1]] || {};
-        const prev = hist[dates[dates.length - 2]] || {};
+        /* v26.13: 최신 날짜 스냅샷이 직전 날짜와 겹치는 상품이 없으면(일부 관측일은 신규 1종만 적재)
+           최신 날짜부터 거슬러 올라가 두 스냅샷에 모두 가격이 있는 쌍을 비교한다 (scripts/build.py drop_compare_pair 와 동일) */
+        let ci = dates.length - 1;
+        while(ci > 0){
+          const c = hist[dates[ci]] || {}, pv = hist[dates[ci - 1]] || {};
+          let shared = false;
+          for(const k in c){
+            if(c[k] && pv[k] && typeof c[k].price === "number" && typeof pv[k].price === "number"){ shared = true; break; }
+          }
+          if(shared) break;
+          ci -= 1;
+        }
+        if(ci <= 0) ci = dates.length - 1;
+        out.date = dates[ci] || "";
+        out.prevDate = dates[ci - 1] || "";
+        const cur = hist[dates[ci]] || {};
+        const prev = hist[dates[ci - 1]] || {};
         Object.keys(cur).forEach(id => {
           const el = cardById.get(id);
           if(!el || el.dataset.kind !== "ad") return;
@@ -2982,6 +2995,7 @@
   function focusHeroSearch(){
     if(!qHero) return false;
     hpKickCatalog();   /* v26.10: /#search 진입 즉시 샤드 로딩 시작(타이핑 전 로딩 완료 확률↑) */
+    hpTrk("search_landing", { location: "hash_search" });   /* v26.13: /#search 착지(리틀리·쇼츠 유입) — 해시는 GA4 page_location 에서 빠지므로 별도 이벤트로 남긴다 */
     const wasHome = isHomeMode();
     if(!wasHome) setTab("home");
     const focusNow = () => { try { qHero.focus({ preventScroll: true }); } catch(e){ try { qHero.focus(); } catch(e2){} } };
@@ -6277,6 +6291,20 @@
   function hpTrk(name, params){
     try { if(typeof window.hpTrack === "function") window.hpTrack(name, params || {}); } catch(e){}
   }
+  /* v26.13: 검색 제안 클릭 → search 이벤트 (히어로 #searchSuggestHero · 헤더 #searchSuggest 공용)
+     — 제안 행을 탭하면 검색어(search_term)와 상품 id(detail_id), 상품번호 질의 여부(hit_code)를 남긴다. */
+  document.addEventListener("click", e => {
+    const t = e.target;
+    const row = (t && t.closest) ? t.closest(".ss-item") : null;
+    if(!row) return;
+    const box = row.closest("#searchSuggestHero, #searchSuggest");
+    const isHero = !!(box && box.id === "searchSuggestHero");
+    const input = isHero ? qHero : q;
+    const kw = ((input && input.value) || "").trim();
+    if(!kw) return;
+    const pid = row.dataset.open || (row.getAttribute("href") || "").split("/").pop().replace(/\.html.*$/, "");
+    hpTrk("search", { search_term: kw, location: isHero ? "hero_suggest" : "search_suggest", detail_id: pid || "", hit_code: !!parseCodeQuery(kw) });
+  }, true);
   document.addEventListener("click", e => {
     const t = e.target;
     const a = (t && t.closest) ? t.closest("a[href]") : null;

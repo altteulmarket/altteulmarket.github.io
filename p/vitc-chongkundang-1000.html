@@ -596,5 +596,26 @@ html.font-lg body{font-size:17.5px;line-height:1.6}html.font-xl body{font-size:1
   </div>
 </footer>
 </main>
+<!-- BUILD:AFF_TRACK_START · v26.13 GA4 affiliate_click (p·vs·guide·en·zh 공통) · PII 없음 -->
+<script>
+(function(){try{
+  var PLACEMENT="p_page",PID="vitc-chongkundang-1000",LINKS={};
+  document.addEventListener("click",function(e){
+    var t=e.target;if(!t||!t.closest)return;
+    var a=t.closest("a[href]");if(!a)return;
+    var href=a.getAttribute("href")||"";
+    var ds=a.getAttribute("data-store")||"";
+    var store="";
+    if(ds==="coupang"||href.indexOf("link.coupang.com")>=0)store="coupang";
+    else if(ds==="toss"||href.indexOf("toss.shopping")>=0)store="toss";
+    if(!store)return;
+    var pid=LINKS[href]||LINKS[a.href]||a.getAttribute("data-id")||"";
+    if(!pid){var box=a.closest("[data-id]");if(box)pid=box.getAttribute("data-id")||"";}
+    if(!pid)pid=PID;
+    if(typeof window.hpTrack==="function")window.hpTrack("affiliate_click",{store:store,product_id:pid||"",page_location:(location&&location.pathname)||"",placement:PLACEMENT});
+  },true);
+}catch(err){}})();
+</script>
+<!-- BUILD:AFF_TRACK_END -->
 </body>
 </html>

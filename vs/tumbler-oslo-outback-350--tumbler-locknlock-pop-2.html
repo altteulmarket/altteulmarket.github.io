@@ -243,7 +243,7 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
 <p class="top-disclosure" role="note"><b>광고 포함</b> · 쿠팡 파트너스·토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 가격·재고·배송 조건은 변동될 수 있으니 링크에서 최종 확인해 주세요.</p>
 <nav class="crumb" aria-label="현재 위치"><a href="/">하루픽 셀렉트샵</a> <span class="sep" aria-hidden="true">·</span> <a href="/vs/">오늘의 맞대결</a> <span class="sep" aria-hidden="true">·</span> <span class="cur" aria-current="page">오슬로 텀블러 vs 락앤락 텀블러</span></nav>
 <header class="page-head">
-<p class="kicker">주방·조리·식기 · 맞대결 40 / 68</p>
+<p class="kicker">주방·조리·식기 · 맞대결 39 / 65</p>
 <h1>오슬로 텀블러 <span class="vs">vs</span> 락앤락 텀블러</h1>
 <p class="lead">오슬로 텀블러와 락앤락 텀블러, 같은 주방·조리·식기 안 비슷한 가격대 텀블러 2종을 가격·리뷰·핵심 강점 3줄로 비교했어요.</p>
 <p class="verdict"><span class="vk">한눈에 결론</span> <strong>리뷰·가격은 A, 700ml는 B</strong></p>
@@ -290,7 +290,7 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
 </div>
 <div class="foot-bottom">
 <span>© 2026 하루픽</span>
-<span>오늘의 맞대결 · 맞대결 40 / 68 · 최근 업데이트 2026-12-27</span>
+<span>오늘의 맞대결 · 맞대결 39 / 65 · 최근 업데이트 2026-12-27</span>
 </div>
 <nav class="foot-links" aria-label="사이트 링크">
 <a href="/">하루픽 홈</a><span class="foot-sep" aria-hidden="true">·</span>
@@ -302,5 +302,26 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
 </nav>
 </footer>
 </main>
+<!-- BUILD:AFF_TRACK_START · v26.13 GA4 affiliate_click (p·vs·guide·en·zh 공통) · PII 없음 -->
+<script>
+(function(){try{
+  var PLACEMENT="vs_page",PID="",LINKS={"https://link.coupang.com/a/jK9BsSdfMq":"tumbler-oslo-outback-350","https://link.coupang.com/a/jLdajXM9WS":"tumbler-locknlock-pop-2"};
+  document.addEventListener("click",function(e){
+    var t=e.target;if(!t||!t.closest)return;
+    var a=t.closest("a[href]");if(!a)return;
+    var href=a.getAttribute("href")||"";
+    var ds=a.getAttribute("data-store")||"";
+    var store="";
+    if(ds==="coupang"||href.indexOf("link.coupang.com")>=0)store="coupang";
+    else if(ds==="toss"||href.indexOf("toss.shopping")>=0)store="toss";
+    if(!store)return;
+    var pid=LINKS[href]||LINKS[a.href]||a.getAttribute("data-id")||"";
+    if(!pid){var box=a.closest("[data-id]");if(box)pid=box.getAttribute("data-id")||"";}
+    if(!pid)pid=PID;
+    if(typeof window.hpTrack==="function")window.hpTrack("affiliate_click",{store:store,product_id:pid||"",page_location:(location&&location.pathname)||"",placement:PLACEMENT});
+  },true);
+}catch(err){}})();
+</script>
+<!-- BUILD:AFF_TRACK_END -->
 </body>
 </html>

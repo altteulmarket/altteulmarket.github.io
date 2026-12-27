@@ -916,7 +916,7 @@ def check_site(rep: Report, data: dict):
                      'href="/guide/desk-setup-under-100k.html"', 'href="/guide/seollal-gifts-2027.html"',
                      'data-open-calc', 'data-open-unitcalc', '>전기세 계산기</h3>', '>1개 값 계산기</h3>',
                      'href="https://litt.ly/harupick_note"', 'href="https://forms.gle/VxDvQ4DoahFLjwPcA"',
-                     '익명 운영', 'class="hp26-cat hp26-cat-all" href="/all/"'):
+                     '가격 비교 셀렉트샵', 'class="hp26-cat hp26-cat-all" href="/all/"'):
             if need not in hv_html and need not in index_text:
                 rep.err(f"v26_home: required copy/hook missing: {need}")
 
@@ -1056,12 +1056,12 @@ def check_site(rep: Report, data: dict):
     else:
         hub_html = foot_hub_m.group(0)
         for need in ('전체 채널 모음', 'href="https://litt.ly/harupick_note"', 'target="_blank"',
-                     'rel="noopener noreferrer"', '유튜브 · 블로그'):
+                     'rel="noopener noreferrer"', '유튜브 · 스레드'):
             if need not in hub_html:
                 rep.err(f"footer_hub: required footer link hook missing: {need}")
         if not re.search(r'<footer class="site-foot">.*?<a class="foot-tile foot-hub"', index_text, re.S):
             rep.err("footer_hub: .foot-hub tile must live inside footer.site-foot")
-        rep.ok("footer_hub: footer '전체 채널 모음' tile + '유튜브 · 블로그' → https://litt.ly/harupick_note (target=_blank rel=noopener noreferrer)")
+        rep.ok("footer_hub: footer '전체 채널 모음' tile + '유튜브 · 스레드' → https://litt.ly/harupick_note (target=_blank rel=noopener noreferrer)")
 
     # v13.2 초슬림 푸터 4종 압축 (소개 1~2줄 · 3타일 · 11px 광고 안내 · 메타+링크 1줄)
     foot_slim_m = re.search(r'<footer class="site-foot">.*?</footer>', index_text, re.S)
@@ -1078,7 +1078,7 @@ def check_site(rep: Report, data: dict):
         for need in ('<p class="foot-about">', '원룸·자취 가성비 가전·생활용품을 가격·리뷰·스펙 기준으로 정리합니다.',
                      '제휴 링크가 없는 절약·경제 정보 글은',
                      '텔레그램 할인 알림', '가격 할인 소식·꿀팁',
-                     '전체 채널 모음', '유튜브 · 블로그',
+                     '전체 채널 모음', '유튜브 · 스레드',
                      '고객센터 · 협업 문의', '오류·상품·제휴 제보',
                      'class="ft-arrow" aria-hidden="true">→</span>',
                      '하루픽은 판매자가 아니에요', '배송·반품은 구매처(쿠팡 등) 고객센터로',
@@ -1123,24 +1123,30 @@ def check_site(rep: Report, data: dict):
 
     # v26.11: 공개 푸터 문구 정리 — '익명 운영'·구버전 '리틀리 · 유튜브·블로그' 잔존 0 (index/all/drops/p/guide/vs)
     # v26.12: 푸터 채널 타일 문구 '리틀리 · 유튜브 쇼츠 · 스레드' → '유튜브 · 블로그' (구 문구 잔존 0)
-    footer_files = [ROOT / "index.html", ROOT / "all" / "index.html", ROOT / "drops" / "index.html"]
+    # v26.13: 중단 블로그 문구 → '유튜브 · 스레드' · Threads 링크 추가 · '익명 운영' 공개 페이지 전수 0
+    footer_files = [ROOT / "index.html", ROOT / "all" / "index.html", ROOT / "drops" / "index.html",
+                    ROOT / "en" / "index.html", ROOT / "zh" / "index.html"]
     for _fam in ("p", "guide", "vs"):
         footer_files += sorted((ROOT / _fam).glob("*.html"))
     for _f in footer_files:
         if not _f.is_file():
             continue
         _t = _f.read_text(encoding="utf-8")
-        for _fm in re.finditer(r'<footer[^>]*>(.*?)</footer>', _t, re.S):
-            if '익명 운영' in _fm.group(1):
-                rep.err(f"footer_copy: public footer still says '익명 운영' in {_f.relative_to(ROOT)}")
+        if '익명 운영' in _t:
+            rep.err(f"footer_copy: public page still says '익명 운영' in {_f.relative_to(ROOT)}")
         if '리틀리 · 유튜브·블로그' in _t:
             rep.err(f"footer_copy: outdated channel copy '리틀리 · 유튜브·블로그' still present in {_f.relative_to(ROOT)}")
-        for _old in ('리틀리 · 유튜브 쇼츠 · 스레드', '유튜브 쇼츠 · 스레드'):
+        for _old in ('리틀리 · 유튜브 쇼츠 · 스레드', '유튜브 쇼츠 · 스레드', '유튜브 · 블로그'):
             if _old in _t:
                 rep.err(f"footer_copy: outdated channel copy '{_old}' still present in {_f.relative_to(ROOT)}")
-    if '유튜브 · 블로그' not in index_text:
-        rep.err("footer_copy: new channel copy '유튜브 · 블로그' missing in index.html")
-    rep.ok("footer_copy: 공개 푸터 '익명 운영' 0 · 구버전 '리틀리 · 유튜브·블로그' 0 · 구 채널 문구 '리틀리 · 유튜브 쇼츠 · 스레드' 0 · 신 채널 문구 '유튜브 · 블로그' · copyright '© 2026 하루픽' (index/all/drops/p/guide/vs)")
+    for _gone in ('jjs0114-pick.tistory.com', '구글 블로거', '티스토리', 'href="https://jjs0114-pick.blogspot.com/"'):
+        if _gone in index_text:
+            rep.err(f"footer_copy: paused blog channel still linked in index.html: {_gone}")
+    for _need in ('유튜브 · 스레드', 'href="https://www.threads.com/@harupick_note"',
+                  'href="https://www.youtube.com/@harupick_note"'):
+        if _need not in index_text:
+            rep.err(f"footer_copy: v26.13 channel copy/link missing in index.html: {_need}")
+    rep.ok("footer_copy: 공개 페이지 '익명 운영' 0 · 구버전 '리틀리 · 유튜브·블로그' 0 · 구 채널 문구 '리틀리 · 유튜브 쇼츠 · 스레드' 0 · '유튜브 · 블로그' 0 · 신 채널 문구 '유튜브 · 스레드' + Threads/YouTube 링크 · 중단 블로그 링크 0 · copyright '© 2026 하루픽' (index/all/drops/p/guide/vs/en/zh)")
 
     # v26.2.1: '하루픽이 처음이신가요?' — 초간단 3스텝 카드 온보딩 (열린 뒤에만 · 자동 팝업 0)
     for need in (
@@ -1429,12 +1435,12 @@ def check_site(rep: Report, data: dict):
                      'id="menuShareBtn"', '>하루픽 공유하기</span>', '>링크 복사 · 카톡·SNS</span>',
                      'id="menuInstallBtn"', '>앱으로 설치하기</span>',
                      'href="https://t.me/harupick_deals"', '>텔레그램 할인 알림</span>',
-                     'href="https://litt.ly/harupick_note"', '>전체 채널 모음 (리틀리)</span>', '>유튜브 · 블로그</span>',
+                     'href="https://litt.ly/harupick_note"', '>전체 채널 모음 (리틀리)</span>', '>유튜브 · 스레드</span>',
                      'href="https://forms.gle/VxDvQ4DoahFLjwPcA"', '>고객센터 · 오류 제보</span>',
                      'id="menuViewModeBtn"', 'data-menu-viewmode', 'data-close', 'sheet-close-btn'):
             if need not in mm_html:
                 rep.err(f"v15_1_menu: #menuModal markup missing: {need}")
-        for gone_copy in ('싫은 조건 빼고', '월 전기세 미리', '카테고리별 보기', '유튜브 쇼츠 · 스레드'):
+        for gone_copy in ('싫은 조건 빼고', '월 전기세 미리', '카테고리별 보기', '유튜브 쇼츠 · 스레드', '유튜브 · 블로그'):
             if gone_copy in mm_html:
                 rep.err(f"v25_menu: old/broken menu copy must be gone: {gone_copy}")
         # 2×4 대칭 8타일 · 고유 SVG 아이콘 8개 · 각 타일에 제목+부제
@@ -2018,9 +2024,11 @@ def check_site(rep: Report, data: dict):
                 f = ROOT / path
             if not f.is_file():
                 rep.err(f"sitemap url has no file: {loc} -> {f.relative_to(ROOT)}")
-        expected = {f"{SITE}/", f"{SITE}/en/", f"{SITE}/zh/", f"{SITE}/guide/", f"{SITE}/all/", f"{SITE}/p/"}
+        expected = {f"{SITE}/", f"{SITE}/en/", f"{SITE}/zh/", f"{SITE}/guide/", f"{SITE}/all/", f"{SITE}/p/",
+                    f"{SITE}/vs/", f"{SITE}/drops/"}
         expected |= {f"{SITE}/guide/{f.name}" for f in (ROOT / "guide").glob("*.html") if f.name != "index.html"}
         expected |= {f"{SITE}/p/{f.name}" for f in (ROOT / "p").glob("*.html") if f.name != "index.html"}
+        expected |= {f"{SITE}/vs/{f.name}" for f in (ROOT / "vs").glob("*.html") if f.name != "index.html"}
         missing = sorted(expected - seen)
         extra = sorted(seen - expected)
         if missing:
@@ -3737,7 +3745,7 @@ def check_v26(rep: Report, data: dict):
             rep.err(f"v26_home: guide section must link 6 distinct /guide/ pages (found {guides})")
         if hv.count('data-open-calc') < 1 or hv.count('data-open-unitcalc') < 1:
             rep.err("v26_home: calculator tool cards must open the electric/unit-price modals")
-        for need in ('익명 운영', '일정액의 수수료를 제공받습니다'):
+        for need in ('가격 비교 셀렉트샵', '일정액의 수수료를 제공받습니다'):
             if need not in hv:
                 rep.err(f"v26_home: brand/about section missing: {need}")
         for need in ('href="https://litt.ly/harupick_note"', 'href="https://forms.gle/VxDvQ4DoahFLjwPcA"'):
@@ -4090,6 +4098,109 @@ def check_v269(rep: Report, data: dict):
            f"/p/ {len(p_files)}장 상품별 구매 전 체크 3줄 + FAQ 문장 정리")
 
 
+def check_v2613(rep: Report, data: dict):
+    """v26.13 — #136 40만원대·12/27 기록 · GA4 affiliate_click 138장 · /vs/ 404 0·65쌍·N/65 · sitemap 144 · Threads."""
+    idx = (ROOT / "index.html").read_text(encoding="utf-8")
+    js = _index_assets_cached()[1]
+    by_id = {p["id"]: p for p in data["products"]}
+
+    # 1) #136 — 401,630원(40만원대) · con 가격대 문구 일치 · 12/27 관상 기록
+    p136 = by_id.get("dehumidifier-winix-19l-dxje193")
+    if not p136:
+        rep.err("v2613_136: #136 product missing")
+    else:
+        con = p136.get("con") or ""
+        if "35만원대" in con:
+            rep.err("v2613_136: #136 con still says '35만원대' (price 401,630 → 40만원대)")
+        if "40만원대" not in con:
+            rep.err("v2613_136: #136 con must say '40만원대 가격'")
+        if p136.get("price") != 401630:
+            rep.err(f"v2613_136: #136 price changed unexpectedly: {p136.get('price')}")
+    ph = json.loads((ROOT / "data" / "price-history.json").read_text(encoding="utf-8"))
+    rec = (ph.get("history", {}).get("2026-12-27") or {}).get("dehumidifier-winix-19l-dxje193")
+    if "2026-12-27" not in (ph.get("dates") or []) or not isinstance(rec, dict) or rec.get("price") != 401630:
+        rep.err("v2613_136: price-history must record 2026-12-27 #136 = 401630")
+    pair = builder.drop_compare_pair(ph)
+    if pair != ("2026-12-25", "2026-12-26"):
+        rep.err(f"v2613_136: drop_compare_pair must keep 12/25→12/26 for the sparse 12/27 snapshot (got {pair})")
+
+    # 2) GA4 affiliate_click — /p/ 60 · /vs/ 65 · /guide/ 11 · en · zh = 138장
+    targets = [f for f in sorted((ROOT / "p").glob("*.html")) if f.name != "index.html"]
+    targets += [f for f in sorted((ROOT / "vs").glob("*.html")) if f.name != "index.html"]
+    targets += [f for f in sorted((ROOT / "guide").glob("*.html")) if f.name != "index.html"]
+    targets += [ROOT / "en" / "index.html", ROOT / "zh" / "index.html"]
+    miss = []
+    for f in targets:
+        t = f.read_text(encoding="utf-8")
+        if (t.count("BUILD:AFF_TRACK_START") != 1 or "BUILD:AFF_TRACK_END" not in t
+                or 'hpTrack("affiliate_click"' not in t or "placement:PLACEMENT" not in t):
+            miss.append(str(f.relative_to(ROOT)))
+    if miss:
+        rep.err(f"v2613_ga4: affiliate_click track block missing/duplicated on {len(miss)} pages: {miss[:5]}")
+    if len(targets) != 138:
+        rep.err(f"v2613_ga4: expected 138 tracked pages (p60·vs65·guide11·en·zh), got {len(targets)}")
+    for need in ('"search_landing"', 'location: "hash_search"', '"hero_suggest"', '"search_suggest"', 'detail_id'):
+        if need not in js:
+            rep.err(f"v2613_ga4: app.js missing search tracking hook: {need}")
+
+    # 3) /vs/ 404 0 · 65쌍 · '맞대결 N / 65' · JSON-LD ItemList 65
+    vs_files = [f for f in sorted((ROOT / "vs").glob("*.html")) if f.name != "index.html"]
+    if len(vs_files) != 65:
+        rep.err(f"v2613_vs: expected 65 vs pages, got {len(vs_files)}")
+    existing = {f.stem for f in vs_files}
+    dead = 0
+    for f in (ROOT / "vs").glob("*.html"):
+        t = f.read_text(encoding="utf-8")
+        for href in re.findall(r'href="/vs/([^"#]+?)\.html"', t):
+            if href not in existing:
+                dead += 1
+        if f.name != "index.html":
+            nums = re.findall(r'맞대결 (\d+) / (\d+)', t)
+            if len(nums) != 2 or any(n2 != "65" for _, n2 in nums) or nums[0][0] != nums[1][0]:
+                rep.err(f"v2613_vs: '맞대결 N / 65' pager text wrong in {f.name}: {nums}")
+            if "/ 68" in t:
+                rep.err(f"v2613_vs: stale '/ 68' text remains in {f.name}")
+    if dead:
+        rep.err(f"v2613_vs: {dead} dead /vs/ links remain")
+    vidx = (ROOT / "vs" / "index.html").read_text(encoding="utf-8")
+    try:
+        vm = re.search(r'<script type="application/ld\+json">\n(.*?)\n</script>', vidx, re.S)
+        vobj = json.loads(vm.group(1)) if vm else {}
+        lst = [g for g in vobj.get("@graph", []) if g.get("@type") == "ItemList"][0]
+        els = lst.get("itemListElement") or []
+        if lst.get("numberOfItems") != 65 or len(els) != 65:
+            rep.err(f"v2613_vs: /vs/ JSON-LD ItemList must be 65 items (numberOfItems={lst.get('numberOfItems')} items={len(els)})")
+        if [e.get("position") for e in els] != list(range(1, 66)):
+            rep.err("v2613_vs: /vs/ JSON-LD ItemList positions must be 1..65")
+        for u in [e.get("url", "") for e in els]:
+            if u.rsplit("/", 1)[-1].replace(".html", "") not in existing:
+                rep.err(f"v2613_vs: /vs/ JSON-LD URL has no file: {u}")
+    except Exception as e:
+        rep.err(f"v2613_vs: /vs/ JSON-LD parse error: {e}")
+
+    # 4) sitemap — /vs/ 65 + /vs/ 인덱스 + /drops/ (총 144 · 중복 0)
+    try:
+        sm = ET.parse(ROOT / "sitemap.xml").getroot()
+        ns = {"sm": "http://www.sitemaps.org/schemas/sitemap/0.9"}
+        sl = [u.find("sm:loc", ns).text for u in sm.findall("sm:url", ns)]
+        if len(sl) != len(set(sl)):
+            rep.err("v2613_sitemap: duplicate urls")
+        need_locs = {f"{SITE}/vs/", f"{SITE}/drops/"} | {f"{SITE}/vs/{s}.html" for s in existing}
+        miss_sm = sorted(need_locs - set(sl))
+        if miss_sm:
+            rep.err(f"v2613_sitemap: missing {miss_sm[:3]}")
+        if len(sl) != 144:
+            rep.err(f"v2613_sitemap: expected 144 urls (77 + /vs/ + /drops/ + 65 /vs/*.html), got {len(sl)}")
+    except Exception as e:
+        rep.err(f"v2613_sitemap: parse error: {e}")
+
+    # 5) Threads 링크 · '유튜브 · 스레드'
+    if 'href="https://www.threads.com/@harupick_note"' not in idx:
+        rep.err("v2613_threads: Threads link missing in index.html")
+    rep.ok("v26.13: #136 40만원대·12/27 401,630 기록 · GA4 affiliate_click 138장(검색 착지 search_landing·제안 검색 search) · "
+           "/vs/ 404 0·65쌍·'맞대결 N / 65'·JSON-LD 65 · sitemap 144 · Threads 링크·'유튜브 · 스레드'")
+
+
 def main() -> int:
     global _FAST, _BUILD_PROC, _SKIP_BUILD_CHECK
     _ap = argparse.ArgumentParser(description="하루픽 정적 사이트 검증기")
@@ -4131,6 +4242,7 @@ def main() -> int:
     check_v267(rep)
     check_v268(rep, data)
     check_v269(rep, data)
+    check_v2613(rep, data)
 
     if rep.errors:
         print(f"FAIL: {len(rep.errors)} error(s)")

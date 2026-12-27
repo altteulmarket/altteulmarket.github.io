@@ -458,5 +458,26 @@ html.font-lg body{font-size:17.5px;line-height:1.6}html.font-xl body{font-size:1
   <p>© 2026 하루픽 · <a href="/">하루픽 셀렉트샵</a> · <a href="/guide/">꿀팁 노트</a></p>
 </footer>
 </div>
+<!-- BUILD:AFF_TRACK_START · v26.13 GA4 affiliate_click (p·vs·guide·en·zh 공통) · PII 없음 -->
+<script>
+(function(){try{
+  var PLACEMENT="guide_page",PID="",LINKS={"https://link.coupang.com/a/jBC0DIlj4K":"mat-hanil","https://link.coupang.com/a/jCQUKYKgXk":"mat-hanil101","https://link.coupang.com/a/jCQWrYUpa0":"heater-ab992ph","https://link.coupang.com/a/jGFKnP41Nk":"heater-nico-nkh1001s","https://link.coupang.com/a/jGFK1v5uYS":"heater-hanil-hef1000ue","https://link.coupang.com/a/jCGfIYb5mC":"heater-seh"};
+  document.addEventListener("click",function(e){
+    var t=e.target;if(!t||!t.closest)return;
+    var a=t.closest("a[href]");if(!a)return;
+    var href=a.getAttribute("href")||"";
+    var ds=a.getAttribute("data-store")||"";
+    var store="";
+    if(ds==="coupang"||href.indexOf("link.coupang.com")>=0)store="coupang";
+    else if(ds==="toss"||href.indexOf("toss.shopping")>=0)store="toss";
+    if(!store)return;
+    var pid=LINKS[href]||LINKS[a.href]||a.getAttribute("data-id")||"";
+    if(!pid){var box=a.closest("[data-id]");if(box)pid=box.getAttribute("data-id")||"";}
+    if(!pid)pid=PID;
+    if(typeof window.hpTrack==="function")window.hpTrack("affiliate_click",{store:store,product_id:pid||"",page_location:(location&&location.pathname)||"",placement:PLACEMENT});
+  },true);
+}catch(err){}})();
+</script>
+<!-- BUILD:AFF_TRACK_END -->
 </body>
 </html>
