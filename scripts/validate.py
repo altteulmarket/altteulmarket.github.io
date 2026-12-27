@@ -1056,12 +1056,12 @@ def check_site(rep: Report, data: dict):
     else:
         hub_html = foot_hub_m.group(0)
         for need in ('전체 채널 모음', 'href="https://litt.ly/harupick_note"', 'target="_blank"',
-                     'rel="noopener noreferrer"', '리틀리 · 유튜브·블로그'):
+                     'rel="noopener noreferrer"', '리틀리 · 유튜브 쇼츠 · 스레드'):
             if need not in hub_html:
                 rep.err(f"footer_hub: required footer link hook missing: {need}")
         if not re.search(r'<footer class="site-foot">.*?<a class="foot-tile foot-hub"', index_text, re.S):
             rep.err("footer_hub: .foot-hub tile must live inside footer.site-foot")
-        rep.ok("footer_hub: footer '전체 채널 모음' tile + '리틀리 · 유튜브·블로그' → https://litt.ly/harupick_note (target=_blank rel=noopener noreferrer)")
+        rep.ok("footer_hub: footer '전체 채널 모음' tile + '리틀리 · 유튜브 쇼츠 · 스레드' → https://litt.ly/harupick_note (target=_blank rel=noopener noreferrer)")
 
     # v13.2 초슬림 푸터 4종 압축 (소개 1~2줄 · 3타일 · 11px 광고 안내 · 메타+링크 1줄)
     foot_slim_m = re.search(r'<footer class="site-foot">.*?</footer>', index_text, re.S)
@@ -1075,13 +1075,14 @@ def check_site(rep: Report, data: dict):
                         ("support", "https://forms.gle/VxDvQ4DoahFLjwPcA")]
         if tile_hrefs != expect_tiles:
             rep.err(f"slim_footer: 3 tiles order/href mismatch: {tile_hrefs}")
-        for need in ('<p class="foot-about">', '‘순수 정보’ 글엔 제휴 링크가 없어요.',
+        for need in ('<p class="foot-about">', '원룸·자취 가성비 가전·생활용품을 가격·리뷰·스펙 기준으로 정리합니다.',
+                     '제휴 링크가 없는 절약·경제 정보 글은',
                      '텔레그램 할인 알림', '가격 할인 소식·꿀팁',
-                     '전체 채널 모음', '리틀리 · 유튜브·블로그',
-                     '고객센터 · 협업 문의', '익명 · 오류·제휴 제보',
+                     '전체 채널 모음', '리틀리 · 유튜브 쇼츠 · 스레드',
+                     '고객센터 · 협업 문의', '오류·상품·제휴 제보',
                      'class="ft-arrow" aria-hidden="true">→</span>',
                      '하루픽은 판매자가 아니에요', '배송·반품은 구매처(쿠팡 등) 고객센터로',
-                     '<div class="foot-end">', '© 2026 하루픽 · 익명 운영 · 검증 상품 ',
+                     '<div class="foot-end">', '© 2026 하루픽 · 검증 상품 ',
                      '전체 상품 한눈에', 'English', '中文', 'id="viewModeBtn"',
                      '쿠팡 파트너스·토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.',
                      '‘순수 정보’ 표시 글에는 제휴 링크가 없으며'):
@@ -1090,7 +1091,8 @@ def check_site(rep: Report, data: dict):
         if slim.count('class="ft-arrow"') != 3:
             rep.err("slim_footer: must render exactly 3 arrow tiles")
         for gone in ('tg-card', 'tg-btn', 'foot-hub-btn', 'support-btn', 'class="support"',
-                     '하루픽 전체 채널 모음', '가격 할인 알림 받기</a>', '문의·협업 폼 열기'):
+                     '하루픽 전체 채널 모음', '가격 할인 알림 받기</a>', '문의·협업 폼 열기',
+                     '익명 운영', '익명 · 오류·제휴 제보', '리틀리 · 유튜브·블로그', '정보 <!--BUILD:COUNT:info-->'):
             if gone in slim:
                 rep.err(f"slim_footer: old bulky footer markup still present: {gone}")
         for need_css in (
@@ -1118,6 +1120,21 @@ def check_site(rep: Report, data: dict):
             if '<br>' in disc_txt:
                 rep.err("slim_footer: disclosure must be a flowing 11px text block (no <br>)")
         rep.ok("slim_footer: v13.2 초슬림 푸터 — 소개 1~2줄 + 3타일(텔레그램·리틀리·고객센터) 3열(>640px)/1열(≤640px) + 11px 광고·제휴 안내(박스 제거) + 메타·링크 1줄 (#viewModeBtn 보존)")
+
+    # v26.11: 공개 푸터 문구 정리 — '익명 운영'·구버전 '리틀리 · 유튜브·블로그' 잔존 0 (index/all/drops/p/guide/vs)
+    footer_files = [ROOT / "index.html", ROOT / "all" / "index.html", ROOT / "drops" / "index.html"]
+    for _fam in ("p", "guide", "vs"):
+        footer_files += sorted((ROOT / _fam).glob("*.html"))
+    for _f in footer_files:
+        if not _f.is_file():
+            continue
+        _t = _f.read_text(encoding="utf-8")
+        for _fm in re.finditer(r'<footer[^>]*>(.*?)</footer>', _t, re.S):
+            if '익명 운영' in _fm.group(1):
+                rep.err(f"footer_copy: public footer still says '익명 운영' in {_f.relative_to(ROOT)}")
+        if '리틀리 · 유튜브·블로그' in _t:
+            rep.err(f"footer_copy: outdated channel copy '리틀리 · 유튜브·블로그' still present in {_f.relative_to(ROOT)}")
+    rep.ok("footer_copy: 공개 푸터 '익명 운영' 0 · 구버전 '리틀리 · 유튜브·블로그' 0 · copyright '© 2026 하루픽' (index/all/drops/p/guide/vs)")
 
     # v26.2.1: '하루픽이 처음이신가요?' — 초간단 3스텝 카드 온보딩 (열린 뒤에만 · 자동 팝업 0)
     for need in (

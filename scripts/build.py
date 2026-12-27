@@ -3553,7 +3553,7 @@ def apply_detail_data_sync(src: str, p: dict, data: dict) -> str:
         work = re.sub(r'(<span class="pill-rev">).*?(</span>)',
                       lambda m: m.group(1) + band + m.group(2), work, count=1)
     site_date = data.get("updatedAt") or date_iso
-    work = re.sub(r'(최근 업데이트: )\d{4}-\d{2}-\d{2}( · 익명 운영\))',
+    work = re.sub(r'(최근 업데이트: )\d{4}-\d{2}-\d{2}(\))',
                   lambda m: m.group(1) + site_date + m.group(2), work)
     work = re.sub(r'(상품 페이지 \d+종 · 최근 업데이트 )\d{4}-\d{2}-\d{2}',
                   lambda m: m.group(1) + site_date, work)
@@ -3662,7 +3662,7 @@ def apply_p_index_sync(src: str, data: dict) -> str:
 
     site_date = data.get("updatedAt") or ""
     if site_date:
-        out = re.sub(r'(최근 업데이트: )\d{4}-\d{2}-\d{2}( · 익명 운영\))',
+        out = re.sub(r'(최근 업데이트: )\d{4}-\d{2}-\d{2}(\))',
                      lambda m: m.group(1) + site_date + m.group(2), out)
         out = re.sub(r'(상품 페이지 \d+종 · 최근 업데이트 )\d{4}-\d{2}-\d{2}',
                      lambda m: m.group(1) + site_date, out)
