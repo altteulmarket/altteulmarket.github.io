@@ -4187,7 +4187,7 @@
       return (pa === null ? Infinity : pa) - (pb === null ? Infinity : pb);
     });
   }
-  /* v26.2.1: 결과 큐레이션 카드 — #번호 · 실사진 · 가격 · 확인일(M/D 기준) · 장점 1줄(강조) · 아쉬운 점 1줄(보조) + 쿠팡에서 보기 / 자세히 보기 */
+  /* v26.2.1: 결과 큐레이션 카드 — #번호 · 실사진 · 가격 · 확인일(M/D 기준) · 장점 1줄(강조) · 아쉬운 점 1줄(보조) + 쿠팡에서 현재가 확인 / 자세히 보기 */
   function ftyCardHtml(c, i, relaxed){
     const id = c.dataset.id;
     const img = c.querySelector(".p-thumb img");
@@ -4214,7 +4214,7 @@
       + '<span class="fty-card-line fty-reason"><b>장점</b>' + esc(reason) + '</span>'
       + '<span class="fty-card-line fty-weak"><b>아쉬운 점</b>' + esc(weak) + '</span>'
       + '<span class="fty-card-btns">'
-      + (buyHref ? '<a class="fty-buy" href="' + esc(buyHref) + '" target="_blank" rel="sponsored noopener noreferrer" data-fty-buy="' + esc(id) + '">쿠팡에서 보기 →</a>' : "")
+      + (buyHref ? '<a class="fty-buy" href="' + esc(buyHref) + '" target="_blank" rel="sponsored noopener noreferrer" data-fty-buy="' + esc(id) + '">쿠팡에서 현재가 확인 →</a>' : "")
       + '<button class="fty-detail" type="button" data-fty-open="' + esc(id) + '">자세히 보기</button>'
       + '</span></span></article>';
   }
@@ -5481,7 +5481,7 @@
         + '<div><dt>장점</dt><dd>' + esc(fit ? fit.textContent.trim() : "—") + '</dd></div>'
         + '<div><dt>아쉬운 점</dt><dd>' + esc(conRaw || "—") + '</dd></div>'
         + '</dl>'
-        + (href ? '<a class="btn primary ab-buy" href="' + esc(href) + '" target="_blank" rel="' + esc(rel) + '">' + label + ' 가격 확인 →</a>' : '')
+        + (href ? '<a class="btn primary ab-buy" href="' + esc(href) + '" target="_blank" rel="' + esc(rel) + '">' + label + ' 쿠팡에서 현재가 확인 →</a>' : '')
         + '</div>';
     };
     body.innerHTML = side(list[0], "A") + side(list[1], "B");

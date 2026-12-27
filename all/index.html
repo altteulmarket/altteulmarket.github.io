@@ -519,7 +519,7 @@ html.font-lg body{font-size:17.5px;line-height:1.6}html.font-xl body{font-size:1
 
   function miniLinks(it){
     var h = "";
-    if (it.link) h += '<a class="mini cp" href="' + esc(it.link) + '" target="_blank" rel="nofollow sponsored noopener" title="쿠팡에서 가격 확인 (새 창)">쿠팡</a>';
+    if (it.link) h += '<a class="mini cp" href="' + esc(it.link) + '" target="_blank" rel="nofollow sponsored noopener" title="쿠팡에서 현재가 확인 (새 창)">쿠팡에서 현재가 확인</a>';
     if (it.toss) h += '<a class="mini ts" href="' + esc(it.tossUrl) + '" target="_blank" rel="nofollow sponsored noopener" title="토스쇼핑에서 가격 확인 (새 창)">토스 가격 확인</a>';
     if (it.detail) h += '<a class="mini gh" href="' + esc(it.href) + '" title="상세 비교표 보기">비교표 →</a>';
     else h += '<a class="mini gh" href="' + esc(it.href) + '" title="홈에서 이 상품 위치로 이동">홈 →</a>';

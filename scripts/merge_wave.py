@@ -253,7 +253,7 @@ def normalize_candidate(cand: dict, ctx: dict, today: str) -> tuple[dict | None,
             buttons = [dict(b) for b in buttons if isinstance(b, dict)]
             buttons[0]["url"] = link
             buttons[0]["class"] = buttons[0].get("class") or "btn primary"
-            buttons[0]["text"] = buttons[0].get("text") or "쿠팡에서 구매하기"
+            buttons[0]["text"] = buttons[0].get("text") or "쿠팡에서 현재가 확인"
             buttons[0]["rel"] = "sponsored noopener noreferrer" if "sponsored" not in (buttons[0].get("rel") or "") else buttons[0]["rel"]
             for b in buttons[1:]:
                 b.setdefault("class", "btn ghost")
@@ -261,7 +261,7 @@ def normalize_candidate(cand: dict, ctx: dict, today: str) -> tuple[dict | None,
                 b.setdefault("rel", "noopener")
                 b["rel"] = b["rel"].replace("sponsored", "").strip() or "noopener"
         else:
-            buttons = [{"class": "btn primary", "text": "쿠팡에서 구매하기", "url": link,
+            buttons = [{"class": "btn primary", "text": "쿠팡에서 현재가 확인", "url": link,
                         "rel": "sponsored noopener noreferrer"}]
             warns.append("autofill:buttons")
     else:

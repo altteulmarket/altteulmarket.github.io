@@ -729,7 +729,7 @@ def check_site(rep: Report, data: dict):
     required_snippets = [
         'id="topDisclosure"', 'id="support"', "https://forms.gle/VxDvQ4DoahFLjwPcA",
         "color-scheme: light only", "og-cover.png?v=4", 'id="qClear"', "tabular-nums",
-        'id="toTop"', "고르는 기준", "쿠팡에서 구매하기",
+        'id="toTop"', "고르는 기준", "쿠팡에서 현재가 확인",
         'id="sfActiveChips"', 'id="smartFilterSheet"', 'id="fastReset"',
         "하루픽은 판매자가 아니에요",
     ]
@@ -2303,7 +2303,7 @@ def check_v17(rep: Report):
                  '딱 맞는 조건이 없어 같은 카테고리 리뷰 많은 3종을 보여드려요.',
                  '가까운 상품도 함께 골랐어요.',
                  '같은 조건으로 전체 " + commaNum(strict.length) + "종 보기 →',
-                 'fty-reason"><b>장점</b>', 'fty-weak"><b>아쉬운 점</b>', 'fty-code', 'fty-card-date', '쿠팡에서 보기 →', '자세히 보기',
+                 'fty-reason"><b>장점</b>', 'fty-weak"><b>아쉬운 점</b>', 'fty-code', 'fty-card-date', '쿠팡에서 현재가 확인 →', '자세히 보기',
                  '"리뷰 " + commaNum(rev) + "개"',
                  'initTheme();', 'initShare();', 'initFinderTry();',
                  'let budgetSel = null;',
