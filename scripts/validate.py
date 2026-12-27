@@ -2137,7 +2137,7 @@ def check_pwa(rep: Report):
         rep.err("pwa: sw.js missing")
     else:
         sw = sw_path.read_text(encoding="utf-8")
-        for need in ("harupick-pwa-v26.9", "addEventListener('install'", "addEventListener('activate'", "cache: 'no-cache'", "fetch(req.url, { cache: 'no-cache'",
+        for need in ("harupick-pwa-v26.15", "addEventListener('install'", "addEventListener('activate'", "cache: 'no-cache'", "fetch(req.url, { cache: 'no-cache'",
                      "addEventListener('fetch'", "fetch(req)", "caches.match(req)", "caches.delete(",
                      "skipWaiting()", "clients.claim()", "offlinePage()"):
             if need not in sw:
@@ -2174,7 +2174,7 @@ def check_pwa(rep: Report):
             rep.err("pwa: #menuModal missing '앱으로 설치하기' tile")
         if 'id="menuViewModeBtn"' not in mm_html:
             rep.err("pwa: #menuModal missing 'PC 버전으로 보기' row")
-    rep.ok("pwa: manifest.json(name/short_name/icons 192·512·maskable) · sw.js(network-first harupick-pwa-v26.9 · document cache:'no-cache') · icons 4종 · index.html manifest/theme-color #141414/SW 등록/beforeinstallprompt/앱으로 설치하기")
+    rep.ok("pwa: manifest.json(name/short_name/icons 192·512·maskable) · sw.js(network-first harupick-pwa-v26.15 · document cache:'no-cache') · icons 4종 · index.html manifest/theme-color #141414/SW 등록/beforeinstallprompt/앱으로 설치하기")
 
 
 
@@ -3364,7 +3364,7 @@ def check_v252(rep: Report, data: dict):
                     rep.err(f"v252_asset_retention: asset in history missing on disk: assets/{name}")
     # 5) sw.js network-first no-cache for navigation
     sw = (ROOT / "sw.js").read_text(encoding="utf-8")
-    for need in ("harupick-pwa-v26.9", "isDocument", "cache: 'no-cache'", "fetch(req.url, { cache: 'no-cache'", "offline?", "offlinePage()"):
+    for need in ("harupick-pwa-v26.15", "isDocument", "cache: 'no-cache'", "fetch(req.url, { cache: 'no-cache'", "offline?", "offlinePage()"):
         if need == "offline?":
             continue
         if need not in sw:
@@ -3451,6 +3451,8 @@ def check_v255(rep: Report, data: dict):
         rep.err(f"v255_ptitle: expected 60 p pages (found {len(p_files)})")
     long_t, no_brand, no_ga, badge_bad = [], [], [], []
     vs_n = 0
+    vs_pages = []
+    vs_no_link = []
     for f in p_files:
         s = f.read_text(encoding="utf-8")
         t = re.search(r"<title>(.*?)</title>", s, re.S)
@@ -3461,6 +3463,11 @@ def check_v255(rep: Report, data: dict):
             no_brand.append(f.stem)
         if " vs " in t:
             vs_n += 1
+            vs_pages.append(f.stem)
+            # v26.15: ' vs ' 제목은 실제 /vs/ 맞대결 링크가 있는 페이지에만 허용 (제목·본문 불일치 제거)
+            links = re.findall(r'href="(/vs/[a-z0-9\-]+--[a-z0-9\-]+\.html)"', s)
+            if not links or not all((ROOT / l.lstrip("/")).is_file() for l in links):
+                vs_no_link.append(f.stem)
         bm = re.search(r'class="pill-rev">([^<]+)<', s)
         pr = by_id.get(f.stem)
         if bm and pr and isinstance(pr.get("reviews"), int) and band(pr["reviews"]) != bm.group(1):
@@ -3471,8 +3478,10 @@ def check_v255(rep: Report, data: dict):
         rep.err(f"v255_ptitle: titles longer than 56 chars: {long_t[:5]}")
     if no_brand:
         rep.err(f"v255_ptitle: titles missing '| 하루픽' suffix: {no_brand[:5]}")
-    if vs_n < 15:
-        rep.err(f"v255_ptitle: expected >= 15 comparison titles with ' vs ' (found {vs_n})")
+    if vs_no_link:
+        rep.err(f"v255_ptitle: ' vs ' titles without an existing /vs/ matchup link: {vs_no_link[:6]}")
+    if vs_n > 2:
+        rep.err(f"v255_ptitle: single-product titles expected — {vs_n} /p/ titles carry ' vs ' ({vs_pages[:6]})")
     if badge_bad:
         rep.err(f"v255_badge: review badge band mismatch: {badge_bad[:5]}")
     if no_ga:
@@ -3761,8 +3770,8 @@ def check_v26(rep: Report, data: dict):
         if need not in css:
             rep.err(f"v26_touch: app.css missing touch-size hook: {need}")
     sw = (ROOT / "sw.js").read_text(encoding="utf-8")
-    if "const CACHE_NAME = 'harupick-pwa-v26.9';" not in sw:
-        rep.err("v26_pwa: sw.js CACHE_NAME must be harupick-pwa-v26.9")
+    if "const CACHE_NAME = 'harupick-pwa-v26.15';" not in sw:
+        rep.err("v26_pwa: sw.js CACHE_NAME must be harupick-pwa-v26.15")
 
     # 10) v26.1 핫픽스 — 360px 인앱 브라우저: 부제 줄바꿈 · placeholder 축약 · 추천 칩 제거 · 히어로 3초 맞춤 픽 CTA · 하단 탭 바 safe-area 상한
     for need in ('id="heroPickBtn"', 'class="hp26-quickpick"', 'aria-controls="finderTryModal"', '3초 맞춤 픽 받기',
@@ -3856,7 +3865,7 @@ def check_v26(rep: Report, data: dict):
     rep.ok("v26: 8단 홈(브랜드·통합 검색 → TOP 5 → 맞대결 → AI 규칙 기반 추천 → 카테고리 18 → 가이드 6 → 계산 도구 2 → 브랜드·제휴) · "
            f"고정 상품번호 001~{products_n} 1,000/1,000(중복 0 · append-only) · 카드/TOP5/맞대결//p/ #번호 배지 + '가격·리뷰 M/D 기준' · "
            "통합 검색(#qHero·#q → 하루픽 1,000종 먼저 → 쿠팡 AFFSRP 더 찾아보기, iframe 0) · ?code= 딥링크 · "
-           f"가격 기록 정직 표기(현재 {days}일 기록) · sw harupick-pwa-v26.9 · '직전 10분' 잔존 문구 0")
+           f"가격 기록 정직 표기(현재 {days}일 기록) · sw harupick-pwa-v26.15 · '직전 10분' 잔존 문구 0")
 
 
 def check_v267(rep: Report):
@@ -3998,7 +4007,7 @@ def check_v268(rep: Report, data: dict):
             rep.err(f"v268_js: app.js missing: {need}")
     rep.ok(f"v26.8: 실측 하락 공지배너 #hpDropBar(홈 최상단 1줄 · 하락률 상위 {len(want_bar)}건 순환 4.5초 · 호버/터치/포커스/일시정지 · "
            f"{prev_md}→{cur_md} 실제 관측 {total}건 · CTA '전체 {total}건 →') · 전체 목록 시트 #dropSheet(#hpDropData JSON → app.js 행 생성 · "
-           f"하락률순/하락금액순 · 행 클릭 openDetail · 샤드 미로드 시 ensureShelf 후 오픈) · v59 홈 하단 할인카드(#v12DealCard) 제거 · 금지어 0 · sw harupick-pwa-v26.9")
+           f"하락률순/하락금액순 · 행 클릭 openDetail · 샤드 미로드 시 ensureShelf 후 오픈) · v59 홈 하단 할인카드(#v12DealCard) 제거 · 금지어 0 · sw harupick-pwa-v26.15")
 
 
 def check_v269(rep: Report, data: dict):

@@ -500,8 +500,16 @@ def drop_compare_pair(hist: dict) -> tuple[str, str] | None:
     return None
 
 
+DROP_MIN_PCT = 2.0    # v26.15: 인하율 2% 미만 소액 변동(-60원·-90원 등)은 배너·/drops/ 잡음이라 제외
+
+
 def drop_movers(data: dict, root: Path, hist: dict) -> dict:
-    """직전 관측일 → 최신 관측일 스냅샷에서 가격이 내려간 광고 상품 목록(하락률 내림차순)."""
+    """직전 관측일 → 최신 관측일 스냅샷에서 가격이 내려간 광고 상품 목록(하락률 내림차순).
+
+    v26.15: 인하율 DROP_MIN_PCT(%) 미만의 소액 변동은 제외한다. 제외 후 0건이면
+    호출부(render_drop_banner·render_drop_sheet)가 빈 블록 → 배너·시트 자동 숨김.
+    rawTotal 은 기준미만 포함 원래 인하 건수(참고용).
+    """
     out = {"prevDate": "", "date": "", "items": [], "total": 0, "rawTotal": 0}
     pair = drop_compare_pair(hist)
     if not pair:
@@ -512,6 +520,7 @@ def drop_movers(data: dict, root: Path, hist: dict) -> dict:
     prev = history.get(prev_date) or {}
     by_id = {p["id"]: p for p in data["products"]}
     items: list[dict] = []
+    raw_counts = 0
     for pid in sorted(cur.keys()):
         p = by_id.get(pid)
         if not p or p.get("kind") != "ad":
@@ -528,6 +537,9 @@ def drop_movers(data: dict, root: Path, hist: dict) -> dict:
             continue
         diff = was - now
         pct = diff / was * 100
+        raw_counts += 1
+        if pct < DROP_MIN_PCT:
+            continue
         detail = f"/p/{pid}.html" if (p.get("detailPage") and (root / "p" / f"{pid}.html").is_file()) else ""
         items.append({
             "id": pid,
@@ -546,7 +558,7 @@ def drop_movers(data: dict, root: Path, hist: dict) -> dict:
         })
     items.sort(key=lambda it: (-it["pct"], -it["reviews"], -it["diff"], it["id"]))
     out["prevDate"], out["date"] = prev_date, cur_date
-    out["rawTotal"] = len(items)
+    out["rawTotal"] = raw_counts
     out["items"] = items[:DROP_SHEET_MAX]
     out["total"] = len(out["items"])
     return out
@@ -1461,7 +1473,7 @@ HERO_NOUNS = sorted([
     "핸디형 무선 청소기", "스팀다리미", "빨래건조대", "전자레인지", "에어프라이어", "전기포트",
     "전기밥솥", "밥솥", "프라이팬", "냄비", "텀블러", "캡슐커피", "라면", "즉석밥", "생수", "우유",
     "보조배터리", "세탁세제", "섬유유연제", "샴푸", "화장지", "물티슈", "키친타월", "핫팩", "양말",
-    "수건", "배변패드", "마우스", "키보드", "모니터암", "모니터 조명", "충전기", "볼펜", "도마",
+    "수건", "배변패드", "마우스 장패드", "마우스", "키보드", "모니터암", "모니터 조명", "충전기", "볼펜", "도마",
     "마스크", "멀티탭", "건전지", "마사지기", "디퓨저", "핸드솝", "오뚜기밥", "배수구세정제", "주방세제",
     "식기세척기 세제", "호일", "청소포", "청소티슈", "강화유리 필름", "액정보호필름", "보호필름",
     "충전 케이블", "고속충전케이블", "코팅필름", "바지걸이", "호텔수건", "장작", "차량용 디퓨저",
@@ -2395,7 +2407,7 @@ HERO_CON_SHORT = {
     "socks-dubalro-sneaker-ankle-10": "발목 기장이라 추울 때 발목 시림 · 리뷰 6,030개로 표본 적음",
     "lintremover-philips-gc026": "날 닿는 부분만 제거돼 두꺼운 보풀은 반복 · 2,000원 비쌈",
     "lintremover-deluce-sflt303": "유선형이라 콘센트 가까이서만 사용 · 화이트 한 색",
-    "deskmat-leto": "780×300mm 캐릭터 무늬 호불호 · 2개라 1장당 7,400원",
+    "deskmat-leto": "780×300mm 캐릭터 무늬 호불호 · 2개라 1장당 8,750원",
     "deskmat-yast-leather-wide": "가죽 재질이라 물·음식 얼룩 관리 필요 · 세탁 불가",
     "pen-jetstream-sxn150-40": "0.7mm 굵은 심·블루 한 색 40개로 다 쓰기 전 보관 부담",
     "pen-pilot-juiceup-05-20": "1개당 1,263원으로 제트스트림의 1.5배 · 0.5mm 얇은 심",
@@ -2442,6 +2454,10 @@ HERO_VERDICT_FIX = {
     ("catpuree-goodbalance-12x120", "catsnack-dongwon-moist-60"): "리뷰 좋은 건 A · 80g·가성비 좋은 건 B",
     ("hotpack-happyday-pocket-150g-100", "hotpack-bulgomhousa-patch-50g-200"): "리뷰 좋은 건 A · 200개·가성비 좋은 건 B",
     ("dishsoap-pongpong-29l-4", "dishsoap-safe-mineral-refill-1l-3"): "가성비 좋은 건 A · 리뷰·가격 좋은 건 B",
+    # v26.15: 단위당 A(100ml당 179원)가 B(100ml당 691원)보다 훨씬 싸므로 '가격 좋은 건 B'를 '총액 낮은 건 B'로 구분
+    ("detergent-atosafe-dustmite-25l-4", "detergent-pigeon-moracella-indoor-23l"): "100ml당·리뷰 좋은 건 A · 총액 낮은 건 B",
+    # v26.15: 단위가격 1개당 기준 통일 후 — 1개당은 B(847원)가 싸고 총액은 A(26,770원)가 싸다 → '가격' 대신 '총액'
+    ("rice-hetbahn", "rice-ottogi-white-210x36"): "잡곡밥·총액 좋은 건 A · 36개·리뷰 좋은 건 B",
 }
 
 
@@ -2527,6 +2543,9 @@ def hero_pool(data: dict) -> list[dict]:
         if frozenset((a["id"], b["id"])) in HERO_BAD_PAIRS:
             continue
         noun = g.replace("·", " ").strip()
+        # v26.15: 책상 장패드(마우스 장패드) — 묶음 그룹 키 '마우스'는 그대로 두고 표기만 '마우스 장패드'로
+        if noun == "마우스" and ("장패드" in (a.get("name") or "") or "장패드" in (b.get("name") or "")):
+            noun = "마우스 장패드"
         shortA, shortB = hero_short_name(a), hero_short_name(b)
         shortA = HERO_SHORT_FIX.get(shortA, shortA)
         shortB = HERO_SHORT_FIX.get(shortB, shortB)
@@ -2930,6 +2949,391 @@ def apply_aff_track(html: str, placement: str, pid: str = "", linkmap: dict | No
     return html
 
 
+# ---------------------------------------------------------------------------
+# v26.15: /drops/ '오늘 내린 상품' 페이지 자동 동기화 (BUILD:DROPS_* 블록)
+#   · 홈 배너·시트(drop_movers)와 같은 비교 쌍(직전 관측일 → 비교 관측일)과
+#     같은 기준(인하율 DROP_MIN_PCT% 이상)을 표·숫자·제목·JSON-LD·FAQ에 그대로 반영한다.
+#   · 인하율 기준미만으로 items 가 0건이면 페이지를 건드리지 않는다(홈 배너·시트는 자동 숨김).
+# ---------------------------------------------------------------------------
+def _pct1(x: float) -> str:
+    s = f"{x:.1f}"
+    return s[:-2] if s.endswith(".0") else s
+
+
+def _drops_stats(data: dict, hist: dict) -> dict | None:
+    pair = drop_compare_pair(hist)
+    if not pair:
+        return None
+    prev_date, cur_date = pair
+    history = hist.get("history") or {}
+    prev = history.get(prev_date) or {}
+    cur = history.get(cur_date) or {}
+    prev_ids, cur_ids = set(prev.keys()), set(cur.keys())
+    both = prev_ids & cur_ids
+    down_all = same = up = 0
+    for pid in both:
+        rc, rp = cur.get(pid) or {}, prev.get(pid) or {}
+        now_raw, was_raw = rc.get("price") if isinstance(rc, dict) else None, rp.get("price") if isinstance(rp, dict) else None
+        if isinstance(now_raw, bool) or isinstance(was_raw, bool):
+            continue
+        if not isinstance(now_raw, (int, float)) or not isinstance(was_raw, (int, float)):
+            continue
+        now, was = int(round(now_raw)), int(round(was_raw))
+        if now < was:
+            down_all += 1
+        elif now == was:
+            same += 1
+        else:
+            up += 1
+    dates = sorted(d for d in (hist.get("dates") or []) if isinstance(d, str))
+    total_products = len(data.get("products") or [])
+    union = prev_ids | cur_ids
+    return {
+        "prevDate": prev_date, "curDate": cur_date,
+        "prevCount": len(prev_ids), "curCount": len(cur_ids),
+        "compared": len(both), "downAll": down_all, "same": same, "up": up,
+        "prevOnly": len(prev_ids - both), "curOnly": len(cur_ids - both),
+        "neither": max(0, total_products - len(union)),
+        "excludedTotal": max(0, total_products - len(both)),
+        "totalProducts": total_products,
+        "firstDate": dates[0] if dates else prev_date, "lastDate": dates[-1] if dates else cur_date,
+        "days": len(dates),
+    }
+
+
+def _drops_row_html(it: dict, p: dict, rank: int, prev_md: str, cur_md: str) -> str:
+    pid = it["id"]
+    has_p = bool(it.get("detail"))
+    href = it["detail"] or f"/#{pid}"
+    ghost = "상세 비교 →" if has_p else "홈에서 보기 →"
+    fit = (p.get("fit") or "").strip()
+    con_raw = (p.get("con") or "").strip()
+    con = re.sub(r"^단점:\s*", "", con_raw)
+    weak, pas = (con.split(" · 패스:", 1) + [""])[:2] if " · 패스:" in con else (con, "")
+    weak, pas = weak.strip(), pas.strip()
+    rev = p.get("reviews")
+    rev_txt = f" · 리뷰 {rev:,}" if isinstance(rev, int) else ""
+    cat = p.get("catLabel") or ""
+    code = it.get("code") or ""
+    link = p.get("link") or ""
+    img = "../" + (p.get("img") or "").lstrip("./")
+    return (
+        f'          <tr id="d-{esc_attr(pid)}">\n'
+        f'            <td class="c-rank num"><span class="rank{" is-top" if rank <= 3 else ""}">{rank}</span></td>\n'
+        f'            <td class="c-prod"><a class="prod" href="{esc_attr(href)}"><img src="{esc_attr(img)}" alt="" width="56" height="56" loading="lazy" decoding="async"><span class="prod-t"><span class="prod-code">#{esc_text(code)}</span><strong class="prod-name">{esc_text(p.get("name") or it.get("name") or "")}</strong><span class="prod-cat">{esc_text(cat)}{rev_txt}</span></span></a></td>\n'
+        f'            <td class="c-was num" data-label="이전가 ({prev_md})"><s>{it["was"]:,}원</s></td>\n'
+        f'            <td class="c-now num" data-label="현재가 ({cur_md})"><b>{it["now"]:,}원</b></td>\n'
+        f'            <td class="c-drop num" data-label="인하"><span class="badge">-{esc_text(it["pctText"])}%</span><span class="diff">-{it["diff"]:,}원</span></td>\n'
+        f'            <td class="c-note" data-label="장점 · 아쉬운 점"><p class="fit"><span class="lbl">장점</span>{esc_text(fit)}</p><p class="con"><span class="lbl">아쉬움</span>{esc_text(weak)}</p><p class="pass"><span class="lbl">패스</span>{esc_text(pas)}</p></td>\n'
+        f'            <td class="c-go"><a class="btn-ghost" href="{esc_attr(href)}" data-detail="{esc_attr(pid)}">{ghost}</a><a class="btn-buy" href="{esc_attr(link)}" target="_blank" rel="sponsored noopener noreferrer" data-store="coupang" data-id="{esc_attr(pid)}">쿠팡에서 현재가 확인 →</a></td>\n'
+        f'          </tr>'
+    )
+
+
+def render_drops_page(src: str, data: dict, root: Path, hist: dict) -> str:
+    """drops/index.html — BUILD:DROPS_* 블록을 price-history·products.json 으로 다시 그린다(멱등)."""
+    mv = drop_movers(data, root, hist)
+    st = _drops_stats(data, hist)
+    if st is None or not mv.get("items"):
+        return src
+    items = mv["items"]
+    n = len(items)
+    by_id = {p["id"]: p for p in data.get("products") or []}
+    prev_date, cur_date = st["prevDate"], st["curDate"]
+    prev_md, cur_md = md_of(prev_date), md_of(cur_date)
+    pmin = f"{DROP_MIN_PCT:g}"
+    compared, down_all, same, up = st["compared"], st["downAll"], st["same"], st["up"]
+    excluded = max(0, down_all - n)
+    total = st["totalProducts"]
+    site_date = data.get("updatedAt") or cur_date
+    top_pct = items[0]
+    top_diff = max(items, key=lambda x: (x["diff"], x["pct"]))
+    maxpct, maxdiff = top_pct["pctText"], top_diff["diff"]
+    SITE = "https://harupick.github.io"
+    og_img = f"{SITE}/{top_pct['img'].lstrip('./')}"
+
+    title = f"오늘 내린 상품 — {prev_md}→{cur_md} 가격 인하 {n}종 (관측 {compared}종 중) | 하루픽"
+    if top_diff["id"] == top_pct["id"]:
+        desc = (f"{prev_md}·{cur_md} 양일 모두 가격이 기록된 {compared}종 중 {down_all}종이 내렸고, "
+                f"인하율 {pmin}% 미만 {excluded}종을 빼고 {n}종을 실었어요. "
+                f"최대 인하율·인하액 {maxpct}%·{maxdiff:,}원 {top_pct['short']}({top_pct['was']:,}→{top_pct['now']:,}원). 이전가·현재가·장점·아쉬운 점 비교표.")
+    else:
+        desc = (f"{prev_md}·{cur_md} 양일 모두 가격이 기록된 {compared}종 중 {down_all}종이 내렸고, "
+                f"인하율 {pmin}% 미만 {excluded}종을 빼고 {n}종을 실었어요. "
+                f"최대 인하율 {maxpct}% {top_pct['short']}({top_pct['was']:,}→{top_pct['now']:,}원), 최대 인하액 {maxdiff:,}원 {top_diff['short']}. 이전가·현재가·장점·아쉬운 점 비교표.")
+    og_desc = f"{prev_md}·{cur_md} 양일 관측 {compared}종 중 {n}종 인하(인하율 {pmin}% 이상). 최대 {maxpct}% · {maxdiff:,}원."
+    itemlist = []
+    for i, it in enumerate(items):
+        p = by_id.get(it["id"]) or {}
+        url = f"{SITE}/p/{it['id']}.html" if it.get("detail") else f"{SITE}/#{it['id']}"
+        itemlist.append({
+            "@type": "ListItem", "position": i + 1, "url": url,
+            "item": {
+                "@type": "Product", "name": p.get("name") or it["name"],
+                "image": f"{SITE}/{(p.get('img') or it['img']).lstrip('./')}",
+                "sku": str(it.get("code") or ""), "category": p.get("catLabel") or "",
+                "offers": {"@type": "Offer", "price": str(it["now"]), "priceCurrency": "KRW", "url": p.get("link") or ""},
+                "brand": {"@type": "Brand", "name": p.get("brand") or ""},
+            },
+        })
+    q1 = "‘오늘 내린 상품’은 어떤 기준인가요?"
+    a1 = (f"하루픽이 기록한 가격 기록(price-history.json)에서 직전 관측일({prev_md})과 비교 관측일({cur_md})의 가격을 비교해, "
+          f"가격이 내려간 광고 상품만 모은 목록이에요. 인하율이 큰 순서이고, 인하율 {pmin}% 미만 소액 변동은 목록에서 뺐어요. "
+          f"관측하지 않은 가격은 추정해서 넣지 않아요.")
+    q2 = f"{n}종이 하루픽 전체 {total:,}종 중 내린 상품 전부인가요?"
+    a2_html = (f"아니에요. 두 날 모두 가격이 기록된 {compared}종만 비교할 수 있었고, 그중 {down_all}종이 내렸어요. "
+               f"이 중 인하율 {pmin}% 미만 {excluded}종을 빼고 {n}종만 실었어요. "
+               f"나머지는 하루만 기록됐거나 두 날 모두 기록이 없어 비교에서 빠졌어요. 기록이 쌓이면 비교 범위는 넓어집니다.")
+    a2_ld = (f"아니에요. 두 날 모두 가격이 기록된 {compared}종만 비교할 수 있었고, 그중 {down_all}종이 내렸어요. "
+             f"이 중 인하율 {pmin}% 미만 {excluded}종을 빼고 {n}종만 실었어요. "
+             f"나머지 {st['excludedTotal']}종은 하루만 기록됐거나 두 날 모두 기록이 없어 비교에서 빠졌어요.")
+    q3 = "가격은 언제 갱신되나요?"
+    a3 = (f"새 가격 관측이 price-history.json에 기록되고 사이트가 다시 빌드될 때 이 페이지와 홈의 가격 인하 배너·목록이 함께 갱신돼요. "
+          f"지금은 {cur_date} 관측값 기준이에요.")
+
+    ld = {
+        "@context": "https://schema.org",
+        "@graph": [
+            {"@type": "CollectionPage", "@id": f"{SITE}/drops/#webpage", "url": f"{SITE}/drops/", "name": title,
+             "description": desc, "inLanguage": "ko-KR", "dateModified": site_date,
+             "isPartOf": {"@type": "WebSite", "name": "하루픽 셀렉트샵", "url": f"{SITE}/"},
+             "breadcrumb": {"@id": f"{SITE}/drops/#breadcrumb"}, "mainEntity": {"@id": f"{SITE}/drops/#itemlist"}},
+            {"@type": "BreadcrumbList", "@id": f"{SITE}/drops/#breadcrumb", "itemListElement": [
+                {"@type": "ListItem", "position": 1, "name": "하루픽", "item": f"{SITE}/"},
+                {"@type": "ListItem", "position": 2, "name": "오늘 내린 상품", "item": f"{SITE}/drops/"},
+            ]},
+            {"@type": "ItemList", "@id": f"{SITE}/drops/#itemlist",
+             "name": f"{prev_md} → {cur_md} 가격이 내린 상품 {n}종 (양일 관측 {compared}종 중)",
+             "numberOfItems": n, "itemListOrder": "https://schema.org/ItemListOrderDescending",
+             "itemListElement": itemlist},
+            {"@type": "FAQPage", "@id": f"{SITE}/drops/#faq", "mainEntity": [
+                {"@type": "Question", "name": q1, "acceptedAnswer": {"@type": "Answer", "text": a1}},
+                {"@type": "Question", "name": q2, "acceptedAnswer": {"@type": "Answer", "text": a2_ld}},
+                {"@type": "Question", "name": q3, "acceptedAnswer": {"@type": "Answer", "text": a3}},
+            ]},
+        ],
+    }
+    ld_txt = json.dumps(ld, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+
+    meta_block = "\n".join([
+        f"<title>{esc_text(title)}</title>",
+        f'<meta name="description" content="{esc_attr(desc)}">',
+        f'<link rel="canonical" href="{SITE}/drops/">',
+        '<link rel="icon" type="image/png" href="/img/logo.png">',
+        '<meta property="og:type" content="website">',
+        '<meta property="og:site_name" content="하루픽">',
+        f'<meta property="og:title" content="{esc_attr(title[:-len(" | 하루픽")])}">',
+        f'<meta property="og:description" content="{esc_attr(og_desc)}">',
+        f'<meta property="og:url" content="{SITE}/drops/">',
+        f'<meta property="og:image" content="{esc_attr(og_img)}">',
+        '<meta property="og:locale" content="ko_KR">',
+        '<meta name="twitter:card" content="summary_large_image">',
+        f'<meta name="twitter:title" content="{esc_attr(title[:-len(" | 하루픽")])}">',
+        f'<meta name="twitter:description" content="{esc_attr(og_desc)}">',
+        f'<meta name="twitter:image" content="{esc_attr(og_img)}">',
+        '<script type="application/ld+json">',
+        ld_txt,
+        '</script>',
+    ])
+
+    crumb_block = "\n".join([
+        '<nav class="crumb" aria-label="위치">',
+        f'    <a href="/">하루픽</a> <span class="sep" aria-hidden="true">/</span>',
+        f'    <a href="/drops/">오늘 내린 상품</a> <span class="sep" aria-hidden="true">/</span>',
+        f'    <span class="cur" aria-current="page">{prev_md} → {cur_md} 비교 {n}종</span>',
+        '  </nav>',
+    ])
+
+    cov_pct = _pct1(compared / max(total, 1) * 100)
+    down_pct = _pct1(down_all / max(compared, 1) * 100)
+    hero_block = "\n".join([
+        f'    <span class="kicker">HARUPICK 가격 트래커 · {cur_date} 관측</span>',
+        '    <h1 id="dropsTitle">오늘 내린 상품</h1>',
+        f'    <p class="lead">하루픽 가격 기록(data/price-history.json)에서 직전 관측일({prev_md})과 비교 관측일({cur_md})의 가격을 비교해, 실제로 내려간 상품 중 인하율 {pmin}% 이상만 모았어요. 인하율이 큰 순서입니다.</p>',
+        f'    <p class="stamp">‘오늘’은 하루픽 비교 관측일 {cur_date}을 뜻해요 · 직전 관측일 {prev_date}와 비교 · 인하율 {pmin}% 이상만 · 가격 기록 {st["days"]}일({md_of(st["firstDate"])}~{md_of(st["lastDate"])})</p>',
+        '    <ul class="kpis" aria-label="가격 인하 요약">',
+        f'      <li class="kpi"><span class="kpi-k">인하 상품</span><b class="kpi-v">{n}종</b></li>',
+        f'      <li class="kpi"><span class="kpi-k">최대 인하율</span><b class="kpi-v is-accent">-{maxpct}%</b></li>',
+        f'      <li class="kpi"><span class="kpi-k">최대 인하액</span><b class="kpi-v is-accent">-{maxdiff:,}원</b></li>',
+        '    </ul>',
+        '    <aside class="coverage" id="coverage" aria-labelledby="covTitle">',
+        '      <p class="cov-title" id="covTitle">이 숫자가 어디까지인지 먼저 알려드려요</p>',
+        '      <ul>',
+        f'        <li><b>비교한 상품은 {compared}종</b> — 하루픽 전체 {total:,}종 가운데 {prev_md}·{cur_md} 두 날 모두 가격이 기록된 상품만 비교할 수 있어요. 전체의 {cov_pct}%예요.</li>',
+        f'        <li><b>그 {compared}종 중 {down_all}종({down_pct}%)이 내렸어요</b> — 이 중 인하율 {pmin}% 미만 소액 변동 {excluded}종을 빼고 {n}종만 실었어요. {same}종은 그대로, {up}종은 올랐어요. 오른 상품은 이 표에 넣지 않았어요.</li>',
+        f'        <li><span class="warn">나머지 {st["excludedTotal"]}종은 비교에서 빠졌어요</span> — {prev_md}만 기록 {st["prevOnly"]}종, {cur_md}만 기록 {st["curOnly"]}종, 두 날 모두 기록 없음 {st["neither"]}종이에요. 하루만 관측된 상품은 올랐는지 내렸는지 말할 수 없어서 ‘{n}종’은 {total:,}종 전체에서 내린 상품 수가 아닙니다.</li>',
+        '      </ul>',
+        '    </aside>',
+    ])
+
+    listhead_block = "\n".join([
+        f'    <h2 id="listTitle">{prev_md} → {cur_md} 내려간 상품 <span class="cnt">{n}종</span></h2>',
+        f'    <p class="sec-note">인하율이 큰 순서(같으면 리뷰가 많은 순)예요. 인하율 {pmin}% 이상 상품만 실었어요. 가격은 각 날짜의 관측가이며 지금 판매가와 다를 수 있어요.</p>',
+    ])
+
+    caption_block = (f'        <caption class="sr-only">{prev_date} 이전가와 {cur_date} 현재가, 인하율, 장점·아쉬운 점을 정리한 표. '
+                     f'두 날 모두 가격이 기록된 {compared}종 중 인하율 {pmin}% 이상 내려간 {n}종.</caption>')
+
+    rows_block = "\n".join(
+        _drops_row_html(it, by_id.get(it["id"]) or {}, i + 1, prev_md, cur_md) for i, it in enumerate(items)
+    )
+
+    notes_block = "\n".join([
+        '  <section class="block notes" aria-labelledby="notesTitle">',
+        '    <h2 id="notesTitle">표를 읽는 법 · 계산 기준</h2>',
+        '    <ul>',
+        '      <li>인하율 = (이전가 − 현재가) ÷ 이전가 × 100을 소수 첫째 자리로 반올림했어요. 인하액 = 이전가 − 현재가(원 단위)예요.</li>',
+        f'      <li>이전가는 직전 관측일({prev_date}), 현재가는 비교 관측일({cur_date})에 하루픽이 기록한 가격이에요. 기록한 적 없는 가격은 추정해서 채우지 않았어요.</li>',
+        '      <li>관측 시점·옵션·쿠폰에 따라 실제 판매가는 다를 수 있어요. 구매 전 링크에서 오늘 가격을 확인하세요.</li>',
+        f'      <li>인하율 {pmin}% 이상인 상품만 표에 실어요 — {pmin}% 미만의 소액 변동은 체감하기 어려워 목록에서 뺐어요.</li>',
+        f'      <li>비교 범위: {prev_md} 기록 {st["prevCount"]}종 · {cur_md} 기록 {st["curCount"]}종 → 두 날 모두 기록된 {compared}종 중 {down_all}종이 내렸어요({same}종 그대로 · {up}종 올라감). 이 중 인하율 {pmin}% 미만 {excluded}종을 빼고 {n}종을 실었어요. 나머지 {st["excludedTotal"]}종은 관측이 겹치지 않아 비교에서 빠졌어요.</li>',
+        f'      <li>하루픽 가격 기록은 현재 {st["days"]}일({st["firstDate"]}~{st["lastDate"]})치예요. 기록이 쌓일수록 비교 범위가 넓어져요.</li>',
+        '    </ul>',
+        '  </section>',
+    ])
+
+    archive_block = "\n".join([
+        '  <section class="block archive" aria-labelledby="archTitle">',
+        '    <h2 id="archTitle">지난 관측 비교</h2>',
+        '    <ul class="arch-list">',
+        '      <li></li>',
+        '    </ul>',
+        '    <p class="sec-note">날짜별 비교는 기록이 쌓일수록 여기에 남아요.</p>',
+        '  </section>',
+    ])
+
+    faq_block = "\n".join([
+        '  <section class="block faq" aria-labelledby="faqTitle">',
+        '    <h2 id="faqTitle">자주 묻는 질문</h2>',
+        '    <details class="faq-item" open>',
+        f'      <summary>{q1}</summary>',
+        f'      <p>{esc_text(a1)}</p>',
+        '    </details>',
+        '    <details class="faq-item" open>',
+        f'      <summary>{q2}</summary>',
+        f'      <p>{esc_text(a2_html)}</p>',
+        '    </details>',
+        '    <details class="faq-item" open>',
+        f'      <summary>{q3}</summary>',
+        f'      <p>{esc_text(a3)}</p>',
+        '    </details>',
+        '  </section>',
+    ])
+
+    footerdisc_block = "\n".join([
+        '    <div id="disclosure" class="disclosure">',
+        '      <span class="disclosure-title">광고·제휴 안내</span>',
+        '      <p>이 페이지의 상품 링크는 <strong>쿠팡 파트너스·토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</strong> ‘순수 정보’ 표시 글에는 제휴 링크가 없으며, ‘광고’ 표시 상품만 제휴 링크가 포함됩니다. 특정 브랜드 협찬·광고비 없이 실제 데이터와 단점 기준으로 정리합니다. 가격·재고·배송 조건은 변동될 수 있으니 링크에서 최종 확인해 주세요. '
+        f'(최근 업데이트: {site_date})</p>',
+        '    </div>',
+    ])
+
+    out = src
+    out = replace_block(out, "DROPS_META", meta_block)
+    out = replace_block(out, "DROPS_CRUMB", crumb_block)
+    out = replace_block(out, "DROPS_HERO", hero_block)
+    out = replace_block(out, "DROPS_LISTHEAD", listhead_block)
+    out = replace_block(out, "DROPS_CAPTION", caption_block)
+    out = replace_block(out, "DROPS_ROWS", rows_block)
+    out = replace_block(out, "DROPS_NOTES", notes_block)
+    out = replace_block(out, "DROPS_ARCHIVE", archive_block)
+    out = replace_block(out, "DROPS_FAQ", faq_block)
+    out = replace_block(out, "DROPS_FOOTERDISC", footerdisc_block)
+    out = re.sub(r'<span id="lastUpdated">\d{4}-\d{2}-\d{2}</span>',
+                 lambda m: f'<span id="lastUpdated">{site_date}</span>', out, count=1)
+    return out
+
+
+def compute_drops_page_updates(data: dict, root: Path) -> dict[Path, str]:
+    f = root / "drops" / "index.html"
+    if not f.is_file():
+        return {}
+    hist = load_price_history(root)
+    src = f.read_text(encoding="utf-8")
+    new = render_drops_page(src, data, root, hist)
+    return {f: new} if new != src else {}
+
+
+# ---------------------------------------------------------------------------
+# v26.15: /vs/ '오늘의 맞대결' 오늘 카드 — 홈 히어로와 같은 쌍(hero_pool[dayNum % n])으로 통일
+#   · 이전에는 v26.13 정적 생성 시점의 쌍(65쌍 가운데 7번째)이 그대로 남아 홈과 다른 쌍을 '오늘'로 보여 줬다.
+# ---------------------------------------------------------------------------
+VS_TODAY_RE = re.compile(r'<section id="today" class="card" aria-labelledby="todayTitle">.*?</section>', re.S)
+
+
+def _vs_pair_verdict(root: Path, pair: dict, fallback: str) -> str:
+    f = root / "vs" / f"{pair['a']}--{pair['b']}.html"
+    if f.is_file():
+        s = f.read_text(encoding="utf-8")
+        m = re.search(r'<p class="verdict"><span class="vk">한눈에 결론</span> <strong>(.*?)</strong>', s, re.S)
+        if m:
+            return m.group(1).strip()
+    return fallback
+
+
+def render_vs_index_today(src: str, data: dict, root: Path) -> str:
+    """vs/index.html 의 #today 섹션을 홈 '오늘의 맞대결'과 같은 쌍·같은 날짜로 다시 그린다(멱등)."""
+    if not VS_TODAY_RE.search(src):
+        return src
+    pool = hero_pool(data)
+    if not pool:
+        return src
+    info = kst_today()
+    n = len(pool)
+    idx = info["dayNum"] % n
+    pair = pool[idx]
+    prods = {p["id"]: p for p in data.get("products") or []}
+    a, b = prods.get(pair["a"]), prods.get(pair["b"])
+    if not a or not b:
+        return src
+    link = f"/vs/{pair['a']}--{pair['b']}.html"
+    iso = info["iso"]
+    wd = info["label"].split("(")[-1].rstrip(")") if "(" in info["label"] else ""
+    kicker = f"오늘의 맞대결 · {iso.replace('-', '.')} ({wd}) · {n}쌍 가운데 {idx + 1}번째"
+    verdict = _vs_pair_verdict(root, pair, pair.get("verdict") or "")
+
+    def pane(side: str, p: dict, short: str, brand: str) -> str:
+        code = str(p.get("code") or "")
+        code_html = (f' <span class="pill code" aria-label="상품번호 {esc_attr(code)}">#{esc_text(code)}</span>'
+                     if code else "")
+        unit = hero_unit_short(p.get("unitPrice"))
+        rev = p.get("reviews")
+        meta = (f"리뷰 {rev:,}개" if isinstance(rev, int) else "")
+        if unit:
+            meta += (" · " if meta else "") + unit
+        return (
+            f'<a class="today-pane" href="{esc_attr(link)}"><img src="/{esc_attr((p.get("img") or "").lstrip("./"))}" alt="{esc_attr(p.get("imgAlt") or p.get("name") or "")}" width="84" height="84" loading="eager">'
+            f'<span class="tp-body"><span class="tp-side">{side} · {esc_text(brand)}{code_html}</span>'
+            f'<span class="tp-name">{esc_text(short)}</span><span class="tp-price">{esc_text(p.get("priceText") or "")}</span>'
+            f'<span class="tp-meta">{esc_text(meta)}</span></span></a>'
+        )
+
+    block = "\n".join([
+        '<section id="today" class="card" aria-labelledby="todayTitle">',
+        f'<p class="kicker">{esc_text(kicker)}</p>',
+        f'<h2 id="todayTitle">{esc_text(pair.get("head") or "")} <span class="hl">{esc_text(pair["shortA"])}</span> <span class="vs">vs</span> <span class="hl">{esc_text(pair["shortB"])}</span></h2>',
+        f'<p class="verdict"><span class="vk">한눈에 결론</span> <strong>{verdict}</strong></p>',
+        '<div class="today-media">',
+        pane("A", a, pair["shortA"], pair.get("brandA") or a.get("brand") or ""),
+        '<span class="vs-badge" aria-hidden="true">VS</span>',
+        pane("B", b, pair["shortB"], pair.get("brandB") or b.get("brand") or ""),
+        '</div>',
+        f'<div class="btns"><a class="btn primary" href="{esc_attr(link)}">오늘의 맞대결 자세히 보기 →</a><a class="btn ghost" href="/#heroSection">홈에서 퀴즈로 풀기 →</a></div>',
+        '</section>',
+    ])
+    return VS_TODAY_RE.sub(lambda m: block, src, count=1)
+
+
+def compute_vs_index_updates(data: dict, root: Path) -> dict[Path, str]:
+    f = root / "vs" / "index.html"
+    if not f.is_file():
+        return {}
+    src = f.read_text(encoding="utf-8")
+    new = render_vs_index_today(src, data, root)
+    return {f: new} if new != src else {}
+
+
+
 def compute_aff_track_updates(root: Path) -> dict[Path, str]:
     """v26.13: /p/ 60 · /vs/ 65 · /guide/ 11 · en · zh = 138장에 affiliate_click 위임 스니펫 주입(멱등)."""
     data = load_data(root)
@@ -3245,7 +3649,9 @@ def detail_faq_items(p: dict, checks: list[str]) -> list[tuple[str, str]]:
     rev = p.get("reviews")
     unit = (p.get("unitPrice") or "").strip()
     q1 = f"{name} 가격은 얼마인가요?"
-    head = f"{name}의 {date} 기준 가격은 {price_txt}{'부터' if var else ''}"
+    # v26.15: '43,900원~부터' 중복 제거 — 가격대(~)는 떼고 '부터'만 붙인다
+    price_base = price_txt[:-1].strip() if price_txt.endswith("~") else price_txt
+    head = f"{name}의 {date} 기준 가격은 {price_base}{'부터' if var else ''}"
     head += (f"이고, 리뷰는 {rev:,}개입니다." if isinstance(rev, int) and rev > 0 else "입니다.")
     a1 = head
     if unit:
@@ -3256,10 +3662,7 @@ def detail_faq_items(p: dict, checks: list[str]) -> list[tuple[str, str]]:
             a1 += f" 참고 기준은 {unit}입니다."
         else:
             a1 += f" 주요 스펙은 {unit}입니다."
-    if var:
-        a1 += " 옵션·시점에 따라 가격이 달라질 수 있어 구매 전 쿠팡 상품 페이지에서 최신 가격을 확인하세요."
-    else:
-        a1 += " 가격·재고·배송 조건은 변동될 수 있어 구매 전 쿠팡 상품 페이지에서 최신 정보를 확인하세요."
+    # v26.15: FAQ Q1 끝의 가격 변동 면책 문장 제거 — 같은 안내가 cta-note·푸터에 이미 2회 있어 중복(면책은 핵심 2곳만)
     q2 = "어떤 분께 추천하나요?"
     fit = (p.get("fit") or "").strip()
     a2 = (fit + " " if fit else "") + (f"구매 전 체크 — {checks[0]}" if checks else "")
@@ -4259,6 +4662,12 @@ def build(root: Path = ROOT, check: bool = False) -> int:
         if not check:
             f.write_text(new, encoding="utf-8")
 
+    # v26.15: /drops/ 오늘 내린 상품 + /vs/ 오늘의 맞대결 카드 — price-history·hero_pool 최신값으로 동기화(멱등)
+    for f, new in list(compute_drops_page_updates(data, root).items()) + list(compute_vs_index_updates(data, root).items()):
+        changed.append(str(f.relative_to(root)))
+        if not check:
+            f.write_text(new, encoding="utf-8")
+
     # v26.13: GA4 affiliate_click 위임 스니펫 — 앞선 갱신이 끝난 파일을 다시 읽어 /p/·/vs/·/guide/·en·zh 138장에 주입(멱등)
     for f, new in compute_aff_track_updates(root).items():
         changed.append(str(f.relative_to(root)))
@@ -4427,6 +4836,11 @@ def build_incremental(root: Path = ROOT, full: bool = False) -> int:
 
     # v27.0: /p/ 60종 상세 + /p/index.html — data/products.json 최신 값으로 전수 동기화(멱등)
     for f, new in compute_p_data_sync_updates(data, root).items():
+        changed.append(str(f.relative_to(root)))
+        f.write_text(new, encoding="utf-8")
+
+    # v26.15: /drops/ 오늘 내린 상품 + /vs/ 오늘의 맞대결 카드 — price-history·hero_pool 최신값으로 동기화(멱등)
+    for f, new in list(compute_drops_page_updates(data, root).items()) + list(compute_vs_index_updates(data, root).items()):
         changed.append(str(f.relative_to(root)))
         f.write_text(new, encoding="utf-8")
 
