@@ -4,7 +4,7 @@
   "currency": "KRW",
   "site": "https://altteulmarket.github.io",
   "source": "index.html",
-  "updatedAt": "2026-12-31T05:33:22+09:00",
+  "updatedAt": "2026-12-31T07:30:35+09:00",
   "dates": [
     "2026-12-23",
     "2026-12-24",
@@ -5533,6 +5533,22 @@
       "blender-uniq-unba9100": {
         "price": 39900,
         "reviews": 11329
+      },
+      "blender-philips-hr2602": {
+        "price": 42000,
+        "reviews": 6705
+      },
+      "clipper-joas-jc5000": {
+        "price": 35900,
+        "reviews": 4050
+      },
+      "toothbrushsterilizer-hanssem-hs600": {
+        "price": 13800,
+        "reviews": 2176
+      },
+      "iron-shinil-sei-gy58a": {
+        "price": 39800,
+        "reviews": 1660
       }
     }
   },
