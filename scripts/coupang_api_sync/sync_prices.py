@@ -427,17 +427,38 @@ def match_product(
     return MatchResult(best_cand, "name_fuzzy", None)
 
 
-def build_keyword(product: Mapping[str, Any], override: Optional[str] = None) -> str:
-    """검색어: 매핑에 지정된 keyword가 있으면 그것, 아니면 상품명(70자 이내로 정리)."""
+# 쿠팡 상품 검색 API 제한: keyword 최대 50자 (초과 시 400 "keyword maximum length is 50")
+MAX_SEARCH_KEYWORD_LEN = cc.MAX_KEYWORD_LENGTH
+
+
+def normalize_search_keyword(name: str, brand: str = "", max_len: int = MAX_SEARCH_KEYWORD_LEN) -> str:
+    """검색어 정규화(쿠팡 API 50자 제한) — coupang_client 구현에 위임.
+
+    쉼표/괄호 부가설명·수량/단위 꼬리를 정리하고, 그래도 길면 단어 경계로 절단해
+    브랜드·핵심 상품명·모델명을 보존하면서 len(keyword) <= max_len을 보장한다.
+    """
+    return cc.normalize_search_keyword(name, brand=brand, max_len=max_len)
+
+
+def build_search_keyword(
+    product: Mapping[str, Any],
+    override: Optional[str] = None,
+    max_len: int = MAX_SEARCH_KEYWORD_LEN,
+) -> str:
+    """쿠팡 검색 API로 보낼 검색어 생성 — 50자 자동 축약 포함.
+
+    우선순위: 매핑에 지정된 keyword(override) > 상품명.
+    반환값은 항상 1~50자(빈 이름이면 빈 문자열).
+    """
+    brand = str(product.get("brand") or "")
     if override and str(override).strip():
-        return str(override).strip()
-    name = re.sub(r"\s+", " ", str(product.get("name") or "")).strip()
-    if len(name) > 70:
-        cut = name[:70]
-        if " " in cut:
-            cut = cut.rsplit(" ", 1)[0]
-        name = cut
-    return name
+        return normalize_search_keyword(str(override).strip(), brand=brand, max_len=max_len)
+    return normalize_search_keyword(str(product.get("name") or ""), brand=brand, max_len=max_len)
+
+
+def build_keyword(product: Mapping[str, Any], override: Optional[str] = None) -> str:
+    """검색어(하위호환 별칭): build_search_keyword와 동일 — 50자 제한 자동 적용."""
+    return build_search_keyword(product, override)
 
 
 # ---------------------------------------------------------------------------
@@ -1243,7 +1264,13 @@ def run_live_sync(
             log(f"[coupang-sync] 진행 {idx}/{total} · 호출 {client.call_count - api_calls_start}회")
 
         entry = product_map.get(code) or {}
-        keyword = build_keyword(product, entry.get("keyword"))
+        keyword = build_search_keyword(product, entry.get("keyword"))
+        # 전송 직전 최종 가드 — 어떤 경로로든 50자 초과 keyword는 나가지 않는다.
+        keyword = normalize_search_keyword(keyword, max_len=MAX_SEARCH_KEYWORD_LEN)
+        if not keyword:
+            records.append(preserved_record(product, "failed_api_error", "검색어가 비어 있어 호출하지 않음"))
+            log(f"  [실패] #{code} 검색어가 비어 있음 — 기존 값 보존")
+            continue
         try:
             payload = client.search_products(keyword, limit=cc.MAX_SEARCH_LIMIT)
             candidates = cc.extract_product_data(payload)

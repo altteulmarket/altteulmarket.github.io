@@ -35,6 +35,7 @@ import json
 import logging
 import os
 import random
+import re
 import time
 import urllib.error
 import urllib.parse
@@ -72,8 +73,134 @@ DEFAULT_BACKOFF_MAX_SEC = 30.0
 DEFAULT_JITTER_RATIO = 0.10
 MAX_SEARCH_LIMIT = 10
 MAX_BEST_LIMIT = 100
+MAX_KEYWORD_LENGTH = 50   # 쿠팡 상품 검색 API 제한: keyword 최대 50자 (초과 시 400)
 
 LOGGER_NAME = "coupang_client"
+
+
+# ---------------------------------------------------------------------------
+# 검색어(keyword) 정규화 — 쿠팡 검색 API 50자 제한 대비
+# ---------------------------------------------------------------------------
+_BRACKET_CLAUSE_RE = re.compile(r"[\(\[{（【][^\)\]）}】]*[\)\]）}】]")
+_STRAY_BRACKET_RE = re.compile(r"[\(\)\[\]{}（【】）]")
+_COMMA_SEP_RE = re.compile(r"[,|·•]+")
+_SPACED_SLASH_RE = re.compile(r"\s+/\s+")
+_WS_RE = re.compile(r"\s+")
+_TRAILING_COUNT_RE = re.compile(r"\s+(?:\d+\s*)?(?:개입|개|세트|장|팩|박스|묶음|입|p)$", re.IGNORECASE)
+_DANGLING_TAIL_RE = re.compile(r"(?:\s+(?:x|×|\*|&|\||\+|·|•|-))+$", re.IGNORECASE)
+_KEYWORD_EDGE_CHARS = " ,/|·•+-&_=:"
+# 모델명처럼 보이는 토큰(영문+숫자 혼합, 예: BC-370, SPE-B2PA10DPQ, HX4039/23)
+_MODEL_TOKEN_RE = re.compile(r"^(?=.*[A-Za-z])(?=.*\d)[A-Za-z0-9][A-Za-z0-9\-_/+.]{2,}$")
+# 모델명이 아닌 수량·단위 토큰(예: 65W, 10000mAh, 60cm, 3개)
+_UNIT_TOKEN_RE = re.compile(
+    r"^\d+(?:\.\d+)?(?:mah|w|v|a|cm|mm|m|kg|g|ml|l|gb|tb|p|개|입|세트|인치|호)$", re.IGNORECASE
+)
+
+
+def _collapse_ws(text: Any) -> str:
+    return _WS_RE.sub(" ", str(text or "")).strip()
+
+
+def _keyword_compare_key(text: Any) -> str:
+    return re.sub(r"[^0-9a-z가-힣]+", "", str(text or "").lower())
+
+
+def _trim_keyword_to_len(text: str, max_len: int) -> str:
+    """공백(단어 경계) 기준으로 max_len 이하 절단. 단어 하나가 최대보다 길면 하드 컷."""
+    s = _collapse_ws(text)
+    if len(s) <= max_len:
+        return s
+    cut = s[:max_len]
+    # 잘린 마지막 단어가 중간에서 끊겼으면 그 단어를 통째로 버린다.
+    if not s[max_len].isspace() and " " in cut:
+        head = cut.rsplit(" ", 1)[0]
+        if head.strip(_KEYWORD_EDGE_CHARS):
+            cut = head
+    cut = cut.strip(_KEYWORD_EDGE_CHARS)
+    # "60cm x"처럼 연결어(×, x, + 등)로 끝나면 그 연결어를 덜어 낸다.
+    cut = _DANGLING_TAIL_RE.sub("", cut).strip(_KEYWORD_EDGE_CHARS)
+    if not cut:
+        cut = s[:max_len].strip(_KEYWORD_EDGE_CHARS)
+    if not cut:
+        cut = s[:max_len]
+    return cut
+
+
+def _ensure_brand_in_keyword(keyword: str, brand: str, max_len: int) -> str:
+    brand_s = _collapse_ws(brand)
+    if not brand_s or _keyword_compare_key(brand_s) in _keyword_compare_key(keyword):
+        return keyword
+    merged = _trim_keyword_to_len(f"{brand_s} {keyword}", max_len)
+    if _keyword_compare_key(brand_s) in _keyword_compare_key(merged):
+        return merged
+    return keyword
+
+
+def _find_model_tokens(text: Any) -> list[str]:
+    models: list[str] = []
+    for raw in str(text or "").split():
+        token = raw.strip("()[]{},/")
+        if _MODEL_TOKEN_RE.match(token) and not _UNIT_TOKEN_RE.match(token):
+            models.append(token)
+    return models
+
+
+def _ensure_model_in_keyword(keyword: str, source: str, max_len: int) -> str:
+    """절단 과정에서 떨어져 나간 모델명을 자리에 맞게 다시 끼워 넣는다."""
+    kw_key = _keyword_compare_key(keyword)
+    missing = [m for m in _find_model_tokens(source) if _keyword_compare_key(m) not in kw_key]
+    for model in reversed(missing):  # 상품명 끝쪽 모델명부터
+        if len(model) + 1 >= max_len:
+            continue
+        room = max_len - len(model) - 1
+        prefix = _trim_keyword_to_len(keyword, room)
+        candidate = _collapse_ws(f"{prefix} {model}" if prefix else model)
+        if len(candidate) <= max_len and _keyword_compare_key(model) in _keyword_compare_key(candidate):
+            return candidate
+    return keyword
+
+
+def normalize_search_keyword(name: str, brand: str = "", max_len: int = MAX_KEYWORD_LENGTH) -> str:
+    """쿠팡 상품 검색 API keyword를 max_len(기본 50)자 이하로 정규화한다.
+
+    - 공백 정리 후 이미 max_len 이내면 원문 그대로 반환(멱등).
+    - 초과 시 쉼표/괄호 부가설명·수량/단위 꼬리를 먼저 정리하고,
+      그래도 길면 공백(단어 경계) 기준으로 절단한다.
+      브랜드·핵심 상품명·모델명(예: BC-370, HX4039/23)은 보존한다.
+    - 반환값은 항상 len <= max_len. 비어 있지 않은 입력이면 비어 있지 않다.
+    """
+    try:
+        limit = max(1, int(max_len))
+    except (TypeError, ValueError):
+        limit = MAX_KEYWORD_LENGTH
+
+    s = _collapse_ws(name)
+    if not s:
+        return ""
+    if len(s) <= limit:
+        return s
+
+    # 1) 괄호 부가설명 제거 · 쉼표/공백 슬래시 구분자를 공백으로
+    #    (모델명 안의 붙여 쓴 슬래시 "HX4039/23"는 보존)
+    cleaned = _BRACKET_CLAUSE_RE.sub(" ", s)
+    cleaned = _STRAY_BRACKET_RE.sub(" ", cleaned)
+    cleaned = _COMMA_SEP_RE.sub(" ", cleaned)
+    cleaned = _SPACED_SLASH_RE.sub(" ", cleaned)
+    cleaned = _collapse_ws(cleaned).strip(_KEYWORD_EDGE_CHARS)
+
+    # 2) 수량·단위 꼬리 제거 (예: "1개", "2세트", "3개입")
+    cleaned = _TRAILING_COUNT_RE.sub("", cleaned).strip(_KEYWORD_EDGE_CHARS)
+    if not cleaned:
+        cleaned = s
+
+    kw = _trim_keyword_to_len(cleaned, limit)
+    if not kw:
+        kw = _trim_keyword_to_len(s, limit)
+    kw = _ensure_brand_in_keyword(kw, brand, limit)
+    kw = _ensure_model_in_keyword(kw, cleaned, limit)
+    if len(kw) > limit:  # 최종 안전 가드 — 어떤 입력이든 초과 불가
+        kw = kw[:limit].rstrip()
+    return kw
 
 
 # ---------------------------------------------------------------------------
@@ -569,8 +696,12 @@ class CoupangClient:
         image_size: Optional[str] = None,
         srp_link_only: Optional[bool] = None,
     ) -> dict[str, Any]:
-        """상품 검색: GET /products/search (limit 최대 10으로 자동 제한)."""
+        """상품 검색: GET /products/search (limit 최대 10, keyword 최대 50자로 자동 제한)."""
         keyword = str(keyword or "").strip()
+        if not keyword:
+            raise ValueError("검색어(keyword)가 비어 있습니다")
+        # 전송 직전 최종 가드 — 쿠팡 API는 50자 초과 시 400 "keyword maximum length is 50"을 돌려준다.
+        keyword = normalize_search_keyword(keyword, max_len=MAX_KEYWORD_LENGTH)
         if not keyword:
             raise ValueError("검색어(keyword)가 비어 있습니다")
         lim = max(1, min(int(limit), MAX_SEARCH_LIMIT))

@@ -667,8 +667,182 @@ class TestMatching(unittest.TestCase):
     def test_build_keyword_truncates(self):
         prod = make_product(name="가" * 50 + " " + "나" * 50)
         kw = sp.build_keyword(prod)
-        self.assertLessEqual(len(kw), 70)
+        self.assertLessEqual(len(kw), 50)  # 쿠팡 API keyword 최대 50자
+        self.assertGreater(len(kw), 0)
         self.assertEqual(sp.build_keyword(prod, "커스텀 검색어"), "커스텀 검색어")
+
+
+# ===========================================================================
+# 5-1. 검색어 50자 자동 축약 — 쿠팡 API 400 "keyword maximum length is 50"
+# ===========================================================================
+class TestKeywordLimit(unittest.TestCase):
+    # 실제 실호출(Actions 52681791601)에서 400이 났던 #151 · #152 · #159 원문
+    LONG_CASES = {
+        "151": ("쾌청 책상 유리대용 테이블 매트 데스크 패드 모서리 라운딩, 투명, 60cm x 60cm x 2mm, 1개", "쾌청"),
+        "152": ("야스트 가죽 데스크 매트 책상 패드 테이블 논슬립 와이드 대형 마우스 장패드, 라이트 그레이", "야스트"),
+        "159": ("아이리스 국내생산 시스템 수납함 슬라이딩 서랍장 BC-370, 1단, 클리어 + 화이트, 3개", "아이리스"),
+    }
+
+    def test_normalize_short_keyword_unchanged(self):
+        self.assertEqual(sp.normalize_search_keyword("퐁퐁 주방세제 1.2L"), "퐁퐁 주방세제 1.2L")
+        self.assertEqual(sp.normalize_search_keyword("  퐁퐁   주방세제 "), "퐁퐁 주방세제")
+        self.assertEqual(sp.normalize_search_keyword(""), "")
+
+    def test_normalize_enforces_limit_for_any_input(self):
+        inputs = [
+            "가" * 80,
+            "가" * 200,
+            "a b " * 40,
+            "쿠팡 " * 60,
+            "A-1 " * 30,
+            "(" * 5 + "테스트" * 30,
+            "쉼표, 많음, " * 15,
+            "  공백   많은   상품명 " * 10,
+        ]
+        for raw in inputs:
+            kw = sp.normalize_search_keyword(raw)
+            self.assertGreater(len(kw), 0, f"빈 키워드: {raw[:20]!r}")
+            self.assertLessEqual(len(kw), 50, f"{len(kw)}자: {kw!r}")
+            self.assertEqual(kw, sp.normalize_search_keyword(kw))  # 멱등
+
+    def test_normalize_single_long_word_hard_cut(self):
+        kw = sp.normalize_search_keyword("가" * 120)
+        self.assertEqual(len(kw), 50)
+        self.assertEqual(sp.normalize_search_keyword("A" * 51), "A" * 50)
+
+    def test_normalize_max_len_parameter(self):
+        raw = "가나다라마바사 아자차카타파하"
+        self.assertLessEqual(len(sp.normalize_search_keyword(raw, max_len=10)), 10)
+        self.assertEqual(sp.normalize_search_keyword(raw, max_len=100), raw)
+
+    def test_normalize_trims_on_word_boundary_without_dangling_connector(self):
+        name, brand = self.LONG_CASES["151"]
+        kw = sp.normalize_search_keyword(name, brand)
+        self.assertLessEqual(len(kw), 50)
+        self.assertTrue(kw.startswith("쾌청 "))
+        self.assertFalse(kw.endswith((" x", " ×", " /", " +", ",", "-")))
+        # 단어 중간 절단 금지 — 원문에 없는 토막("2m" 등)이 끝에 남지 않는다
+        self.assertNotIn("2m", kw)
+        # 단어 경계 절단이므로 원문 단어들로만 구성된다
+        for token in kw.split():
+            self.assertIn(token, name)
+
+    def test_normalize_preserves_brand_and_model(self):
+        kw = sp.normalize_search_keyword(*self.LONG_CASES["159"])
+        self.assertLessEqual(len(kw), 50)
+        self.assertIn("아이리스", kw)
+        self.assertIn("BC-370", kw)
+        self.assertNotIn(",", kw)
+
+    def test_normalize_removes_bracket_commentary_when_over_limit(self):
+        name = "삼성전자 블루스카이 3100 공기청정기 33.1㎡ AP70F03102RTD (그레이지+어스브라운)"
+        kw = sp.normalize_search_keyword(name, "삼성전자")
+        self.assertLessEqual(len(kw), 50)
+        self.assertIn("AP70F03102RTD", kw)
+        self.assertNotIn("그레이지", kw)
+
+    def test_normalize_strips_quantity_tail(self):
+        name = "야스트 가죽 데스크 매트 책상 패드 테이블 논슬립 와이드 대형 마우스 장패드, 라이트 그레이"
+        kw = sp.normalize_search_keyword(name, "야스트")
+        self.assertLessEqual(len(kw), 50)
+        self.assertTrue(kw.endswith("라이트 그레이"))
+
+    def test_normalize_keeps_inline_model_slash(self):
+        name = "필립스 소닉케어 3100 시리즈 더블핸들 전동칫솔 2종 세트, HX4039/23, 블랙, 화이트, 1세트"
+        kw = sp.normalize_search_keyword(name, "필립스")
+        self.assertLessEqual(len(kw), 50)
+        self.assertIn("HX4039/23", kw)
+
+    def test_normalize_reinserts_model_dropped_by_trim(self):
+        name = "스피디 슬림핏 PD 20W 고속 보조배터리 10000mAh + C타입 케이블, SPE-B2PA10DPQ, 블랙"
+        kw = sp.normalize_search_keyword(name, "스피디")
+        self.assertLessEqual(len(kw), 50)
+        self.assertIn("스피디", kw)
+        self.assertIn("SPE-B2PA10DPQ", kw)
+
+    def test_real_151_152_159_names_are_clamped(self):
+        for code, (name, brand) in self.LONG_CASES.items():
+            prod = make_product(code=code, name=name, brand=brand)
+            kw = sp.build_search_keyword(prod)
+            self.assertGreater(len(kw), 0, f"#{code} keyword 비어 있음")
+            self.assertLessEqual(len(kw), 50, f"#{code} keyword {len(kw)}자")
+            self.assertIn(brand, kw, f"#{code} 브랜드 누락")
+            self.assertEqual(kw, sp.normalize_search_keyword(kw))  # 멱등
+            self.assertEqual(sp.build_keyword(prod), kw)           # 하위호환 별칭
+
+    def test_long_override_keyword_is_also_clamped(self):
+        prod = make_product()
+        kw = sp.build_search_keyword(prod, "커스텀 " * 30)
+        self.assertGreater(len(kw), 0)
+        self.assertLessEqual(len(kw), 50)
+        self.assertEqual(sp.build_keyword(prod, "커스텀 검색어"), "커스텀 검색어")
+
+    def test_all_1000_reference_products_keyword_within_limit(self):
+        data, _ = sp.load_data_js(sp.REFERENCE_DATA_PATH)
+        products = data["products"]
+        self.assertEqual(len(products), 1000)
+        kws = [sp.build_search_keyword(p) for p in products]
+        self.assertEqual(len(kws), 1000)
+        self.assertEqual(sum(1 for k in kws if not k.strip()), 0, "빈 키워드 존재")
+        over = [(p["code"], len(k)) for p, k in zip(products, kws) if len(k) > 50]
+        self.assertEqual(over, [], "50자 초과 상품 존재")
+        self.assertLessEqual(max(len(k) for k in kws), 50)
+        # 매핑 keyword(override) 경로도 동일하게 50자 이하
+        kws_override = [sp.build_search_keyword(p, p.get("kw")) for p in products]
+        self.assertTrue(all(0 < len(k) <= 50 for k in kws_override))
+        # 실제 400이 났던 #151 · #152 · #159 재확인
+        by_code = {p["code"]: p for p in products}
+        for code, (name, brand) in self.LONG_CASES.items():
+            self.assertEqual(by_code[code]["name"], name)
+            kw = sp.build_search_keyword(by_code[code])
+            self.assertTrue(0 < len(kw) <= 50)
+            self.assertIn(brand, kw)
+
+    def test_search_products_clamps_keyword_on_the_wire(self):
+        transport = FakeTransport([json_resp(search_ok([cand(111, "테스트 상품", 1000)]))])
+        client = cc.CoupangClient(
+            "AKTEST1234", "SKTEST5678", transport=transport,
+            utcnow=lambda: FIXED_NOW, sleep=lambda s: None, monotonic=lambda: 0.0, jitter_ratio=0.0,
+        )
+        long_kw = self.LONG_CASES["151"][0]
+        client.search_products(long_kw)
+        url = transport.calls[0]["url"]
+        sent_query = url.split("?", 1)[1]
+        sent = urllib.parse.parse_qs(sent_query)["keyword"][0]
+        self.assertLessEqual(len(sent), 50)
+        self.assertEqual(sent, sp.normalize_search_keyword(long_kw))
+        # 서명도 실제 전송된(축약된) query 기준
+        self.assertEqual(
+            transport.calls[0]["headers"]["Authorization"],
+            cc.generate_authorization("GET", cc.SEARCH_PATH, sent_query, "AKTEST1234", "SKTEST5678", now=FIXED_NOW),
+        )
+
+    def test_live_sync_sends_clamped_keyword_for_long_name(self):
+        tmpdir = Path(tempfile.mkdtemp())
+        name, brand = self.LONG_CASES["151"]
+        product = make_product(code="151", name=name, brand=brand, pid="deskmat-kyecheong-glass-60x60")
+        data_path = write_data(tmpdir, [product])
+        report_dir = tmpdir / "reports"
+        good = cand(111, name, 21990, rocket=True)
+        transport = FakeTransport([json_resp(search_ok([good]))])
+        code, _out, _clock = run_main(
+            [
+                "--data", str(data_path),
+                "--report-dir", str(report_dir),
+                "--min-interval", "0",
+                "--today", "2026-12-30",
+                "--codes", "151",
+            ],
+            transport,
+        )
+        self.assertEqual(code, 0)
+        self.assertEqual(len(transport.calls), 1)
+        sent = urllib.parse.parse_qs(transport.calls[0]["url"].split("?", 1)[1])["keyword"][0]
+        self.assertLessEqual(len(sent), 50)
+        self.assertEqual(sent, sp.build_search_keyword(product))
+        report = json.loads((report_dir / "diff_report.json").read_text(encoding="utf-8"))
+        self.assertEqual(report["records"][0]["status"], "pending_1of2")
+        self.assertEqual(report["summary"]["failed"], 0)
 
 
 # ===========================================================================
