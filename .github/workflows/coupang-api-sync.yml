@@ -1,0 +1,151 @@
+# coupang-api-sync.yml — 쿠팡 파트너스 Open API 자동 가격·배송 갱신 워크플로 (초안, repos/에는 아직 복사하지 않음)
+#
+# 설치 방법 (자세한 내용은 README_SETUP.md)
+#   1) work/coupang_api_sync/ 폴더 전체  →  리포지토리 scripts/coupang_api_sync/
+#   2) 이 파일                         →  리포지토리 .github/workflows/coupang-api-sync.yml
+#   3) Settings → Secrets and variables → Actions 에
+#        COUPANG_ACCESS_KEY / COUPANG_SECRET_KEY (필수), COUPANG_PARTNER_ID (선택) 등록
+#
+# 동작
+#   · 매일 06:00 KST (UTC 21:00 전일) 자동 실행 + 수동 workflow_dispatch
+#   · COUPANG_ACCESS_KEY / COUPANG_SECRET_KEY Secrets가 없으면 아무것도 하지 않고 초록색으로 안전 종료
+#   · 1회 관측은 pending_observations.json에만 저장 → 2회 연속 같은 값이 관측돼야
+#     proposed_updates.json에 'ready' 제안이 생기고, --apply에서 그 ready 제안만 data.js에 반영
+#   · 급변 가드: 기존가 대비 2배 이상 변동은 held_review_required(자동 반영 보류)
+#   · 키는 env로만 전달하며 로그·리포트에 원문이 남지 않는다 (스크립트가 마스킹)
+
+name: Coupang API Price Sync
+
+on:
+  schedule:
+    # 06:00 KST = 21:00 UTC (전일)
+    - cron: '0 21 * * *'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: '네트워크 호출 없이 대상만 확인 (true/false)'
+        required: false
+        default: 'false'
+        type: choice
+        options: ['false', 'true']
+      limit:
+        description: '이번 실행에서 관측할 상품 수 (0 = 전체 1,000종). 초기 운영 권장 50~100 — API 한도에 안전하게 적응한 뒤 늘리세요'
+        required: false
+        default: '100'
+        type: string
+      codes:
+        description: '특정 상품 코드만 처리 (쉼표 구분, 예: 087,089) — 비워두면 전체'
+        required: false
+        default: ''
+        type: string
+      min_interval:
+        description: 'API 호출 최소 간격(초). 기본 1.5초(분당 40회 이하)'
+        required: false
+        default: '1.5'
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: coupang-api-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      DATA_JS_PATH: data.js
+      REPORT_DIR: scripts/coupang_api_sync/reports
+      TZ: Asia/Seoul
+    steps:
+      - name: Check Coupang Secrets
+        id: secrets_check
+        env:
+          COUPANG_ACCESS_KEY: ${{ secrets.COUPANG_ACCESS_KEY }}
+          COUPANG_SECRET_KEY: ${{ secrets.COUPANG_SECRET_KEY }}
+        run: |
+          # 값을 출력하지 않고 존재 여부만 확인한다.
+          if [ -n "${COUPANG_ACCESS_KEY}" ] && [ -n "${COUPANG_SECRET_KEY}" ]; then
+            echo "present=true" >> "$GITHUB_OUTPUT"
+            echo "COUPANG_ACCESS_KEY / COUPANG_SECRET_KEY 감지됨 — 쿠팡 Open API 동기화를 실행합니다."
+          else
+            echo "present=false" >> "$GITHUB_OUTPUT"
+            echo "::notice title=쿠팡 API Secrets 없음::COUPANG_ACCESS_KEY·COUPANG_SECRET_KEY Secrets를 등록하면 자동 갱신이 시작됩니다. 이번 실행은 안전하게 건너뜁니다."
+          fi
+
+      - name: Checkout repository
+        if: steps.secrets_check.outputs.present == 'true'
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0  # 커밋 후 origin/main로 rebase할 수 있도록 전체 이력 확보
+
+      - name: Set up Python
+        if: steps.secrets_check.outputs.present == 'true'
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Run unit tests (network 0 calls)
+        if: steps.secrets_check.outputs.present == 'true'
+        run: python3 scripts/coupang_api_sync/test_sync.py
+
+      - name: Sync prices from Coupang Open API
+        id: sync
+        if: steps.secrets_check.outputs.present == 'true'
+        env:
+          COUPANG_ACCESS_KEY: ${{ secrets.COUPANG_ACCESS_KEY }}
+          COUPANG_SECRET_KEY: ${{ secrets.COUPANG_SECRET_KEY }}
+          COUPANG_PARTNER_ID: ${{ secrets.COUPANG_PARTNER_ID }}
+          LIMIT: ${{ inputs.limit || '100' }}
+          CODES: ${{ inputs.codes || '' }}
+          DRY_RUN: ${{ inputs.dry_run || 'false' }}
+          MIN_INTERVAL: ${{ inputs.min_interval || '1.5' }}
+        run: |
+          ARGS=(--data "$DATA_JS_PATH" --in-place --report-dir "$REPORT_DIR" --limit "$LIMIT" --min-interval "$MIN_INTERVAL")
+          if [ -n "$CODES" ]; then ARGS+=(--codes "$CODES"); fi
+          if [ "$DRY_RUN" = "true" ]; then
+            ARGS+=(--dry-run)
+          else
+            ARGS+=(--apply)
+          fi
+          python3 scripts/coupang_api_sync/sync_prices.py "${ARGS[@]}"
+
+      - name: Publish summary to Actions page
+        if: steps.secrets_check.outputs.present == 'true' && steps.sync.outcome == 'success'
+        run: |
+          if [ -f "$REPORT_DIR/price_changes_summary.md" ]; then
+            cat "$REPORT_DIR/price_changes_summary.md" >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - name: Upload sync reports
+        if: steps.secrets_check.outputs.present == 'true' && steps.sync.outcome == 'success'
+        uses: actions/upload-artifact@v4
+        with:
+          name: coupang-api-sync-report
+          path: |
+            scripts/coupang_api_sync/reports/diff_report.json
+            scripts/coupang_api_sync/reports/price_changes_summary.md
+            scripts/coupang_api_sync/reports/proposed_updates.json
+            scripts/coupang_api_sync/reports/pending_observations.json
+          if-no-files-found: ignore
+          retention-days: 30
+
+      - name: Commit updated data.js and sync state
+        if: steps.secrets_check.outputs.present == 'true' && steps.sync.outcome == 'success' && (inputs.dry_run || 'false') != 'true'
+        run: |
+          for path in "$DATA_JS_PATH" "$REPORT_DIR"; do
+            if [ -e "$path" ]; then git add -A "$path"; fi
+          done
+          if git diff --cached --quiet; then
+            echo "변경 없음 — 커밋하지 않습니다."
+            exit 0
+          fi
+          TODAY="$(date +%Y-%m-%d)"
+          git config user.name "harupick-bot"
+          git config user.email "harupick@users.noreply.github.com"
+          git commit -m "chore: 쿠팡 Open API 가격 갱신 (${TODAY})"
+          # 그사이 원격 main이 바뀜었을 수 있으므로 push 전에 rebase로 맞춘다.
+          git pull --rebase origin main
+          git push origin HEAD:main
