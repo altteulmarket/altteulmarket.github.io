@@ -3011,7 +3011,7 @@ def _drops_stats(data: dict, hist: dict) -> dict | None:
 def _drops_row_html(it: dict, p: dict, rank: int, prev_md: str, cur_md: str) -> str:
     pid = it["id"]
     has_p = bool(it.get("detail"))
-    href = it["detail"] or f"/#{pid}"
+    href = it["detail"] or f"/?code={it.get('code') or ''}"
     ghost = "상세 비교 →" if has_p else "홈에서 보기 →"
     fit = (p.get("fit") or "").strip()
     con_raw = (p.get("con") or "").strip()
@@ -3077,7 +3077,7 @@ def render_drops_page(src: str, data: dict, root: Path, hist: dict) -> str:
     itemlist = []
     for i, it in enumerate(items):
         p = by_id.get(it["id"]) or {}
-        url = f"{SITE}/p/{it['id']}.html" if it.get("detail") else f"{SITE}/#{it['id']}"
+        url = f"{SITE}/p/{it['id']}.html" if it.get("detail") else f"{SITE}/?code={it.get('code') or ''}"
         itemlist.append({
             "@type": "ListItem", "position": i + 1, "url": url,
             "item": {
@@ -3089,19 +3089,19 @@ def render_drops_page(src: str, data: dict, root: Path, hist: dict) -> str:
             },
         })
     q1 = "‘오늘 내린 상품’은 어떤 기준인가요?"
-    a1 = (f"알뜰마켓이 기록한 가격 기록(price-history.json)에서 직전 관측일({prev_md})과 비교 관측일({cur_md})의 가격을 비교해, "
+    a1 = (f"알뜰마켓이 기록한 가격 기록에서 직전 관측일({prev_md})과 비교 관측일({cur_md})의 가격을 비교해, "
           f"가격이 내려간 광고 상품만 모은 목록이에요. 인하율이 큰 순서이고, 인하율 {pmin}% 미만 소액 변동은 목록에서 뺐어요. "
           f"관측하지 않은 가격은 추정해서 넣지 않아요.")
     q2 = f"{n}종이 알뜰마켓 전체 1,000종 이상 중 내린 상품 전부인가요?"
     a2_html = (f"아니에요. 두 날 모두 가격이 기록된 {compared}종만 비교할 수 있었고, 그중 {down_all}종이 내렸어요. "
                f"이 중 {only_phrase}. "
-               f"나머지는 하루만 기록됐거나 두 날 모두 기록이 없어 비교에서 빠졌어요. 기록이 쌓이면 비교 범위는 넓어집니다.")
+               f"나머지는 하루만 기록됐거나 두 날 모두 기록이 없어 비교에서 빠졌어요. 기록이 쌓이면 비교 범위는 넓어져요.")
     a2_ld = (f"아니에요. 두 날 모두 가격이 기록된 {compared}종만 비교할 수 있었고, 그중 {down_all}종이 내렸어요. "
              f"이 중 {only_phrase}. "
              f"나머지 {st['excludedTotal']}종은 하루만 기록됐거나 두 날 모두 기록이 없어 비교에서 빠졌어요.")
     q3 = "가격은 언제 갱신되나요?"
-    a3 = (f"새 가격 관측이 price-history.json에 기록되고 사이트가 다시 빌드될 때 이 페이지와 홈의 가격 인하 배너·목록이 함께 갱신돼요. "
-          f"지금은 {cur_date} 관측값 기준이에요.")
+    a3 = (f"새 가격이 확인될 때마다 이 페이지의 가격 변동 내역이 자동으로 갱신돼요. "
+          f"지금은 {cur_date} 확인 기준이에요.")
 
     ld = {
         "@context": "https://schema.org",
@@ -3161,7 +3161,7 @@ def render_drops_page(src: str, data: dict, root: Path, hist: dict) -> str:
     hero_block = "\n".join([
         f'    <span class="kicker">알뜰마켓 가격 트래커 · {cur_date} 관측</span>',
         '    <h1 id="dropsTitle">오늘 내린 상품</h1>',
-        f'    <p class="lead">알뜰마켓 가격 기록(data/price-history.json)에서 직전 관측일({prev_md})과 비교 관측일({cur_md})의 가격을 비교해, 실제로 내려간 상품 중 인하율 {pmin}% 이상만 모았어요. 인하율이 큰 순서입니다.</p>',
+        f'    <p class="lead">알뜰마켓이 기록한 가격 기록에서 직전 관측일({prev_md})과 비교 관측일({cur_md})의 가격을 비교해, 실제로 내려간 상품 중 인하율 {pmin}% 이상만 모았어요. 인하율이 큰 순서입니다.</p>',
         f'    <p class="stamp">‘오늘’은 알뜰마켓 비교 관측일 {cur_date}을 뜻해요 · 직전 관측일 {prev_date}와 비교 · 인하율 {pmin}% 이상만 · 가격 기록 {st["days"]}일({md_of(st["firstDate"])}~{md_of(st["lastDate"])})</p>',
         '    <ul class="kpis" aria-label="가격 인하 요약">',
         f'      <li class="kpi"><span class="kpi-k">인하 상품</span><b class="kpi-v">{n}종</b></li>',
@@ -3204,16 +3204,6 @@ def render_drops_page(src: str, data: dict, root: Path, hist: dict) -> str:
         '  </section>',
     ])
 
-    archive_block = "\n".join([
-        '  <section class="block archive" aria-labelledby="archTitle">',
-        '    <h2 id="archTitle">지난 관측 비교</h2>',
-        '    <ul class="arch-list">',
-        '      <li></li>',
-        '    </ul>',
-        '    <p class="sec-note">날짜별 비교는 기록이 쌓일수록 여기에 남아요.</p>',
-        '  </section>',
-    ])
-
     faq_block = "\n".join([
         '  <section class="block faq" aria-labelledby="faqTitle">',
         '    <h2 id="faqTitle">자주 묻는 질문</h2>',
@@ -3248,7 +3238,6 @@ def render_drops_page(src: str, data: dict, root: Path, hist: dict) -> str:
     out = replace_block(out, "DROPS_CAPTION", caption_block)
     out = replace_block(out, "DROPS_ROWS", rows_block)
     out = replace_block(out, "DROPS_NOTES", notes_block)
-    out = replace_block(out, "DROPS_ARCHIVE", archive_block)
     out = replace_block(out, "DROPS_FAQ", faq_block)
     out = replace_block(out, "DROPS_FOOTERDISC", footerdisc_block)
     out = re.sub(r'<span id="lastUpdated">\d{4}-\d{2}-\d{2}</span>',
