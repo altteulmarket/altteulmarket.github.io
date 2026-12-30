@@ -1,10 +1,10 @@
 {
   "version": 1,
   "updatedAt": "2026-12-30",
-  "count": 73,
+  "count": 94,
   "readyCount": 0,
-  "heldCount": 25,
-  "appliedCount": 48,
+  "heldCount": 35,
+  "appliedCount": 59,
   "proposals": [
     {
       "code": "147",
@@ -1567,6 +1567,46 @@
       "applied_date": null
     },
     {
+      "code": "196",
+      "id": "snack-ace-73x4",
+      "name": "해태제과 에이스, 73g, 4개",
+      "status": "held_review_required",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2026-12-30",
+      "confirmed_date": "2026-12-30",
+      "product_id": "9344091449",
+      "match_method": "product_id",
+      "current": {
+        "price": 3960,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 127090
+      },
+      "proposed": {
+        "price": 27130,
+        "date": "2026-12-30",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 127090
+      },
+      "observation": {
+        "price": 27130,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "9344091449",
+        "productName": "해태제과 에이스 과자"
+      },
+      "price_diff": 23170,
+      "reason": "가격 급변 가드: 3,960원 → 27,130원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "reason_code": "price_jump",
+      "applied": false,
+      "applied_at": null,
+      "applied_date": null
+    },
+    {
       "code": "198",
       "id": "kimchi-jongga-sliced-750",
       "name": "종가 아삭아삭 맛있게 썰어담은 맛김치, 750g, 1개",
@@ -2687,6 +2727,46 @@
       "applied_date": null
     },
     {
+      "code": "247",
+      "id": "candle-yankee-autumnamber-3",
+      "name": "양키캔들 스몰자 캔들, 어텀앰버, 104g, 3개",
+      "status": "held_review_required",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-30",
+      "confirmed_date": "2026-12-30",
+      "product_id": "7759434917",
+      "match_method": "product_id",
+      "current": {
+        "price": 22410,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 10192
+      },
+      "proposed": {
+        "price": 9100,
+        "date": "2026-12-30",
+        "rocket": 0,
+        "soldout": 0,
+        "reviews": 10192
+      },
+      "observation": {
+        "price": 9100,
+        "rocket": false,
+        "soldout": null,
+        "reviews": null,
+        "productId": "7759434917",
+        "productName": "양키캔들 스몰자 캔들"
+      },
+      "price_diff": -13310,
+      "reason": "가격 급변 가드: 22,410원 → 9,100원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "reason_code": "price_jump",
+      "applied": false,
+      "applied_at": null,
+      "applied_date": null
+    },
+    {
       "code": "249",
       "id": "bulb-blinglight-20w-daylight-50",
       "name": "블링라이트 JS 삼파장 전구 20W, 주광색, 50개",
@@ -2925,6 +3005,766 @@
       "applied": false,
       "applied_at": null,
       "applied_date": null
+    },
+    {
+      "code": "256",
+      "id": "shelf-harukkom-open-2tier-white",
+      "name": "하루꿈 격자 오픈책장 대용량 다용도 수납 진열장 조립식 DIY 책꽂이 낮은책장 거실 침실 사무실 책장, 2단, 화이트",
+      "status": "applied",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-30",
+      "confirmed_date": "2026-12-30",
+      "product_id": "8909448516",
+      "match_method": "product_id",
+      "current": {
+        "price": 55390,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 1296
+      },
+      "proposed": {
+        "price": 55050,
+        "date": "2026-12-30",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 1296
+      },
+      "observation": {
+        "price": 55050,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "8909448516",
+        "productName": "하루꿈 격자 오픈책장 대용량 다용도 수납 진열장 조립식 DIY 책꽂이 낮은책장 거실 침실 사무실 책장"
+      },
+      "price_diff": -340,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-30T21:34:11+09:00",
+      "applied_date": "2026-12-30"
+    },
+    {
+      "code": "258",
+      "id": "bedpad-dejari-snug-yellow",
+      "name": "더자리 스너그 패밀리 누빔 침대패드 고정밴드형, 엘리아옐로우",
+      "status": "applied",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-30",
+      "confirmed_date": "2026-12-30",
+      "product_id": "6372462774",
+      "match_method": "product_id",
+      "current": {
+        "price": 27900,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 2224
+      },
+      "proposed": {
+        "price": 25660,
+        "date": "2026-12-30",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 2224
+      },
+      "observation": {
+        "price": 25660,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "6372462774",
+        "productName": "더자리 스너그 패밀리 누빔 침대패드 고정밴드형"
+      },
+      "price_diff": -2240,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-30T21:34:11+09:00",
+      "applied_date": "2026-12-30"
+    },
+    {
+      "code": "259",
+      "id": "dishsoap-trio-antibac-10",
+      "name": "트리오 항균 주방세제, 1kg, 10개",
+      "status": "applied",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-30",
+      "confirmed_date": "2026-12-30",
+      "product_id": "6499690442",
+      "match_method": "product_id",
+      "current": {
+        "price": 22200,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 124154
+      },
+      "proposed": {
+        "price": 15050,
+        "date": "2026-12-30",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 124154
+      },
+      "observation": {
+        "price": 15050,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "6499690442",
+        "productName": "트리오 항균 주방세제"
+      },
+      "price_diff": -7150,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-30T21:34:11+09:00",
+      "applied_date": "2026-12-30"
+    },
+    {
+      "code": "260",
+      "id": "dishsoap-soonsaem-grapefruit-3",
+      "name": "순샘 구연산 자몽 주방세제 리필, 1.6L, 3개",
+      "status": "applied",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-30",
+      "confirmed_date": "2026-12-30",
+      "product_id": "8120995148",
+      "match_method": "product_id",
+      "current": {
+        "price": 10040,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 94613
+      },
+      "proposed": {
+        "price": 7770,
+        "date": "2026-12-30",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 94613
+      },
+      "observation": {
+        "price": 7770,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "8120995148",
+        "productName": "순샘 구연산 자몽향 주방세제 리필"
+      },
+      "price_diff": -2270,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-30T21:34:11+09:00",
+      "applied_date": "2026-12-30"
+    },
+    {
+      "code": "261",
+      "id": "drain-pigeon-drillpung-4",
+      "name": "피죤 드릴펑, 2L, 4개",
+      "status": "held_review_required",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-30",
+      "confirmed_date": "2026-12-30",
+      "product_id": "8560881515",
+      "match_method": "product_id",
+      "current": {
+        "price": 16530,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 88623
+      },
+      "proposed": {
+        "price": 2700,
+        "date": "2026-12-30",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 88623
+      },
+      "observation": {
+        "price": 2700,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "8560881515",
+        "productName": "피죤 드릴펑"
+      },
+      "price_diff": -13830,
+      "reason": "가격 급변 가드: 16,530원 → 2,700원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "reason_code": "price_jump",
+      "applied": false,
+      "applied_at": null,
+      "applied_date": null
+    },
+    {
+      "code": "262",
+      "id": "dishsoap-soonsaem-lime-4",
+      "name": "순샘 프레시 라임 주방세제, 3L, 4개",
+      "status": "applied",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2026-12-30",
+      "confirmed_date": "2026-12-30",
+      "product_id": "7110549937",
+      "match_method": "product_id",
+      "current": {
+        "price": 17760,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 36929
+      },
+      "proposed": {
+        "price": 18850,
+        "date": "2026-12-30",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 36929
+      },
+      "observation": {
+        "price": 18850,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "7110549937",
+        "productName": "순샘 프레시 라임 주방세제"
+      },
+      "price_diff": 1090,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-30T21:34:11+09:00",
+      "applied_date": "2026-12-30"
+    },
+    {
+      "code": "263",
+      "id": "bleach-beat-o2-3kg-6",
+      "name": "비트 오투 산소 표백제, 3kg, 6개",
+      "status": "held_review_required",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-30",
+      "confirmed_date": "2026-12-30",
+      "product_id": "6843123066",
+      "match_method": "product_id",
+      "current": {
+        "price": 42930,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 32081
+      },
+      "proposed": {
+        "price": 8700,
+        "date": "2026-12-30",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 32081
+      },
+      "observation": {
+        "price": 8700,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "6843123066",
+        "productName": "비트 오투 산소 표백제"
+      },
+      "price_diff": -34230,
+      "reason": "가격 급변 가드: 42,930원 → 8,700원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "reason_code": "price_jump",
+      "applied": false,
+      "applied_at": null,
+      "applied_date": null
+    },
+    {
+      "code": "264",
+      "id": "draincleaner-homestar-maegicpungpung-3",
+      "name": "홈스타 엘지 막힌곳을 부탁해 매직펑펑, 2L, 3개",
+      "status": "applied",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-30",
+      "confirmed_date": "2026-12-30",
+      "product_id": "9146138785",
+      "match_method": "product_id",
+      "current": {
+        "price": 11160,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 25764
+      },
+      "proposed": {
+        "price": 8400,
+        "date": "2026-12-30",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 25764
+      },
+      "observation": {
+        "price": 8400,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "9146138785",
+        "productName": "홈스타 엘지 막힌곳을 부탁해 매직펑펑"
+      },
+      "price_diff": -2760,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-30T21:34:11+09:00",
+      "applied_date": "2026-12-30"
+    },
+    {
+      "code": "265",
+      "id": "dishwasher-frosch-lemon-2",
+      "name": "프로쉬 그린레몬 식기세척기 세제 미니, 450g, 2개",
+      "status": "applied",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-30",
+      "confirmed_date": "2026-12-30",
+      "product_id": "8591416884",
+      "match_method": "product_id",
+      "current": {
+        "price": 26200,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 15782
+      },
+      "proposed": {
+        "price": 14740,
+        "date": "2026-12-30",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 15782
+      },
+      "observation": {
+        "price": 14740,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "8591416884",
+        "productName": "프로쉬 그린레몬 식기세척기 세제 미니"
+      },
+      "price_diff": -11460,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-30T21:34:11+09:00",
+      "applied_date": "2026-12-30"
+    },
+    {
+      "code": "266",
+      "id": "dishsoap-pril-greenherb-6",
+      "name": "프릴 시크릿 오브 베이킹소다 주방세제 그린허브향 리필, 1L, 6개",
+      "status": "held_review_required",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-30",
+      "confirmed_date": "2026-12-30",
+      "product_id": "8414440556",
+      "match_method": "product_id",
+      "current": {
+        "price": 24680,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 15011
+      },
+      "proposed": {
+        "price": 5400,
+        "date": "2026-12-30",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 15011
+      },
+      "observation": {
+        "price": 5400,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "8414440556",
+        "productName": "프릴 시크릿 오브 베이킹소다 주방세제 그린허브향 리필"
+      },
+      "price_diff": -19280,
+      "reason": "가격 급변 가드: 24,680원 → 5,400원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "reason_code": "price_jump",
+      "applied": false,
+      "applied_at": null,
+      "applied_date": null
+    },
+    {
+      "code": "267",
+      "id": "dishsoap-jayeonpong-orange-2",
+      "name": "자연퐁 비린내 걱정없는 주방세제 오렌지 용기형 리필, 3.04L, 2개",
+      "status": "applied",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-30",
+      "confirmed_date": "2026-12-30",
+      "product_id": "7383433105",
+      "match_method": "product_id",
+      "current": {
+        "price": 12800,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 10405
+      },
+      "proposed": {
+        "price": 7950,
+        "date": "2026-12-30",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 10405
+      },
+      "observation": {
+        "price": 7950,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "7383433105",
+        "productName": "자연퐁 비린내 걱정없는 주방세제 오렌지 용기형 리필"
+      },
+      "price_diff": -4850,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-30T21:34:11+09:00",
+      "applied_date": "2026-12-30"
+    },
+    {
+      "code": "268",
+      "id": "cleaner-yuhanrox-kitchen-500-6",
+      "name": "유한락스 삶은듯 깨끗한 주방, 500ml, 6개",
+      "status": "held_review_required",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-30",
+      "confirmed_date": "2026-12-30",
+      "product_id": "9376084927",
+      "match_method": "product_id",
+      "current": {
+        "price": 17840,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 6972
+      },
+      "proposed": {
+        "price": 7220,
+        "date": "2026-12-30",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 6972
+      },
+      "observation": {
+        "price": 7220,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "9376084927",
+        "productName": "유한락스 삶은듯 깨끗한 주방"
+      },
+      "price_diff": -10620,
+      "reason": "가격 급변 가드: 17,840원 → 7,220원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "reason_code": "price_jump",
+      "applied": false,
+      "applied_at": null,
+      "applied_date": null
+    },
+    {
+      "code": "269",
+      "id": "dishwasher-livinglab-allinone-12",
+      "name": "생활공작소 올인원 식기세척기용세제, 1L, 12개",
+      "status": "held_review_required",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-30",
+      "confirmed_date": "2026-12-30",
+      "product_id": "8989536408",
+      "match_method": "product_id",
+      "current": {
+        "price": 69400,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 6171
+      },
+      "proposed": {
+        "price": 10250,
+        "date": "2026-12-30",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 6171
+      },
+      "observation": {
+        "price": 10250,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "8989536408",
+        "productName": "생활공작소 올인원 식기세척기용세제"
+      },
+      "price_diff": -59150,
+      "reason": "가격 급변 가드: 69,400원 → 10,250원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "reason_code": "price_jump",
+      "applied": false,
+      "applied_at": null,
+      "applied_date": null
+    },
+    {
+      "code": "271",
+      "id": "cleaner-drbeckmann-induction-3",
+      "name": "닥터베크만 인덕션 클리너 + 스크래퍼 세트, 250ml, 3세트",
+      "status": "applied",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-30",
+      "confirmed_date": "2026-12-30",
+      "product_id": "7330162461",
+      "match_method": "product_id",
+      "current": {
+        "price": 21600,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 3254
+      },
+      "proposed": {
+        "price": 14350,
+        "date": "2026-12-30",
+        "rocket": 0,
+        "soldout": 0,
+        "reviews": 3254
+      },
+      "observation": {
+        "price": 14350,
+        "rocket": false,
+        "soldout": null,
+        "reviews": null,
+        "productId": "7330162461",
+        "productName": "닥터베크만 인덕션 클리너 + 스크래퍼 세트"
+      },
+      "price_diff": -7250,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-30T21:34:11+09:00",
+      "applied_date": "2026-12-30"
+    },
+    {
+      "code": "272",
+      "id": "degreaser-seesco-power-5",
+      "name": "세스코마이랩 기름때세정제 파워, 500ml, 5개",
+      "status": "held_review_required",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-30",
+      "confirmed_date": "2026-12-30",
+      "product_id": "7608434663",
+      "match_method": "product_id",
+      "current": {
+        "price": 23760,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 2758
+      },
+      "proposed": {
+        "price": 11800,
+        "date": "2026-12-30",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 2758
+      },
+      "observation": {
+        "price": 11800,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "7608434663",
+        "productName": "세스코마이랩 기름때세정제 파워"
+      },
+      "price_diff": -11960,
+      "reason": "가격 급변 가드: 23,760원 → 11,800원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "reason_code": "price_jump",
+      "applied": false,
+      "applied_at": null,
+      "applied_date": null
+    },
+    {
+      "code": "273",
+      "id": "dishsoap-pril-wildberry-5",
+      "name": "프릴 시크릿 오브 베이킹소다 플러스 주방세제 와일드베리향 리필, 1L, 5개",
+      "status": "held_review_required",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-30",
+      "confirmed_date": "2026-12-30",
+      "product_id": "225949708",
+      "match_method": "product_id",
+      "current": {
+        "price": 23500,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 13475
+      },
+      "proposed": {
+        "price": 5400,
+        "date": "2026-12-30",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 13475
+      },
+      "observation": {
+        "price": 5400,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "225949708",
+        "productName": "프릴 시크릿 오브 베이킹소다 플러스 주방세제 와일드베리향 리필"
+      },
+      "price_diff": -18100,
+      "reason": "가격 급변 가드: 23,500원 → 5,400원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "reason_code": "price_jump",
+      "applied": false,
+      "applied_at": null,
+      "applied_date": null
+    },
+    {
+      "code": "275",
+      "id": "mopcloth-scotch-doubleaction-20-4",
+      "name": "스카치브라이트 올뉴 더블액션 물걸레 청소포 20p, 4개",
+      "status": "applied",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-30",
+      "confirmed_date": "2026-12-30",
+      "product_id": "4093960",
+      "match_method": "product_id",
+      "current": {
+        "price": 24930,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 4780
+      },
+      "proposed": {
+        "price": 13960,
+        "date": "2026-12-30",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 4780
+      },
+      "observation": {
+        "price": 13960,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "4093960",
+        "productName": "스카치브라이트 올뉴 더블액션 물걸레 청소포 20p"
+      },
+      "price_diff": -10970,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-30T21:34:11+09:00",
+      "applied_date": "2026-12-30"
+    },
+    {
+      "code": "278",
+      "id": "trashbag-comet-100l-400",
+      "name": "코멧 뽑아쓰는 분리수거 배접 비닐봉투, 400개, 100L",
+      "status": "held_review_required",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-30",
+      "confirmed_date": "2026-12-30",
+      "product_id": "8350616562",
+      "match_method": "product_id",
+      "current": {
+        "price": 46800,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 59584
+      },
+      "proposed": {
+        "price": 9780,
+        "date": "2026-12-30",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 59584
+      },
+      "observation": {
+        "price": 9780,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "8350616562",
+        "productName": "코멧 뽑아쓰는 분리수거 배접 비닐봉투"
+      },
+      "price_diff": -37020,
+      "reason": "가격 급변 가드: 46,800원 → 9,780원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "reason_code": "price_jump",
+      "applied": false,
+      "applied_at": null,
+      "applied_date": null
+    },
+    {
+      "code": "280",
+      "id": "dryingrack-itemtalk-blanket",
+      "name": "아이템톡 하이얀 이불 빨래 건조대, 화이트",
+      "status": "applied",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2026-12-30",
+      "confirmed_date": "2026-12-30",
+      "product_id": "4962292827",
+      "match_method": "product_id",
+      "current": {
+        "price": 25860,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 2405
+      },
+      "proposed": {
+        "price": 28440,
+        "date": "2026-12-30",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 2405
+      },
+      "observation": {
+        "price": 28440,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "4962292827",
+        "productName": "아이템톡 하이얀 이불 빨래 건조대"
+      },
+      "price_diff": 2580,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-30T21:34:11+09:00",
+      "applied_date": "2026-12-30"
     }
   ]
 }

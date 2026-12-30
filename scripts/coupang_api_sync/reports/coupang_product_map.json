@@ -1,7 +1,7 @@
 {
   "version": 1,
   "updatedAt": "2026-12-30",
-  "productCount": 107,
+  "productCount": 121,
   "products": {
     "147": {
       "productId": "8190240952",
@@ -200,7 +200,7 @@
     },
     "190": {
       "productId": "28578793",
-      "productName": "울샴푸 오리지널 울세제 리필",
+      "productName": "울샴푸 오리지널 리필",
       "matchedAt": "2026-12-30"
     },
     "191": {
@@ -353,6 +353,11 @@
       "productName": "VAPE 일회용 페이스 타올",
       "matchedAt": "2026-12-30"
     },
+    "232": {
+      "productId": "706237",
+      "productName": "가쯔 검정집게 바지걸이",
+      "matchedAt": "2026-12-30"
+    },
     "235": {
       "productId": "64724161",
       "productName": "하늬통상 린넨 방수 이불정리함",
@@ -391,6 +396,11 @@
     "243": {
       "productId": "7677082952",
       "productName": "코코도르 블랙에디션 디퓨저",
+      "matchedAt": "2026-12-30"
+    },
+    "244": {
+      "productId": "8284045219",
+      "productName": "에이센트 퍼퓸드 디퓨저",
       "matchedAt": "2026-12-30"
     },
     "245": {
@@ -441,6 +451,11 @@
     "256": {
       "productId": "8909448516",
       "productName": "하루꿈 격자 오픈책장 대용량 다용도 수납 진열장 조립식 DIY 책꽂이 낮은책장 거실 침실 사무실 책장",
+      "matchedAt": "2026-12-30"
+    },
+    "257": {
+      "productId": "9574817980",
+      "productName": "노루페인트 팬톤 멀티 에그쉘광 페인트",
       "matchedAt": "2026-12-30"
     },
     "258": {
@@ -536,6 +551,61 @@
     "280": {
       "productId": "4962292827",
       "productName": "아이템톡 하이얀 이불 빨래 건조대",
+      "matchedAt": "2026-12-30"
+    },
+    "281": {
+      "productId": "9888340448",
+      "productName": "백화상점 클위너 붓으로 바르는 곰팡이제거제",
+      "matchedAt": "2026-12-30"
+    },
+    "282": {
+      "productId": "169280601",
+      "productName": "코멧 프리미엄 부드러운 천연펄프 미용티슈",
+      "matchedAt": "2026-12-30"
+    },
+    "284": {
+      "productId": "6499998087",
+      "productName": "헤드앤숄더 두피 토탈 솔루션 샴푸 쿨 멘솔",
+      "matchedAt": "2026-12-30"
+    },
+    "285": {
+      "productId": "187542484",
+      "productName": "코멧 하이드로콜로이드 스팟패치 원형",
+      "matchedAt": "2026-12-30"
+    },
+    "287": {
+      "productId": "154237225",
+      "productName": "생활공작소 라텍스 고무장갑 일반형",
+      "matchedAt": "2026-12-30"
+    },
+    "289": {
+      "productId": "7012059398",
+      "productName": "에너자이저 알카라인 AA 건전지",
+      "matchedAt": "2026-12-30"
+    },
+    "291": {
+      "productId": "34846576",
+      "productName": "크리넥스 울트라클린 천연펄프 3겹 고급롤화장지",
+      "matchedAt": "2026-12-30"
+    },
+    "292": {
+      "productId": "8417161713",
+      "productName": "모나리자 천연펄프 미용티슈 2겹",
+      "matchedAt": "2026-12-30"
+    },
+    "293": {
+      "productId": "6981806734",
+      "productName": "크리넥스 잘닦이는 엠보싱 점보 물티슈 캡형",
+      "matchedAt": "2026-12-30"
+    },
+    "294": {
+      "productId": "2788452",
+      "productName": "물먹는하마 옷장용 본품",
+      "matchedAt": "2026-12-30"
+    },
+    "295": {
+      "productId": "8374199262",
+      "productName": "페브리즈 섬유탈취제 강력탈취 상쾌한향 리필",
       "matchedAt": "2026-12-30"
     }
   }
