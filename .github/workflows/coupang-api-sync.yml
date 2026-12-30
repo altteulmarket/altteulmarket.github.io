@@ -135,7 +135,7 @@ jobs:
       - name: Commit updated data.js and sync state
         if: steps.secrets_check.outputs.present == 'true' && steps.sync.outcome == 'success' && (inputs.dry_run || 'false') != 'true'
         run: |
-          for path in "$DATA_JS_PATH" "$REPORT_DIR"; do
+          for path in "$DATA_JS_PATH" "$REPORT_DIR" "data/price-history.json" "drops"; do
             if [ -e "$path" ]; then git add -A "$path"; fi
           done
           if git diff --cached --quiet; then
