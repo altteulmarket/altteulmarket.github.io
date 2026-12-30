@@ -1847,7 +1847,7 @@ def hero_spec_token_ok(tok: str) -> bool:
         return False
     if re.match(r"^리뷰\s", tok) or re.match(r"^\d+/\d+\s*기준$", tok):
         return False
-    if "가격 변동" in tok or "로켓배송" in tok:
+    if "가격 변동" in tok or "로켓배송" in tok or "빠른배송" in tok:
         return False
     if re.fullmatch(r"\d+(?:\.\d+)?\s*(?:개|세트|개입|입|켤렌|롤|매|회분|팩|묶음)", tok):
         return False
@@ -1897,7 +1897,7 @@ def hero_spec_text(p: dict) -> str:
     if len(specs) < 3:
         for t in (p.get("tags") or []):
             t0 = str(t).strip()
-            if not t0 or "로켓배송" in t0:
+            if not t0 or "로켓배송" in t0 or "빠른배송" in t0:
                 continue
             # JS heroSpecLine 과 동일 규칙: 상품명 첫머리(브랜드)인 태그는 제외
             if name.startswith(t0):
@@ -3407,6 +3407,8 @@ def compute_extra_page_updates(data: dict, root: Path) -> dict[Path, str]:
             continue
         src = f.read_text(encoding="utf-8")
         new = inject_ga4(apply_count_placeholders(src, counts))
+        if rel == "all/index.html":
+            new = normalize_all_home_links(new)
         if new != src:
             updates[f] = new
     return updates
@@ -3529,6 +3531,27 @@ def render_sitemap(data: dict, root: Path, p_ids: set[str] | None = None) -> str
 DETAIL_LINK_RE = re.compile(r'\n[ \t]*<a class="btn ghost build-detail" href="/p/[^"]+\.html">상세 비교 →</a>')
 
 
+# v4.0.16: 구 홈 상품 앵커 href="/#<id>" → 신규 홈 상세 딥링크 href="/?code=<code>"
+PRODUCT_HASH_HREF_RE = re.compile(r'href="/#([A-Za-z0-9][A-Za-z0-9_-]*)"')
+ALL_HOME_LINK_OLD = 'HOME + "#" + encodeURIComponent(id)'
+ALL_HOME_LINK_NEW = 'HOME + "?code=" + encodeURIComponent(String(p.code || ""))'
+
+
+def product_id_code_map(data: dict) -> dict[str, str]:
+    return {str(p["id"]): str(p["code"]) for p in data.get("products", []) if p.get("id") and p.get("code")}
+
+
+def rewrite_product_hash_links(html: str, id_to_code: dict[str, str]) -> str:
+    def repl(m):
+        code = id_to_code.get(m.group(1))
+        return f'href="/?code={code}"' if code else m.group(0)
+    return PRODUCT_HASH_HREF_RE.sub(repl, html)
+
+
+def normalize_all_home_links(html: str) -> str:
+    return html.replace(ALL_HOME_LINK_OLD, ALL_HOME_LINK_NEW)
+
+
 def compute_guide_updates(data: dict, root: Path) -> dict[Path, str]:
     detail_map = {
         p["link"]: p["id"]
@@ -3536,11 +3559,12 @@ def compute_guide_updates(data: dict, root: Path) -> dict[Path, str]:
         if p.get("kind") == "ad" and p.get("detailPage") and (root / "p" / f"{p['id']}.html").is_file()
     }
     updates: dict[Path, str] = {}
+    id_to_code = product_id_code_map(data)
     for f in sorted((root / "guide").glob("*.html")):
         if f.name == "index.html":
             continue
         src = f.read_text(encoding="utf-8")
-        cleaned = DETAIL_LINK_RE.sub("", src)
+        cleaned = rewrite_product_hash_links(DETAIL_LINK_RE.sub("", src), id_to_code)
         out = []
         pos = 0
         for m in re.finditer(r'<div class="btns">(.*?)</div>', cleaned, re.S):
@@ -3834,9 +3858,11 @@ def compute_detail_updates(data: dict, root: Path, only_ids: set[str] | None = N
         files = [f for f in sorted((root / "p").glob("*.html")) if f.name != "index.html"]
     else:
         files = [root / "p" / f"{pid}.html" for pid in sorted(only_ids) if (root / "p" / f"{pid}.html").is_file()]
+    id_to_code = product_id_code_map(data)
     for f in files:
         src = f.read_text(encoding="utf-8")
         new = inject_p_page_view(inject_ga4(apply_detail_page(src, by_id.get(f.stem))), f.stem)
+        new = rewrite_product_hash_links(new, id_to_code)
         if new != src:
             updates[f] = new
     return updates
@@ -4438,7 +4464,7 @@ SUBPAGE_THEME_SCRIPT = (
     'var fs=L.getItem("hp_font_scale")||"base";if(fs==="normal")fs="base";if(["base","lg","xl"].indexOf(fs)<0)fs="base";'
     'if(fs==="lg"||fs==="xl")de.classList.add("font-lg");if(fs==="xl")de.classList.add("font-xl");'
     'de.setAttribute("data-font-scale",fs);'
-    'var f=function(){var tm=document.querySelector(\'meta[name=theme-color]\');if(tm)tm.setAttribute("content",dark?"#0E0E10":"#141414");};'
+    'var f=function(){var tm=document.querySelector(\'meta[name=theme-color]\');if(tm)tm.setAttribute("content",dark?"#14171D":"#FAF8F4");};'
     'if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",f);else f();'
     '}catch(e){}})();</script>'
 )

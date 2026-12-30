@@ -3,21 +3,21 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#FAF8F5">
+<meta name="theme-color" content="#FAF8F4">
 <meta name="robots" content="noindex">
 <title>인터넷 연결이 끊겼어요 — 알뜰마켓</title>
 <style>
   :root {
-    --bg: #FAF8F5; --surface: #FFFFFF; --surface-2: #EFEDE7;
+    --bg: #FAF8F4; --surface: #FFFFFF; --surface-2: #EFEDE7;
     --ink: #141413; --sub: #45423C; --muted: #5C5850;
     --line: #E2DED5; --line-strong: #C4BFB3;
-    --accent: #B4533C; --accent-ink: #8F3B28; --accent-soft: #F6E2DB;
+    --accent: #C84B31; --accent-ink: #A3331C; --accent-soft: #F6E2DB;
     --on-accent: #FFFFFF;
   }
   @media (prefers-color-scheme: dark) {
-    :root { --bg: #161513; --surface: #211F1C; --surface-2: #2C2926;
-            --ink: #F5F3EF; --sub: #D6D1C8; --muted: #AEAAA1;
-            --line: #3A3732; --line-strong: #55514A;
+    :root { --bg: #14171D; --surface: #1C2027; --surface-2: #262B34;
+            --ink: #F3F1EC; --sub: #D6D1C8; --muted: #AEAAA1;
+            --line: #2C333D; --line-strong: #454E5C;
             --accent: #E88066; --accent-ink: #F3A690; --accent-soft: #3A211A; --on-accent: #1B0E09; }
   }
   * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
@@ -130,6 +130,18 @@
 <script>
 (function () {
   'use strict';
+  var mtc = document.querySelector('meta[name="theme-color"]');
+  var darkMq = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
+  function syncThemeColor() {
+    if (!mtc) return;
+    mtc.setAttribute('content', darkMq && darkMq.matches ? '#14171D' : '#FAF8F4');
+  }
+  syncThemeColor();
+  if (darkMq) {
+    if (darkMq.addEventListener) darkMq.addEventListener('change', syncThemeColor);
+    else if (darkMq.addListener) darkMq.addListener(syncThemeColor);
+  }
+
   var statusEl = document.getElementById('status');
   var statusTxt = document.getElementById('statusTxt');
   var retryBtn = document.getElementById('retryBtn');
