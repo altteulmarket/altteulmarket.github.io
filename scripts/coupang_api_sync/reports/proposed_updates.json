@@ -1,9 +1,9 @@
 {
   "version": 1,
   "updatedAt": "2026-12-30",
-  "count": 7,
+  "count": 8,
   "readyCount": 0,
-  "heldCount": 0,
+  "heldCount": 1,
   "appliedCount": 7,
   "proposals": [
     {
@@ -285,6 +285,46 @@
       "applied": true,
       "applied_at": "2026-12-30T15:54:01+09:00",
       "applied_date": "2026-12-30"
+    },
+    {
+      "code": "185",
+      "id": "detergent-acts-indoor-3",
+      "name": "액츠 퍼펙트 실내건조 액상세제 일반용, 2.7L, 3개",
+      "status": "held_review_required",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-30",
+      "confirmed_date": "2026-12-30",
+      "product_id": "9646766283",
+      "match_method": "product_id",
+      "current": {
+        "price": 26600,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 125001
+      },
+      "proposed": {
+        "price": 12500,
+        "date": "2026-12-30",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 125001
+      },
+      "observation": {
+        "price": 12500,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "9646766283",
+        "productName": "액츠 퍼펙트 실내건조 액상세제 일반용"
+      },
+      "price_diff": -14100,
+      "reason": "가격 급변 가드: 26,600원 → 12,500원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "reason_code": "price_jump",
+      "applied": false,
+      "applied_at": null,
+      "applied_date": null
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "report_type": "coupang_api_sync",
-  "generated_at": "2026-12-30T16:11:57+09:00",
+  "generated_at": "2026-12-30T16:14:09+09:00",
   "today_kst": "2026-12-30",
   "mode": "apply",
   "data_path": "/home/runner/work/altteulmarket.github.io/altteulmarket.github.io/data.js",
@@ -23,9 +23,9 @@
     "soldout_cleared": 0,
     "reviews_updated": 0,
     "rocket_changed": 0,
-    "pending": 4,
-    "pending_saved": 24,
-    "held": 23,
+    "pending": 5,
+    "pending_saved": 25,
+    "held": 22,
     "failed": 3,
     "skipped": 0,
     "links_changed": 0,
@@ -46,7 +46,8 @@
     "180",
     "181",
     "183",
-    "185",
+    "186",
+    "187",
     "193",
     "198",
     "204",
@@ -85,7 +86,24 @@
       "to_reviews": 16549,
       "link_preserved": true,
       "observation_count": null,
-      "applied": false
+      "applied": false,
+      "alternatives": [
+        {
+          "productId": "9624326783",
+          "productName": "쾌청 책상 유리대용 테이블 매트 데스크 패드 모서리 라운딩",
+          "score": 1.0
+        },
+        {
+          "productId": "9624326783",
+          "productName": "쾌청 책상 유리대용 테이블 매트 데스크 패드 모서리 라운딩",
+          "score": 1.0
+        },
+        {
+          "productId": "7755524802",
+          "productName": "쾌청 유리대용 식탁 테이블 매트",
+          "score": 0.595
+        }
+      ]
     },
     {
       "code": "153",
@@ -111,7 +129,24 @@
       "to_reviews": 18422,
       "link_preserved": true,
       "observation_count": null,
-      "applied": false
+      "applied": false,
+      "alternatives": [
+        {
+          "productId": "1629823500",
+          "productName": "모던하우스 포르타 컴팩트 책상 정리함",
+          "score": 1.0
+        },
+        {
+          "productId": "1629823500",
+          "productName": "모던하우스 포르타 컴팩트 책상 정리함",
+          "score": 1.0
+        },
+        {
+          "productId": "1629823500",
+          "productName": "모던하우스 포르타 컴팩트 책상 정리함",
+          "score": 1.0
+        }
+      ]
     },
     {
       "code": "159",
@@ -137,7 +172,24 @@
       "to_reviews": 6529,
       "link_preserved": true,
       "observation_count": null,
-      "applied": false
+      "applied": false,
+      "alternatives": [
+        {
+          "productId": "92286641",
+          "productName": "아이리스 국내생산 시스템 수납함 슬라이딩 서랍장 BC-370",
+          "score": 1.0
+        },
+        {
+          "productId": "92286641",
+          "productName": "아이리스 국내생산 시스템 수납함 슬라이딩 서랍장 BC-370",
+          "score": 1.0
+        },
+        {
+          "productId": "92286641",
+          "productName": "아이리스 국내생산 시스템 수납함 슬라이딩 서랍장 BC-370",
+          "score": 1.0
+        }
+      ]
     },
     {
       "code": "160",
@@ -163,7 +215,24 @@
       "to_reviews": 34086,
       "link_preserved": true,
       "observation_count": null,
-      "applied": false
+      "applied": false,
+      "alternatives": [
+        {
+          "productId": "8816697650",
+          "productName": "락앤락 음식물 쓰레기통",
+          "score": 1.0
+        },
+        {
+          "productId": "8816697650",
+          "productName": "락앤락 음식물 쓰레기통",
+          "score": 1.0
+        },
+        {
+          "productId": "7608115523",
+          "productName": "락앤락 투 핸들 음식물 쓰레기통",
+          "score": 0.87
+        }
+      ]
     },
     {
       "code": "161",
@@ -215,7 +284,24 @@
       "to_reviews": 1166,
       "link_preserved": true,
       "observation_count": null,
-      "applied": false
+      "applied": false,
+      "alternatives": [
+        {
+          "productId": "9614894903",
+          "productName": "몬스터랙 플러스 철제 선반",
+          "score": 1.0
+        },
+        {
+          "productId": "9614894903",
+          "productName": "몬스터랙 플러스 철제 선반",
+          "score": 1.0
+        },
+        {
+          "productId": "8042455161",
+          "productName": "상도가구 몬스터랙 플러스 깊이600 철제 선반 시리즈 조립식 앵글 베란다 창고 수납 랙",
+          "score": 0.468
+        }
+      ]
     },
     {
       "code": "170",
@@ -241,7 +327,24 @@
       "to_reviews": 16528,
       "link_preserved": true,
       "observation_count": null,
-      "applied": false
+      "applied": false,
+      "alternatives": [
+        {
+          "productId": "8284328169",
+          "productName": "더릭스홈 9존 토퍼 매트리스",
+          "score": 1.0
+        },
+        {
+          "productId": "8284328169",
+          "productName": "더릭스홈 9존 토퍼 매트리스",
+          "score": 1.0
+        },
+        {
+          "productId": "8284328169",
+          "productName": "더릭스홈 9존 토퍼 매트리스",
+          "score": 1.0
+        }
+      ]
     },
     {
       "code": "172",
@@ -267,7 +370,24 @@
       "to_reviews": 32695,
       "link_preserved": true,
       "observation_count": null,
-      "applied": false
+      "applied": false,
+      "alternatives": [
+        {
+          "productId": "2160094975",
+          "productName": "코멧 3단 책장",
+          "score": 1.0
+        },
+        {
+          "productId": "2160094975",
+          "productName": "코멧 3단 책장",
+          "score": 1.0
+        },
+        {
+          "productId": "6655923563",
+          "productName": "코멧 앵글 선반 3단",
+          "score": 0.571
+        }
+      ]
     },
     {
       "code": "173",
@@ -293,21 +413,38 @@
       "to_reviews": 5983,
       "link_preserved": true,
       "observation_count": null,
-      "applied": false
+      "applied": false,
+      "alternatives": [
+        {
+          "productId": "81526159",
+          "productName": "샤바스 컬러스토리 서랍장 400",
+          "score": 1.0
+        },
+        {
+          "productId": "81526159",
+          "productName": "샤바스 컬러스토리 서랍장 400",
+          "score": 1.0
+        },
+        {
+          "productId": "81526159",
+          "productName": "샤바스 컬러스토리 서랍장 400",
+          "score": 1.0
+        }
+      ]
     },
     {
       "code": "175",
       "id": "diffuser-cocodor-frenchlavender",
       "name": "코코도르 디퓨저, 프렌치라벤더, 200ml, 5개",
-      "status": "pending_1of2",
+      "status": "pending_changed_reset",
       "change_type": null,
-      "reason": "1회 관측 저장(검증 1/2): 다음 실행에서 같은 값이 다시 관측돼야 제안됩니다",
+      "reason": "직전 관측과 달라 리셋 — 1회 관측 저장(검증 1/2): 다음 실행에서 같은 값이 다시 관측돼야 제안됩니다",
       "reason_code": "awaiting_second_observation",
-      "match_method": "name_fuzzy",
+      "match_method": "product_id",
       "product_id": "7154449918",
       "from_price": 25040,
       "to_price": 25040,
-      "api_price": 23840,
+      "api_price": 11300,
       "price_diff": 0,
       "from_date": "2026-12-25",
       "to_date": "2026-12-25",
@@ -345,7 +482,24 @@
       "to_reviews": 9232,
       "link_preserved": true,
       "observation_count": null,
-      "applied": false
+      "applied": false,
+      "alternatives": [
+        {
+          "productId": "9770972697",
+          "productName": "스카치브라이트 올뉴 베이직 재활용 PET 50% 사용 정전기 청소포 60p",
+          "score": 1.0
+        },
+        {
+          "productId": "9800585226",
+          "productName": "스카치브라이트 올뉴 베이직 재활용 PET 50% 사용 정전기 청소포 60p",
+          "score": 1.0
+        },
+        {
+          "productId": "9800585226",
+          "productName": "스카치브라이트 올뉴 베이직 재활용 PET 50% 사용 정전기 청소포 60p",
+          "score": 1.0
+        }
+      ]
     },
     {
       "code": "179",
@@ -371,7 +525,24 @@
       "to_reviews": 8171,
       "link_preserved": true,
       "observation_count": null,
-      "applied": false
+      "applied": false,
+      "alternatives": [
+        {
+          "productId": "8879799603",
+          "productName": "랩신 냄새제거 다목적 알코올 티슈 캡형",
+          "score": 1.0
+        },
+        {
+          "productId": "8879799603",
+          "productName": "랩신 냄새제거 다목적 알코올 티슈 캡형",
+          "score": 1.0
+        },
+        {
+          "productId": "8879799603",
+          "productName": "랩신 냄새제거 다목적 알코올 티슈 캡형",
+          "score": 1.0
+        }
+      ]
     },
     {
       "code": "182",
@@ -397,7 +568,24 @@
       "to_reviews": 3700,
       "link_preserved": true,
       "observation_count": null,
-      "applied": false
+      "applied": false,
+      "alternatives": [
+        {
+          "productId": "2252098611",
+          "productName": "데일리라이크 타포린 분리수거함 세트",
+          "score": 1.0
+        },
+        {
+          "productId": "261422320",
+          "productName": "데일리라이크 타포린 분리수거함 세트",
+          "score": 1.0
+        },
+        {
+          "productId": "8857091461",
+          "productName": "데일리라이크 타포린 분리 수거함 2종 세트",
+          "score": 0.941
+        }
+      ]
     },
     {
       "code": "184",
@@ -423,17 +611,34 @@
       "to_reviews": 150350,
       "link_preserved": true,
       "observation_count": null,
-      "applied": false
+      "applied": false,
+      "alternatives": [
+        {
+          "productId": "7751136354",
+          "productName": "피죤 레귤러 섬유유연제 핑크로즈 리필",
+          "score": 1.0
+        },
+        {
+          "productId": "7751136354",
+          "productName": "피죤 레귤러 섬유유연제 핑크로즈 리필",
+          "score": 1.0
+        },
+        {
+          "productId": "7751136354",
+          "productName": "피죤 레귤러 섬유유연제 핑크로즈 리필",
+          "score": 1.0
+        }
+      ]
     },
     {
       "code": "185",
       "id": "detergent-acts-indoor-3",
       "name": "액츠 퍼펙트 실내건조 액상세제 일반용, 2.7L, 3개",
-      "status": "pending_1of2",
+      "status": "held_price_jump",
       "change_type": null,
-      "reason": "1회 관측 저장(검증 1/2): 다음 실행에서 같은 값이 다시 관측돼야 제안됩니다",
-      "reason_code": "awaiting_second_observation",
-      "match_method": "name_fuzzy",
+      "reason": "가격 급변 가드: 26,600원 → 12,500원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "reason_code": "price_jump",
+      "match_method": "product_id",
       "product_id": "9646766283",
       "from_price": 26600,
       "to_price": 26600,
@@ -448,22 +653,22 @@
       "from_reviews": 125001,
       "to_reviews": 125001,
       "link_preserved": true,
-      "observation_count": 1,
+      "observation_count": 2,
       "applied": false
     },
     {
       "code": "186",
       "id": "handsoap-kekkisy-4",
       "name": "아이깨끗해 항균 폼 핸드솝 순 파우더향 리필용, 450ml, 4개",
-      "status": "held_ambiguous",
+      "status": "pending_1of2",
       "change_type": null,
-      "reason": "비슷한 후보가 2개 이상이라 어느 쪽인지 모호",
-      "reason_code": "ambiguous_match",
-      "match_method": "none",
-      "product_id": null,
+      "reason": "1회 관측 저장(검증 1/2): 다음 실행에서 같은 값이 다시 관측돼야 제안됩니다",
+      "reason_code": "awaiting_second_observation",
+      "match_method": "name_fuzzy",
+      "product_id": "8802041287",
       "from_price": 10990,
       "to_price": 10990,
-      "api_price": null,
+      "api_price": 14870,
       "price_diff": 0,
       "from_date": "2026-12-25",
       "to_date": "2026-12-25",
@@ -474,22 +679,22 @@
       "from_reviews": 125686,
       "to_reviews": 125686,
       "link_preserved": true,
-      "observation_count": null,
+      "observation_count": 1,
       "applied": false
     },
     {
       "code": "187",
       "id": "fabric-febreze-antibac-6",
       "name": "페브리즈 항균플러스 섬유탈취제 깨끗한향 본품, 360ml, 6개",
-      "status": "held_ambiguous",
+      "status": "pending_1of2",
       "change_type": null,
-      "reason": "비슷한 후보가 2개 이상이라 어느 쪽인지 모호",
-      "reason_code": "ambiguous_match",
-      "match_method": "none",
-      "product_id": null,
+      "reason": "1회 관측 저장(검증 1/2): 다음 실행에서 같은 값이 다시 관측돼야 제안됩니다",
+      "reason_code": "awaiting_second_observation",
+      "match_method": "name_fuzzy",
+      "product_id": "8389726155",
       "from_price": 29160,
       "to_price": 29160,
-      "api_price": null,
+      "api_price": 65300,
       "price_diff": 0,
       "from_date": "2026-12-25",
       "to_date": "2026-12-25",
@@ -500,7 +705,7 @@
       "from_reviews": 84447,
       "to_reviews": 84447,
       "link_preserved": true,
-      "observation_count": null,
+      "observation_count": 1,
       "applied": false
     },
     {
@@ -527,7 +732,24 @@
       "to_reviews": 68497,
       "link_preserved": true,
       "observation_count": null,
-      "applied": false
+      "applied": false,
+      "alternatives": [
+        {
+          "productId": "106486626",
+          "productName": "홈스타 뿌리는 곰팡이 싹 후로랄향 세정제",
+          "score": 1.0
+        },
+        {
+          "productId": "106486626",
+          "productName": "홈스타 뿌리는 곰팡이 싹 후로랄향 세정제",
+          "score": 1.0
+        },
+        {
+          "productId": "106486626",
+          "productName": "홈스타 뿌리는 곰팡이 싹 후로랄향 세정제",
+          "score": 1.0
+        }
+      ]
     },
     {
       "code": "189",
@@ -553,7 +775,24 @@
       "to_reviews": 53777,
       "link_preserved": true,
       "observation_count": null,
-      "applied": false
+      "applied": false,
+      "alternatives": [
+        {
+          "productId": "6976716692",
+          "productName": "엄마의선택 과탄산소다 표백제",
+          "score": 1.0
+        },
+        {
+          "productId": "6976716692",
+          "productName": "엄마의선택 과탄산소다 표백제",
+          "score": 1.0
+        },
+        {
+          "productId": "6976716692",
+          "productName": "엄마의선택 과탄산소다 표백제",
+          "score": 1.0
+        }
+      ]
     },
     {
       "code": "190",
@@ -579,7 +818,24 @@
       "to_reviews": 49731,
       "link_preserved": true,
       "observation_count": null,
-      "applied": false
+      "applied": false,
+      "alternatives": [
+        {
+          "productId": "28578793",
+          "productName": "울샴푸 오리지널 리필",
+          "score": 1.0
+        },
+        {
+          "productId": "28578793",
+          "productName": "울샴푸 오리지널 리필",
+          "score": 1.0
+        },
+        {
+          "productId": "28578793",
+          "productName": "울샴푸 오리지널 리필",
+          "score": 1.0
+        }
+      ]
     },
     {
       "code": "191",
@@ -605,7 +861,24 @@
       "to_reviews": 900896,
       "link_preserved": true,
       "observation_count": null,
-      "applied": false
+      "applied": false,
+      "alternatives": [
+        {
+          "productId": "9052582961",
+          "productName": "오뚜기 맛있는 오뚜기밥",
+          "score": 0.737
+        },
+        {
+          "productId": "7038410650",
+          "productName": "오뚜기 흰밥",
+          "score": 0.714
+        },
+        {
+          "productId": "9875119149",
+          "productName": "햇반 오뚜기밥 210g 백미 찰잡곡 서리태흑미 발아현미 오곡 36개입, 7.56kg, 1박스",
+          "score": 0.397
+        }
+      ]
     },
     {
       "code": "192",
@@ -637,15 +910,15 @@
       "code": "193",
       "id": "coffee-kanu-mini-dark-30",
       "name": "카누 미니 다크 로스트 아메리카노 원두커피믹스, 900mg, 30개입, 1개",
-      "status": "pending_1of2",
+      "status": "pending_changed_reset",
       "change_type": null,
-      "reason": "1회 관측 저장(검증 1/2): 다음 실행에서 같은 값이 다시 관측돼야 제안됩니다",
+      "reason": "직전 관측과 달라 리셋 — 1회 관측 저장(검증 1/2): 다음 실행에서 같은 값이 다시 관측돼야 제안됩니다",
       "reason_code": "awaiting_second_observation",
-      "match_method": "name_fuzzy",
+      "match_method": "product_id",
       "product_id": "8533621700",
       "from_price": 7240,
       "to_price": 7240,
-      "api_price": 8110,
+      "api_price": 29700,
       "price_diff": 0,
       "from_date": "2026-12-25",
       "to_date": "2026-12-25",
@@ -683,7 +956,24 @@
       "to_reviews": 115406,
       "link_preserved": true,
       "observation_count": null,
-      "applied": false
+      "applied": false,
+      "alternatives": [
+        {
+          "productId": "8565469558",
+          "productName": "티젠 콤부차 레몬",
+          "score": 1.0
+        },
+        {
+          "productId": "8565469558",
+          "productName": "티젠 콤부차 레몬",
+          "score": 1.0
+        },
+        {
+          "productId": "8565469558",
+          "productName": "티젠 콤부차 레몬",
+          "score": 1.0
+        }
+      ]
     },
     {
       "code": "195",
@@ -709,7 +999,24 @@
       "to_reviews": 201272,
       "link_preserved": true,
       "observation_count": null,
-      "applied": false
+      "applied": false,
+      "alternatives": [
+        {
+          "productId": "9073375",
+          "productName": "오리온초코파이 정",
+          "score": 1.0
+        },
+        {
+          "productId": "9073375",
+          "productName": "오리온초코파이 정",
+          "score": 1.0
+        },
+        {
+          "productId": "9073375",
+          "productName": "오리온초코파이 정",
+          "score": 1.0
+        }
+      ]
     },
     {
       "code": "196",
@@ -735,7 +1042,24 @@
       "to_reviews": 127090,
       "link_preserved": true,
       "observation_count": null,
-      "applied": false
+      "applied": false,
+      "alternatives": [
+        {
+          "productId": "9344091449",
+          "productName": "해태제과 에이스 과자",
+          "score": 0.875
+        },
+        {
+          "productId": "9344091449",
+          "productName": "해태제과 에이스 과자",
+          "score": 0.875
+        },
+        {
+          "productId": "9344091449",
+          "productName": "해태제과 에이스 과자",
+          "score": 0.875
+        }
+      ]
     },
     {
       "code": "197",
@@ -761,21 +1085,38 @@
       "to_reviews": 67161,
       "link_preserved": true,
       "observation_count": null,
-      "applied": false
+      "applied": false,
+      "alternatives": [
+        {
+          "productId": "7460637047",
+          "productName": "삼양라면 120g",
+          "score": 1.0
+        },
+        {
+          "productId": "9498949581",
+          "productName": "삼양라면 120g",
+          "score": 1.0
+        },
+        {
+          "productId": "7460637047",
+          "productName": "삼양라면 120g",
+          "score": 1.0
+        }
+      ]
     },
     {
       "code": "198",
       "id": "kimchi-jongga-sliced-750",
       "name": "종가 아삭아삭 맛있게 썰어담은 맛김치, 750g, 1개",
-      "status": "pending_1of2",
+      "status": "pending_changed_reset",
       "change_type": null,
-      "reason": "1회 관측 저장(검증 1/2): 다음 실행에서 같은 값이 다시 관측돼야 제안됩니다",
+      "reason": "직전 관측과 달라 리셋 — 1회 관측 저장(검증 1/2): 다음 실행에서 같은 값이 다시 관측돼야 제안됩니다",
       "reason_code": "awaiting_second_observation",
-      "match_method": "name_fuzzy",
+      "match_method": "product_id",
       "product_id": "7769994860",
       "from_price": 12060,
       "to_price": 12060,
-      "api_price": 5910,
+      "api_price": 14500,
       "price_diff": 0,
       "from_date": "2026-12-25",
       "to_date": "2026-12-25",
@@ -813,7 +1154,24 @@
       "to_reviews": 58179,
       "link_preserved": true,
       "observation_count": null,
-      "applied": false
+      "applied": false,
+      "alternatives": [
+        {
+          "productId": "5116309312",
+          "productName": "베지밀 검은콩 고칼슘 두유",
+          "score": 1.0
+        },
+        {
+          "productId": "5116309312",
+          "productName": "베지밀 검은콩 두유 고칼슘",
+          "score": 1.0
+        },
+        {
+          "productId": "5116309312",
+          "productName": "베지밀 검은콩 고칼슘(대용량) 두유",
+          "score": 1.0
+        }
+      ]
     },
     {
       "code": "200",
@@ -839,7 +1197,24 @@
       "to_reviews": 39784,
       "link_preserved": true,
       "observation_count": null,
-      "applied": false
+      "applied": false,
+      "alternatives": [
+        {
+          "productId": "10294558",
+          "productName": "웅진 맑게 우려낸 누룽지차",
+          "score": 1.0
+        },
+        {
+          "productId": "10294558",
+          "productName": "웅진 맑게 우려낸 누룽지 차",
+          "score": 0.952
+        },
+        {
+          "productId": "10294558",
+          "productName": "웅진 맑게 우려낸 누룽지 차",
+          "score": 0.952
+        }
+      ]
     }
   ],
   "notes": [
@@ -854,5 +1229,5 @@
   "proposals_path": "/home/runner/work/altteulmarket.github.io/altteulmarket.github.io/scripts/coupang_api_sync/reports/proposed_updates.json",
   "map_path": "/home/runner/work/altteulmarket.github.io/altteulmarket.github.io/scripts/coupang_api_sync/reports/coupang_product_map.json",
   "proposals_ready_after": 0,
-  "proposals_held_after": 0
+  "proposals_held_after": 1
 }

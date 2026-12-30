@@ -1,7 +1,7 @@
 {
   "version": 1,
   "updatedAt": "2026-12-30",
-  "productCount": 31,
+  "productCount": 33,
   "products": {
     "147": {
       "productId": "8190240952",
@@ -65,7 +65,7 @@
     },
     "175": {
       "productId": "7154449918",
-      "productName": "코코도르 디퓨저",
+      "productName": "코코도르 시그니처 디퓨저",
       "matchedAt": "2026-12-30"
     },
     "176": {
@@ -98,14 +98,24 @@
       "productName": "액츠 퍼펙트 실내건조 액상세제 일반용",
       "matchedAt": "2026-12-30"
     },
+    "186": {
+      "productId": "8802041287",
+      "productName": "아이깨끗해 항균 폼 핸드솝 순 파우더향 리필용",
+      "matchedAt": "2026-12-30"
+    },
+    "187": {
+      "productId": "8389726155",
+      "productName": "페브리즈 항균플러스 섬유탈취제 깨끗한향 본품",
+      "matchedAt": "2026-12-30"
+    },
     "193": {
       "productId": "8533621700",
-      "productName": "카누 미니 다크 로스트 아메리카노 원두커피믹스",
+      "productName": "카누 콜롬비아 다크 로스트 아메리카노 미니",
       "matchedAt": "2026-12-30"
     },
     "198": {
       "productId": "7769994860",
-      "productName": "[로켓프레시] 종가 아삭아삭 맛있게 썰어담은 맛김치",
+      "productName": "[로켓프레시] 종가 맛김치",
       "matchedAt": "2026-12-30"
     },
     "204": {
