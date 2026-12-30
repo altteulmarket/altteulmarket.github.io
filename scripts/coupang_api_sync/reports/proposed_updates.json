@@ -1,10 +1,10 @@
 {
   "version": 1,
   "updatedAt": "2026-12-30",
-  "count": 12,
+  "count": 52,
   "readyCount": 0,
-  "heldCount": 4,
-  "appliedCount": 8,
+  "heldCount": 19,
+  "appliedCount": 33,
   "proposals": [
     {
       "code": "147",
@@ -84,6 +84,126 @@
       "reason_code": null,
       "applied": true,
       "applied_at": "2026-12-30T15:54:01+09:00",
+      "applied_date": "2026-12-30"
+    },
+    {
+      "code": "150",
+      "id": "monitorstand-imhome-simplec",
+      "name": "아임홈리빙 심플C 모니터 받침대, 화이트",
+      "status": "applied",
+      "change_type": "unchanged",
+      "verified": 2,
+      "first_observed_date": "2026-12-30",
+      "confirmed_date": "2026-12-30",
+      "product_id": "7786103272",
+      "match_method": "product_id",
+      "current": {
+        "price": 9990,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 2544
+      },
+      "proposed": {
+        "price": 9990,
+        "date": "2026-12-30",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 2544
+      },
+      "observation": {
+        "price": 9990,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "7786103272",
+        "productName": "아임홈리빙 심플C 모니터 받침대, 블랙"
+      },
+      "price_diff": 0,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-30T17:45:10+09:00",
+      "applied_date": "2026-12-30"
+    },
+    {
+      "code": "151",
+      "id": "deskmat-kyecheong-glass-60x60",
+      "name": "쾌청 책상 유리대용 테이블 매트 데스크 패드 모서리 라운딩, 투명, 60cm x 60cm x 2mm, 1개",
+      "status": "applied",
+      "change_type": "unchanged",
+      "verified": 2,
+      "first_observed_date": "2026-12-30",
+      "confirmed_date": "2026-12-30",
+      "product_id": "9624326783",
+      "match_method": "product_id",
+      "current": {
+        "price": 8660,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 16549
+      },
+      "proposed": {
+        "price": 8660,
+        "date": "2026-12-30",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 16549
+      },
+      "observation": {
+        "price": 8660,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "9624326783",
+        "productName": "쾌청 책상 유리대용 테이블 매트 데스크 패드 모서리 라운딩"
+      },
+      "price_diff": 0,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-30T17:45:10+09:00",
+      "applied_date": "2026-12-30"
+    },
+    {
+      "code": "153",
+      "id": "deskorganizer-modernhouse-porta",
+      "name": "모던하우스 포르타 컴팩트 책상 정리함, 아이보리, 1개",
+      "status": "applied",
+      "change_type": "unchanged",
+      "verified": 2,
+      "first_observed_date": "2026-12-30",
+      "confirmed_date": "2026-12-30",
+      "product_id": "1629823500",
+      "match_method": "product_id",
+      "current": {
+        "price": 7460,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 18422
+      },
+      "proposed": {
+        "price": 7460,
+        "date": "2026-12-30",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 18422
+      },
+      "observation": {
+        "price": 7460,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "1629823500",
+        "productName": "모던하우스 포르타 컴팩트 책상 정리함"
+      },
+      "price_diff": 0,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-30T17:45:10+09:00",
       "applied_date": "2026-12-30"
     },
     {
@@ -207,6 +327,46 @@
       "applied_date": "2026-12-30"
     },
     {
+      "code": "160",
+      "id": "foodbin-locknlock-brown-2",
+      "name": "락앤락 음식물 쓰레기통, 브라운, 2개",
+      "status": "applied",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-30",
+      "confirmed_date": "2026-12-30",
+      "product_id": "8816697650",
+      "match_method": "product_id",
+      "current": {
+        "price": 20730,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 34086
+      },
+      "proposed": {
+        "price": 12900,
+        "date": "2026-12-30",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 34086
+      },
+      "observation": {
+        "price": 12900,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "8816697650",
+        "productName": "락앤락 음식물 쓰레기통"
+      },
+      "price_diff": -7830,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-30T17:45:10+09:00",
+      "applied_date": "2026-12-30"
+    },
+    {
       "code": "162",
       "id": "hanger-solve-living-20",
       "name": "솔브리빙 논슬립 내구성 좋은 고급형 옷걸이, 파란색, 20개",
@@ -287,6 +447,246 @@
       "applied_date": "2026-12-30"
     },
     {
+      "code": "166",
+      "id": "shelf-monsterrack-4tier",
+      "name": "몬스터랙 플러스 철제 선반, 4단, 아이보리",
+      "status": "applied",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2026-12-30",
+      "confirmed_date": "2026-12-30",
+      "product_id": "9614894903",
+      "match_method": "product_id",
+      "current": {
+        "price": 87500,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 1166
+      },
+      "proposed": {
+        "price": 92160,
+        "date": "2026-12-30",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 1166
+      },
+      "observation": {
+        "price": 92160,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "9614894903",
+        "productName": "몬스터랙 플러스 철제 선반"
+      },
+      "price_diff": 4660,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-30T17:45:10+09:00",
+      "applied_date": "2026-12-30"
+    },
+    {
+      "code": "168",
+      "id": "bedpad-dejari-quilted",
+      "name": "더자리 데일리 프레쉬 누빔 침대패드 고정밴드형, 루나아이보리",
+      "status": "applied",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-30",
+      "confirmed_date": "2026-12-30",
+      "product_id": "284748034",
+      "match_method": "product_id",
+      "current": {
+        "price": 14780,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 32679
+      },
+      "proposed": {
+        "price": 13900,
+        "date": "2026-12-30",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 32679
+      },
+      "observation": {
+        "price": 13900,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "284748034",
+        "productName": "더자리 데일리 프레쉬 누빔 침대패드 고정밴드형, 밀키차콜그레이"
+      },
+      "price_diff": -880,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-30T17:45:10+09:00",
+      "applied_date": "2026-12-30"
+    },
+    {
+      "code": "169",
+      "id": "pillowcover-purey-zipper",
+      "name": "퓨어리 지퍼형 순면 양면 베개커버",
+      "status": "applied",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2026-12-30",
+      "confirmed_date": "2026-12-30",
+      "product_id": "2414711",
+      "match_method": "product_id",
+      "current": {
+        "price": 8550,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 22847
+      },
+      "proposed": {
+        "price": 9770,
+        "date": "2026-12-30",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 22847
+      },
+      "observation": {
+        "price": 9770,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "2414711",
+        "productName": "퓨어리 지퍼형 순면 양면 베개커버"
+      },
+      "price_diff": 1220,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-30T17:45:10+09:00",
+      "applied_date": "2026-12-30"
+    },
+    {
+      "code": "172",
+      "id": "bookshelf-comet-3tier",
+      "name": "코멧 3단 책장, 화이트",
+      "status": "applied",
+      "change_type": "unchanged",
+      "verified": 2,
+      "first_observed_date": "2026-12-30",
+      "confirmed_date": "2026-12-30",
+      "product_id": "2160094975",
+      "match_method": "product_id",
+      "current": {
+        "price": 19580,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 32695
+      },
+      "proposed": {
+        "price": 19580,
+        "date": "2026-12-30",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 32695
+      },
+      "observation": {
+        "price": 19580,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "2160094975",
+        "productName": "코멧 3단 책장"
+      },
+      "price_diff": 0,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-30T17:45:10+09:00",
+      "applied_date": "2026-12-30"
+    },
+    {
+      "code": "173",
+      "id": "drawer-shabas-400-3",
+      "name": "샤바스 컬러스토리 서랍장 400, 화이트, 1단, 3개",
+      "status": "held_review_required",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-30",
+      "confirmed_date": "2026-12-30",
+      "product_id": "81526159",
+      "match_method": "product_id",
+      "current": {
+        "price": 43490,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 5983
+      },
+      "proposed": {
+        "price": 16390,
+        "date": "2026-12-30",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 5983
+      },
+      "observation": {
+        "price": 16390,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "81526159",
+        "productName": "샤바스 컬러스토리 서랍장 400"
+      },
+      "price_diff": -27100,
+      "reason": "가격 급변 가드: 43,490원 → 16,390원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "reason_code": "price_jump",
+      "applied": false,
+      "applied_at": null,
+      "applied_date": null
+    },
+    {
+      "code": "174",
+      "id": "doormat-sunsu-coil-2",
+      "name": "순수 코일 현관매트 120 x 100 cm 두께 12mm, 초코, 2개",
+      "status": "held_review_required",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-30",
+      "confirmed_date": "2026-12-30",
+      "product_id": "55437008",
+      "match_method": "product_id",
+      "current": {
+        "price": 43550,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 2119
+      },
+      "proposed": {
+        "price": 21460,
+        "date": "2026-12-30",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 2119
+      },
+      "observation": {
+        "price": 21460,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "55437008",
+        "productName": "순수 코일 현관매트 120 x 100 cm 두께 12mm"
+      },
+      "price_diff": -22090,
+      "reason": "가격 급변 가드: 43,550원 → 21,460원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "reason_code": "price_jump",
+      "applied": false,
+      "applied_at": null,
+      "applied_date": null
+    },
+    {
       "code": "175",
       "id": "diffuser-cocodor-frenchlavender",
       "name": "코코도르 디퓨저, 프렌치라벤더, 200ml, 5개",
@@ -325,6 +725,166 @@
       "applied": false,
       "applied_at": null,
       "applied_date": null
+    },
+    {
+      "code": "177",
+      "id": "mopcloth-cakecleanup-30x10",
+      "name": "케이크린업 물걸레 청소포 30매, 10개",
+      "status": "applied",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2026-12-30",
+      "confirmed_date": "2026-12-30",
+      "product_id": "7615319945",
+      "match_method": "product_id",
+      "current": {
+        "price": 14210,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 31098
+      },
+      "proposed": {
+        "price": 15900,
+        "date": "2026-12-30",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 31098
+      },
+      "observation": {
+        "price": 15900,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "7615319945",
+        "productName": "케이크린업 물걸레 청소포 30매"
+      },
+      "price_diff": 1690,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-30T17:45:10+09:00",
+      "applied_date": "2026-12-30"
+    },
+    {
+      "code": "178",
+      "id": "dustcloth-scotch-pet60x3",
+      "name": "스카치브라이트 올뉴 베이직 재활용 PET 50% 사용 정전기 청소포 60p, 3개",
+      "status": "held_review_required",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-30",
+      "confirmed_date": "2026-12-30",
+      "product_id": "9800585226",
+      "match_method": "product_id",
+      "current": {
+        "price": 13020,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 9232
+      },
+      "proposed": {
+        "price": 4500,
+        "date": "2026-12-30",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 9232
+      },
+      "observation": {
+        "price": 4500,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "9800585226",
+        "productName": "스카치브라이트 올뉴 베이직 재활용 PET 50% 사용 정전기 청소포 60p"
+      },
+      "price_diff": -8520,
+      "reason": "가격 급변 가드: 13,020원 → 4,500원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "reason_code": "price_jump",
+      "applied": false,
+      "applied_at": null,
+      "applied_date": null
+    },
+    {
+      "code": "179",
+      "id": "alcohol-tissue-labsin-4",
+      "name": "랩신 냄새제거 다목적 알코올 티슈 캡형, 45g, 50매입, 4개",
+      "status": "held_review_required",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2026-12-30",
+      "confirmed_date": "2026-12-30",
+      "product_id": "8879799603",
+      "match_method": "product_id",
+      "current": {
+        "price": 14820,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 8171
+      },
+      "proposed": {
+        "price": 32490,
+        "date": "2026-12-30",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 8171
+      },
+      "observation": {
+        "price": 32490,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "8879799603",
+        "productName": "랩신 냄새제거 다목적 알코올 티슈 캡형"
+      },
+      "price_diff": 17670,
+      "reason": "가격 급변 가드: 14,820원 → 32,490원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "reason_code": "price_jump",
+      "applied": false,
+      "applied_at": null,
+      "applied_date": null
+    },
+    {
+      "code": "184",
+      "id": "softener-pigeon-pinkrose-refill",
+      "name": "피죤 레귤러 섬유유연제 핑크로즈 리필, 2.1L, 6개",
+      "status": "applied",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-30",
+      "confirmed_date": "2026-12-30",
+      "product_id": "7751136354",
+      "match_method": "product_id",
+      "current": {
+        "price": 16020,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 150350
+      },
+      "proposed": {
+        "price": 8580,
+        "date": "2026-12-30",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 150350
+      },
+      "observation": {
+        "price": 8580,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "7751136354",
+        "productName": "피죤 레귤러 섬유유연제 핑크로즈 리필"
+      },
+      "price_diff": -7440,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-30T17:45:10+09:00",
+      "applied_date": "2026-12-30"
     },
     {
       "code": "185",
@@ -367,6 +927,46 @@
       "applied_date": null
     },
     {
+      "code": "186",
+      "id": "handsoap-kekkisy-4",
+      "name": "아이깨끗해 항균 폼 핸드솝 순 파우더향 리필용, 450ml, 4개",
+      "status": "applied",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2026-12-30",
+      "confirmed_date": "2026-12-30",
+      "product_id": "8802041287",
+      "match_method": "product_id",
+      "current": {
+        "price": 10990,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 125686
+      },
+      "proposed": {
+        "price": 20810,
+        "date": "2026-12-30",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 125686
+      },
+      "observation": {
+        "price": 20810,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "8802041287",
+        "productName": "아이깨끗해 핸드워시 순 파우더향 리필용"
+      },
+      "price_diff": 9820,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-30T17:45:10+09:00",
+      "applied_date": "2026-12-30"
+    },
+    {
       "code": "187",
       "id": "fabric-febreze-antibac-6",
       "name": "페브리즈 항균플러스 섬유탈취제 깨끗한향 본품, 360ml, 6개",
@@ -401,6 +1001,126 @@
       },
       "price_diff": 36140,
       "reason": "가격 급변 가드: 29,160원 → 65,300원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "reason_code": "price_jump",
+      "applied": false,
+      "applied_at": null,
+      "applied_date": null
+    },
+    {
+      "code": "188",
+      "id": "moldspray-homestar-750",
+      "name": "홈스타 뿌리는 곰팡이 싹 후로랄향 세정제, 750ml, 1개",
+      "status": "held_review_required",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2026-12-30",
+      "confirmed_date": "2026-12-30",
+      "product_id": "106486626",
+      "match_method": "product_id",
+      "current": {
+        "price": 4640,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 68497
+      },
+      "proposed": {
+        "price": 22500,
+        "date": "2026-12-30",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 68497
+      },
+      "observation": {
+        "price": 22500,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "106486626",
+        "productName": "홈스타 뿌리는 곰팡이 싹 후로랄향 세정제"
+      },
+      "price_diff": 17860,
+      "reason": "가격 급변 가드: 4,640원 → 22,500원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "reason_code": "price_jump",
+      "applied": false,
+      "applied_at": null,
+      "applied_date": null
+    },
+    {
+      "code": "189",
+      "id": "bleach-momchoice-oxygen-3kg",
+      "name": "엄마의선택 과탄산소다 표백제, 3kg, 1개",
+      "status": "held_review_required",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2026-12-30",
+      "confirmed_date": "2026-12-30",
+      "product_id": "6976716692",
+      "match_method": "product_id",
+      "current": {
+        "price": 10890,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 53777
+      },
+      "proposed": {
+        "price": 30780,
+        "date": "2026-12-30",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 53777
+      },
+      "observation": {
+        "price": 30780,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "6976716692",
+        "productName": "엄마의선택 과탄산소다 표백제"
+      },
+      "price_diff": 19890,
+      "reason": "가격 급변 가드: 10,890원 → 30,780원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "reason_code": "price_jump",
+      "applied": false,
+      "applied_at": null,
+      "applied_date": null
+    },
+    {
+      "code": "190",
+      "id": "woolshampoo-refill-4",
+      "name": "울샴푸 오리지널 리필, 1.5L, 4개",
+      "status": "held_review_required",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2026-12-30",
+      "confirmed_date": "2026-12-30",
+      "product_id": "28578793",
+      "match_method": "product_id",
+      "current": {
+        "price": 14700,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 49731
+      },
+      "proposed": {
+        "price": 59990,
+        "date": "2026-12-30",
+        "rocket": 0,
+        "soldout": 0,
+        "reviews": 49731
+      },
+      "observation": {
+        "price": 59990,
+        "rocket": false,
+        "soldout": null,
+        "reviews": null,
+        "productId": "28578793",
+        "productName": "울샴푸 오리지널 울세제 리필"
+      },
+      "price_diff": 45290,
+      "reason": "가격 급변 가드: 14,700원 → 59,990원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
       "reason_code": "price_jump",
       "applied": false,
       "applied_at": null,
@@ -447,6 +1167,86 @@
       "applied_date": null
     },
     {
+      "code": "194",
+      "id": "tea-tizen-kombucha-lemon-30x6",
+      "name": "티젠 콤부차 레몬, 5g, 30개입, 6개",
+      "status": "applied",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-30",
+      "confirmed_date": "2026-12-30",
+      "product_id": "8565469558",
+      "match_method": "product_id",
+      "current": {
+        "price": 44620,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 115406
+      },
+      "proposed": {
+        "price": 26900,
+        "date": "2026-12-30",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 115406
+      },
+      "observation": {
+        "price": 26900,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "8565469558",
+        "productName": "티젠 콤부차 레몬"
+      },
+      "price_diff": -17720,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-30T17:45:10+09:00",
+      "applied_date": "2026-12-30"
+    },
+    {
+      "code": "195",
+      "id": "snack-chocopie-468x6",
+      "name": "오리온초코파이 정, 468g, 6개",
+      "status": "held_review_required",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-30",
+      "confirmed_date": "2026-12-30",
+      "product_id": "9073375",
+      "match_method": "product_id",
+      "current": {
+        "price": 20290,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 201272
+      },
+      "proposed": {
+        "price": 6860,
+        "date": "2026-12-30",
+        "rocket": 0,
+        "soldout": 0,
+        "reviews": 201272
+      },
+      "observation": {
+        "price": 6860,
+        "rocket": false,
+        "soldout": null,
+        "reviews": null,
+        "productId": "9073375",
+        "productName": "오리온초코파이 정"
+      },
+      "price_diff": -13430,
+      "reason": "가격 급변 가드: 20,290원 → 6,860원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "reason_code": "price_jump",
+      "applied": false,
+      "applied_at": null,
+      "applied_date": null
+    },
+    {
       "code": "198",
       "id": "kimchi-jongga-sliced-750",
       "name": "종가 아삭아삭 맛있게 썰어담은 맛김치, 750g, 1개",
@@ -485,6 +1285,806 @@
       "applied": true,
       "applied_at": "2026-12-30T16:16:23+09:00",
       "applied_date": "2026-12-30"
+    },
+    {
+      "code": "202",
+      "id": "lutein-iwon-60x5",
+      "name": "아이원 루테인지아잔틴 플러스, 60정, 5개",
+      "status": "held_review_required",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-30",
+      "confirmed_date": "2026-12-30",
+      "product_id": "1400327887",
+      "match_method": "product_id",
+      "current": {
+        "price": 57300,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 12025
+      },
+      "proposed": {
+        "price": 18540,
+        "date": "2026-12-30",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 12025
+      },
+      "observation": {
+        "price": 18540,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "1400327887",
+        "productName": "아이원 루테인지아잔틴 플러스"
+      },
+      "price_diff": -38760,
+      "reason": "가격 급변 가드: 57,300원 → 18,540원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "reason_code": "price_jump",
+      "applied": false,
+      "applied_at": null,
+      "applied_date": null
+    },
+    {
+      "code": "204",
+      "id": "handmassager-medinis-mvp7780",
+      "name": "메디니스 휴먼터치 핸드케어 손마사지기, MVP-7780, 와인",
+      "status": "applied",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2026-12-30",
+      "confirmed_date": "2026-12-30",
+      "product_id": "179028185",
+      "match_method": "product_id",
+      "current": {
+        "price": 83900,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 7674
+      },
+      "proposed": {
+        "price": 89000,
+        "date": "2026-12-30",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 7674
+      },
+      "observation": {
+        "price": 89000,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "179028185",
+        "productName": "메디니스 휴먼터치 핸드케어 손마사지기, MVP-7780, 와인"
+      },
+      "price_diff": 5100,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-30T17:45:10+09:00",
+      "applied_date": "2026-12-30"
+    },
+    {
+      "code": "205",
+      "id": "earmuffs-fila-5",
+      "name": "휠라 방한 귀마개, 화이트, 5개",
+      "status": "held_review_required",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-30",
+      "confirmed_date": "2026-12-30",
+      "product_id": "7525717109",
+      "match_method": "product_id",
+      "current": {
+        "price": 46250,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 1100
+      },
+      "proposed": {
+        "price": 11900,
+        "date": "2026-12-30",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 1100
+      },
+      "observation": {
+        "price": 11900,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "7525717109",
+        "productName": "휠라 방한 귀마개"
+      },
+      "price_diff": -34350,
+      "reason": "가격 급변 가드: 46,250원 → 11,900원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "reason_code": "price_jump",
+      "applied": false,
+      "applied_at": null,
+      "applied_date": null
+    },
+    {
+      "code": "209",
+      "id": "crossbag-bubblelady-sb020",
+      "name": "버블리데이 로티 SB020 핸드폰가방 미니크로스백",
+      "status": "applied",
+      "change_type": "unchanged",
+      "verified": 2,
+      "first_observed_date": "2026-12-30",
+      "confirmed_date": "2026-12-30",
+      "product_id": "150405882",
+      "match_method": "product_id",
+      "current": {
+        "price": 6500,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 6900
+      },
+      "proposed": {
+        "price": 6500,
+        "date": "2026-12-30",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 6900
+      },
+      "observation": {
+        "price": 6500,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "150405882",
+        "productName": "버블리데이 로티 SB020 핸드폰가방 미니크로스백"
+      },
+      "price_diff": 0,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-30T17:45:10+09:00",
+      "applied_date": "2026-12-30"
+    },
+    {
+      "code": "210",
+      "id": "yogamat-comet-nbr-10-3",
+      "name": "코멧 스포츠 NBR 요가매트 10mm, 차콜 그레이, 3개",
+      "status": "held_review_required",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-30",
+      "confirmed_date": "2026-12-30",
+      "product_id": "4888844473",
+      "match_method": "product_id",
+      "current": {
+        "price": 20870,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 18729
+      },
+      "proposed": {
+        "price": 6940,
+        "date": "2026-12-30",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 18729
+      },
+      "observation": {
+        "price": 6940,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "4888844473",
+        "productName": "코멧 스포츠 NBR 요가매트 10mm"
+      },
+      "price_diff": -13930,
+      "reason": "가격 급변 가드: 20,870원 → 6,940원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "reason_code": "price_jump",
+      "applied": false,
+      "applied_at": null,
+      "applied_date": null
+    },
+    {
+      "code": "211",
+      "id": "torch-kovea-master-kgt2211",
+      "name": "코베아 마스터 가스 토치 KGT-2211, 혼합색상, 1개",
+      "status": "applied",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2026-12-30",
+      "confirmed_date": "2026-12-30",
+      "product_id": "9731722117",
+      "match_method": "product_id",
+      "current": {
+        "price": 7800,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 1299
+      },
+      "proposed": {
+        "price": 9990,
+        "date": "2026-12-30",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 1299
+      },
+      "observation": {
+        "price": 9990,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "9731722117",
+        "productName": "코베아 마스터 가스 토치 KGT-2211"
+      },
+      "price_diff": 2190,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-30T17:45:10+09:00",
+      "applied_date": "2026-12-30"
+    },
+    {
+      "code": "212",
+      "id": "airmat-loticamp-selfinflate",
+      "name": "로티캠프 매트리스 침대 캠핑 자충 에어매트, 카키",
+      "status": "applied",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-30",
+      "confirmed_date": "2026-12-30",
+      "product_id": "7778820177",
+      "match_method": "product_id",
+      "current": {
+        "price": 77670,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 1018
+      },
+      "proposed": {
+        "price": 64900,
+        "date": "2026-12-30",
+        "rocket": 0,
+        "soldout": 0,
+        "reviews": 1018
+      },
+      "observation": {
+        "price": 64900,
+        "rocket": false,
+        "soldout": null,
+        "reviews": null,
+        "productId": "7778820177",
+        "productName": "로티캠프 에어 매트 자충 캠핑 침대 매트리스 텐트 휴대용"
+      },
+      "price_diff": -12770,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-30T17:45:10+09:00",
+      "applied_date": "2026-12-30"
+    },
+    {
+      "code": "216",
+      "id": "filter-hanil-c143-3",
+      "name": "한일 활성탄 자동차 에어컨필터, c143, 3개",
+      "status": "applied",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2026-12-30",
+      "confirmed_date": "2026-12-30",
+      "product_id": "6954028023",
+      "match_method": "product_id",
+      "current": {
+        "price": 9400,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 12195
+      },
+      "proposed": {
+        "price": 14400,
+        "date": "2026-12-30",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 12195
+      },
+      "observation": {
+        "price": 14400,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "6954028023",
+        "productName": "한일 활성탄 자동차 에어컨필터"
+      },
+      "price_diff": 5000,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-30T17:45:10+09:00",
+      "applied_date": "2026-12-30"
+    },
+    {
+      "code": "219",
+      "id": "towel-cottoncloud-220g-deepgray-5",
+      "name": "코튼클라우드 호텔수건 220g 40수, 딥그레이, 5개",
+      "status": "applied",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2026-12-30",
+      "confirmed_date": "2026-12-30",
+      "product_id": "6372567961",
+      "match_method": "product_id",
+      "current": {
+        "price": 23750,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 4564
+      },
+      "proposed": {
+        "price": 24450,
+        "date": "2026-12-30",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 4564
+      },
+      "observation": {
+        "price": 24450,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "6372567961",
+        "productName": "코튼클라우드 호텔수건 220g 40수"
+      },
+      "price_diff": 700,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-30T17:45:10+09:00",
+      "applied_date": "2026-12-30"
+    },
+    {
+      "code": "224",
+      "id": "showerfilter-puresome-vita-3",
+      "name": "퓨어썸 비타 샤워기 리필필터, 3개, 플라워가든향",
+      "status": "held_review_required",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-30",
+      "confirmed_date": "2026-12-30",
+      "product_id": "8529913005",
+      "match_method": "product_id",
+      "current": {
+        "price": 28560,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 5883
+      },
+      "proposed": {
+        "price": 9900,
+        "date": "2026-12-30",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 5883
+      },
+      "observation": {
+        "price": 9900,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "8529913005",
+        "productName": "퓨어썸 비타 샤워기 리필필터"
+      },
+      "price_diff": -18660,
+      "reason": "가격 급변 가드: 28,560원 → 9,900원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "reason_code": "price_jump",
+      "applied": false,
+      "applied_at": null,
+      "applied_date": null
+    },
+    {
+      "code": "227",
+      "id": "bathmat-dailylike-otter",
+      "name": "데일리라이크 디자인 발매트, 위드 미 01 Otter",
+      "status": "applied",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2026-12-30",
+      "confirmed_date": "2026-12-30",
+      "product_id": "5672074779",
+      "match_method": "product_id",
+      "current": {
+        "price": 11120,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 5294
+      },
+      "proposed": {
+        "price": 12160,
+        "date": "2026-12-30",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 5294
+      },
+      "observation": {
+        "price": 12160,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "5672074779",
+        "productName": "데일리라이크 디자인 발매트"
+      },
+      "price_diff": 1040,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-30T17:45:10+09:00",
+      "applied_date": "2026-12-30"
+    },
+    {
+      "code": "231",
+      "id": "facetowel-vape-popup-6",
+      "name": "VAPE 팝업타입 일회용 페이스 타올, 6개",
+      "status": "applied",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-30",
+      "confirmed_date": "2026-12-30",
+      "product_id": "2161173493",
+      "match_method": "product_id",
+      "current": {
+        "price": 26010,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 13409
+      },
+      "proposed": {
+        "price": 19400,
+        "date": "2026-12-30",
+        "rocket": 0,
+        "soldout": 0,
+        "reviews": 13409
+      },
+      "observation": {
+        "price": 19400,
+        "rocket": false,
+        "soldout": null,
+        "reviews": null,
+        "productId": "2161173493",
+        "productName": "VAPE 일회용 페이스 타올"
+      },
+      "price_diff": -6610,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-30T17:45:10+09:00",
+      "applied_date": "2026-12-30"
+    },
+    {
+      "code": "235",
+      "id": "storage-hanui-blanket-goldbrown-8",
+      "name": "하늬통상 린넨 방수 이불정리함, 골드브라운, 특대형(60 x 50 x 26 cm), 8개",
+      "status": "held_review_required",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-30",
+      "confirmed_date": "2026-12-30",
+      "product_id": "64724161",
+      "match_method": "product_id",
+      "current": {
+        "price": 56000,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 2585
+      },
+      "proposed": {
+        "price": 9500,
+        "date": "2026-12-30",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 2585
+      },
+      "observation": {
+        "price": 9500,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "64724161",
+        "productName": "하늬통상 린넨 방수 이불정리함"
+      },
+      "price_diff": -46500,
+      "reason": "가격 급변 가드: 56,000원 → 9,500원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "reason_code": "price_jump",
+      "applied": false,
+      "applied_at": null,
+      "applied_date": null
+    },
+    {
+      "code": "238",
+      "id": "diffuser-hestras-bookstore-20",
+      "name": "헤트라스 대용량 디퓨저, 북스토어, 20개",
+      "status": "held_review_required",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-30",
+      "confirmed_date": "2026-12-30",
+      "product_id": "6991217590",
+      "match_method": "product_id",
+      "current": {
+        "price": 153560,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 104816
+      },
+      "proposed": {
+        "price": 17940,
+        "date": "2026-12-30",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 104816
+      },
+      "observation": {
+        "price": 17940,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "6991217590",
+        "productName": "헤트라스 대용량 디퓨저"
+      },
+      "price_diff": -135620,
+      "reason": "가격 급변 가드: 153,560원 → 17,940원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "reason_code": "price_jump",
+      "applied": false,
+      "applied_at": null,
+      "applied_date": null
+    },
+    {
+      "code": "239",
+      "id": "diffuser-cocodor-refill-woodie-6",
+      "name": "코코도르 디퓨저 리필, 우디호텔, 500ml, 6개",
+      "status": "applied",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-30",
+      "confirmed_date": "2026-12-30",
+      "product_id": "8895039",
+      "match_method": "product_id",
+      "current": {
+        "price": 27450,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 85070
+      },
+      "proposed": {
+        "price": 18900,
+        "date": "2026-12-30",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 85070
+      },
+      "observation": {
+        "price": 18900,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "8895039",
+        "productName": "코코도르 디퓨저 리필"
+      },
+      "price_diff": -8550,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-30T17:45:10+09:00",
+      "applied_date": "2026-12-30"
+    },
+    {
+      "code": "240",
+      "id": "diffuser-kundal-hinoki-4",
+      "name": "쿤달 시그니처 퍼퓸 디퓨저 세트, 히노키, 500ml, 4개",
+      "status": "applied",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-30",
+      "confirmed_date": "2026-12-30",
+      "product_id": "8730651093",
+      "match_method": "product_id",
+      "current": {
+        "price": 34000,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 84281
+      },
+      "proposed": {
+        "price": 17900,
+        "date": "2026-12-30",
+        "rocket": 0,
+        "soldout": 0,
+        "reviews": 84281
+      },
+      "observation": {
+        "price": 17900,
+        "rocket": false,
+        "soldout": null,
+        "reviews": null,
+        "productId": "8730651093",
+        "productName": "쿤달 시그니처 퍼퓸 디퓨저 세트"
+      },
+      "price_diff": -16100,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-30T17:45:10+09:00",
+      "applied_date": "2026-12-30"
+    },
+    {
+      "code": "241",
+      "id": "diffuser-veca-aqua-2",
+      "name": "뷰카 센트 클래식 대용량 디퓨저 선물세트, 아쿠아키스, 260ml, 2개",
+      "status": "applied",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2026-12-30",
+      "confirmed_date": "2026-12-30",
+      "product_id": "7308098821",
+      "match_method": "product_id",
+      "current": {
+        "price": 9920,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 47058
+      },
+      "proposed": {
+        "price": 10570,
+        "date": "2026-12-30",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 47058
+      },
+      "observation": {
+        "price": 10570,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "7308098821",
+        "productName": "뷰카 센트 클래식 대용량 디퓨저 선물세트"
+      },
+      "price_diff": 650,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-30T17:45:10+09:00",
+      "applied_date": "2026-12-30"
+    },
+    {
+      "code": "242",
+      "id": "diffuser-cocodor-refill-soap-200-5",
+      "name": "코코도르 디퓨저 리필액, 너의 비누향, 200ml, 5개",
+      "status": "applied",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-30",
+      "confirmed_date": "2026-12-30",
+      "product_id": "8552699786",
+      "match_method": "product_id",
+      "current": {
+        "price": 12340,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 24766
+      },
+      "proposed": {
+        "price": 10350,
+        "date": "2026-12-30",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 24766
+      },
+      "observation": {
+        "price": 10350,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "8552699786",
+        "productName": "코코도르 디퓨저 리필액"
+      },
+      "price_diff": -1990,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-30T17:45:10+09:00",
+      "applied_date": "2026-12-30"
+    },
+    {
+      "code": "243",
+      "id": "diffuser-cocodor-blackcherry-3",
+      "name": "코코도르 블랙에디션 디퓨저, 블랙체리, 500ml, 3개",
+      "status": "applied",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2026-12-30",
+      "confirmed_date": "2026-12-30",
+      "product_id": "7677082952",
+      "match_method": "product_id",
+      "current": {
+        "price": 23060,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 21422
+      },
+      "proposed": {
+        "price": 45900,
+        "date": "2026-12-30",
+        "rocket": 0,
+        "soldout": 0,
+        "reviews": 21422
+      },
+      "observation": {
+        "price": 45900,
+        "rocket": false,
+        "soldout": null,
+        "reviews": null,
+        "productId": "7677082952",
+        "productName": "코코도르 블랙에디션 디퓨저"
+      },
+      "price_diff": 22840,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-30T17:45:10+09:00",
+      "applied_date": "2026-12-30"
+    },
+    {
+      "code": "246",
+      "id": "candle-cocodor-winterjasmine-6",
+      "name": "코코도르 자 캔들 M, 윈터쟈스민, 340g, 6개",
+      "status": "held_review_required",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-30",
+      "confirmed_date": "2026-12-30",
+      "product_id": "6868209201",
+      "match_method": "product_id",
+      "current": {
+        "price": 35180,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 7840
+      },
+      "proposed": {
+        "price": 11720,
+        "date": "2026-12-30",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 7840
+      },
+      "observation": {
+        "price": 11720,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "6868209201",
+        "productName": "코코도르 자 캔들 M"
+      },
+      "price_diff": -23460,
+      "reason": "가격 급변 가드: 35,180원 → 11,720원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "reason_code": "price_jump",
+      "applied": false,
+      "applied_at": null,
+      "applied_date": null
     }
   ]
 }
