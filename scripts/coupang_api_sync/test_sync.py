@@ -1103,6 +1103,143 @@ class TestMetaRules(unittest.TestCase):
 
 
 # ===========================================================================
+# 6b. 가격 변경 시 unit·meta·con·fit 문구 자동 동기화 (2026-12-30)
+# ===========================================================================
+class TestUnitPriceSync(unittest.TestCase):
+    def test_one_each_price_applied_directly_when_amount_equals_price(self):
+        p = make_product(
+            price=7800,
+            meta="리뷰 1,299개 · 1개당 7,800원 · 빠른배송 · 12월 25일 기준",
+        )
+        p["unit"] = "1개당 7,800원"
+        rec = sp.apply_candidate(p, cand(111, p["name"], 9990, rocket=True), today="2026-12-30")
+        self.assertEqual(rec["status"], "price_up")
+        self.assertEqual(p["unit"], "1개당 9,990원")
+        self.assertEqual(p["meta"], "리뷰 1,299개 · 1개당 9,990원 · 빠른배송 · 12월 30일 기준")
+        self.assertEqual(rec["stale_price_warnings"], [])
+
+    def test_100ml_ratio_rescale_and_meta_sync(self):
+        p = make_product(price=5490)
+        p["meta"] = "리뷰 76,127개 · 100ml당 약 229원 · 빠른배송 · 12월 26일 기준"
+        rec = sp.apply_candidate(p, cand(111, p["name"], 4990, rocket=True), today="2026-12-30")
+        self.assertEqual(rec["status"], "price_down")
+        self.assertEqual(p["unit"], "100ml당 약 208원")  # 229 × 4990/5490 = 208.14 → 208
+        self.assertEqual(p["meta"], "리뷰 76,127개 · 100ml당 약 208원 · 빠른배송 · 12월 30일 기준")
+
+    def test_10_per_sheet_ratio_rescale(self):
+        p = make_product(
+            price=14210,
+            meta="리뷰 31,098개 · 10매당 약 474원 · 빠른배송 · 12월 25일 기준",
+        )
+        p["unit"] = "10매당 약 474원"
+        sp.apply_candidate(p, cand(111, p["name"], 15900, rocket=True), today="2026-12-30")
+        self.assertEqual(p["unit"], "10매당 약 530원")  # 474 × 15900/14210 = 530.37 → 530
+        self.assertIn("10매당 약 530원", p["meta"])
+
+    def test_ratio_rescale_rounds_half_up(self):
+        p = make_product(price=22200)
+        p["unit"] = "100g당 약 222원"
+        sp.apply_candidate(p, cand(111, p["name"], 15050, rocket=True), today="2026-12-30")
+        self.assertEqual(p["unit"], "100g당 약 151원")  # 222 × 15050/22200 = 150.5 → 반올림 151
+
+    def test_set_per_unit_scales_when_amount_differs_from_price(self):
+        p = make_product(
+            price=9920,
+            meta="리뷰 47,058개 · 1세트당 약 4,960원 · 빠른배송 · 12월 25일 기준",
+        )
+        p["unit"] = "1세트당 약 4,960원"  # 2세트 9,920원 → 1세트당 4,960원
+        sp.apply_candidate(p, cand(111, p["name"], 10570, rocket=True), today="2026-12-30")
+        self.assertEqual(p["unit"], "1세트당 약 5,285원")
+        self.assertIn("1세트당 약 5,285원", p["meta"])
+
+    def test_meta_unit_token_with_different_scale_is_synced(self):
+        # unit 은 100ml당, meta 는 10ml당 토큰(unitRaw 유래) — 둘 다 같은 비율로 환산
+        p = make_product(price=27450)
+        p["unit"] = "100ml당 약 920원"
+        p["meta"] = "리뷰 85,070개 · 10ml당 약 92원 · 빠른배송 · 12월 25일 기준"
+        sp.apply_candidate(p, cand(111, p["name"], 18900, rocket=True), today="2026-12-30")
+        self.assertEqual(p["unit"], "100ml당 약 630원")  # 총 3,000ml → 18,900÷30 = 630
+        self.assertEqual(p["meta"], "리뷰 85,070개 · 10ml당 약 63원 · 빠른배송 · 12월 30일 기준")
+
+    def test_con_exact_old_price_string_is_replaced(self):
+        p = make_product(price=77670)
+        p["unit"] = "1개당 77,670원"
+        p["meta"] = "리뷰 1,018개 · 1개당 77,670원 · 12월 25일 기준"
+        p["con"] = "77,670원으로 부담이 있고 접었을 때도 부피가 큼"
+        rec = sp.apply_candidate(p, cand(111, p["name"], 64900, rocket=True), today="2026-12-30")
+        self.assertEqual(p["unit"], "1개당 64,900원")
+        self.assertIn("1개당 64,900원", p["meta"])
+        self.assertEqual(p["con"], "64,900원으로 부담이 있고 접었을 때도 부피가 큼")
+        self.assertEqual(rec["stale_price_warnings"], [])
+
+    def test_con_per_unit_amount_is_rescaled(self):
+        p = make_product(price=26010)
+        p["unit"] = "1개당 약 4,335원"
+        p["meta"] = "리뷰 13,409개 · 1개당 약 4,335원 · 12월 25일 기준"
+        p["con"] = "일회용이라 계속 사야 하고 1개당 약 4,335원이라 수건보다 단가가 높음"
+        sp.apply_candidate(p, cand(111, p["name"], 19400, rocket=True), today="2026-12-30")
+        self.assertEqual(p["con"], "일회용이라 계속 사야 하고 1개당 약 3,233원이라 수건보다 단가가 높음")
+
+    def test_unit_parenthetical_old_price_is_replaced(self):
+        p = make_product(price=30500)
+        p["unit"] = "1개당 약 847원 (30,500원÷36)"
+        p["meta"] = "리뷰 900,896개 · 1개당 약 847원 · 빠른배송 · 12월 25일 기준"
+        sp.apply_candidate(p, cand(111, p["name"], 21810, rocket=True), today="2026-12-30")
+        self.assertEqual(p["unit"], "1개당 약 606원 (21,810원÷36)")
+        self.assertIn("1개당 약 606원", p["meta"])
+
+    def test_unit_and_unitPrice_total_token_without_per_unit_word(self):
+        p = make_product(price=9800)
+        p["unit"] = "1세트 · 9,800원"
+        p["unitPrice"] = "1세트 · 9,800원"
+        p["meta"] = "리뷰 37,287개 · 1세트 · 9,800원 · 빠른배송 · 12월 26일 기준"
+        sp.apply_candidate(p, cand(111, p["name"], 10800, rocket=True), today="2026-12-30")
+        self.assertEqual(p["unit"], "1세트 · 10,800원")
+        self.assertEqual(p["unitPrice"], "1세트 · 10,800원")
+        self.assertEqual(p["meta"], "리뷰 37,287개 · 1세트 · 10,800원 · 빠른배송 · 12월 30일 기준")
+
+    def test_unitPrice_field_is_synced_with_unit(self):
+        p = make_product(price=5490)
+        p["unitPrice"] = "100ml당 약 229원"
+        sp.sync_price_texts(p, 5490, 4990)
+        self.assertEqual(p["unit"], "100ml당 약 208원")
+        self.assertEqual(p["unitPrice"], "100ml당 약 208원")
+
+    def test_missing_approx_marker_is_added_when_rounded(self):
+        p = make_product(price=13020)
+        p["unit"] = "100ml당 130원"
+        sp.sync_price_texts(p, 13020, 10570)
+        # 130 × 10570/13020 = 105.54 → 106 (정수가 아니므로 '약' 추가)
+        self.assertEqual(p["unit"], "100ml당 약 106원")
+
+    def test_ambiguous_price_phrase_is_recorded_as_warning(self):
+        p = make_product(price=110670)
+        p["unit"] = "뉴 시그니처9"
+        p["meta"] = "리뷰 2,940개 · 뉴 시그니처9 · 빠른배송 · 12월 25일 기준"
+        p["con"] = "사이즈·두께를 침대에 맞춰 확인해야 하고 11만 원대 결제 부담이 있음"
+        rec = sp.apply_candidate(p, cand(111, p["name"], 129000, rocket=True), today="2026-12-30")
+        self.assertEqual(rec["status"], "price_up")
+        self.assertEqual(p["con"], "사이즈·두께를 침대에 맞춰 확인해야 하고 11만 원대 결제 부담이 있음")
+        self.assertTrue(any("11만 원대" in w for w in rec["stale_price_warnings"]))
+
+    def test_unchanged_price_leaves_unit_and_meta_untouched(self):
+        p = make_product(price=5490)
+        before_unit = p["unit"]
+        rec = sp.apply_candidate(p, cand(111, p["name"], 5490, rocket=True), today="2026-12-30")
+        self.assertEqual(rec["status"], "unchanged")
+        self.assertEqual(p["unit"], before_unit)
+        self.assertEqual(rec["stale_price_warnings"], [])
+
+    def test_invalid_old_price_does_not_touch_texts(self):
+        p = make_product(price=5490)
+        before = copy.deepcopy(p)
+        self.assertEqual(sp.sync_price_texts(p, 0, 4990), [])
+        self.assertEqual(sp.sync_price_texts(p, 5490, 0), [])
+        self.assertEqual(sp.sync_price_texts(p, True, 4990), [])
+        self.assertEqual(p, before)
+
+
+# ===========================================================================
 # 7. apply_candidate 단위 — 보존 · 급변 가드 · 링크 · 빠른배송
 # ===========================================================================
 class TestApplyCandidate(unittest.TestCase):

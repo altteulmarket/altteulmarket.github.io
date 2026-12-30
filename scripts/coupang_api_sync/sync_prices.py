@@ -9,6 +9,8 @@
   · 제안 가격이 기존 data.js 가격보다 **2배 이상(또는 1/2 이하) 급변**하면 자동 반영 보류
     (status=held_review_required — 사람이 확인).
   · `--apply`일 때만 proposed_updates.json의 ready 제안을 data.js에 반영한다(원자적 쓰기 + 기록 전 검증).
+  · 가격이 실제 반영되면 unit·unitPrice·meta·con·fit의 금액 문구를 새 가격 비율로 자동 환산·동기화한다
+    (2026-12-30 #211·#212 구 가격 잔존 버그 수정). 자동 치환이 모호한 가격 언급은 stale_price_warnings로 남긴다.
 
 원칙 (하나라도 어기면 갱신하지 않고 기존 값을 보존)
   1. API가 2회 연속 확인해 준 제안만 data.js에 반영한다.
@@ -46,6 +48,7 @@ import time
 import unicodedata
 from dataclasses import dataclass
 from datetime import datetime, timedelta, timezone
+from decimal import Decimal, ROUND_HALF_UP
 from pathlib import Path
 from typing import Any, Callable, Mapping, Optional, Sequence
 
@@ -265,6 +268,186 @@ def set_meta_soldout(meta: str, soldout: int) -> str:
     if soldout:
         tokens.insert(0, "일시품절")
     return join_meta(tokens)
+
+
+# ---------------------------------------------------------------------------
+# 가격 변경 시 단위가격(unit)·meta·con·fit 문구 자동 동기화 (2026-12-30)
+#   · 원인: API로 price만 바꾸고 unit·meta의 단위가격, con의 가격 문구를 그대로 둬서
+#     "price 64,900원인데 1개당 77,670원" 같은 구 가격 잔존(#211·#212 등)이 생겼다.
+#   · 규칙: '...당 [약] N원' 토큰의 금액 N을 새 가격 비율(new_price/old_price)로 환산해
+#     반올림(0.5는 올림)한다. 1개당/1세트당처럼 N이 곧 총가격이던 값은 새 price가 된다.
+#     · '100ml당·10매당'처럼 라벨 앞 숫자가 있으면 기존 금액에서 총수량을 역산해 깔끔한 수
+#       (예: 1,798.7g → 1,800g)로 보정한 뒤 새 가격÷총수량으로 다시 계산한다(오차 누적 방지).
+#   · '약' 관례 유지: 기존에 '약'이 있었으면 유지, 없었는데 환산 결과가 정수가 아니면 '약'을 붙인다.
+#   · 구 가격 문자열(f"{old_price:,}원")은 숫자 경계를 지켜 새 가격 문자열로 치환한다.
+#   · 자동 치환하기 모호한 가격 언급('11만 원대' 등)은 stale_price_warnings 로 남긴다.
+# ---------------------------------------------------------------------------
+_PER_UNIT_AMOUNT_RE = re.compile(
+    r"(?P<label>[^\s·]+?당)(?P<gap>\s*)(?P<approx>약\s*)?(?P<amount>[\d,]+)\s*원"
+)
+_LABEL_QTY_RE = re.compile(r"^\(?(\d[\d,.]*)\s*[가-힣A-Za-z]+")
+_APPROX_WON_RE = re.compile(r"(\d+(?:\.\d+)?)\s*만\s*원\s*(대|아래|미만|이하|이상|내외|넘게)")
+_ANY_WON_RE = re.compile(r"(?<![\d,])([\d,]+)\s*원")
+PRICE_TEXT_FIELDS = ("unit", "unitPrice", "meta", "con", "fit")
+
+
+def _round_half_up(value: Decimal) -> int:
+    return int(value.quantize(Decimal("1"), rounding=ROUND_HALF_UP))
+
+
+def _label_qty(label: str) -> Optional[Decimal]:
+    """단위 라벨 앞 숫자(예: '100ml당'→100, '1개당'→1, '10매당'→10). 없으면 None."""
+    m = _LABEL_QTY_RE.match(str(label or ""))
+    if not m:
+        return None
+    try:
+        qty = Decimal(m.group(1).replace(",", ""))
+    except Exception:
+        return None
+    return qty if qty > 0 else None
+
+
+def _snap_total(value: Decimal) -> Decimal:
+    """반올림된 단위가격에서 역산한 총수량을 가까운 '깔끔한 수'로 보정(오차 0.6% 이내일 때만).
+
+    예) '1개당 약 3,133원'·9,400원 → 총수량 3.0003 → 3개 → 새 가격 14,400원이면 4,800원(정확값)
+        '100g당 약 611원'·10,990원 → 1,798.7g → 1,800g → 새 가격 20,810원이면 1,156원(정확값)
+    """
+    if value <= 0:
+        return value
+    for digits in (2, 3):
+        step = Decimal(10) ** (value.adjusted() - digits + 1)
+        cand = (value / step).quantize(Decimal("1"), rounding=ROUND_HALF_UP) * step
+        if cand > 0 and abs(value - cand) / value <= Decimal("0.006"):
+            return cand
+    nearest = value.quantize(Decimal("1"), rounding=ROUND_HALF_UP)
+    if nearest > 0 and abs(value - nearest) / value <= Decimal("0.005"):
+        return nearest
+    return value
+
+
+def scale_unit_amount(
+    old_amount: int,
+    old_price: int,
+    new_price: int,
+    *,
+    qty: Optional[Decimal] = None,
+) -> Optional[int]:
+    """단위가격 금액을 새 가격 비율로 환산(0.5 올림). 수치가 비합리적이면 None(변경 안 함).
+
+    qty(단위 라벨 앞 숫자, 100ml당→100·1개당→1)가 있으면 기존 금액에서 총수량을 역산해
+    깔끔한 수로 보정한 뒤 새 가격 기준으로 다시 계산한다(반올림 오차 누적 방지).
+    """
+    if old_price <= 0 or new_price <= 0 or old_amount <= 0:
+        return None
+    if old_amount > old_price * 1000:  # 단위가격이 총가격의 1,000배를 넘는 비정상 수치 → 건드리지 않음
+        return None
+    if qty is not None and qty > 0:
+        total = _snap_total(Decimal(old_price) * qty / Decimal(old_amount))
+        if total > 0:
+            return _round_half_up(Decimal(new_price) * qty / total)
+    return _round_half_up(Decimal(old_amount) * Decimal(new_price) / Decimal(old_price))
+
+
+def rescale_per_unit_amounts(text: Any, old_price: int, new_price: int) -> str:
+    """텍스트 안의 '...당 [약] N원' 단위금액을 새 가격 비율로 환산한다."""
+    src = str(text or "")
+    if not src:
+        return src
+
+    def repl(m: re.Match[str]) -> str:
+        amount = int(m.group("amount").replace(",", ""))
+        label = m.group("label")
+        scaled = scale_unit_amount(amount, old_price, new_price, qty=_label_qty(label))
+        if scaled is None or scaled <= 0:
+            return m.group(0)
+        exact = (Decimal(amount) * Decimal(new_price)) % Decimal(old_price) == 0
+        approx = m.group("approx") or ""
+        if not approx and not exact:
+            approx = "약 "
+        return f"{label}{m.group('gap')}{approx}{scaled:,}원"
+
+    return _PER_UNIT_AMOUNT_RE.sub(repl, src)
+
+
+def replace_exact_price_string(text: Any, old_price: int, new_price: int) -> str:
+    """정확히 f"{old_price:,}원" 으로 포맷된 구 가격만 숫자 경계를 지켜 새 가격으로 치환."""
+    src = str(text or "")
+    if not src or old_price <= 0 or new_price <= 0 or old_price == new_price:
+        return src
+    old_tok = f"{old_price:,}원"
+    new_tok = f"{new_price:,}원"
+    pat = re.compile(r"(?<![\d,])" + re.escape(old_tok) + r"(?!\d)")
+    return pat.sub(new_tok, src)
+
+
+def detect_stale_price_mentions(text: Any, field: str, old_price: int, new_price: int) -> list[str]:
+    """동기화 후에도 남아 있는 구 가격·현재가와 어긋나는 가격 언급을 경고 문자열로 수집."""
+    src = str(text or "")
+    warns: list[str] = []
+    if not src:
+        return warns
+    # 1) '...당 ...원' 단위가격 토큰은 환산 완료로 보고 제외한 뒤, 남은 금액 문구를 점검
+    masked = _PER_UNIT_AMOUNT_RE.sub(" ", src)
+    for m in _ANY_WON_RE.finditer(masked):
+        amt = int(m.group(1).replace(",", ""))
+        if amt == new_price:
+            continue
+        if amt == old_price:
+            warns.append(f"{field}: 구 가격 '{m.group(0)}' 문구가 남아 있음")
+        else:
+            warns.append(f"{field}: '{m.group(0)}' 금액 문구가 현재가 {new_price:,}원과 다름 — 확인 필요")
+    # 2) '11만 원대' · '1만원 아래' 같은 근사 가격 표현이 현재가와 맞는지 확인
+    for m in _APPROX_WON_RE.finditer(src):
+        level = float(m.group(1))
+        bound = level * 10000
+        op = m.group(2)
+        if op == "대":
+            bad = int(new_price // 10000) != int(level)
+        elif op in ("아래", "미만"):
+            bad = new_price >= bound
+        elif op == "이하":
+            bad = new_price > bound
+        elif op == "이상":
+            bad = new_price < bound
+        else:
+            bad = abs(new_price - bound) / bound > 0.25
+        if bad:
+            warns.append(f"{field}: '{m.group(0)}' 표현이 현재가 {new_price:,}원과 어긋남")
+    return warns
+
+
+def sync_price_texts(product: dict[str, Any], old_price: int, new_price: int) -> list[str]:
+    """가격이 바뀐 상품의 unit·unitPrice·meta·con·fit 문구를 새 가격 기준으로 동기화한다.
+
+    반환값: 자동 치환하지 못한 가격 언급 경고 목록(stale_price_warnings).
+    """
+    warnings: list[str] = []
+    if (
+        isinstance(old_price, bool)
+        or isinstance(new_price, bool)
+        or not isinstance(old_price, int)
+        or not isinstance(new_price, int)
+        or old_price <= 0
+        or new_price <= 0
+        or old_price == new_price
+    ):
+        return warnings
+
+    for field in PRICE_TEXT_FIELDS:
+        val = product.get(field)
+        if not isinstance(val, str) or not val.strip():
+            continue
+        new_val = rescale_per_unit_amounts(val, old_price, new_price)
+        new_val = replace_exact_price_string(new_val, old_price, new_price)
+        if new_val != val:
+            product[field] = new_val
+
+    for field in PRICE_TEXT_FIELDS:
+        val = product.get(field)
+        if isinstance(val, str) and val.strip():
+            warnings.extend(detect_stale_price_mentions(val, field, old_price, new_price))
+    return warnings
 
 
 # ---------------------------------------------------------------------------
@@ -1119,7 +1302,17 @@ def apply_candidate(
     if new_reviews is not None:
         product["reviews"] = int(new_reviews)
 
-    meta = sanitize_delivery_wording(old_meta)
+    # 가격이 실제로 바뀌었으면 unit·unitPrice·meta·con·fit의 금액 문구도 새 가격으로 동기화한다.
+    stale_price_warnings: list[str] = []
+    if (
+        isinstance(old_price, int)
+        and not isinstance(old_price, bool)
+        and old_price > 0
+        and old_price != api_price
+    ):
+        stale_price_warnings = sync_price_texts(product, old_price, api_price)
+
+    meta = sanitize_delivery_wording(str(product.get("meta") or old_meta))
     if is_rocket is not None:
         meta = set_meta_delivery(meta, is_rocket)
     if new_reviews is not None:
@@ -1174,6 +1367,7 @@ def apply_candidate(
             "to_reviews": product.get("reviews"),
             "link_preserved": product.get("link") == old_link,
             "applied": True,
+            "stale_price_warnings": stale_price_warnings,
         }
     )
     return rec
@@ -1393,6 +1587,9 @@ def render_summary_md(report: Mapping[str, Any]) -> str:
         f"- 제휴 링크(link.coupang.com) 변경 **{s.get('links_changed', 0)}건** — 모든 상품 링크 무손상 유지"
     )
     md.append(f"- data.js 기록: {'예' if report.get('data_written') else '아니오'}")
+    stale_warns = list(report.get("stale_price_warnings") or [])
+    if stale_warns:
+        md.append(f"- ⚠ 가격 문구 점검 경고 **{len(stale_warns)}건** (stale_price_warnings — 아래 표에서 확인)")
     if report.get("stop_reason"):
         md.append(f"- ⚠ 중단 사유: `{report.get('stop_reason')}`")
     md.append("")
@@ -1482,9 +1679,18 @@ def render_summary_md(report: Mapping[str, Any]) -> str:
             f"{r['api_price']:,}원" if isinstance(r.get("api_price"), int) else "-",
         ),
     )
+    if stale_warns:
+        md.append("## ⚠ 가격 문구 점검 경고 (stale_price_warnings)")
+        md.append("")
+        md.append("| 코드 | 내용 |")
+        md.append("|---|---|")
+        for w in stale_warns:
+            md.append(f"| #{w.get('code')} | {_md_escape(w.get('message'))} |")
+        md.append("")
     md.append("## 참고")
     md.append("")
     md.append("- 1회 관측값은 data.js에 반영하지 않습니다. **2회 연속 같은 값이 관측**돼야 `proposed_updates.json`에 제안(ready)이 생깁니다.")
+    md.append("- 가격이 바뀌면 unit·unitPrice·meta·con·fit의 금액 문구를 새 가격 비율로 자동 환산하고, 모호한 가격 언급은 stale_price_warnings에 기록합니다.")
     md.append("- 응답이 모호하거나 실패한 상품은 기존 가격·기준일·링크를 그대로 보존했습니다.")
     md.append("- `products/search`에는 재고(품절) 필드가 없어, 품절은 응답에 명시적 필드가 있을 때만 갱신합니다(추정 금지).")
     md.append("- 배송 표기는 `빠른배송`으로 통일해 표시합니다.")
@@ -1786,6 +1992,8 @@ def run_live_sync(
                     f"  [반영] #{code} {CHANGE_LABELS.get(res['change_type'], res['change_type'])}: "
                     f"{res['from_price']:,} → {res['to_price']:,}원 (data.js)"
                 )
+                for warn in res.get("stale_price_warnings") or []:
+                    log(f"  [경고] #{code} {warn}")
             elif res.get("status") == "held_price_jump":
                 res["observation_count"] = prop.get("verified", REQUIRED_CONSECUTIVE_MATCHES)
                 prop["status"] = "held_review_required"
@@ -1814,6 +2022,12 @@ def run_live_sync(
     )
     summary["links_changed"] = links_changed
     summary["alt_queries"] = alt_queries
+    stale_price_warnings = [
+        {"code": str(r.get("code")), "message": str(w)}
+        for r in records
+        for w in (r.get("stale_price_warnings") or [])
+    ]
+    summary["stale_price_warnings"] = len(stale_price_warnings)
 
     return {
         "report_type": "coupang_api_sync",
@@ -1830,6 +2044,7 @@ def run_live_sync(
         "skipped_codes": skipped_codes,
         "applied_codes": applied_codes,
         "pending_codes": sorted(pending),
+        "stale_price_warnings": stale_price_warnings,
         "records": records,
         "notes": [
             "1회 관측은 반영하지 않습니다. 2회 연속 같은 값이 관측돼야 proposed_updates.json에 ready 제안이 생깁니다.",
@@ -1838,6 +2053,7 @@ def run_live_sync(
             "배송 표기는 `빠른배송`으로 통일합니다.",
             "기존가 대비 2배 이상(또는 1/2 이하) 급변은 자동 반영 보류(held_review_required)입니다.",
             "핵심 검색어로 일치를 못 찾으면 보조 검색어로 1회 더 찾고, 수량·용량·모델 충돌 후보는 제외(spec_conflict)합니다.",
+            "가격이 바뀌면 unit·unitPrice·meta·con·fit의 금액 문구를 새 가격 비율로 자동 환산하고, 모호한 가격 언급은 stale_price_warnings에 기록합니다.",
         ],
     }
 
