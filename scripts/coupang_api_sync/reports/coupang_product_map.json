@@ -1,11 +1,11 @@
 {
   "version": 1,
   "updatedAt": "2026-12-30",
-  "productCount": 8,
+  "productCount": 27,
   "products": {
     "147": {
       "productId": "8190240952",
-      "productName": "PLEIGO 무선 저소음 휴대용 파스텔 슬림 블루투스 키보드, 블랙, KB10, 제조사축",
+      "productName": "PLEIGO 무선 저소음 휴대용 파스텔 슬림 블루투스 키보드",
       "matchedAt": "2026-12-30"
     },
     "149": {
@@ -41,6 +41,101 @@
     "164": {
       "productId": "9807500837",
       "productName": "코튼클라우드 호텔수건 200g 40수 코마사",
+      "matchedAt": "2026-12-30"
+    },
+    "168": {
+      "productId": "284748034",
+      "productName": "더자리 데일리 프레쉬 누빔 침대패드 고정밴드형",
+      "matchedAt": "2026-12-30"
+    },
+    "169": {
+      "productId": "2414711",
+      "productName": "퓨어리 지퍼형 순면 양면 베개커버",
+      "matchedAt": "2026-12-30"
+    },
+    "171": {
+      "productId": "8531975215",
+      "productName": "오스람 안정기내장형램프 20W E26, 주광색, 6개",
+      "matchedAt": "2026-12-30"
+    },
+    "174": {
+      "productId": "55437008",
+      "productName": "순수 코일 현관매트 120 x 100 cm 두께 12mm, 초코, 1개",
+      "matchedAt": "2026-12-30"
+    },
+    "176": {
+      "productId": "6764152921",
+      "productName": "아망떼 소울메이트 장모 극세사 침대패드",
+      "matchedAt": "2026-12-30"
+    },
+    "177": {
+      "productId": "7615319945",
+      "productName": "케이크린업 물걸레 청소포 30매",
+      "matchedAt": "2026-12-30"
+    },
+    "180": {
+      "productId": "5171607878",
+      "productName": "코멧 막대걸레 + 정전기 청소포 30매 4팩",
+      "matchedAt": "2026-12-30"
+    },
+    "181": {
+      "productId": "4354708755",
+      "productName": "스카치브라이트 클린컷 테이프 클리너 세트 리필 8개입",
+      "matchedAt": "2026-12-30"
+    },
+    "183": {
+      "productId": "8902083331",
+      "productName": "스카트 유리거울 이지앤퀵 청소티슈 30p",
+      "matchedAt": "2026-12-30"
+    },
+    "204": {
+      "productId": "179028185",
+      "productName": "메디니스 휴먼터치 핸드케어 손마사지기, MVP-7780, 와인",
+      "matchedAt": "2026-12-30"
+    },
+    "209": {
+      "productId": "150405882",
+      "productName": "버블리데이 로티 SB020 핸드폰가방 미니크로스백",
+      "matchedAt": "2026-12-30"
+    },
+    "211": {
+      "productId": "9731722117",
+      "productName": "코베아 마스터 가스 토치 KGT-2211",
+      "matchedAt": "2026-12-30"
+    },
+    "218": {
+      "productId": "1376984966",
+      "productName": "테리파머 호텔 수건 200g 30수 면사",
+      "matchedAt": "2026-12-30"
+    },
+    "219": {
+      "productId": "6372567961",
+      "productName": "코튼클라우드 호텔수건 220g 40수",
+      "matchedAt": "2026-12-30"
+    },
+    "220": {
+      "productId": "1310030547",
+      "productName": "송월타월 호텔수건 170g 40수 코마사, 화이트, 10개",
+      "matchedAt": "2026-12-30"
+    },
+    "222": {
+      "productId": "8518591412",
+      "productName": "코튼하모니 호텔수건 200g 40수 코마사",
+      "matchedAt": "2026-12-30"
+    },
+    "229": {
+      "productId": "7375803434",
+      "productName": "컴포리빙 욕실 욕조 현관 미끄럼방지매트 일반 120 x 150 cm",
+      "matchedAt": "2026-12-30"
+    },
+    "236": {
+      "productId": "6595007926",
+      "productName": "스파이더락 스마트접착 논슬립 선반 휴지걸이",
+      "matchedAt": "2026-12-30"
+    },
+    "245": {
+      "productId": "9470341179",
+      "productName": "더허브샵 홈닥터 디퓨져, 반려동물&음식냄새, 100ml, 1개",
       "matchedAt": "2026-12-30"
     }
   }

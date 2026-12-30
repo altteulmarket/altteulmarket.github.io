@@ -1,9 +1,290 @@
 {
   "version": 1,
   "updatedAt": "2026-12-30",
-  "count": 0,
+  "count": 7,
   "readyCount": 0,
   "heldCount": 0,
-  "appliedCount": 0,
-  "proposals": []
+  "appliedCount": 7,
+  "proposals": [
+    {
+      "code": "147",
+      "id": "keyboard-pleigo-kb10",
+      "name": "PLEIGO 무선 저소음 휴대용 파스텔 슬림 블루투스 키보드, 블랙, KB10, 제조사축",
+      "status": "applied",
+      "change_type": "unchanged",
+      "verified": 2,
+      "first_observed_date": "2026-12-30",
+      "confirmed_date": "2026-12-30",
+      "product_id": "8190240952",
+      "match_method": "product_id",
+      "current": {
+        "price": 8900,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 3449
+      },
+      "proposed": {
+        "price": 8900,
+        "date": "2026-12-30",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 3449
+      },
+      "observation": {
+        "price": 8900,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "8190240952",
+        "productName": "PLEIGO 무선 저소음 휴대용 파스텔 슬림 블루투스 키보드"
+      },
+      "price_diff": 0,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-30T15:54:01+09:00",
+      "applied_date": "2026-12-30"
+    },
+    {
+      "code": "149",
+      "id": "monitorarm-camel-ca1",
+      "name": "카멜 싱글 모니터암 CA1, 1세트",
+      "status": "applied",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2026-12-30",
+      "confirmed_date": "2026-12-30",
+      "product_id": "8586588219",
+      "match_method": "product_id",
+      "current": {
+        "price": 28710,
+        "date": "2026-12-25",
+        "rocket": 0,
+        "soldout": 0,
+        "reviews": 4855
+      },
+      "proposed": {
+        "price": 29000,
+        "date": "2026-12-30",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 4855
+      },
+      "observation": {
+        "price": 29000,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "8586588219",
+        "productName": "카멜 싱글 모니터암 CA1, 단일 색상, 1세트"
+      },
+      "price_diff": 290,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-30T15:54:01+09:00",
+      "applied_date": "2026-12-30"
+    },
+    {
+      "code": "156",
+      "id": "chair-chairfocus-aladdin-al360",
+      "name": "체어포커스 알라딘 메쉬 회전 의자 AL-360, 그레이",
+      "status": "applied",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2026-12-30",
+      "confirmed_date": "2026-12-30",
+      "product_id": "9006939493",
+      "match_method": "product_id",
+      "current": {
+        "price": 55700,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 2378
+      },
+      "proposed": {
+        "price": 65900,
+        "date": "2026-12-30",
+        "rocket": 0,
+        "soldout": 0,
+        "reviews": 2378
+      },
+      "observation": {
+        "price": 65900,
+        "rocket": false,
+        "soldout": null,
+        "reviews": null,
+        "productId": "9006939493",
+        "productName": "체어포커스 알라딘 메쉬 회전 의자 AL-360"
+      },
+      "price_diff": 10200,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-30T15:54:01+09:00",
+      "applied_date": "2026-12-30"
+    },
+    {
+      "code": "157",
+      "id": "lamp-reto-lls01-desk",
+      "name": "레토 시력 보호 학습용 데스크 LED 스탠드 LLS-01, 화이트",
+      "status": "applied",
+      "change_type": "unchanged",
+      "verified": 2,
+      "first_observed_date": "2026-12-30",
+      "confirmed_date": "2026-12-30",
+      "product_id": "9768018726",
+      "match_method": "product_id",
+      "current": {
+        "price": 29900,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 4073
+      },
+      "proposed": {
+        "price": 29900,
+        "date": "2026-12-30",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 4073
+      },
+      "observation": {
+        "price": 29900,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "9768018726",
+        "productName": "레토 시력 보호 학습용 데스크 LED 스탠드 LLS-01"
+      },
+      "price_diff": 0,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-30T15:54:01+09:00",
+      "applied_date": "2026-12-30"
+    },
+    {
+      "code": "158",
+      "id": "doorrack-novalliving-3tier",
+      "name": "노바리빙 3단 다용도 문걸이 수납선반, 화이트, 2개",
+      "status": "applied",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2026-12-30",
+      "confirmed_date": "2026-12-30",
+      "product_id": "309492343",
+      "match_method": "product_id",
+      "current": {
+        "price": 41640,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 11259
+      },
+      "proposed": {
+        "price": 46650,
+        "date": "2026-12-30",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 11259
+      },
+      "observation": {
+        "price": 46650,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "309492343",
+        "productName": "노바리빙 3단 다용도 문걸이 수납선반"
+      },
+      "price_diff": 5010,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-30T15:54:01+09:00",
+      "applied_date": "2026-12-30"
+    },
+    {
+      "code": "162",
+      "id": "hanger-solve-living-20",
+      "name": "솔브리빙 논슬립 내구성 좋은 고급형 옷걸이, 파란색, 20개",
+      "status": "applied",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2026-12-30",
+      "confirmed_date": "2026-12-30",
+      "product_id": "7197033916",
+      "match_method": "product_id",
+      "current": {
+        "price": 6770,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 3235
+      },
+      "proposed": {
+        "price": 8690,
+        "date": "2026-12-30",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 3235
+      },
+      "observation": {
+        "price": 8690,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "7197033916",
+        "productName": "솔브리빙 논슬립 내구성 좋은 고급형 옷걸이"
+      },
+      "price_diff": 1920,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-30T15:54:01+09:00",
+      "applied_date": "2026-12-30"
+    },
+    {
+      "code": "164",
+      "id": "towel-cottoncloud-200g-5",
+      "name": "코튼클라우드 호텔수건 200g 40수 코마사, 블루그레이, 5개",
+      "status": "applied",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2026-12-30",
+      "confirmed_date": "2026-12-30",
+      "product_id": "9807500837",
+      "match_method": "product_id",
+      "current": {
+        "price": 19900,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 52824
+      },
+      "proposed": {
+        "price": 21900,
+        "date": "2026-12-30",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 52824
+      },
+      "observation": {
+        "price": 21900,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "9807500837",
+        "productName": "코튼클라우드 호텔수건 200g 40수 코마사"
+      },
+      "price_diff": 2000,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-30T15:54:01+09:00",
+      "applied_date": "2026-12-30"
+    }
+  ]
 }
