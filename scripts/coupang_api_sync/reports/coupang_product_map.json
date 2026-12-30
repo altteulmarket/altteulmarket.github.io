@@ -1,7 +1,7 @@
 {
   "version": 1,
   "updatedAt": "2026-12-31",
-  "productCount": 135,
+  "productCount": 141,
   "products": {
     "147": {
       "productId": "8190240952",
@@ -365,7 +365,7 @@
     },
     "233": {
       "productId": "9312280048",
-      "productName": "에스제이 회전형 논슬립 어깨뿔방지 옷걸이",
+      "productName": "목짧은 회전형 논슬립 옷걸이",
       "matchedAt": "2026-12-31"
     },
     "235": {
@@ -521,11 +521,16 @@
     "268": {
       "productId": "9376084927",
       "productName": "유한락스 삶은듯 깨끗한 주방",
-      "matchedAt": "2026-12-30"
+      "matchedAt": "2026-12-31"
     },
     "269": {
       "productId": "8989536408",
       "productName": "생활공작소 올인원 식기세척기용세제",
+      "matchedAt": "2026-12-31"
+    },
+    "270": {
+      "productId": "1239275",
+      "productName": "레인보우샵 과탄산소다 베이직",
       "matchedAt": "2026-12-31"
     },
     "271": {
@@ -630,7 +635,7 @@
     },
     "296": {
       "productId": "6098208824",
-      "productName": "더블유드레스룸 퍼퓸 탈취제 97번 에이프릴코튼 본품 3p",
+      "productName": "더블유드레스룸 퍼퓸 탈취제 97번 에이프릴코튼 본품",
       "matchedAt": "2026-12-31"
     },
     "297": {
@@ -676,6 +681,31 @@
     "313": {
       "productId": "263161528",
       "productName": "유닉스 푸드 다용도 믹서기, UNB-A9100",
+      "matchedAt": "2026-12-31"
+    },
+    "314": {
+      "productId": "328338423",
+      "productName": "필립스 미니 블렌더 데일리 컬렉션 시리즈 텀블러 구성 실크 베이지",
+      "matchedAt": "2026-12-31"
+    },
+    "316": {
+      "productId": "14969398",
+      "productName": "조아스 전문가용 전기이발기, JC-5000",
+      "matchedAt": "2026-12-31"
+    },
+    "318": {
+      "productId": "7415455004",
+      "productName": "키친아트 프리미오 포터블 폴딩 전기포트 0.6L",
+      "matchedAt": "2026-12-31"
+    },
+    "320": {
+      "productId": "5913419687",
+      "productName": "한샘 UV C LED USB 충전형 휴대용 칫솔살균기",
+      "matchedAt": "2026-12-31"
+    },
+    "321": {
+      "productId": "80104555",
+      "productName": "신일 유무선 스팀다리미",
       "matchedAt": "2026-12-31"
     }
   }

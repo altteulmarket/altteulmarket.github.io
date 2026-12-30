@@ -1,10 +1,10 @@
 {
   "version": 1,
   "updatedAt": "2026-12-31",
-  "count": 114,
+  "count": 123,
   "readyCount": 0,
-  "heldCount": 40,
-  "appliedCount": 74,
+  "heldCount": 42,
+  "appliedCount": 81,
   "proposals": [
     {
       "code": "147",
@@ -973,7 +973,7 @@
       "status": "held_review_required",
       "change_type": "price_down",
       "verified": 2,
-      "first_observed_date": "2026-12-30",
+      "first_observed_date": "2026-12-31",
       "confirmed_date": "2026-12-31",
       "product_id": "7154449918",
       "match_method": "product_id",
@@ -1133,8 +1133,8 @@
       "status": "held_review_required",
       "change_type": "price_up",
       "verified": 2,
-      "first_observed_date": "2026-12-30",
-      "confirmed_date": "2026-12-30",
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
       "product_id": "8879799603",
       "match_method": "product_id",
       "current": {
@@ -1145,22 +1145,22 @@
         "reviews": 8171
       },
       "proposed": {
-        "price": 32490,
-        "date": "2026-12-30",
+        "price": 30500,
+        "date": "2026-12-31",
         "rocket": 1,
         "soldout": 0,
         "reviews": 8171
       },
       "observation": {
-        "price": 32490,
+        "price": 30500,
         "rocket": true,
         "soldout": null,
         "reviews": null,
         "productId": "8879799603",
         "productName": "랩신 냄새제거 다목적 알코올 티슈 캡형"
       },
-      "price_diff": 17670,
-      "reason": "가격 급변 가드: 14,820원 → 32,490원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "price_diff": 15680,
+      "reason": "가격 급변 가드: 14,820원 → 30,500원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
       "reason_code": "price_jump",
       "applied": false,
       "applied_at": null,
@@ -1213,7 +1213,7 @@
       "status": "held_review_required",
       "change_type": "price_down",
       "verified": 2,
-      "first_observed_date": "2026-12-30",
+      "first_observed_date": "2026-12-31",
       "confirmed_date": "2026-12-31",
       "product_id": "8902083331",
       "match_method": "product_id",
@@ -1225,22 +1225,22 @@
         "reviews": 5385
       },
       "proposed": {
-        "price": 5400,
+        "price": 5200,
         "date": "2026-12-31",
         "rocket": 1,
         "soldout": 0,
         "reviews": 5385
       },
       "observation": {
-        "price": 5400,
+        "price": 5200,
         "rocket": true,
         "soldout": null,
         "reviews": null,
         "productId": "8902083331",
         "productName": "스카트 유리거울 이지앤퀵 청소티슈 30p"
       },
-      "price_diff": -37260,
-      "reason": "가격 급변 가드: 42,660원 → 5,400원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "price_diff": -37460,
+      "reason": "가격 급변 가드: 42,660원 → 5,200원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
       "reason_code": "price_jump",
       "applied": false,
       "applied_at": null,
@@ -1373,7 +1373,7 @@
       "status": "held_review_required",
       "change_type": "price_up",
       "verified": 2,
-      "first_observed_date": "2026-12-30",
+      "first_observed_date": "2026-12-31",
       "confirmed_date": "2026-12-31",
       "product_id": "8389726155",
       "match_method": "product_id",
@@ -1573,7 +1573,7 @@
       "status": "held_review_required",
       "change_type": "price_up",
       "verified": 2,
-      "first_observed_date": "2026-12-30",
+      "first_observed_date": "2026-12-31",
       "confirmed_date": "2026-12-31",
       "product_id": "8533621700",
       "match_method": "product_id",
@@ -1765,6 +1765,46 @@
       "applied": true,
       "applied_at": "2026-12-30T16:16:23+09:00",
       "applied_date": "2026-12-30"
+    },
+    {
+      "code": "200",
+      "id": "tea-woongjin-nurungji-500x20",
+      "name": "웅진 맑게 우려낸 누룽지차, 500ml, 20개",
+      "status": "applied",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "10294558",
+      "match_method": "product_id",
+      "current": {
+        "price": 13400,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 39784
+      },
+      "proposed": {
+        "price": 14270,
+        "date": "2026-12-31",
+        "rocket": 0,
+        "soldout": 0,
+        "reviews": 39784
+      },
+      "observation": {
+        "price": 14270,
+        "rocket": false,
+        "soldout": null,
+        "reviews": null,
+        "productId": "10294558",
+        "productName": "웅진 맑게 우려낸 누룽지차"
+      },
+      "price_diff": 870,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T05:33:22+09:00",
+      "applied_date": "2026-12-31"
     },
     {
       "code": "202",
@@ -2247,13 +2287,53 @@
       "applied_date": "2026-12-30"
     },
     {
+      "code": "221",
+      "id": "towel-hotelcollection-hand-gray-12",
+      "name": "호텔컬렉션 엑스 34 고리 핸드타월, 그레이, 12개",
+      "status": "held_review_required",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "1331826092",
+      "match_method": "product_id",
+      "current": {
+        "price": 26880,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 3885
+      },
+      "proposed": {
+        "price": 8000,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 3885
+      },
+      "observation": {
+        "price": 8000,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "1331826092",
+        "productName": "호텔컬렉션 엑스 34 고리 핸드타월"
+      },
+      "price_diff": -18880,
+      "reason": "가격 급변 가드: 26,880원 → 8,000원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "reason_code": "price_jump",
+      "applied": false,
+      "applied_at": null,
+      "applied_date": null
+    },
+    {
       "code": "222",
       "id": "towel-cottonharmony-200g-pink-5",
       "name": "코튼하모니 호텔수건 200g 40수 코마사, 캔디핑크, 5개",
       "status": "held_review_required",
       "change_type": "price_up",
       "verified": 2,
-      "first_observed_date": "2026-12-30",
+      "first_observed_date": "2026-12-31",
       "confirmed_date": "2026-12-31",
       "product_id": "8518591412",
       "match_method": "product_id",
@@ -2373,7 +2453,7 @@
       "status": "held_review_required",
       "change_type": "price_down",
       "verified": 2,
-      "first_observed_date": "2026-12-30",
+      "first_observed_date": "2026-12-31",
       "confirmed_date": "2026-12-31",
       "product_id": "7475503400",
       "match_method": "product_id",
@@ -2653,7 +2733,7 @@
       "status": "held_review_required",
       "change_type": "price_down",
       "verified": 2,
-      "first_observed_date": "2026-12-30",
+      "first_observed_date": "2026-12-31",
       "confirmed_date": "2026-12-31",
       "product_id": "6595007926",
       "match_method": "product_id",
@@ -2693,8 +2773,8 @@
       "status": "held_review_required",
       "change_type": "price_down",
       "verified": 2,
-      "first_observed_date": "2026-12-30",
-      "confirmed_date": "2026-12-30",
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
       "product_id": "6991217590",
       "match_method": "product_id",
       "current": {
@@ -2705,22 +2785,22 @@
         "reviews": 104816
       },
       "proposed": {
-        "price": 17940,
-        "date": "2026-12-30",
+        "price": 18800,
+        "date": "2026-12-31",
         "rocket": 1,
         "soldout": 0,
         "reviews": 104816
       },
       "observation": {
-        "price": 17940,
+        "price": 18800,
         "rocket": true,
         "soldout": null,
         "reviews": null,
         "productId": "6991217590",
         "productName": "헤트라스 대용량 디퓨저"
       },
-      "price_diff": -135620,
-      "reason": "가격 급변 가드: 153,560원 → 17,940원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "price_diff": -134760,
+      "reason": "가격 급변 가드: 153,560원 → 18,800원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
       "reason_code": "price_jump",
       "applied": false,
       "applied_at": null,
@@ -3013,7 +3093,7 @@
       "status": "held_review_required",
       "change_type": "price_down",
       "verified": 2,
-      "first_observed_date": "2026-12-30",
+      "first_observed_date": "2026-12-31",
       "confirmed_date": "2026-12-31",
       "product_id": "9083988287",
       "match_method": "product_id",
@@ -3025,22 +3105,22 @@
         "reviews": 5480
       },
       "proposed": {
-        "price": 41700,
+        "price": 13400,
         "date": "2026-12-31",
-        "rocket": 1,
+        "rocket": 0,
         "soldout": 0,
         "reviews": 5480
       },
       "observation": {
-        "price": 41700,
-        "rocket": true,
+        "price": 13400,
+        "rocket": false,
         "soldout": null,
         "reviews": null,
         "productId": "9083988287",
-        "productName": "블링라이트 JS 삼파장 전구 20W"
+        "productName": "블링라이트 JS 삼파장 전구 램프 EL 20W EX D"
       },
-      "price_diff": -43550,
-      "reason": "가격 급변 가드: 85,250원 → 41,700원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "price_diff": -71850,
+      "reason": "가격 급변 가드: 85,250원 → 13,400원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
       "reason_code": "price_jump",
       "applied": false,
       "applied_at": null,
@@ -3213,7 +3293,7 @@
       "status": "held_review_required",
       "change_type": "price_down",
       "verified": 2,
-      "first_observed_date": "2026-12-30",
+      "first_observed_date": "2026-12-31",
       "confirmed_date": "2026-12-31",
       "product_id": "6613277932",
       "match_method": "product_id",
@@ -4093,7 +4173,7 @@
       "status": "held_review_required",
       "change_type": "price_down",
       "verified": 2,
-      "first_observed_date": "2026-12-30",
+      "first_observed_date": "2026-12-31",
       "confirmed_date": "2026-12-31",
       "product_id": "169280601",
       "match_method": "product_id",
@@ -4125,6 +4205,46 @@
       "applied": false,
       "applied_at": null,
       "applied_date": null
+    },
+    {
+      "code": "283",
+      "id": "softener-downy-white-tea-lily-1l-6",
+      "name": "다우니 7일 지속 탈취파워 초고농축 섬유유연제 화이트티와 릴리 본품, 1L, 6개",
+      "status": "applied",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "6724191008",
+      "match_method": "product_id",
+      "current": {
+        "price": 26900,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 206736
+      },
+      "proposed": {
+        "price": 14190,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 206736
+      },
+      "observation": {
+        "price": 14190,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "6724191008",
+        "productName": "다우니 7일 지속 탈취파워 초고농축 섬유유연제 화이트티와 릴리 본품"
+      },
+      "price_diff": -12710,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T05:33:22+09:00",
+      "applied_date": "2026-12-31"
     },
     {
       "code": "284",
@@ -4173,7 +4293,7 @@
       "status": "held_review_required",
       "change_type": "price_down",
       "verified": 2,
-      "first_observed_date": "2026-12-30",
+      "first_observed_date": "2026-12-31",
       "confirmed_date": "2026-12-31",
       "product_id": "187542484",
       "match_method": "product_id",
@@ -4205,6 +4325,46 @@
       "applied": false,
       "applied_at": null,
       "applied_date": null
+    },
+    {
+      "code": "286",
+      "id": "handsoap-ikekkitae-lemon-18l-3",
+      "name": "아이깨끗해 항균 폼 핸드솝 리필 레몬향, 1.8L, 3개",
+      "status": "applied",
+      "change_type": "unchanged",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "8242297193",
+      "match_method": "product_id",
+      "current": {
+        "price": 25320,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 47412
+      },
+      "proposed": {
+        "price": 25320,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 47412
+      },
+      "observation": {
+        "price": 25320,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "8242297193",
+        "productName": "아이깨끗해 항균 폼 핸드솝 리필 레몬향"
+      },
+      "price_diff": 0,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T05:33:22+09:00",
+      "applied_date": "2026-12-31"
     },
     {
       "code": "287",
@@ -4253,7 +4413,7 @@
       "status": "held_review_required",
       "change_type": "price_down",
       "verified": 2,
-      "first_observed_date": "2026-12-30",
+      "first_observed_date": "2026-12-31",
       "confirmed_date": "2026-12-31",
       "product_id": "34846576",
       "match_method": "product_id",
@@ -4285,6 +4445,46 @@
       "applied": false,
       "applied_at": null,
       "applied_date": null
+    },
+    {
+      "code": "292",
+      "id": "tissue-monariza-300-12",
+      "name": "모나리자 천연펄프 미용티슈, 300매, 12개",
+      "status": "applied",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "8417161713",
+      "match_method": "product_id",
+      "current": {
+        "price": 16970,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 49147
+      },
+      "proposed": {
+        "price": 10920,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 49147
+      },
+      "observation": {
+        "price": 10920,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "8417161713",
+        "productName": "모나리자 천연펄프 미용티슈 2겹, 300개입, 6개"
+      },
+      "price_diff": -6050,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T05:33:22+09:00",
+      "applied_date": "2026-12-31"
     },
     {
       "code": "293",
@@ -4487,6 +4687,46 @@
       "applied_date": null
     },
     {
+      "code": "301",
+      "id": "hotpack-livingsgongshik-foot-30",
+      "name": "리빙공식 부착형 발난로 따뜻 핫팩 29.9g 2p, 30개",
+      "status": "held_review_required",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "7072250210",
+      "match_method": "product_id",
+      "current": {
+        "price": 9800,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 20970
+      },
+      "proposed": {
+        "price": 27360,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 20970
+      },
+      "observation": {
+        "price": 27360,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "7072250210",
+        "productName": "리빙공식 부착형 발난로 따뜻 핫팩 29.9g 2p, 120개"
+      },
+      "price_diff": 17560,
+      "reason": "가격 급변 가드: 9,800원 → 27,360원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "reason_code": "price_jump",
+      "applied": false,
+      "applied_at": null,
+      "applied_date": null
+    },
+    {
       "code": "305",
       "id": "keyboard-cox-ck420-mech",
       "name": "COX 축교환식 레인보우 LED 기계식 게이밍 유선 일반형 키보드, 블랙, CK420, 청축",
@@ -4564,6 +4804,126 @@
       "reason_code": null,
       "applied": true,
       "applied_at": "2026-12-31T03:31:43+09:00",
+      "applied_date": "2026-12-31"
+    },
+    {
+      "code": "308",
+      "id": "keyboardset-qsen-mk210",
+      "name": "큐센 무선 키보드 마우스 세트 + 키스킨, MK210, 화이트, 일반형",
+      "status": "applied",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "6211176621",
+      "match_method": "product_id",
+      "current": {
+        "price": 15010,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 4679
+      },
+      "proposed": {
+        "price": 16050,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 4679
+      },
+      "observation": {
+        "price": 16050,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "6211176621",
+        "productName": "큐센 무선 키보드 마우스 세트  + 키스킨"
+      },
+      "price_diff": 1040,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T05:33:22+09:00",
+      "applied_date": "2026-12-31"
+    },
+    {
+      "code": "312",
+      "id": "vacuum-catchwell-thc1000",
+      "name": "캐치웰 텀블러 핸디형 무선 청소기, 아이언그레이, THC1000",
+      "status": "applied",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "2123858216",
+      "match_method": "product_id",
+      "current": {
+        "price": 29900,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 14676
+      },
+      "proposed": {
+        "price": 36900,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 14676
+      },
+      "observation": {
+        "price": 36900,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "2123858216",
+        "productName": "캐치웰 텀블러 핸디형 무선 청소기"
+      },
+      "price_diff": 7000,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T05:33:22+09:00",
+      "applied_date": "2026-12-31"
+    },
+    {
+      "code": "313",
+      "id": "blender-uniq-unba9100",
+      "name": "유닉스 푸드 다용도 믹서기, UNB-A9100",
+      "status": "applied",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "263161528",
+      "match_method": "product_id",
+      "current": {
+        "price": 38900,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 11329
+      },
+      "proposed": {
+        "price": 39900,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 11329
+      },
+      "observation": {
+        "price": 39900,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "263161528",
+        "productName": "유닉스 푸드 다용도 믹서기, UNB-A9100"
+      },
+      "price_diff": 1000,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T05:33:22+09:00",
       "applied_date": "2026-12-31"
     }
   ]
