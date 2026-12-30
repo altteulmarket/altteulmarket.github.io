@@ -4,14 +4,15 @@
   "currency": "KRW",
   "site": "https://altteulmarket.github.io",
   "source": "index.html",
-  "updatedAt": "2026-12-30T19:45:00+09:00",
+  "updatedAt": "2026-12-31T01:34:55+09:00",
   "dates": [
     "2026-12-23",
     "2026-12-24",
     "2026-12-25",
     "2026-12-26",
     "2026-12-27",
-    "2026-12-30"
+    "2026-12-30",
+    "2026-12-31"
   ],
   "history": {
     "2026-12-23": {
@@ -5442,6 +5443,36 @@
       "mattress-sensemom-signature9": {
         "price": 129000,
         "reviews": 2940
+      }
+    },
+    "2026-12-31": {
+      "calculator-casio-js40b": {
+        "price": 42820,
+        "reviews": 1457
+      },
+      "bathmat-diatom-shiba": {
+        "price": 16550,
+        "reviews": 14972
+      },
+      "woolshampoo-refill-4": {
+        "price": 8650,
+        "reviews": 49731
+      },
+      "moldremover-baekhwa-brush-300": {
+        "price": 19900,
+        "reviews": 7363
+      },
+      "gloves-livinglab-latex-m-6": {
+        "price": 12660,
+        "reviews": 40421
+      },
+      "wipes-kleenex-jumbo-70-4": {
+        "price": 15710,
+        "reviews": 19867
+      },
+      "freshener-febreze-refresh-refill-6": {
+        "price": 12870,
+        "reviews": 48894
       }
     }
   },
