@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-30",
+  "count": 8,
+  "observations": {
+    "147": {
+      "price": 8900,
+      "rocket": true,
+      "soldout": null,
+      "reviews": null,
+      "productId": "8190240952",
+      "productName": "PLEIGO 무선 저소음 휴대용 파스텔 슬림 블루투스 키보드, 블랙, KB10, 제조사축",
+      "observedAt": "2026-12-30",
+      "firstSeenAt": "2026-12-30",
+      "count": 1,
+      "matchMethod": "name_fuzzy"
+    },
+    "149": {
+      "price": 29000,
+      "rocket": true,
+      "soldout": null,
+      "reviews": null,
+      "productId": "8586588219",
+      "productName": "카멜 싱글 모니터암 CA1, 단일 색상, 1세트",
+      "observedAt": "2026-12-30",
+      "firstSeenAt": "2026-12-30",
+      "count": 1,
+      "matchMethod": "name_fuzzy"
+    },
+    "150": {
+      "price": 10900,
+      "rocket": true,
+      "soldout": null,
+      "reviews": null,
+      "productId": "7786103272",
+      "productName": "아임홈리빙 심플C 모니터 받침대, 화이트",
+      "observedAt": "2026-12-30",
+      "firstSeenAt": "2026-12-30",
+      "count": 1,
+      "matchMethod": "name_fuzzy"
+    },
+    "156": {
+      "price": 65900,
+      "rocket": false,
+      "soldout": null,
+      "reviews": null,
+      "productId": "9006939493",
+      "productName": "체어포커스 알라딘 메쉬 회전 의자 AL-360",
+      "observedAt": "2026-12-30",
+      "firstSeenAt": "2026-12-30",
+      "count": 1,
+      "matchMethod": "name_fuzzy"
+    },
+    "157": {
+      "price": 29900,
+      "rocket": true,
+      "soldout": null,
+      "reviews": null,
+      "productId": "9768018726",
+      "productName": "레토 시력 보호 학습용 데스크 LED 스탠드 LLS-01",
+      "observedAt": "2026-12-30",
+      "firstSeenAt": "2026-12-30",
+      "count": 1,
+      "matchMethod": "name_fuzzy"
+    },
+    "158": {
+      "price": 46650,
+      "rocket": true,
+      "soldout": null,
+      "reviews": null,
+      "productId": "309492343",
+      "productName": "노바리빙 3단 다용도 문걸이 수납선반",
+      "observedAt": "2026-12-30",
+      "firstSeenAt": "2026-12-30",
+      "count": 1,
+      "matchMethod": "name_fuzzy"
+    },
+    "162": {
+      "price": 8690,
+      "rocket": true,
+      "soldout": null,
+      "reviews": null,
+      "productId": "7197033916",
+      "productName": "솔브리빙 논슬립 내구성 좋은 고급형 옷걸이",
+      "observedAt": "2026-12-30",
+      "firstSeenAt": "2026-12-30",
+      "count": 1,
+      "matchMethod": "name_fuzzy"
+    },
+    "164": {
+      "price": 21900,
+      "rocket": true,
+      "soldout": null,
+      "reviews": null,
+      "productId": "9807500837",
+      "productName": "코튼클라우드 호텔수건 200g 40수 코마사",
+      "observedAt": "2026-12-30",
+      "firstSeenAt": "2026-12-30",
+      "count": 1,
+      "matchMethod": "name_fuzzy"
+    }
+  }
+}
