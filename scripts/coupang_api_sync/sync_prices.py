@@ -525,6 +525,20 @@ class MatchResult:
     candidate: Optional[dict[str, Any]]
     method: str  # "product_id" | "name_fuzzy" | "none"
     reason: Optional[str] = None
+    alternatives: Optional[list] = None  # 실패 시 상위 후보 [{'productId','productName','score'}] — 리포트용
+
+
+def _top_alternatives(scored: Sequence[tuple], limit: int = 3) -> list[dict[str, Any]]:
+    out: list[dict[str, Any]] = []
+    for row in scored[:limit]:
+        out.append(
+            {
+                "productId": str(row[2]),
+                "productName": str(row[1].get("productName") or "")[:120],
+                "score": round(float(row[0]), 3),
+            }
+        )
+    return out
 
 
 def match_product(
@@ -563,25 +577,30 @@ def match_product(
     # 2) 첫 매칭은 브랜드 + 스펙 충돌 차단 + 핵심 토큰 커버리지 점수 + 2등과의 차이(마진)까지 확인한다.
     brand = normalize_name(product.get("brand"))
     scored: list[tuple[float, dict[str, Any], str, Optional[int]]] = []
-    conflict_hits = 0
+    conflict_rows: list[tuple[float, dict[str, Any], str, Optional[int]]] = []
     for cand, pid, price in normalized:
         cname = str(cand.get("productName") or "")
         if brand and brand not in normalize_name(cname):
             continue
         if spec_conflicts(name, cname):
-            conflict_hits += 1
+            conflict_rows.append((0.0, cand, pid, price))
             continue
         scored.append((name_match_score(name, cname), cand, pid, price))
     scored.sort(key=lambda row: row[0], reverse=True)
 
     if not scored:
-        if conflict_hits:
-            return MatchResult(None, "none", "spec_conflict")
+        if conflict_rows:
+            return MatchResult(None, "none", "spec_conflict", _top_alternatives(conflict_rows))
         return MatchResult(None, "none", "no_confident_match")
     if scored[0][0] < threshold:
-        return MatchResult(None, "none", "spec_conflict" if conflict_hits else "no_confident_match")
+        return MatchResult(
+            None,
+            "none",
+            "spec_conflict" if conflict_rows else "no_confident_match",
+            _top_alternatives(scored),
+        )
     if len(scored) > 1 and scored[1][0] >= threshold and (scored[0][0] - scored[1][0]) < min_margin:
-        return MatchResult(None, "none", "ambiguous_match")
+        return MatchResult(None, "none", "ambiguous_match", _top_alternatives(scored))
     _best_sim, best_cand, _pid, best_price = scored[0]
     if best_price is None:
         return MatchResult(best_cand, "name_fuzzy", "invalid_price")
@@ -1586,11 +1605,18 @@ def run_live_sync(
             reason_code = match.reason or "no_confident_match"
             status = "held_ambiguous" if reason_code == "ambiguous_match" else "unmatched"
             pending.pop(code, None)  # 일치 실패 → 연속 관측 초기화
-            records.append(
-                preserved_record(
-                    product, status, REASON_KR.get(reason_code, reason_code), reason_code=reason_code
-                )
+            rec = preserved_record(
+                product, status, REASON_KR.get(reason_code, reason_code), reason_code=reason_code
             )
+            if match.alternatives:
+                rec["alternatives"] = match.alternatives
+                log(
+                    f"  [후보] #{code} "
+                    + " / ".join(
+                        f"{a['score']:.2f}:{a['productName'][:30]}" for a in match.alternatives
+                    )
+                )
+            records.append(rec)
             log(f"  [보존] #{code} {STATUS_LABELS[status]} — {REASON_KR.get(reason_code, reason_code)}")
             continue
 
