@@ -4,7 +4,7 @@
   "dir": "ltr",
   "name": "알뜰마켓",
   "short_name": "알뜰마켓",
-  "description": "알뜰마켓 — 매일 쓰는 생필품 1,000종을 가격·후기·단위가격으로 깔끔하게 골라 주는 에디토리얼 쇼핑 가이드.",
+  "description": "알뜰마켓 — 매일 쓰는 생필품 1,020종을 가격·후기·단위가격으로 깔끔하게 골라 주는 에디토리얼 쇼핑 가이드.",
   "start_url": "./?source=pwa",
   "scope": "./",
   "display": "standalone",

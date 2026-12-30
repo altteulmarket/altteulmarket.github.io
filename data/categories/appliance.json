@@ -2,7 +2,7 @@
   "schema": "harupick.category",
   "version": 1,
   "site": "https://altteulmarket.github.io",
-  "updatedAt": "2026-12-27",
+  "updatedAt": "2026-12-30",
   "category": {
     "id": "appliance",
     "label": "생활·계절가전",
@@ -17,9 +17,9 @@
       "전원·배터리 방식 — 무선 구강세정기·유무선 스타일러처럼 충전·코드 방식을 먼저 확인.",
       "관리·소모품 — 가습기 물통 비움, 보풀제거기 칼날, 구강세정기 노즐 등 교체 주기를 확인."
     ],
-    "count": 78
+    "count": 80
   },
-  "count": 78,
+  "count": 80,
   "order": [
     "dehumidifier-duplex",
     "heater-seh",
@@ -98,7 +98,9 @@
     "multitapbox-marketplan-woodwhite-10",
     "steamer-philips-travel-sth3010",
     "kettle-cuckoo-steel-ckc170tw",
-    "battery-duracell-cr2032-4"
+    "battery-duracell-cr2032-4",
+    "pochen-2tier-quartz-heater",
+    "unix-ceramic-plate-hair-irons"
   ],
   "items": [
     {
@@ -4828,6 +4830,130 @@
       "code": "990",
       "productId": "6825492637",
       "itemId": "16269201835"
+    },
+    {
+      "id": "pochen-2tier-quartz-heater",
+      "cat": "appliance",
+      "catLabel": "생활·계절가전",
+      "kind": "ad",
+      "name": "포첸 2단 쿼츠 히터",
+      "brand": "포첸",
+      "price": 9900,
+      "priceText": "9,900원",
+      "unitPrice": "",
+      "reviews": null,
+      "fit": "책상 밑·발밑 국소 난방에 쓰는 포첸 2단 쿼츠 히터예요.",
+      "con": "단점: 국소 난방용이라 방 전체를 데우기엔 부족할 수 있음 · 패스: 온풍기를 찾으면",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=6773488903&itemId=15910179776&vendorItemId=83117757463&traceid=V0-113-109745b5a22c3085&pt=0&slot=10",
+      "img": "img/pochen-2tier-quartz-heater.jpg",
+      "imgUrl": "https://altteulmarket.github.io/img/pochen-2tier-quartz-heater.jpg",
+      "updatedAt": "2026-12-30",
+      "tags": [
+        "빠른배송",
+        "포첸",
+        "쿼츠히터",
+        "2단",
+        "난방"
+      ],
+      "band": "low",
+      "search": "포첸 2단 쿼츠 히터",
+      "meta": "빠른배송 · 12월 30일 기준",
+      "imgAlt": "포첸 2단 쿼츠 히터",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 현재가 확인",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=6773488903&itemId=15910179776&vendorItemId=83117757463&traceid=V0-113-109745b5a22c3085&pt=0&slot=10",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "code": "1012",
+      "productId": "6773488903",
+      "itemId": "15910179776"
+    },
+    {
+      "id": "unix-ceramic-plate-hair-irons",
+      "cat": "appliance",
+      "catLabel": "생활·계절가전",
+      "kind": "ad",
+      "name": "유닉스 세라믹 판고데기",
+      "brand": "유닉스",
+      "price": 22500,
+      "priceText": "22,500원",
+      "unitPrice": "",
+      "reviews": null,
+      "fit": "집에서 머리를 펴는 데 쓰는 유닉스 세라믹 판고데기예요.",
+      "con": "단점: 온도 조절 단계와 열판 크기를 상품 정보에서 확인해야 함 · 패스: 롤형 고데기를 찾으면",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=8729115745&itemId=25361584612&vendorItemId=3089081003&traceid=V0-113-c054456fc302c5b1&pt=0&slot=15",
+      "img": "img/unix-ceramic-plate-hair-irons.jpg",
+      "imgUrl": "https://altteulmarket.github.io/img/unix-ceramic-plate-hair-irons.jpg",
+      "updatedAt": "2026-12-30",
+      "tags": [
+        "빠른배송",
+        "유닉스",
+        "판고데기",
+        "세라믹",
+        "헤어"
+      ],
+      "band": "mid",
+      "search": "유닉스 세라믹 판고데기",
+      "meta": "빠른배송 · 12월 30일 기준",
+      "imgAlt": "유닉스 세라믹 판고데기",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 현재가 확인",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=8729115745&itemId=25361584612&vendorItemId=3089081003&traceid=V0-113-c054456fc302c5b1&pt=0&slot=15",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "code": "1013",
+      "productId": "8729115745",
+      "itemId": "25361584612"
     }
   ]
 }

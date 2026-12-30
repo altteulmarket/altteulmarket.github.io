@@ -5,7 +5,7 @@
 
 검사 항목
   1. data/products.json 스키마 · 중복 ID · 필수 필드 · 유효 카테고리 · counts 일치
-  2. 쿠팡 링크 형식(https://link.coupang.com/a/...)과 중복 URL
+  2. 쿠팡 링크 형식(https://link.coupang.com/a/... 단축 링크 또는 공식 API productUrl https://link.coupang.com/re/AFFSDP?lptag=AF9494671&...)과 중복 URL
   3. 선택 필드 toss({url, price: 숫자|null, checkedDate, shippingFee?, delivery?, label?, name?}) 형식 검증
      - price=null 은 토스 웹에 가격이 없는 경우(앱에서만 가격 표시)이며 정상 허용
   4. index.html · p/*.html · guide/*.html 금지어/개인정보 노출 검사
@@ -110,7 +110,7 @@ import build as builder  # noqa: E402
 SITE = "https://altteulmarket.github.io"
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 ID_RE = re.compile(r"^[a-z0-9][a-z0-9-]*$")
-COUPANG_RE = re.compile(r"^https://link\.coupang\.com/a/[A-Za-z0-9]+$")
+COUPANG_RE = re.compile(r"^https://link\.coupang\.com/(?:a/[A-Za-z0-9]+|re/AFFSDP\?[A-Za-z0-9=&%._~-]+)$")
 
 HARD_FORBIDDEN = ["최저가", "역대 최저", "땡처리", "가격 오류", "수수료 1%"]
 FEE_PHRASE_RE = re.compile(r"일정액의 수수료를 제공받습니다|제휴 링크 구매 시 수수료 지급")
@@ -271,6 +271,8 @@ def check_products(rep: Report, data: dict):
                 if not isinstance(link, str) or not COUPANG_RE.match(link):
                     rep.err(f"coupang link format invalid: {pid} ({link!r})")
                 else:
+                    if "re/AFFSDP" in link and "lptag=AF9494671" not in link:
+                        rep.err(f"coupang AFFSDP link missing partner lptag: {pid} ({link!r})")
                     if link in seen_links:
                         rep.err(f"duplicate coupang link: {pid} == {seen_links[link]}")
                     seen_links[link] = pid

@@ -2,7 +2,7 @@
   "schema": "harupick.category",
   "version": 1,
   "site": "https://altteulmarket.github.io",
-  "updatedAt": "2026-12-27",
+  "updatedAt": "2026-12-30",
   "category": {
     "id": "daily_clean",
     "label": "생필품·청소·세탁",
@@ -17,9 +17,9 @@
       "청소기 흡입력·무게 — 유선 MC607B 13,000Pa·2kg, 무선 WL05 6,000Pa·0.65kg·최대 20분.",
       "보관·관리 — 세제 2.5L×4개(10L)·화장지 30롤 보관 부피, 로봇청소기 먼지통·걸레 비움 확인."
     ],
-    "count": 113
+    "count": 116
   },
-  "count": 113,
+  "count": 116,
   "order": [
     "mc607b",
     "wl05",
@@ -133,7 +133,10 @@
     "dishsoap-method-lemonmint-1l-3",
     "drainsinkcleaner-apis-sinkclean-15g-20",
     "dishsoap-naturepong-steamwash4x-refill-lemon-1l-10",
-    "sodiumpercarbonate-tamsa-bucket-5kg-4"
+    "sodiumpercarbonate-tamsa-bucket-5kg-4",
+    "persil-deepclean-lavender-gel-max-drum-refill",
+    "comet-magic-block-medium-100",
+    "comet-home-color-catcher-sheet-200"
   ],
   "items": [
     {
@@ -6905,6 +6908,192 @@
       "code": "1000",
       "productId": "7329972893",
       "itemId": "19918332913"
+    },
+    {
+      "id": "persil-deepclean-lavender-gel-max-drum-refill",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "퍼실 딥클린 초미세세탁 라벤더젤 맥스 드럼용 액체세제 리필",
+      "brand": "퍼실",
+      "price": 10700,
+      "priceText": "10,700원",
+      "unitPrice": "",
+      "reviews": null,
+      "fit": "드럼 세탁기에 넣어 쓰는 라벤더향 퍼실 딥클린 액체세제 리필이에요.",
+      "con": "단점: 용량 표기가 없어 단위가격을 가늠하기 어려움 · 패스: 일반 세탁기용을 찾으면",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=9354349642&itemId=27972548084&vendorItemId=94930448028&traceid=V0-143-1cf30c2492450ec3&pt=0&slot=23",
+      "img": "img/persil-deepclean-lavender-gel-max-drum-refill.jpg",
+      "imgUrl": "https://altteulmarket.github.io/img/persil-deepclean-lavender-gel-max-drum-refill.jpg",
+      "updatedAt": "2026-12-30",
+      "tags": [
+        "빠른배송",
+        "퍼실",
+        "딥클린",
+        "액체세제",
+        "드럼용"
+      ],
+      "band": "low",
+      "search": "퍼실 딥클린 초미세세탁 라벤더젤 맥스 드럼용 액체세제 리필",
+      "meta": "빠른배송 · 12월 30일 기준",
+      "imgAlt": "퍼실 딥클린 초미세세탁 라벤더젤 맥스 드럼용 액체세제 리필",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 현재가 확인",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=9354349642&itemId=27972548084&vendorItemId=94930448028&traceid=V0-143-1cf30c2492450ec3&pt=0&slot=23",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "1001",
+      "productId": "9354349642",
+      "itemId": "27972548084"
+    },
+    {
+      "id": "comet-magic-block-medium-100",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "코멧 매직블럭 중형 100개",
+      "brand": "코멧",
+      "price": 6000,
+      "priceText": "6,000원",
+      "unitPrice": "100개 · 1개당 60원",
+      "reviews": null,
+      "fit": "물에 적셔 찌든 때를 지우는 코멧 매직블럭 중형 100개 구성이에요.",
+      "con": "단점: 중형이라 넓은 얼룩은 여러 개가 필요 · 패스: 대형을 찾으면",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=2311796549&itemId=3845453054&vendorItemId=71830261583&traceid=V0-113-ef056d7cadc97c23&pt=0&slot=88",
+      "img": "img/comet-magic-block-medium-100.jpg",
+      "imgUrl": "https://altteulmarket.github.io/img/comet-magic-block-medium-100.jpg",
+      "updatedAt": "2026-12-30",
+      "tags": [
+        "빠른배송",
+        "코멧",
+        "매직블럭",
+        "지우개",
+        "100개"
+      ],
+      "band": "low",
+      "search": "코멧 매직블럭 중형 100개",
+      "meta": "빠른배송 · 12월 30일 기준",
+      "imgAlt": "코멧 매직블럭 중형 100개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 현재가 확인",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=2311796549&itemId=3845453054&vendorItemId=71830261583&traceid=V0-113-ef056d7cadc97c23&pt=0&slot=88",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "1002",
+      "productId": "2311796549",
+      "itemId": "3845453054"
+    },
+    {
+      "id": "comet-home-color-catcher-sheet-200",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "코멧 홈 이염방지 세탁시트 200매",
+      "brand": "코멧",
+      "price": 8990,
+      "priceText": "8,990원",
+      "unitPrice": "200매 · 1매당 약 45원",
+      "reviews": null,
+      "fit": "색깔 옷과 흰옷을 함께 빨 때 이염을 줄여 주는 코멧 홈 세탁시트 200매예요.",
+      "con": "단점: 오염이 심한 옷은 따로 빨아야 함 · 패스: 늘 색깔을 분리해 빨면",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=7755865565&itemId=20903368185&vendorItemId=87970386676&traceid=V0-113-6d3d39f4a5c57593&pt=0&slot=33",
+      "img": "img/comet-home-color-catcher-sheet-200.jpg",
+      "imgUrl": "https://altteulmarket.github.io/img/comet-home-color-catcher-sheet-200.jpg",
+      "updatedAt": "2026-12-30",
+      "tags": [
+        "빠른배송",
+        "코멧",
+        "세탁시트",
+        "이염방지",
+        "200매"
+      ],
+      "band": "low",
+      "search": "코멧 홈 이염방지 세탁시트 200매",
+      "meta": "빠른배송 · 12월 30일 기준",
+      "imgAlt": "코멧 홈 이염방지 세탁시트 200매",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 현재가 확인",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=7755865565&itemId=20903368185&vendorItemId=87970386676&traceid=V0-113-6d3d39f4a5c57593&pt=0&slot=33",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "1003",
+      "productId": "7755865565",
+      "itemId": "20903368185"
     }
   ]
 }

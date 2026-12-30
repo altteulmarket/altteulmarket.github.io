@@ -2,7 +2,7 @@
   "schema": "harupick.category",
   "version": 1,
   "site": "https://altteulmarket.github.io",
-  "updatedAt": "2026-12-27",
+  "updatedAt": "2026-12-30",
   "category": {
     "id": "kitchen",
     "label": "주방·조리·식기",
@@ -14,9 +14,9 @@
       "기능 차이 — 밥솥은 전기보온식(압력 아님), 전기포트는 1.5L·온도 조절 없음을 감안.",
       "세척·보관 — 에어프라이어 5L 바스켓 세척과 보관 공간, 전기포트 무선 분리 여부를 확인."
     ],
-    "count": 109
+    "count": 111
   },
-  "count": 109,
+  "count": 111,
   "order": [
     "airfryer-oyeah",
     "ricecooker-cuckoo",
@@ -126,7 +126,9 @@
     "capsule-starbucks-colombia-dolce-12x5",
     "capsule-illy-decaf-18",
     "babysteamer-pugi-multi-set",
-    "coffeemachine-dolce-genios-starbucks"
+    "coffeemachine-dolce-genios-starbucks",
+    "attihome-mealprep-1tier-lunchbox",
+    "comet-kitchen-paperfoil"
   ],
   "items": [
     {
@@ -6604,6 +6606,130 @@
       "code": "981",
       "productId": "7496138686",
       "itemId": "19612344877"
+    },
+    {
+      "id": "attihome-mealprep-1tier-lunchbox",
+      "cat": "kitchen",
+      "catLabel": "주방·조리·식기",
+      "kind": "ad",
+      "name": "아띠홈 밀프렙 1단 도시락",
+      "brand": "아띠홈",
+      "price": 14500,
+      "priceText": "14,500원",
+      "unitPrice": "",
+      "reviews": null,
+      "fit": "식단 챙길 때 한 통에 담는 아띠홈 밀프렙 1단 도시락이에요.",
+      "con": "단점: 1단이라 밥과 반찬을 나눠 담기 어려움 · 패스: 칸 나뉜 도시락을 찾으면",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=8106610010&itemId=24258328882&vendorItemId=91275067815&traceid=V0-143-e6fd11546743ccc1&pt=0&slot=22",
+      "img": "img/attihome-mealprep-1tier-lunchbox.jpg",
+      "imgUrl": "https://altteulmarket.github.io/img/attihome-mealprep-1tier-lunchbox.jpg",
+      "updatedAt": "2026-12-30",
+      "tags": [
+        "빠른배송",
+        "아띠홈",
+        "밀프렙",
+        "도시락",
+        "1단"
+      ],
+      "band": "low",
+      "search": "아띠홈 밀프렙 1단 도시락",
+      "meta": "빠른배송 · 12월 30일 기준",
+      "imgAlt": "아띠홈 밀프렙 1단 도시락",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 현재가 확인",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=8106610010&itemId=24258328882&vendorItemId=91275067815&traceid=V0-143-e6fd11546743ccc1&pt=0&slot=22",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "code": "1007",
+      "productId": "8106610010",
+      "itemId": "24258328882"
+    },
+    {
+      "id": "comet-kitchen-paperfoil",
+      "cat": "kitchen",
+      "catLabel": "주방·조리·식기",
+      "kind": "ad",
+      "name": "코멧 키친 잘라쓰는 종이호일",
+      "brand": "코멧",
+      "price": 4990,
+      "priceText": "4,990원",
+      "unitPrice": "",
+      "reviews": null,
+      "fit": "에어프라이어·오븐 요리에 필요한 만큼 잘라 쓰는 코멧 키친 종이호일이에요.",
+      "con": "단점: 길이 표기가 없어 총 사용량을 가늠하기 어려움 · 패스: 절취선 있는 롤형을 찾으면",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=8304729560&itemId=23958478288&vendorItemId=90979979724&traceid=V0-113-4fdc122230146cbc&pt=0&slot=8",
+      "img": "img/comet-kitchen-paperfoil.jpg",
+      "imgUrl": "https://altteulmarket.github.io/img/comet-kitchen-paperfoil.jpg",
+      "updatedAt": "2026-12-30",
+      "tags": [
+        "빠른배송",
+        "코멧",
+        "종이호일",
+        "키친",
+        "조리용"
+      ],
+      "band": "low",
+      "search": "코멧 키친 잘라쓰는 종이호일",
+      "meta": "빠른배송 · 12월 30일 기준",
+      "imgAlt": "코멧 키친 잘라쓰는 종이호일",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 현재가 확인",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=8304729560&itemId=23958478288&vendorItemId=90979979724&traceid=V0-113-4fdc122230146cbc&pt=0&slot=8",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "1008",
+      "productId": "8304729560",
+      "itemId": "23958478288"
     }
   ]
 }

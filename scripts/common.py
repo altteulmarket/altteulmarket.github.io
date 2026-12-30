@@ -20,7 +20,7 @@ SITE = "https://altteulmarket.github.io"
 
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 ID_RE = re.compile(r"^[a-z0-9][a-z0-9-]*$")
-COUPANG_RE = re.compile(r"^https://link\.coupang\.com/a/[A-Za-z0-9]+$")
+COUPANG_RE = re.compile(r"^https://link\.coupang\.com/(?:a/[A-Za-z0-9]+|re/AFFSDP\?[A-Za-z0-9=&%._~-]+)$")
 COUPANG_PRODUCT_RE = re.compile(r"coupang\.com/(?:vp/)?products/(\d+)")
 PHONE_RE = re.compile(r"(?<!\d)01[016789][-.\s]\d{3,4}[-.\s]\d{4}(?!\d)")
 

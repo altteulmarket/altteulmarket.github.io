@@ -2,7 +2,7 @@
   "schema": "harupick.category",
   "version": 1,
   "site": "https://altteulmarket.github.io",
-  "updatedAt": "2026-12-27",
+  "updatedAt": "2026-12-30",
   "category": {
     "id": "living_interior",
     "label": "욕실·수납·인테리어",
@@ -14,9 +14,9 @@
       "설치 폭·수납 — 이동식 틈새 선반은 놓을 자리 폭을 먼저 재고, 커튼·이불은 길이를 확인.",
       "조명·전원 — 캔들워머는 할로겐 전구 35W 발열, 무드등은 충전식·리모컨 여부를 확인."
     ],
-    "count": 116
+    "count": 119
   },
-  "count": 116,
+  "count": 119,
   "order": [
     "shower-kometh",
     "shelf-janbio",
@@ -133,7 +133,10 @@
     "duvetcover-bountiful-hotel-pink",
     "mattresscover-bodrae-cotton",
     "duvet-matilla-dessert",
-    "floss-sistema-sponge-40m-30"
+    "floss-sistema-sponge-40m-30",
+    "jeilbas-showerhose-pvc",
+    "comet-home-basic-stand-hanger",
+    "homeplanet-silent-wallclock-300"
   ],
   "items": [
     {
@@ -6875,6 +6878,189 @@
       "code": "992",
       "productId": "23816",
       "itemId": "19026708609"
+    },
+    {
+      "id": "jeilbas-showerhose-pvc",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
+      "kind": "ad",
+      "name": "제일바스 물때방지 PVC 샤워호스",
+      "brand": "제일바스",
+      "price": 8420,
+      "priceText": "8,420원",
+      "unitPrice": "",
+      "reviews": null,
+      "fit": "욕실 샤워기와 연결해 쓰는 제일바스 물때방지 PVC 샤워호스예요.",
+      "con": "단점: 길이 표기가 없어 샤워기 규격·설치 길이를 확인해야 함 · 패스: 메탈 호스를 찾으면",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=8734178184&itemId=24803258600&vendorItemId=83382482486&traceid=V0-113-a60de5766aa6887c&pt=0&slot=35",
+      "img": "img/jeilbas-showerhose-pvc.jpg",
+      "imgUrl": "https://altteulmarket.github.io/img/jeilbas-showerhose-pvc.jpg",
+      "updatedAt": "2026-12-30",
+      "tags": [
+        "빠른배송",
+        "제일바스",
+        "샤워호스",
+        "PVC",
+        "욕실"
+      ],
+      "band": "low",
+      "search": "제일바스 물때방지 PVC 샤워호스",
+      "meta": "빠른배송 · 12월 30일 기준",
+      "imgAlt": "제일바스 물때방지 PVC 샤워호스",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 현재가 확인",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=8734178184&itemId=24803258600&vendorItemId=83382482486&traceid=V0-113-a60de5766aa6887c&pt=0&slot=35",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "clean"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "1009",
+      "productId": "8734178184",
+      "itemId": "24803258600"
+    },
+    {
+      "id": "comet-home-basic-stand-hanger",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
+      "kind": "ad",
+      "name": "코멧 홈 베이직 스탠드 행거",
+      "brand": "코멧",
+      "price": 11990,
+      "priceText": "11,990원",
+      "unitPrice": "",
+      "reviews": null,
+      "fit": "자취방 옷을 한곳에 걸어 정리하는 코멧 홈 베이직 스탠드 행거예요.",
+      "con": "단점: 폭·하중 표기가 없어 걸 수 있는 옷 양을 확인해야 함 · 패스: 벽장·서랍이 충분하면",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=1676362802&itemId=2856014459&vendorItemId=85803393820&traceid=V0-113-9f9806294ade7e56&pt=0&slot=78",
+      "img": "img/comet-home-basic-stand-hanger.jpg",
+      "imgUrl": "https://altteulmarket.github.io/img/comet-home-basic-stand-hanger.jpg",
+      "updatedAt": "2026-12-30",
+      "tags": [
+        "빠른배송",
+        "코멧",
+        "스탠드행거",
+        "행거",
+        "옷정리"
+      ],
+      "band": "low",
+      "search": "코멧 홈 베이직 스탠드 행거",
+      "meta": "빠른배송 · 12월 30일 기준",
+      "imgAlt": "코멧 홈 베이직 스탠드 행거",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 현재가 확인",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=1676362802&itemId=2856014459&vendorItemId=85803393820&traceid=V0-113-9f9806294ade7e56&pt=0&slot=78",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio"
+      ],
+      "code": "1010",
+      "productId": "1676362802",
+      "itemId": "2856014459"
+    },
+    {
+      "id": "homeplanet-silent-wallclock-300",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
+      "kind": "ad",
+      "name": "홈플래닛 무소음 원형 벽시계 300 (건전지 포함)",
+      "brand": "홈플래닛",
+      "price": 5790,
+      "priceText": "5,790원",
+      "unitPrice": "",
+      "reviews": null,
+      "fit": "초침 소리 없이 조용히 쓰는 홈플래닛 무소음 원형 벽시계 300이에요.",
+      "con": "단점: 300mm 크기라 좁은 벽에는 큰 감이 있음 · 패스: 대형 벽시계를 찾으면",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=7414945933&itemId=19221027811&vendorItemId=86337800596&traceid=V0-113-59d2beba1dcc5a86&pt=0&slot=84",
+      "img": "img/homeplanet-silent-wallclock-300.jpg",
+      "imgUrl": "https://altteulmarket.github.io/img/homeplanet-silent-wallclock-300.jpg",
+      "updatedAt": "2026-12-30",
+      "tags": [
+        "빠른배송",
+        "홈플래닛",
+        "벽시계",
+        "무소음",
+        "원형"
+      ],
+      "band": "low",
+      "search": "홈플래닛 무소음 원형 벽시계 300 건전지 포함",
+      "meta": "빠른배송 · 12월 30일 기준",
+      "imgAlt": "홈플래닛 무소음 원형 벽시계 300 (건전지 포함)",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 현재가 확인",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=7414945933&itemId=19221027811&vendorItemId=86337800596&traceid=V0-113-59d2beba1dcc5a86&pt=0&slot=84",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "1011",
+      "productId": "7414945933",
+      "itemId": "19221027811"
     }
   ]
 }

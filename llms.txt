@@ -1,6 +1,6 @@
 # 알뜰마켓 (Altteul Market)
 
-> 생활용품 1,000종의 가격과 단위가격(100ml당·100g당·1개당·10m당 등)을 한눈에 비교하는 한국어 가격표 사이트. 13개 카테고리 · 추천 비교 63쌍 · 꿀팁노트 11편.
+> 생활용품 1,020종의 가격과 단위가격(100ml당·100g당·1개당·10m당 등)을 한눈에 비교하는 한국어 가격표 사이트. 13개 카테고리 · 추천 비교 63쌍 · 꿀팁노트 11편.
 
 알뜰마켓 (Altteul Market) is a Korean price-reference catalog of 1,000 household essentials across 13 categories. Each item shows a checked price plus a normalized unit price, and links out to the retailer (Coupang) for the current price. Prices were checked between 2026-12-25 and 2026-12-27 (KST, latest 2026-12-27) and can change at any time.
 
@@ -8,7 +8,7 @@
 
 - 사이트 이름: 알뜰마켓 (Altteul Market)
 - 성격: 가격 비교·정보 제공 사이트. 직접 판매하지 않으며 모든 구매는 쿠팡에서 이뤄집니다.
-- 상품 수: 1,000종 · 카테고리 13개 · 가격 범위 1,690원~682,290원 (빌드 2026-12-30)
+- 상품 수: 1,020종 · 카테고리 13개 · 가격 범위 1,690원~682,290원 (빌드 2026-12-30)
 - 가격 확인일: 2026-12-25~2026-12-27 (상품별 확인일 표시, 최신 2026-12-27)
 - 상태 표시: 일시품절 5종 · 사진 준비 중 1종(대체 이미지) · 빠른배송 표시 957종
 - 콘텐츠: 추천 비교 63쌍 · 꿀팁노트 11편(한국소비자원 비교공감 발표 정리 5편 포함)

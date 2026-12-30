@@ -2,7 +2,7 @@
   "schema": "harupick.category",
   "version": 1,
   "site": "https://altteulmarket.github.io",
-  "updatedAt": "2026-12-26",
+  "updatedAt": "2026-12-30",
   "category": {
     "id": "pet",
     "label": "반려동물",
@@ -14,9 +14,9 @@
       "중량·단위가격 — 사료 1.2~5kg, 껌 60g×10개·1kg, 배변패드 50매×2의 1g·1매당 가격을 비교.",
       "기능·보관 — 뼈/관절·장건강 기능성 사료는 성분을, 간식 120개·24캔은 보관 공간을 확인."
     ],
-    "count": 61
+    "count": 63
   },
-  "count": 61,
+  "count": 63,
   "order": [
     "puppypad-tamsa-50x2",
     "catsnack-temptations-mixup-75x5",
@@ -78,7 +78,9 @@
     "dogtreat-daengdaengstar-dental-300x2",
     "catcan-dongwon-newtro-pojjatun-96",
     "catgum-harim-bobiyak-yanggaeng",
-    "cattreat-goodbalance-hairball-12g-2"
+    "cattreat-goodbalance-hairball-12g-2",
+    "drblank-dog-shampoo-baby-powder",
+    "tamsa-cat-tofu-litter-15mm"
   ],
   "items": [
     {
@@ -3794,6 +3796,130 @@
       "code": "968",
       "productId": "1923973190",
       "itemId": "19790306807"
+    },
+    {
+      "id": "drblank-dog-shampoo-baby-powder",
+      "cat": "pet",
+      "catLabel": "반려동물",
+      "kind": "ad",
+      "name": "닥터블랭크 저자극 강아지 샴푸 베이비파우더향",
+      "brand": "닥터블랭크",
+      "price": 14900,
+      "priceText": "14,900원",
+      "unitPrice": "",
+      "reviews": null,
+      "fit": "베이비파우더 향으로 강아지를 씻기는 닥터블랭크 저자극 반려견 샴푸예요.",
+      "con": "단점: 용량 표기가 없어 100ml당 가격을 알기 어려움 · 패스: 고양이용을 찾으면",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=7851681717&itemId=21402794915&vendorItemId=70683664182&traceid=V0-113-2ff5a06dbf994c88&pt=0&slot=6",
+      "img": "img/drblank-dog-shampoo-baby-powder.jpg",
+      "imgUrl": "https://altteulmarket.github.io/img/drblank-dog-shampoo-baby-powder.jpg",
+      "updatedAt": "2026-12-30",
+      "tags": [
+        "빠른배송",
+        "닥터블랭크",
+        "강아지샴푸",
+        "베이비파우더",
+        "반려견"
+      ],
+      "band": "low",
+      "search": "닥터블랭크 저자극 강아지 샴푸 베이비파우더향",
+      "meta": "빠른배송 · 12월 30일 기준",
+      "imgAlt": "닥터블랭크 저자극 강아지 샴푸 베이비파우더향",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 현재가 확인",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=7851681717&itemId=21402794915&vendorItemId=70683664182&traceid=V0-113-2ff5a06dbf994c88&pt=0&slot=6",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "1019",
+      "productId": "7851681717",
+      "itemId": "21402794915"
+    },
+    {
+      "id": "tamsa-cat-tofu-litter-15mm",
+      "cat": "pet",
+      "catLabel": "반려동물",
+      "kind": "ad",
+      "name": "탐사 가는 입자 고양이 두부모래 1.5mm",
+      "brand": "탐사",
+      "price": 15990,
+      "priceText": "15,990원",
+      "unitPrice": "",
+      "reviews": null,
+      "fit": "고운 1.5mm 입자로 뭉침을 챙기는 탐사 고양이 두부모래예요.",
+      "con": "단점: 중량 표기가 없어 1kg당 가격을 알기 어려움 · 패스: 굵은 입자를 찾으면",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=7657506775&itemId=20391690814&vendorItemId=87474446471&traceid=V0-113-ad5ffe15d43f8f68&pt=0&slot=33",
+      "img": "img/tamsa-cat-tofu-litter-15mm.jpg",
+      "imgUrl": "https://altteulmarket.github.io/img/tamsa-cat-tofu-litter-15mm.jpg",
+      "updatedAt": "2026-12-30",
+      "tags": [
+        "빠른배송",
+        "탐사",
+        "두부모래",
+        "고양이모래",
+        "1.5mm"
+      ],
+      "band": "low",
+      "search": "탐사 가는 입자 고양이 두부모래 1.5mm",
+      "meta": "빠른배송 · 12월 30일 기준",
+      "imgAlt": "탐사 가는 입자 고양이 두부모래 1.5mm",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 현재가 확인",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=7657506775&itemId=20391690814&vendorItemId=87474446471&traceid=V0-113-ad5ffe15d43f8f68&pt=0&slot=33",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "1020",
+      "productId": "7657506775",
+      "itemId": "20391690814"
     }
   ]
 }

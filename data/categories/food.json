@@ -2,7 +2,7 @@
   "schema": "harupick.category",
   "version": 1,
   "site": "https://altteulmarket.github.io",
-  "updatedAt": "2026-12-27",
+  "updatedAt": "2026-12-30",
   "category": {
     "id": "food",
     "label": "식품·생수·간편식",
@@ -14,9 +14,9 @@
       "무게·보관 — 생수 2L×24개는 약 48kg, 들기·보관 부담 확인.",
       "소비 속도 — 견과 100봉·유산균 200포를 매일 같은 페이스로 먹을 수 있는지."
     ],
-    "count": 112
+    "count": 115
   },
-  "count": 112,
+  "count": 115,
   "order": [
     "water-suksu",
     "rice-hetbahn",
@@ -129,7 +129,10 @@
     "milk-mtgt-lowfat-190-144",
     "tea-gomgom-barley-1500-72",
     "tomato-sweetto-stevia-1kg-4",
-    "apple-ugly-hwasagwa-3kg-2"
+    "apple-ugly-hwasagwa-3kg-2",
+    "ottogi-xo-gyoja-shrimp-redcrab",
+    "haepyo-soybean-oil",
+    "gomgom-baked-egg"
   ],
   "items": [
     {
@@ -6829,6 +6832,192 @@
       "productId": "7672858434",
       "itemId": "20053920916",
       "code": "743"
+    },
+    {
+      "id": "ottogi-xo-gyoja-shrimp-redcrab",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "오뚜기 X.O.교자 새우&홍게살 (냉동)",
+      "brand": "오뚜기",
+      "price": 10140,
+      "priceText": "10,140원",
+      "unitPrice": "",
+      "reviews": null,
+      "fit": "새우와 홍게살을 넣어 쪄 먹거나 구워 먹는 오뚜기 X.O.교자 냉동만두예요.",
+      "con": "단점: 중량 표기가 없어 1개당 가격을 가늠하기 어려움 · 패스: 군만두용을 찾으면",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=1156685943&itemId=2132529982&vendorItemId=70131050391&traceid=V0-143-3de6c41e0a565db9&pt=0&slot=12",
+      "img": "img/ottogi-xo-gyoja-shrimp-redcrab.jpg",
+      "imgUrl": "https://altteulmarket.github.io/img/ottogi-xo-gyoja-shrimp-redcrab.jpg",
+      "updatedAt": "2026-12-30",
+      "tags": [
+        "빠른배송",
+        "오뚜기",
+        "X.O.교자",
+        "새우",
+        "홍게살"
+      ],
+      "band": "low",
+      "search": "오뚜기 X.O.교자 새우 홍게살 냉동",
+      "meta": "빠른배송 · 12월 30일 기준",
+      "imgAlt": "오뚜기 X.O.교자 새우&홍게살 (냉동)",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 현재가 확인",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=1156685943&itemId=2132529982&vendorItemId=70131050391&traceid=V0-143-3de6c41e0a565db9&pt=0&slot=12",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "1004",
+      "productId": "1156685943",
+      "itemId": "2132529982"
+    },
+    {
+      "id": "haepyo-soybean-oil",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "해표 콩기름 식용유",
+      "brand": "해표",
+      "price": 10790,
+      "priceText": "10,790원",
+      "unitPrice": "",
+      "reviews": null,
+      "fit": "부침·볶음·튀김 요리에 두루 쓰는 해표 콩기름 식용유예요.",
+      "con": "단점: 용량 표기가 없어 100ml당 가격을 알기 어려움 · 패스: 올리브유를 찾으면",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=487322&itemId=231349355&vendorItemId=3564734354&traceid=V0-113-f290b8409ae3d82e&pt=0&slot=36",
+      "img": "img/haepyo-soybean-oil.jpg",
+      "imgUrl": "https://altteulmarket.github.io/img/haepyo-soybean-oil.jpg",
+      "updatedAt": "2026-12-30",
+      "tags": [
+        "빠른배송",
+        "해표",
+        "콩기름",
+        "식용유",
+        "요리용"
+      ],
+      "band": "low",
+      "search": "해표 콩기름 식용유",
+      "meta": "빠른배송 · 12월 30일 기준",
+      "imgAlt": "해표 콩기름 식용유",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 현재가 확인",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=487322&itemId=231349355&vendorItemId=3564734354&traceid=V0-113-f290b8409ae3d82e&pt=0&slot=36",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "1005",
+      "productId": "487322",
+      "itemId": "231349355"
+    },
+    {
+      "id": "gomgom-baked-egg",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "곰곰 맥반석 구운란",
+      "brand": "곰곰",
+      "price": 10980,
+      "priceText": "10,980원",
+      "unitPrice": "",
+      "reviews": null,
+      "fit": "맥반석에서 구워 낸 곰곰 구운란으로 간편하게 한 끼·간식을 챙겨요.",
+      "con": "단점: 개수·중량 표기가 없어 1개당 가격을 알기 어려움 · 패스: 생란을 삶아 먹으면",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=1354181605&itemId=2382768229&vendorItemId=70378249265&traceid=V0-113-e7ba97ac615c407c&pt=0&slot=22",
+      "img": "img/gomgom-baked-egg.jpg",
+      "imgUrl": "https://altteulmarket.github.io/img/gomgom-baked-egg.jpg",
+      "updatedAt": "2026-12-30",
+      "tags": [
+        "빠른배송",
+        "곰곰",
+        "맥반석",
+        "구운란",
+        "계란"
+      ],
+      "band": "low",
+      "search": "곰곰 맥반석 구운란",
+      "meta": "빠른배송 · 12월 30일 기준",
+      "imgAlt": "곰곰 맥반석 구운란",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 현재가 확인",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=1354181605&itemId=2382768229&vendorItemId=70378249265&traceid=V0-113-e7ba97ac615c407c&pt=0&slot=22",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "1006",
+      "productId": "1354181605",
+      "itemId": "2382768229"
     }
   ]
 }
