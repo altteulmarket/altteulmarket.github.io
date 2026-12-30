@@ -3542,8 +3542,8 @@ def check_v255(rep: Report, data: dict):
     if "카드 미표기" in sel:
         rep.err("v255_qa_text: seollal guide still shows '카드 미표기'")
     wh = (ROOT / "guide" / "winter-heating-cost.html").read_text(encoding="utf-8")
-    if "단순 어림값" not in wh or "/#calc" not in wh:
-        rep.err("v255_qa_text: winter-heating-cost guide must note 1kWh 200원 is an estimate (누진제 별도) + calc link")
+    if "단순 어림값" not in wh or "/#calc" in wh:
+        rep.err("v255_qa_text: winter-heating-cost guide must note 1kWh 200원 is an estimate (누진제 별도) and must not link the removed /#calc calculator")
     for pid in ("heater-nico-nkh1001s", "mat-hanil", "mat-hanil101"):
         t = (ROOT / "p" / f"{pid}.html").read_text(encoding="utf-8")
         if "단순 어림값" not in t:

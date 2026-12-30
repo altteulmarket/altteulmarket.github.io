@@ -11,6 +11,9 @@
   · `--apply`일 때만 proposed_updates.json의 ready 제안을 data.js에 반영한다(원자적 쓰기 + 기록 전 검증).
   · 가격이 실제 반영되면 unit·unitPrice·meta·con·fit의 금액 문구를 새 가격 비율로 자동 환산·동기화한다
     (2026-12-30 #211·#212 구 가격 잔존 버그 수정). 자동 치환이 모호한 가격 언급은 stale_price_warnings로 남긴다.
+  · --apply --in-place 로 data.js에 실제 반영되면 data/price-history.json의 오늘(KST) 스냅샷에도
+    그 상품들만 append/update 한다(2/2 검증을 통과해 반영된 가격만 · 과거 스냅샷 무수정 · 기존 스키마 유지).
+    price-history.json이 바뀌면 scripts/build.py를 실행해 /drops/ 등 정적 페이지를 자동 재생성한다(--no-build로 끄기).
 
 원칙 (하나라도 어기면 갱신하지 않고 기존 값을 보존)
   1. API가 2회 연속 확인해 준 제안만 data.js에 반영한다.
@@ -42,6 +45,7 @@ import json
 import logging
 import os
 import re
+import subprocess
 import sys
 import tempfile
 import time
@@ -199,6 +203,147 @@ def today_kst() -> str:
 
 def now_kst_iso() -> str:
     return datetime.now(KST).isoformat(timespec="seconds")
+
+
+# ---------------------------------------------------------------------------
+# v4.x: price-history.json 자동 누적 + /drops/ 재빌드 연동
+#   --apply --in-place 로 2/2 검증 통과 가격이 data.js에 실제 반영되면,
+#   같은 날짜(KST) 스냅샷에 그 상품들의 price·reviews를 append/update 한다.
+#   · 스키마(harupick.price-history)와 과거 스냅샷은 절대 건드리지 않는다.
+#   · 오늘 스냅샷이 이미 있으면 해당 상품 코드만 덮어쓰고 다른 상품은 유지.
+#   · 반영 조건: applied_codes(=2/2 검증 통과 후 data.js에 적용된 코드)만 기록.
+#     추측·보류(급변)·유사도 미달·대기(1/2) 상품은 기록하지 않는다.
+#   · price-history.json이 바뀌면 레포의 scripts/build.py를 실행해 /drops/ 등 정적 페이지를 재생성.
+# ---------------------------------------------------------------------------
+PRICE_HISTORY_REL = Path("data") / "price-history.json"
+BUILD_SCRIPT_REL = Path("scripts") / "build.py"
+
+
+def price_history_path_for(data_path: Path) -> Path:
+    """data.js 옆의 data/price-history.json (레포 레이아웃: <root>/data.js + <root>/data/price-history.json)."""
+    return Path(data_path).resolve().parent / PRICE_HISTORY_REL
+
+
+def build_price_history_records(
+    work_data: Mapping[str, Any],
+    applied_codes: Sequence[str],
+) -> tuple[dict[str, dict[str, int]], list[str]]:
+    """applied_codes(2/2 검증 통과·data.js 반영 코드)만 price-history 레코드로 변환.
+
+    반환: ({product_id: {"price": int, "reviews": int}}, 기록하지 못한 코드 목록).
+    가격이 양의 정수가 아니거나 data.js에 없는 코드는 기록하지 않는다.
+    """
+    by_code = {str(p.get("code")): p for p in work_data.get("products", [])}
+    records: dict[str, dict[str, int]] = {}
+    skipped: list[str] = []
+    for raw_code in applied_codes:
+        code = str(raw_code)
+        product = by_code.get(code)
+        if not product:
+            skipped.append(code)
+            continue
+        pid = product.get("id")
+        price = product.get("price")
+        if not isinstance(pid, str) or not pid or isinstance(price, bool) or not isinstance(price, int) or price <= 0:
+            skipped.append(code)
+            continue
+        rec: dict[str, int] = {"price": price}
+        reviews = product.get("reviews")
+        if isinstance(reviews, int) and not isinstance(reviews, bool) and reviews >= 0:
+            rec["reviews"] = reviews
+        records[pid] = rec
+    return records, skipped
+
+
+def record_price_history(
+    hist_path: Path,
+    work_data: Mapping[str, Any],
+    applied_codes: Sequence[str],
+    today: str,
+    *,
+    updated_at: Optional[str] = None,
+) -> dict[str, Any]:
+    """오늘(KST) price-history 스냅샷에 2/2 검증·반영된 상품만 append/update 한다.
+
+    - hist_path가 없거나 JSON 스키마가 깨져 있으면 아무것도 쓰지 않고 사유를 반환한다.
+    - dates는 정렬·중복 제거, history[과거 날짜]는 절대 수정하지 않는다.
+    - 오늘 엔트리가 있으면 해당 상품 코드만 덮어쓰고 다른 상품은 유지, 없으면 새로 만든다.
+    """
+    path = Path(hist_path)
+    result: dict[str, Any] = {
+        "updated": False,
+        "path": str(path),
+        "date": today,
+        "codes": [],
+        "created_date": False,
+        "skipped": [],
+    }
+    records, skipped = build_price_history_records(work_data, applied_codes)
+    result["skipped"] = skipped
+    if not records:
+        result["reason"] = "no_applied_records"
+        return result
+    if not path.exists():
+        result["reason"] = "price_history_missing"
+        return result
+    try:
+        hist = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        result["reason"] = "price_history_unreadable"
+        return result
+    if not isinstance(hist, dict) or not isinstance(hist.get("history"), dict):
+        result["reason"] = "price_history_invalid_schema"
+        return result
+
+    history = hist["history"]
+    day = history.get(today)
+    if isinstance(day, dict):
+        day.update(records)  # 오늘 스냅샷: 해당 상품 코드만 덮어쓰고 나머지 상품 유지
+    else:
+        history[today] = dict(records)
+        result["created_date"] = True
+
+    dates = hist.get("dates")
+    if not isinstance(dates, list):
+        dates = []
+    hist["dates"] = sorted({str(d) for d in dates if isinstance(d, str)} | {today})
+    hist["updatedAt"] = updated_at or now_kst_iso()
+    write_text_atomic(path, json.dumps(hist, ensure_ascii=False, indent=2) + "\n")
+
+    result["updated"] = True
+    result["codes"] = sorted(records)
+    return result
+
+
+def run_site_build(repo_root: Path, *, timeout_sec: float = 600.0) -> dict[str, Any]:
+    """price-history 변경 후 build.py를 실행해 /drops/ 등 정적 페이지를 재생성한다.
+
+    scripts/build.py가 없는 레이아웃(작업 폴더·단위 테스트)에서는 조용히 건너뛴다.
+    build 실패해도 예외를 던지지 않고 결과(returncode)만 보고한다 — data.js·price-history는 이미 기록됨.
+    """
+    root = Path(repo_root)
+    build_py = root / BUILD_SCRIPT_REL
+    if not build_py.is_file():
+        return {"ran": False, "reason": "build_script_missing"}
+    try:
+        proc = subprocess.run(
+            [sys.executable, str(build_py)],
+            cwd=str(root),
+            capture_output=True,
+            text=True,
+            timeout=timeout_sec,
+        )
+    except (OSError, subprocess.SubprocessError) as exc:
+        return {"ran": False, "reason": f"build_error: {type(exc).__name__}: {exc}"}
+    changed = [
+        ln.strip()[len("updated "):]
+        for ln in proc.stdout.splitlines()
+        if ln.strip().startswith("updated ")
+    ]
+    out: dict[str, Any] = {"ran": True, "returncode": proc.returncode, "changed": changed}
+    if proc.returncode != 0:
+        out["stderr"] = (proc.stderr or "")[-500:]
+    return out
 
 
 # ---------------------------------------------------------------------------
@@ -1587,6 +1732,17 @@ def render_summary_md(report: Mapping[str, Any]) -> str:
         f"- 제휴 링크(link.coupang.com) 변경 **{s.get('links_changed', 0)}건** — 모든 상품 링크 무손상 유지"
     )
     md.append(f"- data.js 기록: {'예' if report.get('data_written') else '아니오'}")
+    ph = report.get("price_history") or {}
+    if ph.get("updated"):
+        md.append(
+            f"- price-history `{ph.get('date')}` 스냅샷 갱신: {len(ph.get('codes') or [])}종"
+            + (" (신규 날짜 생성)" if ph.get("created_date") else " (기존 날짜에 병합)")
+        )
+    elif ph:
+        md.append(f"- price-history 미기록: `{ph.get('reason') or 'no_applied_records'}`")
+    sb = report.get("site_build") or {}
+    if sb.get("ran"):
+        md.append(f"- build.py 재생성: exit `{sb.get('returncode')}` · 갱신 파일 {len(sb.get('changed') or [])}개")
     stale_warns = list(report.get("stale_price_warnings") or [])
     if stale_warns:
         md.append(f"- ⚠ 가격 문구 점검 경고 **{len(stale_warns)}건** (stale_price_warnings — 아래 표에서 확인)")
@@ -2111,6 +2267,11 @@ def parse_args(argv: Optional[Sequence[str]] = None) -> argparse.Namespace:
     ap.add_argument("--max-calls", type=int, default=None, help="이번 실행 최대 API 호출 수 (기본 제한 없음)")
     ap.add_argument("--sub-id", default=None, help="서브 아이디(채널). 기본은 COUPANG_PARTNER_ID 환경변수 사용")
     ap.add_argument("--today", default=None, help="기준일 YYYY-MM-DD 강제 (테스트용)")
+    ap.add_argument(
+        "--no-build",
+        action="store_true",
+        help="price-history 갱신 후 scripts/build.py 자동 재생성(/drops/ 등)을 건너뜀",
+    )
     return ap.parse_args(argv)
 
 
@@ -2332,6 +2493,39 @@ def main(
         write_text_atomic(out_path, out_text)
         report["data_written"] = True
         report["output_sha256"] = sha256_text(out_text)
+        # v4.x: 레포 레이아웃(--in-place)에서만 price-history.json 오늘 스냅샷에 누적 → build.py로 /drops/ 재생성
+        if cfg.in_place:
+            hist_path = price_history_path_for(data_path)
+            hist_res = record_price_history(
+                hist_path,
+                work_data,
+                sorted(str(c) for c in applied_codes),
+                today,
+                updated_at=report.get("generated_at"),
+            )
+            report["price_history"] = hist_res
+            if hist_res.get("updated"):
+                print(
+                    f"[coupang-sync] price-history {today} 스냅샷 "
+                    f"{'신규 생성' if hist_res.get('created_date') else '병합'}: "
+                    f"{len(hist_res['codes'])}종 → {hist_path}"
+                )
+                if args.no_build:
+                    report["site_build"] = {"ran": False, "reason": "no_build_flag"}
+                else:
+                    build_res = run_site_build(data_path.parent)
+                    report["site_build"] = build_res
+                    if build_res.get("ran"):
+                        print(
+                            f"[coupang-sync] build.py 재생성 완료 (exit {build_res['returncode']}) — "
+                            f"갱신 {len(build_res.get('changed') or [])}개 파일"
+                        )
+                        if build_res["returncode"] != 0:
+                            print("[coupang-sync] 경고: build.py 실패 — data.js·price-history는 이미 기록되었습니다")
+                    elif build_res.get("reason") not in ("build_script_missing",):
+                        print(f"[coupang-sync] 경고: build.py 실행 건너뜀 — {build_res.get('reason')}")
+            else:
+                print(f"[coupang-sync] price-history 미기록: {hist_res.get('reason')}")
     else:
         report["data_written"] = False
 

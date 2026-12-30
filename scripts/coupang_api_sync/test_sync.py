@@ -1904,6 +1904,288 @@ class TestDryRunEnvAndReferenceData(unittest.TestCase):
 
 
 # ===========================================================================
+# 10b. price-history.json 자동 누적 + build.py(/drops/) 재생성 연동
+# ===========================================================================
+class TestPriceHistoryAutoRecord(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.dir = Path(self.tmp.name)
+        self.hist_path = self.dir / "data" / "price-history.json"
+        self.hist_path.parent.mkdir(parents=True)
+        self.base_hist = {
+            "schema": "harupick.price-history",
+            "version": 1,
+            "currency": "KRW",
+            "site": "https://altteulmarket.github.io",
+            "source": "index.html",
+            "updatedAt": "2026-12-25T09:00:00+09:00",
+            "dates": ["2026-12-24", "2026-12-25"],
+            "history": {
+                "2026-12-24": {"other-prod": {"price": 10000, "reviews": 10}},
+                "2026-12-25": {"other-prod": {"price": 9000, "reviews": 11}},
+            },
+            "note": "기존 메모 유지",
+        }
+        self._write_hist(self.base_hist)
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def _write_hist(self, hist):
+        self.hist_path.write_text(
+            json.dumps(hist, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
+        )
+
+    def _hist(self):
+        return json.loads(self.hist_path.read_text(encoding="utf-8"))
+
+    def _argv(self, today: str, data_path: Path, report_dir: Path, *extra: str):
+        args = [
+            "--data", str(data_path),
+            "--report-dir", str(report_dir),
+            "--min-interval", "0",
+            "--today", today,
+        ]
+        args.extend(extra)
+        return args
+
+    # ---- 단위: record_price_history ----------------------------------------
+    def test_new_date_entry_is_created_with_only_applied_product(self):
+        p = make_product(code="087", pid="dishsoap-pongpong", price=4990, reviews=77000)
+        res = sp.record_price_history(
+            self.hist_path, make_data([p]), ["087"], "2026-12-31",
+            updated_at="2026-12-31T06:05:00+09:00",
+        )
+        self.assertTrue(res["updated"])
+        self.assertTrue(res["created_date"])
+        self.assertEqual(res["codes"], ["dishsoap-pongpong"])
+        self.assertEqual(res["skipped"], [])
+        hist = self._hist()
+        # 스키마·키 순서 그대로 유지
+        self.assertEqual(list(hist.keys()), list(self.base_hist.keys()))
+        self.assertEqual(hist["schema"], "harupick.price-history")
+        self.assertEqual(hist["version"], 1)
+        self.assertEqual(hist["currency"], "KRW")
+        self.assertEqual(hist["source"], "index.html")
+        self.assertEqual(hist["note"], "기존 메모 유지")
+        # 새 날짜 엔트리 생성 · dates 정렬 추가
+        self.assertEqual(hist["dates"], ["2026-12-24", "2026-12-25", "2026-12-31"])
+        self.assertEqual(
+            hist["history"]["2026-12-31"],
+            {"dishsoap-pongpong": {"price": 4990, "reviews": 77000}},
+        )
+        # 과거 스냅샷은 바이트 수준으로 그대로
+        self.assertEqual(hist["history"]["2026-12-24"], self.base_hist["history"]["2026-12-24"])
+        self.assertEqual(hist["history"]["2026-12-25"], self.base_hist["history"]["2026-12-25"])
+        self.assertEqual(hist["updatedAt"], "2026-12-31T06:05:00+09:00")
+        self.assertTrue(self.hist_path.read_text(encoding="utf-8").endswith("}\n"))
+
+    def test_existing_date_is_merged_keeping_other_products(self):
+        self.base_hist["dates"].append("2026-12-30")
+        self.base_hist["history"]["2026-12-30"] = {
+            "keep-prod": {"price": 12000, "reviews": 5},
+            "dishsoap-pongpong": {"price": 5490, "reviews": 76127},
+        }
+        self._write_hist(self.base_hist)
+        p = make_product(code="087", pid="dishsoap-pongpong", price=4990, reviews=76200)
+        res = sp.record_price_history(
+            self.hist_path, make_data([p]), ["087"], "2026-12-30",
+            updated_at="2026-12-30T06:05:00+09:00",
+        )
+        self.assertTrue(res["updated"])
+        self.assertFalse(res["created_date"])
+        hist = self._hist()
+        self.assertEqual(hist["dates"], ["2026-12-24", "2026-12-25", "2026-12-30"])  # 중복 없음
+        day = hist["history"]["2026-12-30"]
+        self.assertEqual(day["keep-prod"], {"price": 12000, "reviews": 5})  # 다른 상품 유지
+        self.assertEqual(day["dishsoap-pongpong"], {"price": 4990, "reviews": 76200})  # 해당 코드만 덮어쓰기
+        self.assertEqual(hist["history"]["2026-12-25"], self.base_hist["history"]["2026-12-25"])
+
+    def test_only_applied_codes_are_recorded(self):
+        p1 = make_product(code="087", pid="applied-prod", price=4990)
+        p2 = make_product(code="089", pid="pending-prod", price=12345)
+        res = sp.record_price_history(
+            self.hist_path, make_data([p1, p2]), ["087"], "2026-12-31"
+        )
+        self.assertTrue(res["updated"])
+        self.assertEqual(res["codes"], ["applied-prod"])
+        day = self._hist()["history"]["2026-12-31"]
+        self.assertEqual(set(day.keys()), {"applied-prod"})
+        self.assertNotIn("pending-prod", day)
+
+    def test_invalid_price_and_missing_history_are_not_written(self):
+        bad = make_product(code="087", pid="bad-prod", price=0)
+        res = sp.record_price_history(self.hist_path, make_data([bad]), ["087"], "2026-12-31")
+        self.assertFalse(res["updated"])
+        self.assertEqual(res["reason"], "no_applied_records")
+        self.assertEqual(res["skipped"], ["087"])
+        self.assertEqual(self._hist()["dates"], ["2026-12-24", "2026-12-25"])
+
+        missing = self.dir / "nope" / "price-history.json"
+        res2 = sp.record_price_history(
+            missing, make_data([make_product()]), ["087"], "2026-12-31"
+        )
+        self.assertFalse(res2["updated"])
+        self.assertEqual(res2["reason"], "price_history_missing")
+        self.assertFalse(missing.exists())
+
+    def test_unknown_code_is_listed_as_skipped(self):
+        res = sp.record_price_history(
+            self.hist_path, make_data([make_product(code="087")]), ["087", "999"], "2026-12-31"
+        )
+        self.assertEqual(res["codes"], ["dishsoap-pongpong"])
+        self.assertEqual(res["skipped"], ["999"])
+
+    # ---- 흐름: --apply --in-place 2회 실행 --------------------------------
+    def test_in_place_apply_records_only_2of2_applied_prices(self):
+        good_name = "퐁퐁 베이킹소다 주방세제 깔끔한 민트향 리필형 1.2L x 2개"
+        p_apply = make_product(code="087", pid="dishsoap-pongpong", price=5490, reviews=76127)
+        p_hold = make_product(code="089", pid="hold-prod", name=good_name, price=10000, reviews=1234)
+        data_path = write_data(self.dir, [p_apply, p_hold])
+        report_dir = self.dir / "reports"
+        hist_before = self.hist_path.read_bytes()
+
+        def responses():
+            return [
+                json_resp(search_ok([cand(111, good_name, 4990, rocket=True)])),
+                json_resp(search_ok([cand(222, good_name, 25000, rocket=True)])),  # 2.5배 급변 → 보류
+            ]
+
+        # 1회차: 둘 다 1/2 대기 → data.js·price-history 무변경
+        code1, out1, _ = run_main(
+            self._argv("2026-12-30", data_path, report_dir, "--apply", "--in-place", "--codes", "087,089"),
+            FakeTransport(responses()),
+        )
+        self.assertEqual(code1, 0)
+        self.assertEqual(self.hist_path.read_bytes(), hist_before)
+        self.assertIn("[대기 1/2] #087", out1)
+        report1 = json.loads((report_dir / "diff_report.json").read_text(encoding="utf-8"))
+        self.assertEqual(report1["summary"]["applied"], 0)
+        self.assertNotIn("price_history", report1)
+
+        # 2회차: 087만 2/2 통과·반영, 089는 급변 보류 → 087만 기록
+        code2, out2, _ = run_main(
+            self._argv("2026-12-31", data_path, report_dir, "--apply", "--in-place", "--codes", "087,089"),
+            FakeTransport(responses()),
+        )
+        self.assertEqual(code2, 0)
+        self.assertIn("[반영] #087", out2)
+        self.assertIn("[보류] #089", out2)
+        self.assertIn("price-history 2026-12-31 스냅샷 신규 생성: 1종", out2)
+        report2 = json.loads((report_dir / "diff_report.json").read_text(encoding="utf-8"))
+        self.assertEqual(report2["applied_codes"], ["087"])
+        self.assertTrue(report2["price_history"]["updated"])
+        self.assertTrue(report2["price_history"]["created_date"])
+        self.assertEqual(report2["price_history"]["codes"], ["dishsoap-pongpong"])
+        self.assertEqual(report2["site_build"], {"ran": False, "reason": "build_script_missing"})
+
+        hist = self._hist()
+        self.assertEqual(hist["dates"], ["2026-12-24", "2026-12-25", "2026-12-31"])
+        day = hist["history"]["2026-12-31"]
+        self.assertEqual(set(day.keys()), {"dishsoap-pongpong"})  # 089(보류) 미기록
+        self.assertEqual(day["dishsoap-pongpong"], {"price": 4990, "reviews": 76127})
+        self.assertEqual(hist["history"]["2026-12-25"], self.base_hist["history"]["2026-12-25"])
+        md = (report_dir / "price_changes_summary.md").read_text(encoding="utf-8")
+        self.assertIn("price-history `2026-12-31` 스냅샷 갱신: 1종 (신규 날짜 생성)", md)
+
+    def test_in_place_apply_runs_build_py_and_regenerates_drops(self):
+        scripts_dir = self.dir / "scripts"
+        scripts_dir.mkdir()
+        (scripts_dir / "build.py").write_text(
+            "from pathlib import Path\n"
+            "Path('drops').mkdir(exist_ok=True)\n"
+            "Path('drops/index.html').write_text('rebuilt', encoding='utf-8')\n"
+            "print('built(incremental): ok')\n"
+            "print('  updated drops/index.html')\n",
+            encoding="utf-8",
+        )
+        good_name = "퐁퐁 베이킹소다 주방세제 깔끔한 민트향 리필형 1.2L x 2개"
+        p = make_product(code="087", pid="dishsoap-pongpong", price=5490)
+        data_path = write_data(self.dir, [p])
+        report_dir = self.dir / "reports"
+        for today in ("2026-12-30", "2026-12-31"):
+            code, out, _ = run_main(
+                self._argv(today, data_path, report_dir, "--apply", "--in-place", "--codes", "087"),
+                FakeTransport([json_resp(search_ok([cand(111, good_name, 4990, rocket=True)]))]),
+            )
+            self.assertEqual(code, 0)
+        self.assertIn("build.py 재생성 완료 (exit 0)", out)
+        self.assertEqual((self.dir / "drops" / "index.html").read_text(encoding="utf-8"), "rebuilt")
+        report = json.loads((report_dir / "diff_report.json").read_text(encoding="utf-8"))
+        self.assertEqual(report["site_build"]["ran"], True)
+        self.assertEqual(report["site_build"]["returncode"], 0)
+        self.assertEqual(report["site_build"]["changed"], ["drops/index.html"])
+
+    def test_no_build_flag_skips_build_py(self):
+        scripts_dir = self.dir / "scripts"
+        scripts_dir.mkdir()
+        marker = self.dir / "build_called.txt"
+        (scripts_dir / "build.py").write_text(
+            f"from pathlib import Path\nPath({str(marker)!r}).write_text('called', encoding='utf-8')\n",
+            encoding="utf-8",
+        )
+        good_name = "퐁퐁 베이킹소다 주방세제 깔끔한 민트향 리필형 1.2L x 2개"
+        p = make_product(code="087", pid="dishsoap-pongpong", price=5490)
+        data_path = write_data(self.dir, [p])
+        report_dir = self.dir / "reports"
+        for today in ("2026-12-30", "2026-12-31"):
+            code, _out, _ = run_main(
+                self._argv(
+                    today, data_path, report_dir, "--apply", "--in-place", "--no-build", "--codes", "087"
+                ),
+                FakeTransport([json_resp(search_ok([cand(111, good_name, 4990, rocket=True)]))]),
+            )
+            self.assertEqual(code, 0)
+        self.assertFalse(marker.exists())
+        report = json.loads((report_dir / "diff_report.json").read_text(encoding="utf-8"))
+        self.assertEqual(report["site_build"], {"ran": False, "reason": "no_build_flag"})
+        self.assertTrue(report["price_history"]["updated"])  # price-history 자체는 기록
+        self.assertTrue(sp.parse_args(["--no-build"]).no_build)
+
+    def test_out_mode_apply_does_not_touch_price_history(self):
+        good_name = "퐁퐁 베이킹소다 주방세제 깔끔한 민트향 리필형 1.2L x 2개"
+        data_path = write_data(self.dir, [make_product(code="087", pid="dishsoap-pongpong")])
+        out_path = self.dir / "out" / "data.js"
+        report_dir = self.dir / "reports"
+        hist_before = self.hist_path.read_bytes()
+        for today in ("2026-12-30", "2026-12-31"):
+            code, out, _ = run_main(
+                self._argv(today, data_path, report_dir, "--apply", "--out", str(out_path), "--codes", "087"),
+                FakeTransport([json_resp(search_ok([cand(111, good_name, 4990, rocket=True)]))]),
+            )
+            self.assertEqual(code, 0)
+        self.assertIn("[반영] #087", out)
+        self.assertTrue(out_path.exists())
+        self.assertEqual(self.hist_path.read_bytes(), hist_before)
+        report = json.loads((report_dir / "diff_report.json").read_text(encoding="utf-8"))
+        self.assertNotIn("price_history", report)
+        self.assertNotIn("site_build", report)
+
+    def test_merge_into_existing_today_snapshot_in_place(self):
+        # 오늘 스냅샷(2026-12-30)에 이미 다른 상품이 있는 상태에서 2/2 반영 → 병합·유지
+        self.base_hist["dates"].append("2026-12-30")
+        self.base_hist["history"]["2026-12-30"] = {"keep-prod": {"price": 12000, "reviews": 5}}
+        self._write_hist(self.base_hist)
+        good_name = "퐁퐁 베이킹소다 주방세제 깔끔한 민트향 리필형 1.2L x 2개"
+        p = make_product(code="087", pid="dishsoap-pongpong", price=5490, reviews=76127)
+        data_path = write_data(self.dir, [p])
+        report_dir = self.dir / "reports"
+        for today in ("2026-12-29", "2026-12-30"):
+            code, out, _ = run_main(
+                self._argv(today, data_path, report_dir, "--apply", "--in-place", "--codes", "087"),
+                FakeTransport([json_resp(search_ok([cand(111, good_name, 4990, rocket=True)]))]),
+            )
+            self.assertEqual(code, 0)
+        self.assertIn("스냅샷 병합", out)
+        hist = self._hist()
+        day = hist["history"]["2026-12-30"]
+        self.assertEqual(day["keep-prod"], {"price": 12000, "reviews": 5})
+        self.assertEqual(day["dishsoap-pongpong"], {"price": 4990, "reviews": 76127})
+        self.assertNotIn("2026-12-29", hist["history"])
+        self.assertEqual(hist["dates"], ["2026-12-24", "2026-12-25", "2026-12-30"])
+
+
+# ===========================================================================
 # 11. 부속 문서 · 워크플로 파일 점검
 # ===========================================================================
 class TestDocsAndWorkflow(unittest.TestCase):

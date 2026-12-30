@@ -38,7 +38,7 @@
 # ① 네트워크 0회 · 파일 쓰기 0 — 대상만 확인
 python3 scripts/coupang_api_sync/sync_prices.py --limit 5 --dry-run
 
-# ② 단위 테스트 (가짜 응답 mock, 네트워크 0회 — 116개 테스트 전부 PASS)
+# ② 단위 테스트 (가짜 응답 mock, 네트워크 0회 — 141개 테스트 전부 PASS)
 python3 scripts/coupang_api_sync/test_sync.py
 
 # ③ 키 넣고 첫 관측 (data.js는 아직 안 바뀜 → pending 1/2 저장)
@@ -119,6 +119,8 @@ GitHub에서는 **Actions → Coupang API Price Sync → Run workflow** 를 누�
 | `out/data.js` | `--apply` 결과물 (기본 출력 경로, 입력 파일은 안 건드림) |
 
 `--report-dir`을 바꾸면 위 상태 파일들이 그 폴더에 함께 저장됩니다. 워크플로는 이 폴더를 리포트와 함께 커밋하므로 다음 날 실행이 어제 관측을 기억합니다.
+
+`--apply --in-place` 로 2회 연속 일치(2/2) 검증을 통과한 가격이 `data.js`에 실제 반영되면, `data/price-history.json`의 오늘(KST) 스냅샷에도 그 상품들만 append/update하고 `scripts/build.py`를 실행해 `/drops/` 등을 다시 그립니다(`--no-build`로 끄기 · 과거 스냅샷·기존 스키마 무수정 · 보류·미달·대기 상품은 미기록). 이때 워크플로 커밋 단계가 `data/price-history.json`과 `drops/index.html`도 `git add` 해야 변경이 실서비스에 올라갑니다.
 
 ---
 
