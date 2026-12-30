@@ -780,6 +780,24 @@ class TestMatchingV2(unittest.TestCase):
         self.assertEqual(c["wt"], {180.0})
         self.assertEqual(c["tier"], {40})
 
+    def test_duplicate_product_id_is_deduplicated_not_ambiguous(self):
+        # 2026-12-30 실측: 같은 productId가 검색 응답에 2~3번 중복으로 와서 '모호'로 오판됐다
+        p = make_product(code="172", name="코멧 3단 책장, 화이트", brand="코멧")
+        dup = cand(2160094975, "코멧 3단 책장", 29900, rocket=True)
+        cands = [dup, dict(dup), dict(dup), cand(999, "코멧 앵글 선반 3단", 25900, rocket=True)]
+        m = sp.match_product(p, cands)
+        self.assertEqual(m.method, "name_fuzzy")
+        self.assertEqual(str(m.candidate["productId"]), "2160094975")
+        self.assertIsNone(m.reason)
+
+    def test_two_distinct_product_ids_with_same_name_are_still_ambiguous(self):
+        p = make_product(code="172", name="코멧 3단 책장, 화이트", brand="코멧")
+        cands = [cand(1, "코멧 3단 책장", 29900, rocket=True), cand(2, "코멧 3단 책장", 31000, rocket=True)]
+        m = sp.match_product(p, cands)
+        self.assertIsNone(m.candidate)
+        self.assertEqual(m.reason, "ambiguous_match")
+        self.assertEqual(len(m.alternatives), 2)
+
     def test_core_name_strips_option_clause_brackets_and_promo(self):
         self.assertEqual(sp.core_name("락앤락 음식물 쓰레기통, 브라운, 2개"), "락앤락 음식물 쓰레기통")
         self.assertEqual(

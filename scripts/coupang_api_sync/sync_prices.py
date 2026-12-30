@@ -551,12 +551,18 @@ def match_product(
 ) -> MatchResult:
     """검색 후보 중 이 상품이 확실히 맞는 하나만 고른다. 확실하지 않으면 candidate=None."""
     normalized: list[tuple[dict[str, Any], str, Optional[int]]] = []
+    seen_pids: set[str] = set()
     for c in candidates:
         if not isinstance(c, Mapping):
             continue
         pid = str(c.get("productId") or "").strip()
         if not pid:
             continue
+        # 같은 productId가 검색 결과에 중복으로 여러 번 들어오는 경우가 있어(2026-12-30 실측)
+        # 1건만 남긴다 — 중복을 모호(ambiguous)로 오판하지 않도록.
+        if pid in seen_pids:
+            continue
+        seen_pids.add(pid)
         normalized.append((dict(c), pid, parse_positive_int(c.get("productPrice"))))
 
     name = product.get("name", "")
