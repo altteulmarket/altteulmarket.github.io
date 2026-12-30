@@ -1,7 +1,7 @@
 {
   "version": 1,
   "updatedAt": "2026-12-30",
-  "count": 25,
+  "count": 40,
   "observations": {
     "150": {
       "price": 9990,
@@ -14,6 +14,66 @@
       "firstSeenAt": "2026-12-30",
       "count": 1,
       "matchMethod": "product_id"
+    },
+    "151": {
+      "price": 8660,
+      "rocket": true,
+      "soldout": null,
+      "reviews": null,
+      "productId": "9624326783",
+      "productName": "쾌청 책상 유리대용 테이블 매트 데스크 패드 모서리 라운딩",
+      "observedAt": "2026-12-30",
+      "firstSeenAt": "2026-12-30",
+      "count": 1,
+      "matchMethod": "name_fuzzy"
+    },
+    "153": {
+      "price": 7460,
+      "rocket": true,
+      "soldout": null,
+      "reviews": null,
+      "productId": "1629823500",
+      "productName": "모던하우스 포르타 컴팩트 책상 정리함",
+      "observedAt": "2026-12-30",
+      "firstSeenAt": "2026-12-30",
+      "count": 1,
+      "matchMethod": "name_fuzzy"
+    },
+    "159": {
+      "price": 9260,
+      "rocket": true,
+      "soldout": null,
+      "reviews": null,
+      "productId": "8530697670",
+      "productName": "아이리스 국내생산 시스템 수납함 슬라이딩 서랍장 BC-370",
+      "observedAt": "2026-12-30",
+      "firstSeenAt": "2026-12-30",
+      "count": 1,
+      "matchMethod": "name_fuzzy"
+    },
+    "160": {
+      "price": 12900,
+      "rocket": true,
+      "soldout": null,
+      "reviews": null,
+      "productId": "8816697650",
+      "productName": "락앤락 음식물 쓰레기통",
+      "observedAt": "2026-12-30",
+      "firstSeenAt": "2026-12-30",
+      "count": 1,
+      "matchMethod": "name_fuzzy"
+    },
+    "166": {
+      "price": 92160,
+      "rocket": true,
+      "soldout": null,
+      "reviews": null,
+      "productId": "9614894903",
+      "productName": "몬스터랙 플러스 철제 선반",
+      "observedAt": "2026-12-30",
+      "firstSeenAt": "2026-12-30",
+      "count": 1,
+      "matchMethod": "name_fuzzy"
     },
     "168": {
       "price": 13900,
@@ -39,6 +99,18 @@
       "count": 1,
       "matchMethod": "name_fuzzy"
     },
+    "170": {
+      "price": 122810,
+      "rocket": true,
+      "soldout": null,
+      "reviews": null,
+      "productId": "8284328169",
+      "productName": "더릭스홈 9존 토퍼 매트리스",
+      "observedAt": "2026-12-30",
+      "firstSeenAt": "2026-12-30",
+      "count": 1,
+      "matchMethod": "name_fuzzy"
+    },
     "171": {
       "price": 38840,
       "rocket": false,
@@ -46,6 +118,30 @@
       "reviews": null,
       "productId": "8531975215",
       "productName": "오스람 안정기내장형램프 20W E26, 주광색, 6개",
+      "observedAt": "2026-12-30",
+      "firstSeenAt": "2026-12-30",
+      "count": 1,
+      "matchMethod": "name_fuzzy"
+    },
+    "172": {
+      "price": 19580,
+      "rocket": true,
+      "soldout": null,
+      "reviews": null,
+      "productId": "2160094975",
+      "productName": "코멧 3단 책장",
+      "observedAt": "2026-12-30",
+      "firstSeenAt": "2026-12-30",
+      "count": 1,
+      "matchMethod": "name_fuzzy"
+    },
+    "173": {
+      "price": 16390,
+      "rocket": true,
+      "soldout": null,
+      "reviews": null,
+      "productId": "81526159",
+      "productName": "샤바스 컬러스토리 서랍장 400",
       "observedAt": "2026-12-30",
       "firstSeenAt": "2026-12-30",
       "count": 1,
@@ -62,18 +158,6 @@
       "firstSeenAt": "2026-12-30",
       "count": 1,
       "matchMethod": "name_fuzzy"
-    },
-    "175": {
-      "price": 11300,
-      "rocket": true,
-      "soldout": null,
-      "reviews": null,
-      "productId": "7154449918",
-      "productName": "코코도르 시그니처 디퓨저",
-      "observedAt": "2026-12-30",
-      "firstSeenAt": "2026-12-30",
-      "count": 1,
-      "matchMethod": "product_id"
     },
     "176": {
       "price": 63200,
@@ -94,6 +178,30 @@
       "reviews": null,
       "productId": "7615319945",
       "productName": "케이크린업 물걸레 청소포 30매",
+      "observedAt": "2026-12-30",
+      "firstSeenAt": "2026-12-30",
+      "count": 1,
+      "matchMethod": "name_fuzzy"
+    },
+    "178": {
+      "price": 4500,
+      "rocket": true,
+      "soldout": null,
+      "reviews": null,
+      "productId": "9800585226",
+      "productName": "스카치브라이트 올뉴 베이직 재활용 PET 50% 사용 정전기 청소포 60p",
+      "observedAt": "2026-12-30",
+      "firstSeenAt": "2026-12-30",
+      "count": 1,
+      "matchMethod": "name_fuzzy"
+    },
+    "179": {
+      "price": 32490,
+      "rocket": true,
+      "soldout": null,
+      "reviews": null,
+      "productId": "8879799603",
+      "productName": "랩신 냄새제거 다목적 알코올 티슈 캡형",
       "observedAt": "2026-12-30",
       "firstSeenAt": "2026-12-30",
       "count": 1,
@@ -135,53 +243,125 @@
       "count": 1,
       "matchMethod": "name_fuzzy"
     },
+    "184": {
+      "price": 8580,
+      "rocket": true,
+      "soldout": null,
+      "reviews": null,
+      "productId": "7751136354",
+      "productName": "피죤 레귤러 섬유유연제 핑크로즈 리필",
+      "observedAt": "2026-12-30",
+      "firstSeenAt": "2026-12-30",
+      "count": 1,
+      "matchMethod": "name_fuzzy"
+    },
+    "185": {
+      "price": 12500,
+      "rocket": true,
+      "soldout": null,
+      "reviews": null,
+      "productId": "9646766283",
+      "productName": "액츠 퍼펙트 실내건조 액상세제 일반용",
+      "observedAt": "2026-12-30",
+      "firstSeenAt": "2026-12-30",
+      "count": 1,
+      "matchMethod": "product_id"
+    },
     "186": {
-      "price": 14870,
+      "price": 20810,
       "rocket": true,
       "soldout": null,
       "reviews": null,
       "productId": "8802041287",
-      "productName": "아이깨끗해 항균 폼 핸드솝 순 파우더향 리필용",
-      "observedAt": "2026-12-30",
-      "firstSeenAt": "2026-12-30",
-      "count": 1,
-      "matchMethod": "name_fuzzy"
-    },
-    "187": {
-      "price": 65300,
-      "rocket": false,
-      "soldout": null,
-      "reviews": null,
-      "productId": "8389726155",
-      "productName": "페브리즈 항균플러스 섬유탈취제 깨끗한향 본품",
-      "observedAt": "2026-12-30",
-      "firstSeenAt": "2026-12-30",
-      "count": 1,
-      "matchMethod": "name_fuzzy"
-    },
-    "193": {
-      "price": 29700,
-      "rocket": false,
-      "soldout": null,
-      "reviews": null,
-      "productId": "8533621700",
-      "productName": "카누 콜롬비아 다크 로스트 아메리카노 미니",
+      "productName": "아이깨끗해 핸드워시 순 파우더향 리필용",
       "observedAt": "2026-12-30",
       "firstSeenAt": "2026-12-30",
       "count": 1,
       "matchMethod": "product_id"
     },
-    "198": {
-      "price": 14500,
+    "188": {
+      "price": 22500,
       "rocket": true,
       "soldout": null,
       "reviews": null,
-      "productId": "7769994860",
-      "productName": "[로켓프레시] 종가 맛김치",
+      "productId": "106486626",
+      "productName": "홈스타 뿌리는 곰팡이 싹 후로랄향 세정제",
       "observedAt": "2026-12-30",
       "firstSeenAt": "2026-12-30",
       "count": 1,
-      "matchMethod": "product_id"
+      "matchMethod": "name_fuzzy"
+    },
+    "189": {
+      "price": 30780,
+      "rocket": true,
+      "soldout": null,
+      "reviews": null,
+      "productId": "6976716692",
+      "productName": "엄마의선택 과탄산소다 표백제",
+      "observedAt": "2026-12-30",
+      "firstSeenAt": "2026-12-30",
+      "count": 1,
+      "matchMethod": "name_fuzzy"
+    },
+    "190": {
+      "price": 59990,
+      "rocket": false,
+      "soldout": null,
+      "reviews": null,
+      "productId": "28578793",
+      "productName": "울샴푸 오리지널 울세제 리필",
+      "observedAt": "2026-12-30",
+      "firstSeenAt": "2026-12-30",
+      "count": 1,
+      "matchMethod": "name_fuzzy"
+    },
+    "191": {
+      "price": 54900,
+      "rocket": false,
+      "soldout": null,
+      "reviews": null,
+      "productId": "9052582961",
+      "productName": "오뚜기밥",
+      "observedAt": "2026-12-30",
+      "firstSeenAt": "2026-12-30",
+      "count": 1,
+      "matchMethod": "name_fuzzy"
+    },
+    "194": {
+      "price": 26900,
+      "rocket": true,
+      "soldout": null,
+      "reviews": null,
+      "productId": "8565469558",
+      "productName": "티젠 콤부차 레몬",
+      "observedAt": "2026-12-30",
+      "firstSeenAt": "2026-12-30",
+      "count": 1,
+      "matchMethod": "name_fuzzy"
+    },
+    "195": {
+      "price": 6860,
+      "rocket": false,
+      "soldout": null,
+      "reviews": null,
+      "productId": "9073375",
+      "productName": "오리온초코파이 정",
+      "observedAt": "2026-12-30",
+      "firstSeenAt": "2026-12-30",
+      "count": 1,
+      "matchMethod": "name_fuzzy"
+    },
+    "196": {
+      "price": 3960,
+      "rocket": true,
+      "soldout": null,
+      "reviews": null,
+      "productId": "9344091449",
+      "productName": "해태제과 에이스",
+      "observedAt": "2026-12-30",
+      "firstSeenAt": "2026-12-30",
+      "count": 1,
+      "matchMethod": "name_fuzzy"
     },
     "204": {
       "price": 89000,
