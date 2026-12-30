@@ -4,7 +4,7 @@
   "currency": "KRW",
   "site": "https://altteulmarket.github.io",
   "source": "index.html",
-  "updatedAt": "2026-12-31T01:34:55+09:00",
+  "updatedAt": "2026-12-31T03:31:43+09:00",
   "dates": [
     "2026-12-23",
     "2026-12-24",
@@ -5473,6 +5473,38 @@
       "freshener-febreze-refresh-refill-6": {
         "price": 12870,
         "reviews": 48894
+      },
+      "snack-ace-73x4": {
+        "price": 6840,
+        "reviews": 127090
+      },
+      "fuel-bullsone-shot-extreme-500": {
+        "price": 26000,
+        "reviews": 9930
+      },
+      "paint-noroo-pantone-egret-4l": {
+        "price": 54840,
+        "reviews": 16143
+      },
+      "dishsoap-pril-greenherb-6": {
+        "price": 27400,
+        "reviews": 15011
+      },
+      "shampoo-headshoulders-cool-menthol-3": {
+        "price": 23070,
+        "reviews": 116093
+      },
+      "dehumidifier-pigeon-smgzero-18": {
+        "price": 8270,
+        "reviews": 23507
+      },
+      "keyboard-cox-ck420-mech": {
+        "price": 31900,
+        "reviews": 18159
+      },
+      "keyboard-logitech-k120": {
+        "price": 12900,
+        "reviews": 16861
       }
     }
   },
