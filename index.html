@@ -1368,44 +1368,29 @@ html[data-tone="dark"] .bnav-home .bn-ic { box-shadow: 0 0 0 3px var(--surface),
 .bs-search { flex: none; padding: 12px 14px 2px; }
 .bs-search .search-box { height: 64px; }
 
-/* v3.5 — 검색 선택지 1줄 접기/펼치기 토글 바 (기본 접힘) */
-.s-togglebar { flex: none; display: flex; align-items: center; gap: 6px; padding: 8px 14px 2px; }
-.s-toggle {
-  flex: 1; min-width: 0; display: flex; align-items: center; gap: 6px;
-  min-height: 46px; padding: 0 8px 0 12px; border-radius: 14px;
-  background: var(--surface-2); border: 1px solid var(--line); color: var(--ink);
-  text-align: left; transition: background-color 150ms ease, border-color 150ms ease, transform 100ms ease;
+/* v4.0.6 — 검색 시트 슬림 1줄 가로 스와이프 '빠른 필터' 칩 바 (기존 아코디언 대체 · 높이 38px) */
+.s-quickbar { flex: none; display: flex; align-items: center; height: 38px; }
+.s-quick-scroll { flex: 1; min-width: 0; display: flex; align-items: center; gap: 6px; height: 38px; padding: 0 14px; overflow-x: auto; scrollbar-width: none; white-space: nowrap; -webkit-overflow-scrolling: touch; overscroll-behavior-x: contain; }
+.s-quick-scroll::-webkit-scrollbar { display: none; }
+.sq-chip {
+  flex: 0 0 auto; display: inline-flex; align-items: center; justify-content: center; gap: 3px;
+  height: 32px; padding: 0 12px; border-radius: 999px;
+  background: var(--surface); border: 1.5px solid var(--line-strong); color: var(--ink-2);
+  font-size: 12.5px; font-weight: 700; letter-spacing: -0.02em; white-space: nowrap; line-height: 1;
+  transition: background-color 150ms ease, color 150ms ease, border-color 150ms ease, transform 100ms ease;
 }
-.s-toggle:active{  transform: scale(.98); }
-.s-toggle:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
-.s-toggle[aria-expanded="true"], .s-toggle.has-filter { background: var(--accent-soft); border-color: var(--accent); }
-.s-toggle-txt { flex: 1; min-width: 0; font-size: 13px; font-weight: 800; letter-spacing: -0.025em; color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.s-toggle[aria-expanded="true"] .s-toggle-txt, .s-toggle.has-filter .s-toggle-txt { color: var(--accent-ink); }
-.s-toggle-badge { flex: none; display: inline-flex; align-items: center; height: 22px; padding: 0 7px; border-radius: 999px; background: var(--accent); color: var(--on-accent); font-size: 11.5px; font-weight: 800; letter-spacing: -0.01em; white-space: nowrap; font-variant-numeric: tabular-nums; }
-.s-toggle-chev { flex: none; width: 18px; height: 18px; color: var(--accent-ink); transition: transform 200ms var(--ease); }
-.s-toggle[aria-expanded="true"] .s-toggle-chev { transform: rotate(180deg); }
-.s-toggle-reset { flex: none; min-height: 46px; padding: 0 9px; border-radius: 12px; background: var(--surface); border: 1px solid var(--line-strong); color: var(--sub); font-size: 12px; font-weight: 800; letter-spacing: -0.01em; white-space: nowrap; }
-.s-toggle-reset:active{  transform: scale(.98); }
-.s-toggle-reset:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
-.s-guide[hidden] { display: none; }
+.sq-chip:active { transform: scale(.97); }
+.sq-chip:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+.sq-chip[aria-pressed="true"] { background: var(--accent-soft); border-color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); color: var(--accent-ink); font-weight: 800; }
+.sq-tick { display: none; flex: none; width: 12px; height: 12px; }
+.sq-chip[aria-pressed="true"] .sq-tick { display: block; }
+.sq-reset { flex: none; height: 32px; margin: 0 14px 0 6px; padding: 0 11px; border-radius: 999px; background: var(--surface-2); border: 1px solid var(--line-strong); color: var(--sub); font-size: 11.5px; font-weight: 800; letter-spacing: -0.02em; white-space: nowrap; transition: transform 100ms ease; }
+.sq-reset[hidden] { display: none; }
+.sq-reset:active { transform: scale(.97); }
+.sq-reset:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+html[data-font="lg"] .sq-chip { font-size: 13.5px; }
+html[data-font="lg"] .sq-reset { font-size: 12.5px; }
 .s-note { flex: none; margin: 0; padding: 7px 14px calc(8px + env(safe-area-inset-bottom)); border-top: 1px solid var(--line); background: var(--surface); font-size: 11.5px; font-weight: 600; color: var(--muted); text-align: center; letter-spacing: -0.01em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-html[data-font="lg"] .s-toggle-txt { font-size: 13.5px; }
-.s-guide { flex: none; display: flex; flex-direction: column; gap: 9px; padding: 8px 14px 2px; }
-.s-grp-h { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin: 0 2px 5px; }
-.s-grp-h b { font-size: 13px; font-weight: 800; letter-spacing: -0.02em; color: var(--ink); white-space: nowrap; }
-.s-grp-h span { font-size: 11.5px; font-weight: 600; color: var(--muted); white-space: nowrap; }
-.s-chips { flex: none; display: flex; gap: 7px; overflow-x: auto; padding: 8px 14px 4px; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
-.s-chips::-webkit-scrollbar { display: none; }
-.s-guide .s-chips { display: flex; flex-wrap: wrap; gap: 6px; padding: 0; overflow: visible; }
-.s-guide .s-chip { flex: 0 0 auto; min-height: 44px; padding: 0 12px; font-size: 13px; display: inline-flex; align-items: center; justify-content: center; text-align: center; letter-spacing: -0.025em; }
-html[data-font="lg"] .s-guide .s-chip { font-size: 14px; }
-.s-reset { flex: none; min-height: 32px; padding: 0 10px; border-radius: 999px; border: 1px solid var(--line-strong); background: var(--surface); color: var(--sub); font-size: 11.5px; font-weight: 800; letter-spacing: -0.01em; white-space: nowrap; }
-.s-reset:active{  transform: scale(.98); }
-.s-reset:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
-.s-chip { flex: none; min-height: 44px; padding: 0 15px; border-radius: 999px; background: var(--surface); border: 1px solid var(--line-strong); font-size: 13.5px; font-weight: 700; color: var(--ink-2); white-space: nowrap; transition: background-color 150ms ease, color 150ms ease, border-color 150ms ease, transform 100ms ease; }
-.s-chip:active{  transform: scale(.98); }
-.s-chip.on { background: var(--ink); border-color: var(--ink); color: var(--bg); }
-.s-chip:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
 .s-meta { flex: none; display: flex; align-items: baseline; justify-content: space-between; gap: 8px; padding: 8px 18px 2px; }
 .s-meta strong { font-size: 13.5px; font-weight: 800; color: var(--ink); font-variant-numeric: tabular-nums; white-space: nowrap; }
 .s-hint { font-size: 12.5px; font-weight: 700; color: var(--accent-ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
@@ -2368,27 +2353,9 @@ body.has-dock .ft { padding-bottom: calc(96px + var(--bnav-full)); }
       <span class="hot-lbl">많이 찾는</span>
       <div class="hot-scroll" id="hotChips"></div>
     </div>
-    <div class="s-togglebar" id="sToggleBar">
-      <button type="button" class="s-toggle" id="sFilterToggle" aria-expanded="false" aria-controls="sGuide">
-        <span class="s-toggle-txt" id="sToggleTxt">자주 찾는 물건 · 가격대 · 조건 보기</span>
-        <span class="s-toggle-badge" id="sToggleBadge" hidden>0개 적용 중</span>
-        <svg class="s-toggle-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      </button>
-      <button type="button" class="s-toggle-reset" id="sToggleReset" hidden>초기화</button>
-    </div>
-    <div class="s-guide" id="sGuide" hidden>
-      <div class="s-grp">
-        <div class="s-grp-h"><b>자주 찾는 물건</b><span>눌러서 바로 찾아보세요</span></div>
-        <div class="s-chips" id="sChips" role="group" aria-label="자주 찾는 물건"></div>
-      </div>
-      <div class="s-grp">
-        <div class="s-grp-h"><b>가격대로 고르기</b><span>다시 누르면 해제</span></div>
-        <div class="s-chips" id="sPriceChips" role="group" aria-label="가격대로 고르기"></div>
-      </div>
-      <div class="s-grp">
-        <div class="s-grp-h"><b>조건으로 고르기</b><button type="button" class="s-reset" id="sFilterReset" hidden>초기화</button></div>
-        <div class="s-chips" id="sCondChips" role="group" aria-label="조건으로 고르기"></div>
-      </div>
+    <div class="s-quickbar" id="sQuickBar">
+      <div class="s-quick-scroll" id="sQuickChips" role="group" aria-label="빠른 필터"></div>
+      <button type="button" class="sq-reset" id="sQuickReset" hidden aria-label="빠른 필터 초기화">초기화</button>
     </div>
     <div class="s-meta">
       <strong id="sCount">추천 상품</strong>
@@ -2422,7 +2389,7 @@ body.has-dock .ft { padding-bottom: calc(96px + var(--bnav-full)); }
       </div>
       <div class="s-empty-chips" id="sEmptyChips" role="group" aria-label="추천 검색어"></div>
     </div>
-    <p class="s-note" id="sNote">가격 확인일 12.27 · 버튼 누르면 쿠팡으로 이동해요</p>
+    <p class="s-note" id="sNote">가격 확인일 12.25~12.30 · 버튼 누르면 쿠팡으로 이동해요</p>
   </section>
 </div>
 
@@ -2941,15 +2908,9 @@ window.SAENGPILPUM_GA4_ID = 'G-Y08EGM8ENF';
   var searchSheetX = $('searchSheetX');
   var sq = $('sq');
   var sqClear = $('sqClear');
-  var sChips = $('sChips');
-  var sPriceChips = $('sPriceChips');
-  var sCondChips = $('sCondChips');
-  var sFilterReset = $('sFilterReset');
-  var sFilterToggle = $('sFilterToggle');
-  var sToggleTxt = $('sToggleTxt');
-  var sToggleBadge = $('sToggleBadge');
-  var sToggleReset = $('sToggleReset');
-  var sGuide = $('sGuide');
+  var sQuickChips = $('sQuickChips');
+  var sQuickReset = $('sQuickReset');
+  var sNote = $('sNote');
   var sCount = $('sCount');
   var sHint = $('sHint');
   var sResults = $('sResults');
@@ -3695,12 +3656,10 @@ window.SAENGPILPUM_GA4_ID = 'G-Y08EGM8ENF';
   }
 
   /* ---------- Bottom navigation · dedicated search / category sheets ---------- */
-  var QUICK_Q = ['생수', '화장지', '세제', '청소기', '전기요', '햇반', '샴푸', '라면'];
   var PRICE_BUCKETS = [
     { id: 'lt10', label: '1만 원 이하', test: function (p) { return p.price <= 10000; } },
     { id: '10to30', label: '1~3만 원', test: function (p) { return p.price > 10000 && p.price <= 30000; } },
-    { id: '30to50', label: '3~5만 원', test: function (p) { return p.price > 30000 && p.price < 50000; } },
-    { id: 'gte50', label: '5만 원 이상', test: function (p) { return p.price >= 50000; } }
+    { id: 'gte30', label: '3만 원+', test: function (p) { return p.price > 30000; } }
   ];
   var SEARCH_CONDS = [
     { id: 'rocket', label: '빠른배송만', test: function (p) { return !!p.rocket; } },
@@ -3708,9 +3667,18 @@ window.SAENGPILPUM_GA4_ID = 'G-Y08EGM8ENF';
     { id: 'unit', label: '단위가격 표시', test: function (p) { return !!unitLine(p); } },
     { id: 'nosoldout', label: '품절 제외', test: function (p) { return !p.soldout; } }
   ];
+  /* v4.0.6 — 검색 시트 슬림 1줄 '빠른 필터' 칩 (기존 아코디언 대체) · 가격대는 단일 선택, 조건은 다중 선택 */
+  var QUICK_FILTERS = [
+    { id: 'rocket', kind: 'cond', label: '빠른배송' },
+    { id: 'lt10', kind: 'price', label: '1만 원 이하' },
+    { id: '10to30', kind: 'price', label: '1~3만 원' },
+    { id: 'gte30', kind: 'price', label: '3만 원+' },
+    { id: 'reviews', kind: 'cond', label: '후기 1만+' },
+    { id: 'unit', kind: 'cond', label: '단위가격' },
+    { id: 'nosoldout', kind: 'cond', label: '품절 제외' }
+  ];
   var sheetPrice = null;
   var sheetConds = {};
-  var searchGuideOpen = false;
   function sheetFilterCount() {
     var n = sheetPrice ? 1 : 0;
     for (var i = 0; i < SEARCH_CONDS.length; i++) { if (sheetConds[SEARCH_CONDS[i].id]) n++; }
@@ -3816,14 +3784,14 @@ window.SAENGPILPUM_GA4_ID = 'G-Y08EGM8ENF';
       break;
     }
     syncMenuQuickFilters();
-    syncFilterToggle();
+    syncQuickChips();
   }
   function resetMenuQuickFilters() {
     menuCat = 'all';
     sheetPrice = null;
     sheetConds = {};
     syncMenuQuickFilters();
-    syncFilterToggle();
+    syncQuickChips();
   }
   function applyMenuQuickFilters() {
     closeMenu();
@@ -3847,7 +3815,7 @@ window.SAENGPILPUM_GA4_ID = 'G-Y08EGM8ENF';
     syncChips();
     syncRocketUI();
     syncQuickPill();
-    syncFilterToggle();
+    syncQuickChips();
     setTab('products', true);
     renderProducts();
     window.scrollTo(0, 0);
@@ -3870,39 +3838,49 @@ window.SAENGPILPUM_GA4_ID = 'G-Y08EGM8ENF';
     if (!out.length) out = PRODUCTS.slice(0, 10);
     return out.slice(0, 10);
   }
+  var SQ_TICK = '<svg class="sq-tick" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
   function buildSChips() {
     if (sEmptyChips) sEmptyChips.innerHTML = ['생수', '화장지', '세제', '전기요', '햇반', '샴푸', '라면', '청소기'].map(function (t) {
       return '<button type="button" class="s-empty-chip" data-sq="' + esc(t) + '">' + esc(t) + '</button>';
     }).join('');
-    sChips.innerHTML = QUICK_Q.map(function (t) {
-      return '<button type="button" class="s-chip" data-sq="' + esc(t) + '" aria-pressed="false">' + esc(t) + '</button>';
-    }).join('');
-    if (sPriceChips) sPriceChips.innerHTML = PRICE_BUCKETS.map(function (b) {
-      return '<button type="button" class="s-chip" data-sp="' + b.id + '" aria-pressed="false">' + esc(b.label) + '</button>';
-    }).join('');
-    if (sCondChips) sCondChips.innerHTML = SEARCH_CONDS.map(function (c) {
-      return '<button type="button" class="s-chip" data-sc="' + c.id + '" aria-pressed="false">' + esc(c.label) + '</button>';
+    if (sQuickChips) sQuickChips.innerHTML = QUICK_FILTERS.map(function (qf) {
+      return '<button type="button" class="sq-chip" data-sqk="' + esc(qf.id) + '" aria-pressed="false">' + SQ_TICK + '<span class="sq-txt">' + esc(qf.label) + '</span></button>';
     }).join('');
   }
-  function syncFilterToggle() {
-    if (!sFilterToggle || !sGuide) return;
-    var fc = sheetFilterCount();
-    sGuide.hidden = !searchGuideOpen;
-    sFilterToggle.setAttribute('aria-expanded', searchGuideOpen ? 'true' : 'false');
-    sFilterToggle.classList.toggle('has-filter', !searchGuideOpen && fc > 0);
-    if (sToggleTxt) sToggleTxt.textContent = searchGuideOpen ? '선택지 접기' : (fc ? '자주 찾는 물건 · 가격대 · 조건' : '자주 찾는 물건 · 가격대 · 조건 보기');
-    if (sToggleBadge) { sToggleBadge.hidden = searchGuideOpen || !fc; sToggleBadge.textContent = fc + '개 적용 중'; }
-    if (sToggleReset) sToggleReset.hidden = searchGuideOpen || !fc;
-    sFilterToggle.setAttribute('aria-label', searchGuideOpen ? '검색 선택지 접기' : (fc ? '검색 선택지 펼치기, ' + fc + '개 조건 적용 중' : '검색 선택지 펼치기, 자주 찾는 물건 가격대 조건'));
+  function quickFilterIsOn(qf) {
+    return qf.kind === 'price' ? sheetPrice === qf.id : !!sheetConds[qf.id];
   }
-  function syncSChips() {
-    var v = sq.value.trim();
-    var b = sChips.querySelectorAll('.s-chip');
-    for (var i = 0; i < b.length; i++) {
-      var on = b[i].getAttribute('data-sq') === v;
-      b[i].classList.toggle('on', on);
-      b[i].setAttribute('aria-pressed', on ? 'true' : 'false');
+  function syncQuickChips() {
+    if (sQuickChips) {
+      var btns = sQuickChips.querySelectorAll('.sq-chip');
+      for (var i = 0; i < btns.length; i++) {
+        var id = btns[i].getAttribute('data-sqk'), on = false;
+        for (var k = 0; k < QUICK_FILTERS.length; k++) { if (QUICK_FILTERS[k].id === id) { on = quickFilterIsOn(QUICK_FILTERS[k]); break; } }
+        btns[i].classList.toggle('on', on);
+        btns[i].setAttribute('aria-pressed', on ? 'true' : 'false');
+      }
     }
+    if (sQuickReset) sQuickReset.hidden = !sheetHasFilter();
+  }
+  function toggleQuickFilter(id) {
+    for (var i = 0; i < QUICK_FILTERS.length; i++) {
+      var qf = QUICK_FILTERS[i];
+      if (qf.id !== id) continue;
+      if (qf.kind === 'price') sheetPrice = sheetPrice === id ? null : id;
+      else sheetConds[id] = !sheetConds[id];
+      break;
+    }
+    syncMenuQuickFilters();
+    renderSearchSheet();
+  }
+  function resetQuickFilters() {
+    sheetPrice = null;
+    sheetConds = {};
+    syncMenuQuickFilters();
+    renderSearchSheet();
+  }
+  function syncHotChips() {
+    var v = sq.value.trim();
     if (hotChips) {
       var hb = hotChips.querySelectorAll('.hot-chip');
       for (var h = 0; h < hb.length; h++) {
@@ -3911,19 +3889,21 @@ window.SAENGPILPUM_GA4_ID = 'G-Y08EGM8ENF';
         hb[h].setAttribute('aria-pressed', hon ? 'true' : 'false');
       }
     }
-    var pb = sPriceChips ? sPriceChips.querySelectorAll('[data-sp]') : [];
-    for (var j = 0; j < pb.length; j++) {
-      var pon = pb[j].getAttribute('data-sp') === sheetPrice;
-      pb[j].classList.toggle('on', pon);
-      pb[j].setAttribute('aria-pressed', pon ? 'true' : 'false');
+  }
+  /* v4.0.6 — 검색 시트 하단 '가격 확인일' 문구를 data.js 실제 날짜 범위(예: 12.25~12.30)로 동적 표기 */
+  function syncPriceNote() {
+    if (!sNote) return;
+    var min = '', max = '';
+    for (var i = 0; i < PRODUCTS.length; i++) {
+      var d = PRODUCTS[i].date;
+      if (!d) continue;
+      if (!min || d < min) min = d;
+      if (!max || d > max) max = d;
     }
-    var cb = sCondChips ? sCondChips.querySelectorAll('[data-sc]') : [];
-    for (var k = 0; k < cb.length; k++) {
-      var con = !!sheetConds[cb[k].getAttribute('data-sc')];
-      cb[k].classList.toggle('on', con);
-      cb[k].setAttribute('aria-pressed', con ? 'true' : 'false');
-    }
-    if (sFilterReset) sFilterReset.hidden = !sheetHasFilter();
+    if (!min) return;
+    function md(x) { var p = x.split('-'); return parseInt(p[1], 10) + '.' + parseInt(p[2], 10); }
+    var span = min === max ? md(min) : ((min.slice(0, 4) === max.slice(0, 4) ? md(min) : min.replace(/-/g, '.').slice(2)) + '~' + md(max));
+    sNote.textContent = '가격 확인일 ' + span + ' · 버튼 누르면 쿠팡으로 이동해요';
   }
   function searchResultRow(p) {
     var unit = unitLine(p);
@@ -4047,8 +4027,8 @@ window.SAENGPILPUM_GA4_ID = 'G-Y08EGM8ENF';
   function renderSearchSheet() {
     var q = sq.value.trim();
     sqClear.hidden = !q;
-    syncSChips();
-    syncFilterToggle();
+    syncHotChips();
+    syncQuickChips();
     var hasFilter = sheetHasFilter();
     var list, hint = '';
     if (!q) {
@@ -4252,7 +4232,6 @@ window.SAENGPILPUM_GA4_ID = 'G-Y08EGM8ENF';
     if (bsCatTimer) { clearTimeout(bsCatTimer); bsCatTimer = null; }
     catScrim.classList.remove('open'); catScrim.hidden = true;
     bsOpen = 'search';
-    searchGuideOpen = false;
     searchScrim.hidden = false;
     void searchSheet.offsetWidth;
     searchScrim.classList.add('open');
@@ -5397,7 +5376,7 @@ window.SAENGPILPUM_GA4_ID = 'G-Y08EGM8ENF';
     syncChips();
     syncRocketUI();
     syncMenuQuickFilters();
-    syncFilterToggle();
+    syncQuickChips();
     setTab('products', !!smooth);
     if (smooth) {
       var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -5758,7 +5737,7 @@ window.SAENGPILPUM_GA4_ID = 'G-Y08EGM8ENF';
     sheetPrice = null;
     sheetConds = {};
     syncMenuQuickFilters();
-    syncFilterToggle();
+    syncQuickChips();
     syncQuickPill();
     renderProducts();
   });
@@ -6098,7 +6077,7 @@ window.SAENGPILPUM_GA4_ID = 'G-Y08EGM8ENF';
   searchSheetX.addEventListener('click', function () { closeSearchSheet(); });
   catBd.addEventListener('click', function () { closeCatSheet(); });
   catSheetX.addEventListener('click', function () { closeCatSheet(); });
-  sq.addEventListener('input', function () { searchGuideOpen = false; renderSearchSheet(); });
+  sq.addEventListener('input', function () { renderSearchSheet(); });
   sq.addEventListener('keydown', function (e) {
     if (e.key === 'Enter') { e.preventDefault(); hideAC(); sq.blur(); }
   });
@@ -6107,52 +6086,19 @@ window.SAENGPILPUM_GA4_ID = 'G-Y08EGM8ENF';
     renderSearchSheet();
     try { sq.focus({ preventScroll: true }); } catch (e) {}
   });
-  sChips.addEventListener('click', function (e) {
-    var el = e.target.closest ? e.target.closest('.s-chip') : null;
-    if (!el) return;
-    sq.value = el.getAttribute('data-sq') || '';
-    searchGuideOpen = false;
-    renderSearchSheet();
-  });
   if (sEmptyChips) sEmptyChips.addEventListener('click', function (e) {
     var el = e.target.closest ? e.target.closest('.s-empty-chip') : null;
     if (!el) return;
     sq.value = el.getAttribute('data-sq') || '';
-    searchGuideOpen = false;
     renderSearchSheet();
   });
-  if (sPriceChips) sPriceChips.addEventListener('click', function (e) {
-    var el = e.target.closest ? e.target.closest('[data-sp]') : null;
+  /* v4.0.6 — 슬림 1줄 빠른 필터 칩 (1탭 즉시 토글 · 전체 메뉴 맞춤 찾기와 실시간 양방향 동기화) */
+  if (sQuickChips) sQuickChips.addEventListener('click', function (e) {
+    var el = e.target.closest ? e.target.closest('.sq-chip') : null;
     if (!el) return;
-    var id = el.getAttribute('data-sp');
-    sheetPrice = sheetPrice === id ? null : id;
-    searchGuideOpen = false;
-    renderSearchSheet();
+    toggleQuickFilter(el.getAttribute('data-sqk'));
   });
-  if (sCondChips) sCondChips.addEventListener('click', function (e) {
-    var el = e.target.closest ? e.target.closest('[data-sc]') : null;
-    if (!el) return;
-    var id = el.getAttribute('data-sc');
-    sheetConds[id] = !sheetConds[id];
-    searchGuideOpen = false;
-    renderSearchSheet();
-  });
-  if (sFilterReset) sFilterReset.addEventListener('click', function () {
-    sheetPrice = null;
-    sheetConds = {};
-    syncMenuQuickFilters();
-    renderSearchSheet();
-  });
-  if (sFilterToggle) sFilterToggle.addEventListener('click', function () {
-    searchGuideOpen = !searchGuideOpen;
-    syncFilterToggle();
-  });
-  if (sToggleReset) sToggleReset.addEventListener('click', function () {
-    sheetPrice = null;
-    sheetConds = {};
-    syncMenuQuickFilters();
-    renderSearchSheet();
-  });
+  if (sQuickReset) sQuickReset.addEventListener('click', function () { resetQuickFilters(); });
   sResults.addEventListener('click', function (e) {
     if (e.target.closest && e.target.closest('.s-buy')) return;
     var wb = e.target.closest ? e.target.closest('[data-wish]') : null;
@@ -6270,7 +6216,6 @@ window.SAENGPILPUM_GA4_ID = 'G-Y08EGM8ENF';
     var el = e.target.closest ? e.target.closest('.hot-chip') : null;
     if (!el) return;
     sq.value = el.getAttribute('data-hq') || '';
-    searchGuideOpen = false;
     renderSearchSheet();
     if (sResults) sResults.scrollTop = 0;
   });
@@ -6321,7 +6266,8 @@ window.SAENGPILPUM_GA4_ID = 'G-Y08EGM8ENF';
   syncCatSheet();
   syncQuickPill();
   syncMenuQuickFilters();
-  syncFilterToggle();
+  syncQuickChips();
+  syncPriceNote();
   setPalPreview(false);
   chipsInit();
   loadCoupangDeeplinks();
