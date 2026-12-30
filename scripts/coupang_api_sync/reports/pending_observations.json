@@ -1,7 +1,7 @@
 {
   "version": 1,
   "updatedAt": "2026-12-30",
-  "count": 40,
+  "count": 61,
   "observations": {
     "150": {
       "price": 9990,
@@ -363,6 +363,18 @@
       "count": 1,
       "matchMethod": "name_fuzzy"
     },
+    "202": {
+      "price": 18540,
+      "rocket": true,
+      "soldout": null,
+      "reviews": null,
+      "productId": "1400327887",
+      "productName": "아이원 루테인지아잔틴 플러스",
+      "observedAt": "2026-12-30",
+      "firstSeenAt": "2026-12-30",
+      "count": 1,
+      "matchMethod": "name_fuzzy"
+    },
     "204": {
       "price": 89000,
       "rocket": true,
@@ -370,6 +382,18 @@
       "reviews": null,
       "productId": "179028185",
       "productName": "메디니스 휴먼터치 핸드케어 손마사지기, MVP-7780, 와인",
+      "observedAt": "2026-12-30",
+      "firstSeenAt": "2026-12-30",
+      "count": 1,
+      "matchMethod": "name_fuzzy"
+    },
+    "205": {
+      "price": 11900,
+      "rocket": true,
+      "soldout": null,
+      "reviews": null,
+      "productId": "7525717109",
+      "productName": "휠라 방한 귀마개",
       "observedAt": "2026-12-30",
       "firstSeenAt": "2026-12-30",
       "count": 1,
@@ -387,6 +411,18 @@
       "count": 1,
       "matchMethod": "name_fuzzy"
     },
+    "210": {
+      "price": 6940,
+      "rocket": true,
+      "soldout": null,
+      "reviews": null,
+      "productId": "4888844473",
+      "productName": "코멧 스포츠 NBR 요가매트 10mm",
+      "observedAt": "2026-12-30",
+      "firstSeenAt": "2026-12-30",
+      "count": 1,
+      "matchMethod": "name_fuzzy"
+    },
     "211": {
       "price": 9990,
       "rocket": true,
@@ -394,6 +430,66 @@
       "reviews": null,
       "productId": "9731722117",
       "productName": "코베아 마스터 가스 토치 KGT-2211",
+      "observedAt": "2026-12-30",
+      "firstSeenAt": "2026-12-30",
+      "count": 1,
+      "matchMethod": "name_fuzzy"
+    },
+    "212": {
+      "price": 64900,
+      "rocket": false,
+      "soldout": null,
+      "reviews": null,
+      "productId": "7778820177",
+      "productName": "로티캠프 에어 매트 자충 캠핑 침대 매트리스 텐트 휴대용",
+      "observedAt": "2026-12-30",
+      "firstSeenAt": "2026-12-30",
+      "count": 1,
+      "matchMethod": "name_fuzzy"
+    },
+    "213": {
+      "price": 102400,
+      "rocket": false,
+      "soldout": null,
+      "reviews": null,
+      "productId": "9796502974",
+      "productName": "인라이프 국내제조 포켓형 ZooPark 핫팩",
+      "observedAt": "2026-12-30",
+      "firstSeenAt": "2026-12-30",
+      "count": 1,
+      "matchMethod": "name_fuzzy"
+    },
+    "215": {
+      "price": 27650,
+      "rocket": true,
+      "soldout": null,
+      "reviews": null,
+      "productId": "7801720602",
+      "productName": "불스원 불스원샷 익스트림 연료첨가제 가솔린",
+      "observedAt": "2026-12-30",
+      "firstSeenAt": "2026-12-30",
+      "count": 1,
+      "matchMethod": "name_fuzzy"
+    },
+    "216": {
+      "price": 14400,
+      "rocket": true,
+      "soldout": null,
+      "reviews": null,
+      "productId": "6954028023",
+      "productName": "한일 활성탄 자동차 에어컨필터",
+      "observedAt": "2026-12-30",
+      "firstSeenAt": "2026-12-30",
+      "count": 1,
+      "matchMethod": "name_fuzzy"
+    },
+    "217": {
+      "price": 7900,
+      "rocket": true,
+      "soldout": null,
+      "reviews": null,
+      "productId": "8680115623",
+      "productName": "코코도르 우드볼 차량용 디퓨저 50ml 2개입",
       "observedAt": "2026-12-30",
       "firstSeenAt": "2026-12-30",
       "count": 1,
@@ -435,6 +531,18 @@
       "count": 1,
       "matchMethod": "name_fuzzy"
     },
+    "221": {
+      "price": 8050,
+      "rocket": true,
+      "soldout": null,
+      "reviews": null,
+      "productId": "1331826092",
+      "productName": "호텔컬렉션 엑스 34 고리 핸드타월",
+      "observedAt": "2026-12-30",
+      "firstSeenAt": "2026-12-30",
+      "count": 1,
+      "matchMethod": "name_fuzzy"
+    },
     "222": {
       "price": 29900,
       "rocket": true,
@@ -442,6 +550,30 @@
       "reviews": null,
       "productId": "8518591412",
       "productName": "코튼하모니 호텔수건 200g 40수 코마사",
+      "observedAt": "2026-12-30",
+      "firstSeenAt": "2026-12-30",
+      "count": 1,
+      "matchMethod": "name_fuzzy"
+    },
+    "224": {
+      "price": 9900,
+      "rocket": true,
+      "soldout": null,
+      "reviews": null,
+      "productId": "8529913005",
+      "productName": "퓨어썸 비타 샤워기 리필필터",
+      "observedAt": "2026-12-30",
+      "firstSeenAt": "2026-12-30",
+      "count": 1,
+      "matchMethod": "name_fuzzy"
+    },
+    "227": {
+      "price": 12160,
+      "rocket": true,
+      "soldout": null,
+      "reviews": null,
+      "productId": "5672074779",
+      "productName": "데일리라이크 디자인 발매트",
       "observedAt": "2026-12-30",
       "firstSeenAt": "2026-12-30",
       "count": 1,
@@ -459,6 +591,30 @@
       "count": 1,
       "matchMethod": "name_fuzzy"
     },
+    "231": {
+      "price": 19400,
+      "rocket": false,
+      "soldout": null,
+      "reviews": null,
+      "productId": "2161173493",
+      "productName": "VAPE 일회용 페이스 타올",
+      "observedAt": "2026-12-30",
+      "firstSeenAt": "2026-12-30",
+      "count": 1,
+      "matchMethod": "name_fuzzy"
+    },
+    "235": {
+      "price": 9500,
+      "rocket": true,
+      "soldout": null,
+      "reviews": null,
+      "productId": "64724161",
+      "productName": "하늬통상 린넨 방수 이불정리함",
+      "observedAt": "2026-12-30",
+      "firstSeenAt": "2026-12-30",
+      "count": 1,
+      "matchMethod": "name_fuzzy"
+    },
     "236": {
       "price": 29800,
       "rocket": true,
@@ -471,6 +627,78 @@
       "count": 1,
       "matchMethod": "name_fuzzy"
     },
+    "238": {
+      "price": 17940,
+      "rocket": true,
+      "soldout": null,
+      "reviews": null,
+      "productId": "6991217590",
+      "productName": "헤트라스 대용량 디퓨저",
+      "observedAt": "2026-12-30",
+      "firstSeenAt": "2026-12-30",
+      "count": 1,
+      "matchMethod": "name_fuzzy"
+    },
+    "239": {
+      "price": 18900,
+      "rocket": true,
+      "soldout": null,
+      "reviews": null,
+      "productId": "8895039",
+      "productName": "코코도르 디퓨저 리필",
+      "observedAt": "2026-12-30",
+      "firstSeenAt": "2026-12-30",
+      "count": 1,
+      "matchMethod": "name_fuzzy"
+    },
+    "240": {
+      "price": 17900,
+      "rocket": false,
+      "soldout": null,
+      "reviews": null,
+      "productId": "8730651093",
+      "productName": "쿤달 시그니처 퍼퓸 디퓨저 세트",
+      "observedAt": "2026-12-30",
+      "firstSeenAt": "2026-12-30",
+      "count": 1,
+      "matchMethod": "name_fuzzy"
+    },
+    "241": {
+      "price": 10570,
+      "rocket": true,
+      "soldout": null,
+      "reviews": null,
+      "productId": "7308098821",
+      "productName": "뷰카 센트 클래식 대용량 디퓨저 선물세트",
+      "observedAt": "2026-12-30",
+      "firstSeenAt": "2026-12-30",
+      "count": 1,
+      "matchMethod": "name_fuzzy"
+    },
+    "242": {
+      "price": 10350,
+      "rocket": true,
+      "soldout": null,
+      "reviews": null,
+      "productId": "8552699786",
+      "productName": "코코도르 디퓨저 리필액",
+      "observedAt": "2026-12-30",
+      "firstSeenAt": "2026-12-30",
+      "count": 1,
+      "matchMethod": "name_fuzzy"
+    },
+    "243": {
+      "price": 45900,
+      "rocket": false,
+      "soldout": null,
+      "reviews": null,
+      "productId": "7677082952",
+      "productName": "코코도르 블랙에디션 디퓨저",
+      "observedAt": "2026-12-30",
+      "firstSeenAt": "2026-12-30",
+      "count": 1,
+      "matchMethod": "name_fuzzy"
+    },
     "245": {
       "price": 10200,
       "rocket": false,
@@ -478,6 +706,30 @@
       "reviews": null,
       "productId": "9470341179",
       "productName": "더허브샵 홈닥터 디퓨져, 반려동물&음식냄새, 100ml, 1개",
+      "observedAt": "2026-12-30",
+      "firstSeenAt": "2026-12-30",
+      "count": 1,
+      "matchMethod": "name_fuzzy"
+    },
+    "246": {
+      "price": 11720,
+      "rocket": true,
+      "soldout": null,
+      "reviews": null,
+      "productId": "6868209201",
+      "productName": "코코도르 자 캔들 M",
+      "observedAt": "2026-12-30",
+      "firstSeenAt": "2026-12-30",
+      "count": 1,
+      "matchMethod": "name_fuzzy"
+    },
+    "247": {
+      "price": 22660,
+      "rocket": true,
+      "soldout": null,
+      "reviews": null,
+      "productId": "7759434917",
+      "productName": "양키캔들 스몰자 캔들",
       "observedAt": "2026-12-30",
       "firstSeenAt": "2026-12-30",
       "count": 1,

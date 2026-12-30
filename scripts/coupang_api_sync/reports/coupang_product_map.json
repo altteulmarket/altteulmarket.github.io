@@ -1,7 +1,7 @@
 {
   "version": 1,
   "updatedAt": "2026-12-30",
-  "productCount": 51,
+  "productCount": 72,
   "products": {
     "147": {
       "productId": "8190240952",
@@ -208,9 +208,19 @@
       "productName": "[로켓프레시] 종가 맛김치",
       "matchedAt": "2026-12-30"
     },
+    "202": {
+      "productId": "1400327887",
+      "productName": "아이원 루테인지아잔틴 플러스",
+      "matchedAt": "2026-12-30"
+    },
     "204": {
       "productId": "179028185",
       "productName": "메디니스 휴먼터치 핸드케어 손마사지기, MVP-7780, 와인",
+      "matchedAt": "2026-12-30"
+    },
+    "205": {
+      "productId": "7525717109",
+      "productName": "휠라 방한 귀마개",
       "matchedAt": "2026-12-30"
     },
     "209": {
@@ -218,9 +228,39 @@
       "productName": "버블리데이 로티 SB020 핸드폰가방 미니크로스백",
       "matchedAt": "2026-12-30"
     },
+    "210": {
+      "productId": "4888844473",
+      "productName": "코멧 스포츠 NBR 요가매트 10mm",
+      "matchedAt": "2026-12-30"
+    },
     "211": {
       "productId": "9731722117",
       "productName": "코베아 마스터 가스 토치 KGT-2211",
+      "matchedAt": "2026-12-30"
+    },
+    "212": {
+      "productId": "7778820177",
+      "productName": "로티캠프 에어 매트 자충 캠핑 침대 매트리스 텐트 휴대용",
+      "matchedAt": "2026-12-30"
+    },
+    "213": {
+      "productId": "9796502974",
+      "productName": "인라이프 국내제조 포켓형 ZooPark 핫팩",
+      "matchedAt": "2026-12-30"
+    },
+    "215": {
+      "productId": "7801720602",
+      "productName": "불스원 불스원샷 익스트림 연료첨가제 가솔린",
+      "matchedAt": "2026-12-30"
+    },
+    "216": {
+      "productId": "6954028023",
+      "productName": "한일 활성탄 자동차 에어컨필터",
+      "matchedAt": "2026-12-30"
+    },
+    "217": {
+      "productId": "8680115623",
+      "productName": "코코도르 우드볼 차량용 디퓨저 50ml 2개입",
       "matchedAt": "2026-12-30"
     },
     "218": {
@@ -238,9 +278,24 @@
       "productName": "송월타월 호텔수건 170g 40수 코마사, 화이트, 10개",
       "matchedAt": "2026-12-30"
     },
+    "221": {
+      "productId": "1331826092",
+      "productName": "호텔컬렉션 엑스 34 고리 핸드타월",
+      "matchedAt": "2026-12-30"
+    },
     "222": {
       "productId": "8518591412",
       "productName": "코튼하모니 호텔수건 200g 40수 코마사",
+      "matchedAt": "2026-12-30"
+    },
+    "224": {
+      "productId": "8529913005",
+      "productName": "퓨어썸 비타 샤워기 리필필터",
+      "matchedAt": "2026-12-30"
+    },
+    "227": {
+      "productId": "5672074779",
+      "productName": "데일리라이크 디자인 발매트",
       "matchedAt": "2026-12-30"
     },
     "229": {
@@ -248,14 +303,64 @@
       "productName": "컴포리빙 욕실 욕조 현관 미끄럼방지매트 일반 120 x 150 cm",
       "matchedAt": "2026-12-30"
     },
+    "231": {
+      "productId": "2161173493",
+      "productName": "VAPE 일회용 페이스 타올",
+      "matchedAt": "2026-12-30"
+    },
+    "235": {
+      "productId": "64724161",
+      "productName": "하늬통상 린넨 방수 이불정리함",
+      "matchedAt": "2026-12-30"
+    },
     "236": {
       "productId": "6595007926",
       "productName": "스파이더락 스마트접착 논슬립 선반 휴지걸이",
       "matchedAt": "2026-12-30"
     },
+    "238": {
+      "productId": "6991217590",
+      "productName": "헤트라스 대용량 디퓨저",
+      "matchedAt": "2026-12-30"
+    },
+    "239": {
+      "productId": "8895039",
+      "productName": "코코도르 디퓨저 리필",
+      "matchedAt": "2026-12-30"
+    },
+    "240": {
+      "productId": "8730651093",
+      "productName": "쿤달 시그니처 퍼퓸 디퓨저 세트",
+      "matchedAt": "2026-12-30"
+    },
+    "241": {
+      "productId": "7308098821",
+      "productName": "뷰카 센트 클래식 대용량 디퓨저 선물세트",
+      "matchedAt": "2026-12-30"
+    },
+    "242": {
+      "productId": "8552699786",
+      "productName": "코코도르 디퓨저 리필액",
+      "matchedAt": "2026-12-30"
+    },
+    "243": {
+      "productId": "7677082952",
+      "productName": "코코도르 블랙에디션 디퓨저",
+      "matchedAt": "2026-12-30"
+    },
     "245": {
       "productId": "9470341179",
       "productName": "더허브샵 홈닥터 디퓨져, 반려동물&음식냄새, 100ml, 1개",
+      "matchedAt": "2026-12-30"
+    },
+    "246": {
+      "productId": "6868209201",
+      "productName": "코코도르 자 캔들 M",
+      "matchedAt": "2026-12-30"
+    },
+    "247": {
+      "productId": "7759434917",
+      "productName": "양키캔들 스몰자 캔들",
       "matchedAt": "2026-12-30"
     }
   }
