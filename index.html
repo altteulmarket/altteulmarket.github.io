@@ -62,8 +62,9 @@
 <script>
 /* v3.9: 홈 화면 앱 추가 — beforeinstallprompt 를 놓치지 않게 미리 잡아 둔다 */
 window.__amInstallPrompt = null;
-window.addEventListener('beforeinstallprompt', function (e) { e.preventDefault(); window.__amInstallPrompt = e; });
-window.addEventListener('appinstalled', function () { window.__amInstallPrompt = null; });
+window.__amInstalled = false;
+window.addEventListener('beforeinstallprompt', function (e) { e.preventDefault(); window.__amInstallPrompt = e; window.__amInstalled = false; });
+window.addEventListener('appinstalled', function () { window.__amInstallPrompt = null; window.__amInstalled = true; });
 </script>
 <style>
 /* ============================================================
@@ -1102,6 +1103,25 @@ body.has-dock .toast { bottom: calc(96px + var(--bnav-full)); }
 .ah-close { display: flex; align-items: center; justify-content: center; width: 100%; min-height: 48px; margin-top: 14px; border-radius: 14px; background: var(--accent); color: var(--on-accent); font-size: 15px; font-weight: 800; letter-spacing: -0.02em; transition: transform 100ms ease; }
 .ah-close:active { transform: scale(.98); }
 .ah-close:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+/* v3.9.1: 앱 추가 원탭 설치 — 인앱 브라우저 Chrome 전환 · iOS 2단계 큰 아이콘 */
+.ah-chrome { display: flex; align-items: center; justify-content: center; gap: 8px; width: 100%; min-height: 54px; margin: 0 0 8px; padding: 10px 16px; border-radius: 16px; background: var(--accent); color: var(--on-accent); font-size: 16px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.25; text-align: center; text-decoration: none; word-break: keep-all; box-shadow: 0 8px 20px rgba(0, 0, 0, .14); transition: transform 100ms ease; }
+.ah-chrome svg { flex: none; width: 20px; height: 20px; }
+.ah-chrome:active { transform: scale(.98); }
+.ah-chrome:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.ah-cap { margin: 0 0 12px; font-size: 12.5px; font-weight: 600; line-height: 1.45; color: var(--muted); text-align: center; word-break: keep-all; }
+.ah-cap b { font-weight: 800; color: var(--ink-2); }
+.ah-inapp { margin: 0 0 10px; padding: 12px 14px; border-radius: 16px; background: var(--accent-soft); border: 1.5px solid var(--accent); color: var(--accent-ink); }
+.ah-inapp b { display: block; font-size: 15px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.35; word-break: keep-all; }
+.ah-inapp p { margin: 4px 0 0; font-size: 13px; font-weight: 600; line-height: 1.5; color: var(--ink-2); word-break: keep-all; }
+.ah-inapp p b { display: inline; font-size: inherit; color: var(--ink); }
+.ah-big { display: flex; flex-direction: column; gap: 10px; }
+.ah-bigstep { display: flex; align-items: center; gap: 14px; padding: 14px; border-radius: 18px; background: var(--bg); border: 1px solid var(--line); }
+.ah-bsvg { flex: none; width: 64px; height: 64px; border-radius: 18px; background: var(--surface); border: 1px solid var(--line); display: flex; align-items: center; justify-content: center; }
+.ah-bsvg svg { display: block; width: 44px; height: 44px; }
+.ah-bigtxt { min-width: 0; display: flex; flex-direction: column; gap: 4px; }
+.ah-bigtxt b { display: flex; align-items: center; gap: 8px; font-size: 16.5px; font-weight: 800; letter-spacing: -0.03em; line-height: 1.3; color: var(--ink); word-break: keep-all; }
+.ah-bigtxt small { font-size: 12.5px; font-weight: 600; line-height: 1.4; color: var(--muted); word-break: keep-all; }
+.ah-num { flex: none; display: inline-flex; align-items: center; justify-content: center; width: 24px; height: 24px; border-radius: 50%; background: var(--accent); color: var(--on-accent); font-size: 13px; font-weight: 800; letter-spacing: 0; line-height: 1; font-variant-numeric: tabular-nums; }
 @media (min-width: 760px) {
   .apphelp-scrim { align-items: center; padding: 24px; }
   .apphelp-sheet { border-radius: calc(var(--r-card) + 10px); max-height: min(88vh, 720px); transform: translateY(16px) scale(.98); }
@@ -2473,7 +2493,7 @@ html[data-tone="dark"] .cbest-card[data-cat="health"]          { --cat-bg: rgba(
         <button type="button" class="menu-tool" id="menuInstallRow" aria-label="홈 화면에 앱 추가">
           <span class="mtool-top">
             <span class="mtool-ic" aria-hidden="true"><img src="icons/am-mark.png" alt="" width="28" height="28"></span>
-            <b>앱 추가</b>
+            <b id="menuInstallLabel">앱 추가</b>
           </span>
           <small id="menuInstallSub">아이콘으로 바로 열기 · 무료</small>
         </button>
@@ -2735,6 +2755,7 @@ window.SAENGPILPUM_GA4_ID = 'G-Y08EGM8ENF';
   var appHelpBody = $('appHelpBody');
   var menuInstallRow = $('menuInstallRow');
   var menuInstallSub = $('menuInstallSub');
+  var menuInstallLabel = $('menuInstallLabel');
   var menuShareRow = $('menuShareRow');
   var sheet = $('sheet');
   var sheetX = $('sheetX');
@@ -5157,34 +5178,94 @@ window.SAENGPILPUM_GA4_ID = 'G-Y08EGM8ENF';
   function shareUrlNow() {
     return isWebOrigin() ? (location.origin + '/') : SHARE_URL_FALLBACK;
   }
+  /* v3.9.1: 인앱 브라우저(카카오톡·인스타그램·스레드·네이버·페이스북·라인 등) 감지 */
+  function inAppBrowserName() {
+    var ua = navigator.userAgent || '';
+    if (/KAKAOTALK/i.test(ua)) return '카카오톡';
+    if (/KAKAOSTORY/i.test(ua)) return '카카오스토리';
+    if (/Instagram/i.test(ua)) return '인스타그램';
+    if (/Barcelona/i.test(ua) || /Threads/i.test(ua)) return '스레드';
+    if (/NAVER\s*\(inapp|NAVER_?inapp|inapp;\s*search/i.test(ua)) return '네이버';
+    if (/FBAN|FBAV|FB_IAB/i.test(ua)) return '페이스북';
+    if (/[\s(]Line\/\d/i.test(ua)) return '라인';
+    if (/DaumApps|Daum\//i.test(ua)) return '다음';
+    if (/TikTok|musical_ly|BytedanceWebview/i.test(ua)) return '틱톡';
+    if (/Twitter/i.test(ua)) return 'X';
+    if (/Snapchat/i.test(ua)) return '스냅챗';
+    if (/Everytime/i.test(ua)) return '에브리타임';
+    if (/WhatsApp/i.test(ua)) return '왓츠앱';
+    if (/Pinterest/i.test(ua)) return '핀터레스트';
+    return '';
+  }
+  function chromeInstallIntentUrl() {
+    return 'intent://' + location.host + location.pathname + location.search + '#Intent;scheme=https;package=com.android.chrome;end';
+  }
+  var AH_SHARE_SVG = '<svg viewBox="0 0 48 48" aria-hidden="true"><rect x="10" y="20" width="28" height="20" rx="6" fill="var(--accent-soft)" stroke="var(--accent)" stroke-width="2.6"/><path d="M24 30V9M24 9l-7 7M24 9l7 7" fill="none" stroke="var(--accent-ink)" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  var AH_ADD_SVG = '<svg viewBox="0 0 48 48" aria-hidden="true"><rect x="9" y="9" width="30" height="30" rx="9" fill="var(--accent-soft)" stroke="var(--accent)" stroke-width="2.6"/><path d="M24 16v16M16 24h16" fill="none" stroke="var(--accent-ink)" stroke-width="2.8" stroke-linecap="round"/></svg>';
+  var AH_OPEN_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
   function syncMenuTools() {
     if (!menuInstallRow) return;
-    if (isStandaloneApp()) {
+    var installed = isStandaloneApp() || window.__amInstalled === true;
+    if (installed) {
       menuInstallRow.setAttribute('data-installed', '1');
-      if (menuInstallSub) menuInstallSub.textContent = '이미 앱으로 열려 있어요';
+      menuInstallRow.setAttribute('aria-label', '앱 설치됨');
+      if (menuInstallLabel) menuInstallLabel.textContent = '설치됨 ✓';
+      if (menuInstallSub) menuInstallSub.textContent = '홈 화면에 추가됐어요';
     } else {
       menuInstallRow.removeAttribute('data-installed');
+      menuInstallRow.setAttribute('aria-label', '홈 화면에 앱 추가');
+      if (menuInstallLabel) menuInstallLabel.textContent = '앱 추가';
       if (menuInstallSub) menuInstallSub.textContent = '아이콘으로 바로 열기 · 무료';
     }
   }
   function openAppHelp(kind) {
     if (!appHelpScrim) return;
     closeMenu(true);
-    var ios = /iPhone|iPad|iPod/i.test(navigator.userAgent || '');
-    var android = /Android/i.test(navigator.userAgent || '');
+    var ua = navigator.userAgent || '';
+    var ios = /iPhone|iPad|iPod/i.test(ua);
+    var android = /Android/i.test(ua);
+    var inAppName = inAppBrowserName();
     var html = '';
     if (kind === 'install') {
-      html =
-        '<div class="ah-head"><span class="ah-logo" aria-hidden="true"><img src="' + APP_MARK_SRC + '" alt="" width="44" height="44"></span>' +
-          '<div class="ah-ht"><h3 id="appHelpTitle">홈 화면에 앱처럼 추가하기</h3><p>아이콘으로 바로 열기 · 무료</p></div></div>' +
+      var sub = inAppName ? (inAppName + ' 안 브라우저예요') : '아이콘으로 바로 열기 · 무료';
+      var headHtml = '<div class="ah-head"><span class="ah-logo" aria-hidden="true"><img src="' + APP_MARK_SRC + '" alt="" width="44" height="44"></span>' +
+          '<div class="ah-ht"><h3 id="appHelpTitle">홈 화면에 앱처럼 추가하기</h3><p>' + esc(sub) + '</p></div></div>';
+      var addrHtml = '<div class="ah-addr"><span>주소</span><b>harupick.github.io</b></div>' +
+        '<button type="button" class="ah-close" data-ah-close="1">닫기</button>';
+      var iosStepsHtml =
+        '<div class="ah-big">' +
+          '<div class="ah-bigstep"><span class="ah-bsvg" aria-hidden="true">' + AH_SHARE_SVG + '</span>' +
+            '<div class="ah-bigtxt"><b><span class="ah-num" aria-hidden="true">1</span>하단 공유 아이콘(□↑) 누르기</b><small>사파리 아래쪽 가운데의 공유 버튼</small></div></div>' +
+          '<div class="ah-bigstep"><span class="ah-bsvg" aria-hidden="true">' + AH_ADD_SVG + '</span>' +
+            '<div class="ah-bigtxt"><b><span class="ah-num" aria-hidden="true">2</span>\'홈 화면에 추가\' 누르기</b><small>목록을 내리면 보여요</small></div></div>' +
+        '</div>';
+      var andStepHtml =
+        '<div class="ah-steps">' +
+          '<div class="ah-step is-now"><span class="ah-os">갤럭시 · 안드로이드 (크롬·삼성 인터넷)</span>' +
+            '<p>오른쪽 위 <b>점 3개 메뉴</b> 또는 아래 <b>≡</b> 메뉴 → <b>홈 화면에 추가</b> / <b>앱 설치</b></p></div>' +
+        '</div>';
+      var bothStepsHtml =
         '<div class="ah-steps">' +
           '<div class="ah-step' + (android ? ' is-now' : '') + '"><span class="ah-os">갤럭시 · 안드로이드 (크롬·삼성 인터넷)</span>' +
             '<p>오른쪽 위 <b>점 3개 메뉴</b> 또는 아래 <b>≡</b> 메뉴 → <b>홈 화면에 추가</b> / <b>앱 설치</b></p></div>' +
           '<div class="ah-step' + (ios ? ' is-now' : '') + '"><span class="ah-os">아이폰 (사파리)</span>' +
             '<p>하단 공유 버튼 <b>□↑</b> → <b>홈 화면에 추가</b></p></div>' +
-        '</div>' +
-        '<div class="ah-addr"><span>주소</span><b>harupick.github.io</b></div>' +
-        '<button type="button" class="ah-close" data-ah-close="1">닫기</button>';
+        '</div>';
+      if (ios && inAppName) {
+        html = headHtml +
+          '<div class="ah-inapp"><b>지금은 ' + esc(inAppName) + ' 안 브라우저예요</b>' +
+            '<p>먼저 <b>우측 하단/상단 메뉴 → Safari로 열기</b>를 누른 뒤, 사파리에서 아래 2단계만 따라 해 주세요.</p></div>' +
+          iosStepsHtml + addrHtml;
+      } else if (ios) {
+        html = headHtml + iosStepsHtml + addrHtml;
+      } else if (android && inAppName) {
+        html = headHtml +
+          '<a class="ah-chrome" href="' + esc(chromeInstallIntentUrl()) + '" data-ah-chrome="1">' + AH_OPEN_SVG + '<span>Chrome으로 열어서 바로 설치하기</span></a>' +
+          '<p class="ah-cap">누르면 크롬으로 열려요 · 크롬에서 <b>앱 추가</b>를 누르면 설치 끝!</p>' +
+          andStepHtml + addrHtml;
+      } else {
+        html = headHtml + bothStepsHtml + addrHtml;
+      }
     } else {
       html =
         '<div class="ah-head"><span class="ah-logo" aria-hidden="true">' + SHARE_ICON_SVG + '</span>' +
@@ -5208,7 +5289,6 @@ window.SAENGPILPUM_GA4_ID = 'G-Y08EGM8ENF';
     appHelpCloseTimer = setTimeout(function () { appHelpScrim.hidden = true; appHelpCloseTimer = null; syncLock(); }, 220);
   }
   function installAppNow() {
-    if (isStandaloneApp()) { showToast('이미 앱으로 열려 있어요'); return; }
     var dp = window.__amInstallPrompt;
     if (dp && typeof dp.prompt === 'function') {
       window.__amInstallPrompt = null;
@@ -5218,12 +5298,18 @@ window.SAENGPILPUM_GA4_ID = 'G-Y08EGM8ENF';
         var choice = dp.userChoice;
         if (choice && typeof choice.then === 'function') {
           choice.then(function (c) {
-            if (c && c.outcome === 'accepted') showToast('홈 화면에 추가됐어요');
+            if (c && c.outcome === 'accepted') {
+              window.__amInstalled = true;
+              syncMenuTools();
+              showToast('홈 화면에 추가됐어요');
+            }
           }).catch(function () {});
         }
         return;
       } catch (e) {}
     }
+    if (isStandaloneApp()) { showToast('이미 앱으로 열려 있어요'); return; }
+    if (window.__amInstalled) { showToast('홈 화면에 추가됐어요'); return; }
     openAppHelp('install');
   }
   function copyAppLink(bundle) {
@@ -5265,7 +5351,7 @@ window.SAENGPILPUM_GA4_ID = 'G-Y08EGM8ENF';
     var el = e.target.closest ? e.target.closest('[data-ah-close]') : null;
     if (el) closeAppHelp();
   });
-  window.addEventListener('appinstalled', function () { window.__amInstallPrompt = null; syncMenuTools(); showToast('홈 화면에 추가됐어요'); });
+  window.addEventListener('appinstalled', function () { window.__amInstallPrompt = null; window.__amInstalled = true; syncMenuTools(); showToast('홈 화면에 추가됐어요'); });
 
   /* ---------- 꿀팁노트 ---------- */
   function renderGuideList() {
