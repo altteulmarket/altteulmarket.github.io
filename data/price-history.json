@@ -4,13 +4,14 @@
   "currency": "KRW",
   "site": "https://altteulmarket.github.io",
   "source": "index.html",
-  "updatedAt": "2026-12-27T14:17:08+09:00",
+  "updatedAt": "2026-12-30T19:45:00+09:00",
   "dates": [
     "2026-12-23",
     "2026-12-24",
     "2026-12-25",
     "2026-12-26",
-    "2026-12-27"
+    "2026-12-27",
+    "2026-12-30"
   ],
   "history": {
     "2026-12-23": {
@@ -5248,7 +5249,201 @@
         "price": 401630,
         "reviews": 1011
       }
+    },
+    "2026-12-30": {
+      "keyboard-pleigo-kb10": {
+        "price": 8900,
+        "reviews": 3449
+      },
+      "monitorarm-camel-ca1": {
+        "price": 29000,
+        "reviews": 4855
+      },
+      "monitorstand-imhome-simplec": {
+        "price": 9990,
+        "reviews": 2544
+      },
+      "deskmat-kyecheong-glass-60x60": {
+        "price": 8660,
+        "reviews": 16549
+      },
+      "deskmat-yast-leather-wide": {
+        "price": 9700,
+        "reviews": 15807
+      },
+      "deskorganizer-modernhouse-porta": {
+        "price": 7460,
+        "reviews": 18422
+      },
+      "bookend-sysmax-42300": {
+        "price": 18070,
+        "reviews": 13351
+      },
+      "chair-chairfocus-aladdin-al360": {
+        "price": 65900,
+        "reviews": 2378
+      },
+      "lamp-reto-lls01-desk": {
+        "price": 29900,
+        "reviews": 4073
+      },
+      "doorrack-novalliving-3tier": {
+        "price": 46650,
+        "reviews": 11259
+      },
+      "foodbin-locknlock-brown-2": {
+        "price": 12900,
+        "reviews": 34086
+      },
+      "hanger-solve-living-20": {
+        "price": 8690,
+        "reviews": 3235
+      },
+      "slimdrawer-bonohouse-3tier-2": {
+        "price": 20200,
+        "reviews": 2509
+      },
+      "towel-cottoncloud-200g-5": {
+        "price": 21900,
+        "reviews": 52824
+      },
+      "shelf-monsterrack-4tier": {
+        "price": 92160,
+        "reviews": 1166
+      },
+      "bedpad-dejari-quilted": {
+        "price": 13900,
+        "reviews": 32679
+      },
+      "pillowcover-purey-zipper": {
+        "price": 9770,
+        "reviews": 22847
+      },
+      "topper-theriks-9zone-12cm": {
+        "price": 125100,
+        "reviews": 16528
+      },
+      "bookshelf-comet-3tier": {
+        "price": 19580,
+        "reviews": 32695
+      },
+      "bedpad-amante-fleece": {
+        "price": 34230,
+        "reviews": 4210
+      },
+      "mopcloth-cakecleanup-30x10": {
+        "price": 15900,
+        "reviews": 31098
+      },
+      "mop-comet-set-2": {
+        "price": 9990,
+        "reviews": 6587
+      },
+      "softener-pigeon-pinkrose-refill": {
+        "price": 8580,
+        "reviews": 150350
+      },
+      "handsoap-kekkisy-4": {
+        "price": 20810,
+        "reviews": 125686
+      },
+      "rice-ottogi-white-210x36": {
+        "price": 21810,
+        "reviews": 900896
+      },
+      "tea-tizen-kombucha-lemon-30x6": {
+        "price": 26900,
+        "reviews": 115406
+      },
+      "kimchi-jongga-sliced-750": {
+        "price": 14500,
+        "reviews": 106138
+      },
+      "handmassager-medinis-mvp7780": {
+        "price": 89000,
+        "reviews": 7674
+      },
+      "crossbag-bubblelady-sb020": {
+        "price": 6500,
+        "reviews": 6900
+      },
+      "torch-kovea-master-kgt2211": {
+        "price": 9990,
+        "reviews": 1299
+      },
+      "airmat-loticamp-selfinflate": {
+        "price": 64900,
+        "reviews": 1018
+      },
+      "hipass-tipass-tl720c": {
+        "price": 42810,
+        "reviews": 8276
+      },
+      "filter-hanil-c143-3": {
+        "price": 14400,
+        "reviews": 12195
+      },
+      "towel-terryfarmer-200g-white-20": {
+        "price": 30580,
+        "reviews": 18402
+      },
+      "towel-cottoncloud-220g-deepgray-5": {
+        "price": 24450,
+        "reviews": 4564
+      },
+      "hygrometer-novalliving-ml0758": {
+        "price": 16580,
+        "reviews": 5469
+      },
+      "bathmat-dailylike-otter": {
+        "price": 12160,
+        "reviews": 5294
+      },
+      "bathmat-compoliving-90x150-sky": {
+        "price": 23570,
+        "reviews": 1260
+      },
+      "facetowel-vape-popup-6": {
+        "price": 19400,
+        "reviews": 13409
+      },
+      "diffuser-cocodor-refill-woodie-6": {
+        "price": 18900,
+        "reviews": 85070
+      },
+      "diffuser-kundal-hinoki-4": {
+        "price": 17900,
+        "reviews": 84281
+      },
+      "diffuser-veca-aqua-2": {
+        "price": 10570,
+        "reviews": 47058
+      },
+      "diffuser-cocodor-refill-soap-200-5": {
+        "price": 10350,
+        "reviews": 24766
+      },
+      "diffuser-cocodor-blackcherry-3": {
+        "price": 45900,
+        "reviews": 21422
+      },
+      "bedpad-bordrae-quilted-snow": {
+        "price": 20570,
+        "reviews": 5754
+      },
+      "bedpad-matila-fixedband-ivory": {
+        "price": 39920,
+        "reviews": 3930
+      },
+      "pillowcover-miloandgaebi-dino": {
+        "price": 35340,
+        "reviews": 2030
+      },
+      "mattress-sensemom-signature9": {
+        "price": 129000,
+        "reviews": 2940
+      }
     }
   },
-  "note": "v26.3(2026-12-26): 실제 관측일(priceObserved.asOf) 기준 적재 — 12/26 스냅샷은 12/26 관측 신규 50종만, 12/25 스냅샷은 기존 893종 유지 + 12/25 관측 신규 30종 append. 기록 기간(12/23~) 이전 관측 27종은 해당 관측일 키에만 기록(dates 미포함). 날짜만 바꾼 가짜 스냅샷 없음. · v26.6(2026-12-26): 로우차트 미러 2026-12-26 관측 75종 가격·리뷰를 2026-12-26 스냅샷에 누적(50→125). ambiguous 12·unavailable 5·저관측 28은 미변경 · v26.13(2026-12-27): #136(dehumidifier-winix-19l-dxje193) 2026-12-27 재관측 401,630원·리뷰 1,011을 12/27 스냅샷에 1종만 실제 관측 기록(나머지 999종 미관측·복사 없음). 12/27 스냅샷은 직전 12/26 스냅샷과 겹치는 상품이 없어 가격 인하 비교(홈 배너·시트·/drops/)는 직전 비교 가능 쌍 12/25→12/26을 그대로 유지한다."
+  "note": "v26.3(2026-12-26): 실제 관측일(priceObserved.asOf) 기준 적재 — 12/26 스냅샷은 12/26 관측 신규 50종만, 12/25 스냅샷은 기존 893종 유지 + 12/25 관측 신규 30종 append. 기록 기간(12/23~) 이전 관측 27종은 해당 관측일 키에만 기록(dates 미포함). 날짜만 바꾼 가짜 스냅샷 없음. · v26.6(2026-12-26): 로우차트 미러 2026-12-26 관측 75종 가격·리뷰를 2026-12-26 스냅샷에 누적(50→125). ambiguous 12·unavailable 5·저관측 28은 미변경 · v26.13(2026-12-27): #136(dehumidifier-winix-19l-dxje193) 2026-12-27 재관측 401,630원·리뷰 1,011을 12/27 스냅샷에 1종만 실제 관측 기록(나머지 999종 미관측·복사 없음). 12/27 스냅샷은 직전 12/26 스냅샷과 겹치는 상품이 없어 가격 인하 비교(홈 배너·시트·/drops/)는 직전 비교 가능 쌍 12/25→12/26을 그대로 유지한다. · v26.16(2026-12-30): 쿠팡 Open API 가격 갱신으로 data.js에 반영된 2026-12-30 관측 68종 가운데 직전 기록(2026-12-25)이 있는 48종만 12/30 스냅샷으로 적재(전부 실제 재관측 가격, 추정·복사 없음). 12/30 신규 편입 20종(#1001~#1020)은 직전 기록이 없어 제외."
 }

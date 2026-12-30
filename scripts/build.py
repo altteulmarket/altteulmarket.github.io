@@ -481,22 +481,29 @@ def drop_compare_pair(hist: dict) -> tuple[str, str] | None:
     v26.13: 관측일마다 스냅샷 크기가 다르다(어떤 날은 신규 1종만 적재). 최신 날짜 스냅샷이 직전 날짜와
     겹치는 상품이 하나도 없으면 최신 두 날짜만 비교했을 때 인하 0건이 되므로, 최신 날짜부터 거슬러
     올라가 두 스냅샷에 모두 실제 가격이 있는 상품이 하나 이상인 쌍을 고른다.
-    (예: 12/27 1종 스냅샷이 12/26과 겹치지 않으면 12/25→12/26 비교를 유지)"""
+    v26.16: 최신 관측일을 기준으로 잡고, 그 날짜와 실제로 겹치는(가격이 모두 숫자인) 상품이 하나라도
+    있는 가장 가까운 이전 관측일을 직전 관측일로 고른다 — 중간 날짜 스냅샷이 비어 겹침이 0이어도
+    최신 관측일의 비교가 이전 날짜로 되돌아가지 않는다. (예: 12/30 48종이 12/27·12/26과 겹침 0,
+    12/25와 48종 겹침 → 12/25→12/30 비교. 최신 날짜가 어떤 이전 날짜와도 겹치지 않으면 그 이전
+    날짜를 기준으로 다시 찾는다.)"""
     dates = sorted(d for d in (hist.get("dates") or []) if isinstance(d, str))
     history = hist.get("history") or {}
     for i in range(len(dates) - 1, 0, -1):
         cur = history.get(dates[i])
-        prev = history.get(dates[i - 1])
-        if not isinstance(cur, dict) or not isinstance(prev, dict):
+        if not isinstance(cur, dict) or not cur:
             continue
-        for pid, rec_c in cur.items():
-            rec_p = prev.get(pid)
-            if not isinstance(rec_c, dict) or not isinstance(rec_p, dict):
+        for j in range(i - 1, -1, -1):
+            prev = history.get(dates[j])
+            if not isinstance(prev, dict):
                 continue
-            now_raw, was_raw = rec_c.get("price"), rec_p.get("price")
-            if (isinstance(now_raw, (int, float)) and not isinstance(now_raw, bool)
-                    and isinstance(was_raw, (int, float)) and not isinstance(was_raw, bool)):
-                return dates[i - 1], dates[i]
+            for pid, rec_c in cur.items():
+                rec_p = prev.get(pid)
+                if not isinstance(rec_c, dict) or not isinstance(rec_p, dict):
+                    continue
+                now_raw, was_raw = rec_c.get("price"), rec_p.get("price")
+                if (isinstance(now_raw, (int, float)) and not isinstance(now_raw, bool)
+                        and isinstance(was_raw, (int, float)) and not isinstance(was_raw, bool)):
+                    return dates[j], dates[i]
     return None
 
 
@@ -3044,6 +3051,11 @@ def render_drops_page(src: str, data: dict, root: Path, hist: dict) -> str:
     pmin = f"{DROP_MIN_PCT:g}"
     compared, down_all, same, up = st["compared"], st["downAll"], st["same"], st["up"]
     excluded = max(0, down_all - n)
+    # v26.16: 기준미만 제외가 0종일 때 '0종을 빼고' 같은 어색한 문장이 나오지 않게 조건부 문구
+    excl_phrase = (f"인하율 {pmin}% 미만 {excluded}종을 빼고 {n}종을 실었어요" if excluded
+                   else f"인하율 {pmin}% 이상인 {n}종을 모두 실었어요")
+    only_phrase = (f"인하율 {pmin}% 미만 {excluded}종을 빼고 {n}종만 실었어요" if excluded
+                   else f"{n}종 모두 인하율 {pmin}% 이상이라 그대로 실었어요")
     total = st["totalProducts"]
     site_date = data.get("updatedAt") or cur_date
     top_pct = items[0]
@@ -3055,11 +3067,11 @@ def render_drops_page(src: str, data: dict, root: Path, hist: dict) -> str:
     title = f"오늘 내린 상품 — {prev_md}→{cur_md} 가격 인하 {n}종 (관측 {compared}종 중) | 알뜰마켓"
     if top_diff["id"] == top_pct["id"]:
         desc = (f"{prev_md}·{cur_md} 양일 모두 가격이 기록된 {compared}종 중 {down_all}종이 내렸고, "
-                f"인하율 {pmin}% 미만 {excluded}종을 빼고 {n}종을 실었어요. "
+                f"{excl_phrase}. "
                 f"최대 인하율·인하액 {maxpct}%·{maxdiff:,}원 {top_pct['short']}({top_pct['was']:,}→{top_pct['now']:,}원). 이전가·현재가·장점·아쉬운 점 비교표.")
     else:
         desc = (f"{prev_md}·{cur_md} 양일 모두 가격이 기록된 {compared}종 중 {down_all}종이 내렸고, "
-                f"인하율 {pmin}% 미만 {excluded}종을 빼고 {n}종을 실었어요. "
+                f"{excl_phrase}. "
                 f"최대 인하율 {maxpct}% {top_pct['short']}({top_pct['was']:,}→{top_pct['now']:,}원), 최대 인하액 {maxdiff:,}원 {top_diff['short']}. 이전가·현재가·장점·아쉬운 점 비교표.")
     og_desc = f"{prev_md}·{cur_md} 양일 관측 {compared}종 중 {n}종 인하(인하율 {pmin}% 이상). 최대 {maxpct}% · {maxdiff:,}원."
     itemlist = []
@@ -3082,10 +3094,10 @@ def render_drops_page(src: str, data: dict, root: Path, hist: dict) -> str:
           f"관측하지 않은 가격은 추정해서 넣지 않아요.")
     q2 = f"{n}종이 알뜰마켓 전체 1,000종 이상 중 내린 상품 전부인가요?"
     a2_html = (f"아니에요. 두 날 모두 가격이 기록된 {compared}종만 비교할 수 있었고, 그중 {down_all}종이 내렸어요. "
-               f"이 중 인하율 {pmin}% 미만 {excluded}종을 빼고 {n}종만 실었어요. "
+               f"이 중 {only_phrase}. "
                f"나머지는 하루만 기록됐거나 두 날 모두 기록이 없어 비교에서 빠졌어요. 기록이 쌓이면 비교 범위는 넓어집니다.")
     a2_ld = (f"아니에요. 두 날 모두 가격이 기록된 {compared}종만 비교할 수 있었고, 그중 {down_all}종이 내렸어요. "
-             f"이 중 인하율 {pmin}% 미만 {excluded}종을 빼고 {n}종만 실었어요. "
+             f"이 중 {only_phrase}. "
              f"나머지 {st['excludedTotal']}종은 하루만 기록됐거나 두 날 모두 기록이 없어 비교에서 빠졌어요.")
     q3 = "가격은 언제 갱신되나요?"
     a3 = (f"새 가격 관측이 price-history.json에 기록되고 사이트가 다시 빌드될 때 이 페이지와 홈의 가격 인하 배너·목록이 함께 갱신돼요. "
@@ -3160,7 +3172,7 @@ def render_drops_page(src: str, data: dict, root: Path, hist: dict) -> str:
         '      <p class="cov-title" id="covTitle">이 숫자가 어디까지인지 먼저 알려드려요</p>',
         '      <ul>',
         f'        <li><b>비교한 상품은 {compared}종</b> — 알뜰마켓 전체 1,000종 이상 가운데 {prev_md}·{cur_md} 두 날 모두 가격이 기록된 상품만 비교할 수 있어요. 전체의 {cov_pct}%예요.</li>',
-        f'        <li><b>그 {compared}종 중 {down_all}종({down_pct}%)이 내렸어요</b> — 이 중 인하율 {pmin}% 미만 소액 변동 {excluded}종을 빼고 {n}종만 실었어요. {same}종은 그대로, {up}종은 올랐어요. 오른 상품은 이 표에 넣지 않았어요.</li>',
+        f'        <li><b>그 {compared}종 중 {down_all}종({down_pct}%)이 내렸어요</b> — 이 중 {only_phrase}. {same}종은 그대로, {up}종은 올랐어요. 오른 상품은 이 표에 넣지 않았어요.</li>',
         f'        <li><span class="warn">나머지 {st["excludedTotal"]}종은 비교에서 빠졌어요</span> — {prev_md}만 기록 {st["prevOnly"]}종, {cur_md}만 기록 {st["curOnly"]}종, 두 날 모두 기록 없음 {st["neither"]}종이에요. 하루만 관측된 상품은 올랐는지 내렸는지 말할 수 없어서 ‘{n}종’은 전체 1,000종 이상에서 내린 상품 수가 아닙니다.</li>',
         '      </ul>',
         '    </aside>',
@@ -3186,7 +3198,7 @@ def render_drops_page(src: str, data: dict, root: Path, hist: dict) -> str:
         f'      <li>이전가는 직전 관측일({prev_date}), 현재가는 비교 관측일({cur_date})에 알뜰마켓이 기록한 가격이에요. 기록한 적 없는 가격은 추정해서 채우지 않았어요.</li>',
         '      <li>관측 시점·옵션·쿠폰에 따라 실제 판매가는 다를 수 있어요. 구매 전 링크에서 오늘 가격을 확인하세요.</li>',
         f'      <li>인하율 {pmin}% 이상인 상품만 표에 실어요 — {pmin}% 미만의 소액 변동은 체감하기 어려워 목록에서 뺐어요.</li>',
-        f'      <li>비교 범위: {prev_md} 기록 {st["prevCount"]}종 · {cur_md} 기록 {st["curCount"]}종 → 두 날 모두 기록된 {compared}종 중 {down_all}종이 내렸어요({same}종 그대로 · {up}종 올라감). 이 중 인하율 {pmin}% 미만 {excluded}종을 빼고 {n}종을 실었어요. 나머지 {st["excludedTotal"]}종은 관측이 겹치지 않아 비교에서 빠졌어요.</li>',
+        f'      <li>비교 범위: {prev_md} 기록 {st["prevCount"]}종 · {cur_md} 기록 {st["curCount"]}종 → 두 날 모두 기록된 {compared}종 중 {down_all}종이 내렸어요({same}종 그대로 · {up}종 올라감). 이 중 {excl_phrase}. 나머지 {st["excludedTotal"]}종은 관측이 겹치지 않아 비교에서 빠졌어요.</li>',
         f'      <li>알뜰마켓 가격 기록은 현재 {st["days"]}일({st["firstDate"]}~{st["lastDate"]})치예요. 기록이 쌓일수록 비교 범위가 넓어져요.</li>',
         '    </ul>',
         '  </section>',
@@ -3241,6 +3253,9 @@ def render_drops_page(src: str, data: dict, root: Path, hist: dict) -> str:
     out = replace_block(out, "DROPS_FOOTERDISC", footerdisc_block)
     out = re.sub(r'<span id="lastUpdated">\d{4}-\d{2}-\d{2}</span>',
                  lambda m: f'<span id="lastUpdated">{site_date}</span>', out, count=1)
+    # v26.16: 표 머리글의 비교 날짜(정적 <thead>)도 직전·비교 관측일과 함께 맞춘다
+    out = re.sub(r'(<th scope="col">이전가 \()[^)]*(\)</th>)', lambda m: m.group(1) + prev_md + m.group(2), out, count=1)
+    out = re.sub(r'(<th scope="col">현재가 \()[^)]*(\)</th>)', lambda m: m.group(1) + cur_md + m.group(2), out, count=1)
     return out
 
 
