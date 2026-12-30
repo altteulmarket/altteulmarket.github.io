@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""하루픽 v26.5 — 원샷 헤드리스 브라우저 검수기 (로컬 http.server + Playwright Chromium).
+"""알뜰마켓 v26.5 — 원샷 헤드리스 브라우저 검수기 (로컬 http.server + Playwright Chromium).
 
 기존 "중간 작업" 검수 흐름:
    preview 브랜치 생성 → 하네스 HTML 3개 커밋·푸시 → rawcdn 대기 → 원격 브라우저로 360/390/1280 열기 →
@@ -44,7 +44,7 @@ ROOT = Path(__file__).resolve().parent.parent
 
 def _chromium_lib_dir() -> Path | None:
     here = Path(__file__).resolve()
-    cands = [os.environ.get("HARUPICK_CHROMIUM_LIBS")]
+    cands = [os.environ.get("알뜰마켓_CHROMIUM_LIBS")]
     for i in range(2, 6):
         if len(here.parents) > i:
             cands.append(str(here.parents[i] / ".local" / "lib" / "harupick-chromium"))
@@ -271,7 +271,7 @@ def _contact_sheet(stitches: list[Path], out_path: Path, max_h: int = 2200) -> b
 
 
 def main(argv=None) -> int:
-    ap = argparse.ArgumentParser(description="하루픽 원샷 헤드리스 브라우저 검수 (로컬 서버 + Playwright Chromium)")
+    ap = argparse.ArgumentParser(description="알뜰마켓 원샷 헤드리스 브라우저 검수 (로컬 서버 + Playwright Chromium)")
     ap.add_argument("--repo", default=str(ROOT), help="서빙할 저장소 루트(기본: 이 스크립트의 상위)")
     ap.add_argument("--pages", default="index.html", help="쉼표 구분 상대 경로(기본 index.html)")
     ap.add_argument("--viewports", default="360x780,390x844,1280x800", help="쉼표 구분 WxH")
@@ -313,7 +313,7 @@ def main(argv=None) -> int:
 
     srv, base = _serve(repo)
     t0 = time.perf_counter()
-    _dbg = bool(os.environ.get("HARUPICK_AUDIT_DEBUG"))
+    _dbg = bool(os.environ.get("알뜰마켓_AUDIT_DEBUG"))
 
     def _d(msg: str) -> None:
         if _dbg:

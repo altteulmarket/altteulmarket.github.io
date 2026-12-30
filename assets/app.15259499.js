@@ -742,7 +742,7 @@
     const info = kstToday();
     heroIso = info.iso;
     const kicker = $("#v12Today");
-    if(kicker) kicker.textContent = info.label + " · 하루픽 셀렉션";
+    if(kicker) kicker.textContent = info.label + " · 알뜰마켓 셀렉션";
     const n = HERO_PAIRS.length;
     if(!n){ heroEl.classList.add("hidden"); return null; }
     if(!heroExpanded){
@@ -1066,7 +1066,7 @@
     const st = quizRead(QUIZ_STREAK_KEY);
     const n = (st && typeof st.n === "number" && st.n > 0) ? Math.floor(st.n) : 1;
     const line = q[0] === "u" ? "A vs B 중 단위당 더 싼 쪽 맞혀 보세요!" : "A vs B 중 총액이 더 싼 쪽 맞혀 보세요!";
-    return "하루픽 오늘의 가성비 퀴즈 \u2705 (\uD83D\uDD25 " + n + "일 연속)\n" + line + "\n" + QUIZ_SHARE_URL;
+    return "알뜰마켓 오늘의 가성비 퀴즈 \u2705 (\uD83D\uDD25 " + n + "일 연속)\n" + line + "\n" + QUIZ_SHARE_URL;
   }
   function quizShare(btn){
     const box = btn.closest(".hqz"); if(!box) return;
@@ -1777,7 +1777,7 @@
     if(calcModal) openModal(calcModal);
   }
 
-  /* ---------- v26.2.1: 하루픽이 처음이신가요? — 초간단 3스텝 카드 (#guideStartBtn → #onboardModal) ---------- */
+  /* ---------- v26.2.1: 알뜰마켓이 처음이신가요? — 초간단 3스텝 카드 (#guideStartBtn → #onboardModal) ---------- */
   const OB_ICO = {
     search: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.2-3.2"/></svg>',
     scale: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M5 7h14M8 21h8"/><path d="M7 7 4 13a3 3 0 0 0 6 0z"/><path d="M17 7l-3 6a3 3 0 0 0 6 0z"/></svg>',
@@ -1785,8 +1785,8 @@
   };
   const OB_STEPS = [
     { k: "STEP 1", ico: "search", title: "번호·이름 하나로 찾기",
-      desc: "SNS에서 본 <b>#042</b>나 상품 이름을 넣으면, 하루픽 상품부터 쿠팡 검색까지 한 번에 찾아 드려요.",
-      demo: '<span class="ob-demo-bar"><span class="ob-demo-q">#042</span><span class="ob-demo-go">검색 →</span></span><span class="ob-demo-flow"><span class="ob-demo-chip is-hit">하루픽 상품</span><span class="ob-demo-arrow">→</span><span class="ob-demo-chip">쿠팡 더 찾아보기</span></span>',
+      desc: "SNS에서 본 <b>#042</b>나 상품 이름을 넣으면, 알뜰마켓 상품부터 쿠팡 검색까지 한 번에 찾아 드려요.",
+      demo: '<span class="ob-demo-bar"><span class="ob-demo-q">#042</span><span class="ob-demo-go">검색 →</span></span><span class="ob-demo-flow"><span class="ob-demo-chip is-hit">알뜰마켓 상품</span><span class="ob-demo-arrow">→</span><span class="ob-demo-chip">쿠팡 더 찾아보기</span></span>',
       cta: "검색해 보기", act: "search" },
     { k: "STEP 2", ico: "scale", title: "가격부터 단점까지 3초 비교",
       desc: "오늘의 맞대결과 TOP 10에서 <b>장점</b>과 <b>아쉬운 점</b>을 솔직하게 나란히 비교해요.",
@@ -2231,7 +2231,7 @@
     HP_CARD_IDX.set(c, idx);
     return idx;
   }
-  /* 0건 구출용 — 카테고리·키워드·초성 부분 매칭으로 가장 비슷한 하루픽 상품 N개 */
+  /* 0건 구출용 — 카테고리·키워드·초성 부분 매칭으로 가장 비슷한 알뜰마켓 상품 N개 */
   function hpSimilarCards(list, rawKw, max){
     const qn = hpNorm(rawKw);
     if(!qn) return [];
@@ -2266,7 +2266,7 @@
       + (rev !== null ? ' · 리뷰 ' + esc(commaNum(rev)) + '개' : '') + '</span></span>'
       + '<span class="hp-sim-go" aria-hidden="true">→</span></button>';
   }
-  /* 0건 스마트 구출 HTML — ① 최상단 쿠팡 바로 찾기 강조 버튼 ② 가장 비슷한 하루픽 3개 */
+  /* 0건 스마트 구출 HTML — ① 최상단 쿠팡 바로 찾기 강조 버튼 ② 가장 비슷한 알뜰마켓 3개 */
   function hpRescueHtml(rawKw, list, openAttr){
     const kw = String(rawKw || "").trim();
     const attr = openAttr || "data-qs-open";
@@ -2278,7 +2278,7 @@
         + '<p class="hp-rescue-note">쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>';
     }
     if(sims.length){
-      h += '<div class="hp-rescue-sim"><p class="hp-rescue-h">가장 비슷한 하루픽 상품 ' + sims.length + '개</p>';
+      h += '<div class="hp-rescue-sim"><p class="hp-rescue-h">가장 비슷한 알뜰마켓 상품 ' + sims.length + '개</p>';
       sims.forEach(c => { h += hpSimItemHtml(c, attr); });
       h += '</div>';
     }
@@ -2720,7 +2720,7 @@
     if(count) count.textContent = commaNum(total) + "건" + (total > QS_MAX ? " · 상위 " + QS_MAX + "건" : "");
     box.innerHTML = shown.map(qsItemHtml).join("");
     box.hidden = total === 0;
-    /* v26: 검색 결과 하단 단일 '쿠팡에서 "{검색어}" 더 찾아보기' 블록 — 1순위 하루픽 893종, 2순위 쿠팡 공식 파트너스 검색(0건에도 같은 자리) */
+    /* v26: 검색 결과 하단 단일 '쿠팡에서 "{검색어}" 더 찾아보기' 블록 — 1순위 알뜰마켓 893종, 2순위 쿠팡 공식 파트너스 검색(0건에도 같은 자리) */
     const kwNow = qsInput ? qsInput.value.trim() : "";
     const coupaLink = $("#qsCoupaLink"), coupaKw = $("#qsCoupaKw"), coupaTitle = $("#qsCoupaTitle");
     if(coupaLink) coupaLink.setAttribute("href", coupangSearchUrl(kwNow || "인기상품"));
@@ -2730,8 +2730,8 @@
       empty.hidden = total !== 0;
       if(total === 0){
         const kw = qsInput ? qsInput.value.trim() : "";
-        const head = kw ? "‘" + esc(kw) + "’에 맞는 상품이 없어요. 쿠팡에서 바로 찾거나, 가장 비슷한 하루픽 상품을 확인해 보세요." : "조건에 맞는 상품이 없어요. 필터를 바꾸거나 추천 키워드를 눌러보세요.";
-        /* v26.6: 0건 스마트 구출 — 최상단 쿠팡 바로 찾기 강조 버튼 + 가장 비슷한 하루픽 상품 3개 */
+        const head = kw ? "‘" + esc(kw) + "’에 맞는 상품이 없어요. 쿠팡에서 바로 찾거나, 가장 비슷한 알뜰마켓 상품을 확인해 보세요." : "조건에 맞는 상품이 없어요. 필터를 바꾸거나 추천 키워드를 눌러보세요.";
+        /* v26.6: 0건 스마트 구출 — 최상단 쿠팡 바로 찾기 강조 버튼 + 가장 비슷한 알뜰마켓 상품 3개 */
         empty.innerHTML = '<p class="qs-empty-head">' + head + '</p>' + hpRescueHtml(kw, qsAdCards(), "data-qs-open") + '<span class="qs-chips">' + qsKeywordChipsHtml() + '</span>';
       }
     }
@@ -3218,7 +3218,7 @@
 
   /* v25: 최근 본 상품 & 복귀 트레이는 아래 v25 블록에서 구현 (localStorage.hp_recent 최대 10개) */
 
-  /* ---------- v23: 전기세 계산기 — 하루픽 893종 소비전력(W) 자동 추출 + 품목별 평균 31종 · 2026 한전 주택용(저압) 공식 ---------- */
+  /* ---------- v23: 전기세 계산기 — 알뜰마켓 893종 소비전력(W) 자동 추출 + 품목별 평균 31종 · 2026 한전 주택용(저압) 공식 ---------- */
   const CALC_DAYS = 30;
   const CALC_TIERS = [
     { key: "solo", label: "1인 가구 (~200kWh)", base: 150 },
@@ -3370,7 +3370,7 @@
     const note = $("#calcPickNote");
     if(note){
       if(q) note.textContent = "검색 결과 " + list.length + "개" + (list.length > LIMIT ? " · 상위 " + LIMIT + "개 표시" : (list.length ? " · 모두 표시" : " · 다른 검색어(예: 전기요)를 입력해 보세요"));
-      else note.textContent = "하루픽 상품 " + commaNum(calcCatalogItems().length) + "종(소비전력 W 자동 추출) + 품목별 평균 레퍼런스 " + CALC_REFS.length + "종 · 점선 버튼은 평균치예요. 검색으로 좁혀 보세요.";
+      else note.textContent = "알뜰마켓 상품 " + commaNum(calcCatalogItems().length) + "종(소비전력 W 자동 추출) + 품목별 평균 레퍼런스 " + CALC_REFS.length + "종 · 점선 버튼은 평균치예요. 검색으로 좁혀 보세요.";
     }
   }
   function calcFillCompare(){
@@ -3378,7 +3378,7 @@
     if(!sel) return;
     const cat = calcAll.filter(x => x.src === "catalog"), refs = calcAll.filter(x => x.src === "ref");
     let html = "";
-    if(cat.length) html += '<optgroup label="하루픽 상품 (W 표기 ' + cat.length + '종)">'
+    if(cat.length) html += '<optgroup label="알뜰마켓 상품 (W 표기 ' + cat.length + '종)">'
       + cat.map(x => '<option value="' + esc(x.key) + '">' + esc(x.name.length > 26 ? x.name.slice(0, 25) + "…" : x.name) + " (" + x.w + "W)</option>").join("") + '</optgroup>';
     html += '<optgroup label="품목별 평균 레퍼런스 (' + refs.length + '종)">'
       + refs.map(x => '<option value="' + esc(x.key) + '">' + esc(x.name) + " (" + x.w + "W)</option>").join("") + '</optgroup>';
@@ -3995,16 +3995,16 @@
     });
   }
 
-  /* ============ v17: 하루픽 공유하기 (#menuShareBtn · 모바일 navigator.share → 미지원/PC는 링크 복사 + 토스트) ============ */
+  /* ============ v17: 알뜰마켓 공유하기 (#menuShareBtn · 모바일 navigator.share → 미지원/PC는 링크 복사 + 토스트) ============ */
   function isMobileShare(){
     try {
       if(navigator.maxTouchPoints > 0 && window.matchMedia && window.matchMedia("(pointer: coarse)").matches) return true;
       return /Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent || "");
     } catch(e){ return false; }
   }
-  function shareHarupick(){
+  function share알뜰마켓(){
     const url = "https://harupick.github.io/";
-    const payload = { title: "하루픽 셀렉트샵", text: "매일 발견하는 더 나은 선택. 살까 말까 고민될 때, 가격부터 단점까지 비교하고 후회 없는 선택을 하세요.", url: url };
+    const payload = { title: "알뜰마켓", text: "매일 발견하는 더 나은 선택. 살까 말까 고민될 때, 가격부터 단점까지 비교하고 후회 없는 선택을 하세요.", url: url };
     const copyFallback = () => {
       const done = ok => showToast(ok ? "링크를 복사했어요!" : url);
       if(navigator.clipboard && window.isSecureContext && navigator.clipboard.writeText){
@@ -4024,7 +4024,7 @@
   }
   function initShare(){
     const b = $("#menuShareBtn");
-    if(b) b.addEventListener("click", shareHarupick);
+    if(b) b.addEventListener("click", share알뜰마켓);
   }
 
   /* ============ v17/v26.4: 3초 맞춤 픽 (#finderTryModal · 실제 1,000종 이상 실시간 필터 · 3단계 + 결과) ============
@@ -5095,7 +5095,7 @@
       if(list.length || own.length){
         parsedBox.hidden = false;
         let t = "";
-        if(list.length) t += "하루픽 표기 단위가격: " + list.map(x => x.raw).join(" · ");
+        if(list.length) t += "알뜰마켓 표기 단위가격: " + list.map(x => x.raw).join(" · ");
         if(own.length) t += (t ? " | " : "") + "계산 결과: " + own.map(x => x.raw).join(" · ");
         parsedBox.textContent = t;
       } else {
@@ -5220,7 +5220,7 @@
     const lines = [
       "BEGIN:VCALENDAR",
       "VERSION:2.0",
-      "PRODID:-//HaruPick//Refill Reminder//KO",
+      "PRODID:-//알뜰마켓//Refill Reminder//KO",
       "CALSCALE:GREGORIAN",
       "METHOD:PUBLISH",
       "BEGIN:VEVENT",
@@ -5228,13 +5228,13 @@
       "DTSTAMP:" + stamp,
       "DTSTART;VALUE=DATE:" + start,
       "DTEND;VALUE=DATE:" + end,
-      "SUMMARY:" + icsIcsText("[하루픽] " + name + " 바꿀 날"),
-      "DESCRIPTION:" + icsIcsText(name + " 교체·리필할 때예요. 하루픽에서 가격과 단점 다시 보기: " + url),
+      "SUMMARY:" + icsIcsText("[알뜰마켓] " + name + " 바꿀 날"),
+      "DESCRIPTION:" + icsIcsText(name + " 교체·리필할 때예요. 알뜰마켓에서 가격과 단점 다시 보기: " + url),
       "URL:" + url,
       "BEGIN:VALARM",
       "TRIGGER:-P1D",
       "ACTION:DISPLAY",
-      "DESCRIPTION:" + icsIcsText("내일 " + name + " 바꿀 날이에요 (하루픽)"),
+      "DESCRIPTION:" + icsIcsText("내일 " + name + " 바꿀 날이에요 (알뜰마켓)"),
       "END:VALARM",
       "END:VEVENT",
       "END:VCALENDAR",
@@ -6479,7 +6479,7 @@ document.addEventListener("click", (e) => {
 });
 
 /* =====================================================================
-   하루픽 2세대 경량 홈 — 클라이언트 즉시 렌더러 (build_slim_demo.py 가
+   알뜰마켓 2세대 경량 홈 — 클라이언트 즉시 렌더러 (build_slim_demo.py 가
    index.html 의 메인 IIFE 끝 `})();` 직전에 주입한다. IIFE 내부 스코프
    (cards · cardById · origOrder · shelves · applySort · applyFilter …) 를 그대로 쓴다.
 

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""하루픽 정적 사이트 검증기 (Python 3 표준 라이브러리만 사용).
+"""알뜰마켓 정적 사이트 검증기 (Python 3 표준 라이브러리만 사용).
 
 실행: python3 scripts/validate.py   (repo 루트 기준)
 
@@ -21,7 +21,7 @@
  11. 홈 v13 대기업 플래그십 보호 (중복 0 + 1,200px 2단 쇼케이스): 헤더 EN/中文 제거 + 푸터 EN/中文 링크 + #viewModeBtn(PC 버전으로 보기 · viewport 1280↔device-width · hp_view_mode),
      헤더 오른쪽 꿀팁 노트(/guide/) + 찜 버튼, --container 1200px,
      #homeView = 히어로 밴드 단일 라운드 카드(.v12-home.v13-hero-band · #F7F7F5 + 1px #E6E6E2 · 16px · 풀블리드 트릭 0 · 46px/28px 타이포 · 2버튼 가로/세로)
-     = 날짜 kicker(#v12Today '<날짜> · 하루픽 셀렉션') + 1줄 정체성 헤드라인 'Less regret, Better pick.'(.v12-title · lang=en · 모바일 2줄 .v12-title-br) + 고정 신뢰선 '단점까지 고른 오늘의 셀렉션'(할인 링크 0 · 하루픽만의 차별점)
+     = 날짜 kicker(#v12Today '<날짜> · 알뜰마켓 셀렉션') + 1줄 정체성 헤드라인 'Less regret, Better pick.'(.v12-title · lang=en · 모바일 2줄 .v12-title-br) + 고정 신뢰선 '단점까지 고른 오늘의 셀렉션'(할인 링크 0 · 알뜰마켓만의 차별점)
      + 인기 칩 3개만(전기세 아끼기 → /guide/winter-heating-cost.html · 원룸 필수템 → data-sit-chip="studio" 상황 필터 · 가성비 선물 → /guide/seollal-gifts-2027.html · 오늘 할인 칩 0) + 2버튼(#guideStartBtn 영구 대형 다크 + '3초 맞춤 픽 →' #tryNowBtn → #finderTryModal)
      → 오늘의 맞대결(#heroSection, 홈 본문 상시 표시 · 7일 순환 · '홈으로' 닫기 숨김) — v59: 숨겨진 레거시 3종(#bestView·#v12DealCard·#v12Chips) 완전 제거
      → 베스트 상품 TOP 10(#v12Top10 · v15 실시간 랭킹 엔진: 실데이터 price-history 할인/리뷰증가 가산 + KST 정각 순환 · ▲/▼/NEW/— 배지 · live dot 'M/D HH:00 기준 · 매시간 갱신' · 60초 인터벌 · 1200px 2열×5행 대칭 랭킹 보드 1~5위 좌열/6~10위 우열 · 모바일 1열 · 헤더 '전체 N종 보기 →'(BUILD:COUNT:products) /all/)
@@ -36,7 +36,7 @@
  13. /all/ 전체 상품 한눈에 페이지: all/index.html 존재 · fetch('/data/products.json') 동적 렌더 ·
      외부 스크립트 라이브러리 0 · v9 에디토리얼 토큰(#141414/#F7F7F5/#E6E6E2/#2C4A6E) ·
      상·하단 공식 대가성 문구 · 검색/카테고리/정렬/토글/보기 전환 훅 · 금지어 0 · 홈 /all/ 링크
- 14. 30초 안내(4단계 온보딩 투어) + 상단 4탭 내비 보호: #guideStartBtn(영구 대형 다크 버튼 · 하루픽이 처음이신가요? /
+ 14. 30초 안내(4단계 온보딩 투어) + 상단 4탭 내비 보호: #guideStartBtn(영구 대형 다크 버튼 · 알뜰마켓이 처음이신가요? /
      고민 줄이는 법, 30초면 충분해요 →, hp_onboard_done 저장만 · .is-mini/사용법 다시 보기 없음) · #onboardModal 4단계(data-ob-step 0~3) ·
      진행 표시(1 / 4 · 프로그레스 바) · 초보자용 쉬운 말 4단계(고민될 땐, 딱 2개만 비교해요 → 싫은 건 먼저 빼고 보세요 → 한눈에 보고 편한 곳에서 사세요 → 돈 아끼는 도구도 같이 써요) ·
      단계별 딥액션(hero/filter/calc · /all/ · /guide/ 꿀팁 노트 · 텔레그램) ·
@@ -731,7 +731,7 @@ def check_site(rep: Report, data: dict):
         "color-scheme: light only", "og-cover.png?v=4", 'id="qClear"', "tabular-nums",
         'id="toTop"', "고르는 기준", "쿠팡에서 현재가 확인",
         'id="sfActiveChips"', 'id="smartFilterSheet"', 'id="fastReset"',
-        "하루픽은 판매자가 아니에요",
+        "알뜰마켓은 판매자가 아니에요",
     ]
     for s in required_snippets:
         if s not in index_text:
@@ -815,11 +815,11 @@ def check_site(rep: Report, data: dict):
         for gone in ("v11DealLink", "v11-deal-link", "v11TrustTail"):
             if gone in index_text:
                 rep.err(f"home_diet: v13 dedupe violated — trust-line deal link '{gone}' must be removed")
-        # ③ v26.1: 히어로 추천 키워드 칩 블록 제거 (검색창 · '하루픽이 처음이신가요?' 버튼만 남긴 미니멀 첫 화면)
+        # ③ v26.1: 히어로 추천 키워드 칩 블록 제거 (검색창 · '알뜰마켓이 처음이신가요?' 버튼만 남긴 미니멀 첫 화면)
         if re.search(r'<div class="v12-chips"[^>]*>', hv_html) or 'id="v12Chips"' in hv_html or 'class="v12-chip' in hv_html:
             rep.err("home_diet: v26.1 — hero popular chips block (.v12-chips/#v12Chips) must be removed from #homeView")
         if '<form class="hp26-search" id="hp26Search"' not in hv_html or 'id="guideStartBtn"' not in hv_html:
-            rep.err("home_diet: v26.1 — hero must keep the unified search (#hp26Search) and the '하루픽이 처음이신가요?' CTA (#guideStartBtn) after chip removal")
+            rep.err("home_diet: v26.1 — hero must keep the unified search (#hp26Search) and the '알뜰마켓이 처음이신가요?' CTA (#guideStartBtn) after chip removal")
         # ③-2 v59: 레거시 히어로 인기 칩(#v12Chips) + 매시간 칩 렌더러(TIME_CHIP) 완전 제거
         if 'v12Chips' in index_text or 'v12-chips' in index_text or 'v12-chip' in index_text or 'TIME_CHIP' in index_text:
             rep.err("home_diet: v59 — legacy hero chips (#v12Chips/.v12-chips/.v12-chip/TIME_CHIP) must be fully removed")
@@ -840,8 +840,8 @@ def check_site(rep: Report, data: dict):
         # ④ 영구 대형 다크 메인(#guideStartBtn) + 화이트 아웃라인(/all/) — .is-mini / '사용법 다시 보기' 완전 제거
         if hv_html.count('id="guideStartBtn"') != 1 or '<button class="guide-start" id="guideStartBtn"' not in hv_html:
             rep.err("home_diet: #homeView must render exactly one #guideStartBtn (button.guide-start)")
-        if '<span class="gs-main" id="guideStartMain">하루픽이 처음이신가요?</span>' not in hv_html:
-            rep.err("home_diet: #guideStartMain must always read '하루픽이 처음이신가요?'")
+        if '<span class="gs-main" id="guideStartMain">알뜰마켓이 처음이신가요?</span>' not in hv_html:
+            rep.err("home_diet: #guideStartMain must always read '알뜰마켓이 처음이신가요?'")
         if '<span class="gs-sub" id="guideStartSub">고민 줄이는 법, 30초면 충분해요 →</span>' not in hv_html:
             rep.err("home_diet: #guideStartSub must always read '고민 줄이는 법, 30초면 충분해요 →'")
         for gone in ("is-mini", "사용법 다시 보기", "syncGuideStart"):
@@ -878,8 +878,8 @@ def check_site(rep: Report, data: dict):
         if not hb_m or 'box-shadow' in hb_m.group(1):
             rep.err("v13_layout: .v12-home.v13-hero-band must be a single plain background card (no box-shadow bleed)")
         kick_m = re.search(r'<p class="v12-kicker" id="v12Today">(.*?)</p>', index_text)
-        if 'info.label + " · 하루픽 셀렉션"' not in index_text or not kick_m or '오늘의 셀렉션' in kick_m.group(1):
-            rep.err("v13_layout: date kicker must read '<날짜> · 하루픽 셀렉션' (v13)")
+        if 'info.label + " · 알뜰마켓 셀렉션"' not in index_text or not kick_m or '오늘의 셀렉션' in kick_m.group(1):
+            rep.err("v13_layout: date kicker must read '<날짜> · 알뜰마켓 셀렉션' (v13)")
         if '--container: 1200px;' not in index_text:
             rep.err("v13_layout: --container must be 1200px (wide desktop flagship grid)")
 
@@ -916,7 +916,7 @@ def check_site(rep: Report, data: dict):
                      'href="/guide/desk-setup-under-100k.html"', 'href="/guide/seollal-gifts-2027.html"',
                      'data-open-calc', 'data-open-unitcalc', '>전기세 계산기</h3>', '>1개 값 계산기</h3>',
                      'href="https://litt.ly/harupick_note"', 'href="https://forms.gle/VxDvQ4DoahFLjwPcA"',
-                     '가격 비교 셀렉트샵', 'class="hp26-cat hp26-cat-all" href="/all/"'):
+                     '가격 비교 알뜰마켓', 'class="hp26-cat hp26-cat-all" href="/all/"'):
             if need not in hv_html and need not in index_text:
                 rep.err(f"v26_home: required copy/hook missing: {need}")
 
@@ -1081,8 +1081,8 @@ def check_site(rep: Report, data: dict):
                      '전체 채널 모음', '유튜브 · 스레드',
                      '고객센터 · 협업 문의', '오류·상품·제휴 제보',
                      'class="ft-arrow" aria-hidden="true">→</span>',
-                     '하루픽은 판매자가 아니에요', '배송·반품은 구매처(쿠팡 등) 고객센터로',
-                     '<div class="foot-end">', '© 2026 하루픽 · 검증 상품 ',
+                     '알뜰마켓은 판매자가 아니에요', '배송·반품은 구매처(쿠팡 등) 고객센터로',
+                     '<div class="foot-end">', '© 2026 알뜰마켓 · 검증 상품 ',
                      '전체 상품 한눈에', 'English', '中文', 'id="viewModeBtn"',
                      '쿠팡 파트너스·토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.',
                      '‘순수 정보’ 표시 글에는 제휴 링크가 없으며'):
@@ -1091,7 +1091,7 @@ def check_site(rep: Report, data: dict):
         if slim.count('class="ft-arrow"') != 3:
             rep.err("slim_footer: must render exactly 3 arrow tiles")
         for gone in ('tg-card', 'tg-btn', 'foot-hub-btn', 'support-btn', 'class="support"',
-                     '하루픽 전체 채널 모음', '가격 할인 알림 받기</a>', '문의·협업 폼 열기',
+                     '알뜰마켓 전체 채널 모음', '가격 할인 알림 받기</a>', '문의·협업 폼 열기',
                      '익명 운영', '익명 · 오류·제휴 제보', '리틀리 · 유튜브·블로그', '정보 <!--BUILD:COUNT:info-->'):
             if gone in slim:
                 rep.err(f"slim_footer: old bulky footer markup still present: {gone}")
@@ -1146,15 +1146,15 @@ def check_site(rep: Report, data: dict):
                   'href="https://www.youtube.com/@harupick_note"'):
         if _need not in index_text:
             rep.err(f"footer_copy: v26.13 channel copy/link missing in index.html: {_need}")
-    rep.ok("footer_copy: 공개 페이지 '익명 운영' 0 · 구버전 '리틀리 · 유튜브·블로그' 0 · 구 채널 문구 '리틀리 · 유튜브 쇼츠 · 스레드' 0 · '유튜브 · 블로그' 0 · 신 채널 문구 '유튜브 · 스레드' + Threads/YouTube 링크 · 중단 블로그 링크 0 · copyright '© 2026 하루픽' (index/all/drops/p/guide/vs/en/zh)")
+    rep.ok("footer_copy: 공개 페이지 '익명 운영' 0 · 구버전 '리틀리 · 유튜브·블로그' 0 · 구 채널 문구 '리틀리 · 유튜브 쇼츠 · 스레드' 0 · '유튜브 · 블로그' 0 · 신 채널 문구 '유튜브 · 스레드' + Threads/YouTube 링크 · 중단 블로그 링크 0 · copyright '© 2026 알뜰마켓' (index/all/drops/p/guide/vs/en/zh)")
 
-    # v26.2.1: '하루픽이 처음이신가요?' — 초간단 3스텝 카드 온보딩 (열린 뒤에만 · 자동 팝업 0)
+    # v26.2.1: '알뜰마켓이 처음이신가요?' — 초간단 3스텝 카드 온보딩 (열린 뒤에만 · 자동 팝업 0)
     for need in (
-        'id="guideStartBtn"', "하루픽이 처음이신가요?", "고민 줄이는 법, 30초면 충분해요 →",
+        'id="guideStartBtn"', "알뜰마켓이 처음이신가요?", "고민 줄이는 법, 30초면 충분해요 →",
         "hp_onboard_done", 'store.set(ONBOARD_KEY, "1")',
         'id="onboardModal"', 'id="onboardCount"', 'id="onboardBar"', 'id="onboardProgress"',
         'id="onboardPrev"', 'id="onboardNext"', 'id="onboardSkip"', 'id="onboardBody"',
-        'id="obTitle"', '<h2 class="ob-h" id="obTitle">하루픽이 처음이신가요?</h2>',
+        'id="obTitle"', '<h2 class="ob-h" id="obTitle">알뜰마켓이 처음이신가요?</h2>',
         'aria-label="안내 진행"', 'aria-valuemax="3"',
         "const OB_STEPS = [", "function onboardSlideHtml(", "function renderOnboard(",
         "data-ob-step=", 'class="ob-step"', 'data-ob-action="',
@@ -1418,7 +1418,7 @@ def check_site(rep: Report, data: dict):
         for need in ('id="menuTitle"', '>전체 메뉴</h2>', 'id="menuBody"',
                      '>빠른 도구</h3>', 'id="menuToolsT"', '>8가지 바로가기</span>', 'id="menuToolGrid"',
                      '>처음 오셨나요?</h3>', 'id="menuStartT"',
-                     '>하루픽 소식 · 문의</h3>', 'id="menuNewsT"',
+                     '>알뜰마켓 소식 · 문의</h3>', 'id="menuNewsT"',
                      'data-menu-search', '>물건 찾기</span>', '>찾는 물건 이름을 쉽고 빠르게 검색해요</span>',
                      'data-menu-cat', '>종류별 보기</span>', '>가전·주방·생활용품을 칸별로 모아 봐요</span>',
                      'href="/all/"', '>제품 전체 보기</span>',
@@ -1432,7 +1432,7 @@ def check_site(rep: Report, data: dict):
                      'id="menuThemeStudioLi"', 'id="menuThemeStudioBtn"', 'id="menuStudioDesc"', 'data-menu-theme-studio',
                      '>화면 취향 설정</span>', 'id="menuStudioBgDot"', 'id="menuStudioAcDot"', 'aria-controls="themeStudioSheet"',
                      '>화면 설정</h3>', 'id="menuDisplayT"',
-                     'id="menuShareBtn"', '>하루픽 공유하기</span>', '>링크 복사 · 카톡·SNS</span>',
+                     'id="menuShareBtn"', '>알뜰마켓 공유하기</span>', '>링크 복사 · 카톡·SNS</span>',
                      'id="menuInstallBtn"', '>앱으로 설치하기</span>',
                      'href="https://t.me/harupick_deals"', '>텔레그램 할인 알림</span>',
                      'href="https://litt.ly/harupick_note"', '>전체 채널 모음 (리틀리)</span>', '>유튜브 · 스레드</span>',
@@ -1582,7 +1582,7 @@ def check_site(rep: Report, data: dict):
         rep.err("v17_header: old header 꿀팁 노트 (.head-guide/#headGuideBtn) must be removed (moved into .cat-nav)")
     if 'class="cat-guide" id="catGuideBtn"' not in index_text or 'margin-left: auto; align-self: center; flex: 0 0 auto;' not in index_text:
         rep.err("v17_header: .cat-guide right-aligned CSS hook missing")
-    rep.ok("onboard_tour: #guideStartBtn = permanent large dark CTA (하루픽이 처음이신가요? / 고민 줄이는 법, 30초면 충분해요 → · "
+    rep.ok("onboard_tour: #guideStartBtn = permanent large dark CTA (알뜰마켓이 처음이신가요? / 고민 줄이는 법, 30초면 충분해요 → · "
            "no .is-mini / no '사용법 다시 보기' · hp_onboard_done stored) + "
            "#onboardModal 4 steps in plain beginner words v18 (1/4 하단 검색·카테고리로 바로 찾기 → 검색 열어 보기/카테고리 열어 보기 · "
            "2/4 단점부터 보고, 싫은 건 빼고 → 조건 설정 열어 보기 · 3/4 3초 맞춤 픽으로 바로 추천받기 → 직접 해보기 = #finderTryModal · "
@@ -1593,7 +1593,7 @@ def check_site(rep: Report, data: dict):
            "#mobileBottomNav 3칸 고정 바(v15: 검색·홈·카테고리 → 카테고리 #catSheet · 검색 시트 #searchSheet · repeat(3,1fr) · fixed bottom 0 z 90 · safe-area · body padding-bottom 68px · 모바일 상단 cat-nav 전체 메뉴 1개만 · 레거시 .appbar 제거) + "
            "footer .foot-links #viewModeBtn('PC 버전으로 보기' ↔ '모바일 버전으로 보기' · viewport width=1280 ↔ device-width · localStorage.hp_view_mode 즉시 적용) + header 꿀팁 노트 button + "
            "v15.1: #menuModal = 도구·안내·소식 허브 (빠른 도구 2×2: 제품 전체 보기·조건 설정·전기세 계산·꿀팁 노트 / "
-           "처음 오셨나요?: 30초 안내 보기·오늘의 맞대결 / 하루픽 소식·문의: 텔레그램·리틀리·고객센터·PC↔모바일 토글) · "
+           "처음 오셨나요?: 30초 안내 보기·오늘의 맞대결 / 알뜰마켓 소식·문의: 텔레그램·리틀리·고객센터·PC↔모바일 토글) · "
            "카테고리 목록 0 (타일·상황 칩·카테고리 라벨 0) · "
            "#catSheet = 쇼핑 탐색 전용 시트 (상황별 빠른 선택 4칩 원룸·자취/책상·사무실/캠핑·차박/부모님 선물 → gotoSitChip + "
            "분야별 2열 타일 18개(쇼핑 17 + info) 아이콘·이름·N종·→ → gotoCategory + 하단 고정 CTA 전체 N종 /all/ · ESC/×/배경 닫힘) · "
@@ -2083,8 +2083,8 @@ def check_pwa(rep: Report):
             m = None
         if m is not None:
             expected = {
-                "name": "하루픽 셀렉트샵",
-                "short_name": "하루픽",
+                "name": "알뜰마켓",
+                "short_name": "알뜰마켓",
                 "description": "단점까지 고른 오늘의 셀렉션",
                 "start_url": "/",
                 "scope": "/",
@@ -2230,15 +2230,15 @@ def check_v17(rep: Report):
     if 'localStorage.getItem("hp_theme") === "dark"' not in head:
         rep.err("v17_theme: <head> must apply hp_theme=dark before first paint (FOUC 0)")
 
-    # 3) 하루픽 공유하기 (#menuModal · navigator.share → 미지원/PC 링크 복사 + 토스트)
-    for need in ('id="menuShareLi"', 'id="menuShareBtn"', 'data-menu-share', '>하루픽 공유하기</span>',
+    # 3) 알뜰마켓 공유하기 (#menuModal · navigator.share → 미지원/PC 링크 복사 + 토스트)
+    for need in ('id="menuShareLi"', 'id="menuShareBtn"', 'data-menu-share', '>알뜰마켓 공유하기</span>',
                  '>링크 복사 · 카톡·SNS</span>',
-                 'function isMobileShare(){', 'function shareHarupick(){', 'if(navigator.share && isMobileShare()){', 'navigator.share(payload)',
-                 'title: "하루픽 셀렉트샵"',
+                 'function isMobileShare(){', 'function share알뜰마켓(){', 'if(navigator.share && isMobileShare()){', 'navigator.share(payload)',
+                 'title: "알뜰마켓"',
                  'text: "매일 발견하는 더 나은 선택. 살까 말까 고민될 때, 가격부터 단점까지 비교하고 후회 없는 선택을 하세요."',
                  'const url = "https://harupick.github.io/";', 'url: url',
                  'err && err.name === "AbortError"',
-                 '"링크를 복사했어요!"', 'if(b) b.addEventListener("click", shareHarupick);',
+                 '"링크를 복사했어요!"', 'if(b) b.addEventListener("click", share알뜰마켓);',
                  'function initShare(){'):
         if need not in idx:
             rep.err(f"v17_share: missing: {need}")
@@ -2248,7 +2248,7 @@ def check_v17(rep: Report):
     else:
         mm_html = mm.group(0)
         if mm_html.find('id="menuShareBtn"') > mm_html.find('id="menuInstallBtn"'):
-            rep.err("v25_share: 하루픽 공유하기 tile must come before 앱으로 설치하기 tile (brief order)")
+            rep.err("v25_share: 알뜰마켓 공유하기 tile must come before 앱으로 설치하기 tile (brief order)")
         if mm_html.find('id="menuThemeStudioLi"') > mm_html.find('id="menuInstallLi"'):
             rep.err("v17_theme: 화면 취향 설정 row must come before 앱으로 설치하기 row")
 
@@ -2325,7 +2325,7 @@ def check_v17(rep: Report):
            "라이트/다크 네이티브 테마(localStorage.hp_theme · head 즉시 적용 FOUC 0 · html[data-theme=dark] 딥 차콜 #0E0E10/#161618/#1E1E22/#2A2A30/#F5F5F7/#A1A1AA/#7AA2F7/#93C5FD · "
            "#headerThemeBtn 달/해 원탭 ↔ #menuModal 2칸 라이트|다크 실시간 동기화 · meta theme-color #0E0E10↔#141414) + "
            "헤더 우측 #headerThemeBtn(찜 왼쪽) + cat-nav 우측 꿀팁 노트(#catGuideBtn → /guide/ · 추천순 바로 아래 줄) + "
-           "하루픽 공유하기(#menuShareBtn · 모바일 isMobileShare()+navigator.share title/text/url → 미지원/PC는 링크 복사 + '링크를 복사했어요!' 토스트) + "
+           "알뜰마켓 공유하기(#menuShareBtn · 모바일 isMobileShare()+navigator.share title/text/url → 미지원/PC는 링크 복사 + '링크를 복사했어요!' 토스트) + "
            "3초 맞춤 픽 체험 모달(#finderTryModal v26.3 · 1/3 카테고리 17(기본 8 + 펼침 9 + 전체 상관없어요) → 2/3 원하는 장점 8(규칙 매칭) → 3/3 예산 7구간 → 0건이면 같은 카테고리 리뷰 상위 TOP 3 정직 안내 + TOP 3 실 cards 실시간 필터 + 장점/아쉬운 점 + 같은 조건 전체 N종 보기 → budgetSel 필터 뷰 직행 + 다시 고르기 · ESC/×/배경 닫힘)")
 
 
@@ -2685,7 +2685,7 @@ def check_v20(rep: Report, data: dict):
                      '두 가전 월 전기세 비교', '한국전력 주택용 전력(저압) 요금표 참고치'):
             if need not in ch:
                 rep.err(f"v20_calc: #calcModal markup missing: {need}")
-    # v23: 하드코딩 프리셋 8종 → 하루픽 상품 W 자동 추출 + 품목별 평균 31종 레퍼런스 + 2026 한전 공식(계절·슈퍼유저)
+    # v23: 하드코딩 프리셋 8종 → 알뜰마켓 상품 W 자동 추출 + 품목별 평균 31종 레퍼런스 + 2026 한전 공식(계절·슈퍼유저)
     for need in ("const CALC_TIERS = [", "const CALC_REFS = [", "const KEPCO = {",
                  '{ key: "solo", label: "1인 가구 (~200kWh)", base: 150 }',
                  '{ key: "two",  label: "2~3인 (~350kWh)",   base: 300 }',
@@ -3115,7 +3115,7 @@ def check_v25(rep: Report, data: dict):
         rep.err(f"v25_detail: detailPage true 60 / false 940 expected (found {dp_true} / {products_n - dp_true})")
     if "<!--BUILD:COUNT:products-->1,000<!--/BUILD:COUNT:products-->" not in html:
         rep.err("v25_index: products count token must read 1,000")
-    if "실제 <!--BUILD:COUNT:products-->1,000<!--/BUILD:COUNT:products-->종 이상" not in html or "하루픽 <!--BUILD:COUNT:products-->1,000<!--/BUILD:COUNT:products-->종 이상" not in html:
+    if "실제 <!--BUILD:COUNT:products-->1,000<!--/BUILD:COUNT:products-->종 이상" not in html or "알뜰마켓 <!--BUILD:COUNT:products-->1,000<!--/BUILD:COUNT:products-->종 이상" not in html:
         rep.err("v25_index: count copy must read 1,000종 이상")
 
     # 2) 신규 도구 4종 — 마크업 + JS 훅
@@ -3157,7 +3157,7 @@ def check_v25(rep: Report, data: dict):
         mm = mm_m.group(0)
         for need in ('id="menuThemeStudioLi"', 'id="menuThemeStudioBtn"', 'id="menuStudioDesc"', 'data-menu-theme-studio',
                      'aria-controls="themeStudioSheet"', '>화면 취향 설정</span>', '>화면 설정</h3>', 'id="menuDisplayT"',
-                     '>하루픽 공유하기</span>', '>앱으로 설치하기</span>', 'sheet-close-btn'):
+                     '>알뜰마켓 공유하기</span>', '>앱으로 설치하기</span>', 'sheet-close-btn'):
             if need not in mm:
                 rep.err(f"v25_menu: #menuModal missing: {need}")
 
@@ -3459,7 +3459,7 @@ def check_v255(rep: Report, data: dict):
         t = t.group(1) if t else ""
         if len(t) > 56:
             long_t.append((f.stem, len(t)))
-        if not t.endswith("| 하루픽"):
+        if not t.endswith("| 알뜰마켓"):
             no_brand.append(f.stem)
         if " vs " in t:
             vs_n += 1
@@ -3477,7 +3477,7 @@ def check_v255(rep: Report, data: dict):
     if long_t:
         rep.err(f"v255_ptitle: titles longer than 56 chars: {long_t[:5]}")
     if no_brand:
-        rep.err(f"v255_ptitle: titles missing '| 하루픽' suffix: {no_brand[:5]}")
+        rep.err(f"v255_ptitle: titles missing '| 알뜰마켓' suffix: {no_brand[:5]}")
     if vs_no_link:
         rep.err(f"v255_ptitle: ' vs ' titles without an existing /vs/ matchup link: {vs_no_link[:6]}")
     if vs_n > 2:
@@ -3555,7 +3555,7 @@ def check_v255(rep: Report, data: dict):
 
 
 def check_v26(rep: Report, data: dict):
-    """v26 — 전체 리뉴얼: 8단 홈 · 고정 상품번호(#001~#893) · 통합 검색(하루픽 893종 → 쿠팡 더 찾아보기) ·
+    """v26 — 전체 리뉴얼: 8단 홈 · 고정 상품번호(#001~#893) · 통합 검색(알뜰마켓 893종 → 쿠팡 더 찾아보기) ·
     정직한 확인일('가격·리뷰 M/D 기준')·가격 기록 기간('데이터 수집 중 (현재 N일 기록)') · sw v26."""
     html = (ROOT / "index.html").read_text(encoding="utf-8")
     idx = index_source()
@@ -3754,7 +3754,7 @@ def check_v26(rep: Report, data: dict):
             rep.err(f"v26_home: guide section must link 6 distinct /guide/ pages (found {guides})")
         if hv.count('data-open-calc') < 1 or hv.count('data-open-unitcalc') < 1:
             rep.err("v26_home: calculator tool cards must open the electric/unit-price modals")
-        for need in ('가격 비교 셀렉트샵', '일정액의 수수료를 제공받습니다'):
+        for need in ('가격 비교 알뜰마켓', '일정액의 수수료를 제공받습니다'):
             if need not in hv:
                 rep.err(f"v26_home: brand/about section missing: {need}")
         for need in ('href="https://litt.ly/harupick_note"', 'href="https://forms.gle/VxDvQ4DoahFLjwPcA"'):
@@ -3788,7 +3788,7 @@ def check_v26(rep: Report, data: dict):
         rep.err("v261_hotfix: hero popular chips block must be removed from index.html")
     _oq, _og, _op = html.find('id="qHero"'), html.find('id="guideStartBtn"'), html.find('id="heroPickBtn"')
     if not (-1 < _oq < _og < _op):
-        rep.err("v261_hotfix: hero CTA order must be #qHero search → #guideStartBtn (하루픽이 처음이신가요?) → #heroPickBtn (3초 맞춤 픽)")
+        rep.err("v261_hotfix: hero CTA order must be #qHero search → #guideStartBtn (알뜰마켓이 처음이신가요?) → #heroPickBtn (3초 맞춤 픽)")
     if html.count('placeholder="상품명 · #042 검색"') != 3:
         rep.err(f"v261_hotfix: shortened placeholder '상품명 · #042 검색' must appear exactly 3 times (#q · #qHero · #qsInput), found {html.count('placeholder="상품명 · #042 검색"')}")
     for need in ('const heroPick = $("#heroPickBtn");', 'if(heroPick) heroPick.addEventListener("click", openFinderTry);'):
@@ -3864,7 +3864,7 @@ def check_v26(rep: Report, data: dict):
 
     rep.ok("v26: 8단 홈(브랜드·통합 검색 → TOP 5 → 맞대결 → AI 규칙 기반 추천 → 카테고리 18 → 가이드 6 → 계산 도구 2 → 브랜드·제휴) · "
            f"고정 상품번호 001~{products_n} 1,000/1,000(중복 0 · append-only) · 카드/TOP5/맞대결//p/ #번호 배지 + '가격·리뷰 M/D 기준' · "
-           "통합 검색(#qHero·#q → 하루픽 1,000종 먼저 → 쿠팡 AFFSRP 더 찾아보기, iframe 0) · ?code= 딥링크 · "
+           "통합 검색(#qHero·#q → 알뜰마켓 1,000종 먼저 → 쿠팡 AFFSRP 더 찾아보기, iframe 0) · ?code= 딥링크 · "
            f"가격 기록 정직 표기(현재 {days}일 기록) · sw harupick-pwa-v26.15 · '직전 10분' 잔존 문구 0")
 
 
@@ -4212,7 +4212,7 @@ def check_v2613(rep: Report, data: dict):
 
 def main() -> int:
     global _FAST, _BUILD_PROC, _SKIP_BUILD_CHECK
-    _ap = argparse.ArgumentParser(description="하루픽 정적 사이트 검증기")
+    _ap = argparse.ArgumentParser(description="알뜰마켓 정적 사이트 검증기")
     _ap.add_argument("--fast", action="store_true",
                      help="v26.5: 변경 없는 /p/·guide HTML 의 재파싱 스킵(내용 해시 캐시 .cache/validate_scan.json) — 검사 결과는 동일")
     _ap.add_argument("--no-build-check", action="store_true",
@@ -4220,7 +4220,7 @@ def main() -> int:
     _args = _ap.parse_args()
     _FAST = bool(_args.fast)
     _SKIP_BUILD_CHECK = bool(_args.no_build_check)
-    # v4.0 알뜰마켓 홈(index.html)은 정적 앱으로 대체 — 옛 하루픽 홈 전용 검사(v17~v26.13)는 건너뛰고
+    # v4.0 알뜰마켓 홈(index.html)은 정적 앱으로 대체 — 옛 알뜰마켓 홈 전용 검사(v17~v26.13)는 건너뛰고
     # 데이터(products.json) 전수 검사만 수행한다(2026-12-30 실서비스 전환).
     try:
         _idx_head = (ROOT / "index.html").read_text(encoding="utf-8")
@@ -4240,7 +4240,7 @@ def main() -> int:
                 print("  - " + e)
             return 1
         print("PASS (v4.0 알뜰마켓 홈 모드): products.json 스키마·카운트·제휴 링크 전수 검사 통과 "
-              "— 옛 하루픽 홈(index.html) 전용 검사는 생략")
+              "— 옛 알뜰마켓 홈(index.html) 전용 검사는 생략")
         for c in rep.checks:
             print("  - " + c)
         return 0

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""하루픽 정적 사이트 빌더 (Python 3 표준 라이브러리만 사용).
+"""알뜰마켓 정적 사이트 빌더 (Python 3 표준 라이브러리만 사용).
 
 단일 원본 data/products.json 에서 index.html 의
   - 상품 선반(전체 카드 HTML + /p/{id}.html 상세 비교 내부 링크)
@@ -74,9 +74,9 @@ WEBSITE_LD = {
     "@type": "WebSite",
     "@id": f"{SITE}/#website",
     "url": f"{SITE}/",
-    "name": "하루픽",
-    "alternateName": "하루픽 셀렉트샵",
-    "description": "생활용품·가전·식품의 가격·리뷰·단위가격·장단점을 비교해 나에게 맞는 상품 선택을 돕는 셀렉트샵",
+    "name": "알뜰마켓",
+    "alternateName": "알뜰마켓",
+    "description": "생활용품·가전·식품의 가격·리뷰·단위가격·장단점을 비교해 나에게 맞는 상품 선택을 돕는 알뜰마켓",
     "inLanguage": "ko-KR",
 }
 
@@ -255,7 +255,7 @@ def product_codes_obj(data: dict) -> dict:
         "updatedAt": data.get("updatedAt"),
         "digits": 3,
         "count": len(codes),
-        "note": "하루픽 고정 상품번호 원장 — 번호는 상품 id 에 영구 고정되며 신규 상품만 맨 뒤에 추가된다. 검색: 042 / #042 / 번호 42 · 링크: /?code=042",
+        "note": "알뜰마켓 고정 상품번호 원장 — 번호는 상품 id 에 영구 고정되며 신규 상품만 맨 뒤에 추가된다. 검색: 042 / #042 / 번호 42 · 링크: /?code=042",
         "codes": codes,
         "byId": {p["id"]: p["code"] for p in data["products"] if p.get("code")},
     }
@@ -615,7 +615,7 @@ def render_drop_sheet(data: dict, root: Path, hist: dict) -> str:
         '  <div class="modal-backdrop" data-close></div>\n'
         '  <div class="sheet drops-sheet" role="dialog" aria-modal="true" aria-labelledby="dropsTitle">\n'
         '    <header class="drops-head">\n'
-        '      <span class="drops-kicker">하루픽 가격 트래커</span>\n'
+        '      <span class="drops-kicker">알뜰마켓 가격 트래커</span>\n'
         '      <h2 class="drops-title" id="dropsTitle">오늘 내린 상품</h2>\n'
         f'      <p class="drops-sub"><b>{prev_md} → {cur_md} 비교</b> · 실제 인하 확인 <b>{total}종</b></p>\n'
         '      <button class="modal-close" type="button" data-close aria-label="닫기"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" '
@@ -628,7 +628,7 @@ def render_drop_sheet(data: dict, root: Path, hist: dict) -> str:
         '      <button class="drops-chip" type="button" data-drop-sort="price" aria-pressed="false">낮은가격순</button>\n'
         '    </div>\n'
         '    <div class="drops-list" id="dropsList" aria-label="오늘 내린 상품 목록"></div>\n'
-        f'    <p class="drops-note">하루픽 가격 기록(price-history.json)의 {prev_md}·{cur_md} 실제 관측값 기준이며, 현재 판매가와 다를 수 있어요.</p>\n'
+        f'    <p class="drops-note">알뜰마켓 가격 기록(price-history.json)의 {prev_md}·{cur_md} 실제 관측값 기준이며, 현재 판매가와 다를 수 있어요.</p>\n'
         '    <div class="modal-foot"><a class="sheet-close-btn" href="/drops/" style="text-decoration:none">전체 페이지로 보기 →</a> <button class="sheet-close-btn" type="button" data-close>닫기</button></div>\n'
         '  </div>\n'
         '</div>'
@@ -1120,7 +1120,7 @@ def render_jsonld(data: dict) -> str:
             {
                 "@type": "ItemList",
                 "@id": f"{SITE}/#products",
-                "name": f"하루픽 비교 상품 {fmt_count(counts['products'])}종 이상",
+                "name": f"알뜰마켓 비교 상품 {fmt_count(counts['products'])}종 이상",
                 "numberOfItems": counts["products"],
                 "itemListOrder": "https://schema.org/ItemListOrderAscending",
                 "itemListElement": items,
@@ -1128,7 +1128,7 @@ def render_jsonld(data: dict) -> str:
             {
                 "@type": "ItemList",
                 "@id": f"{SITE}/#articles",
-                "name": f"하루픽 절약·경제 정보 글 {counts['info']}편",
+                "name": f"알뜰마켓 절약·경제 정보 글 {counts['info']}편",
                 "numberOfItems": counts["info"],
                 "itemListElement": articles,
             },
@@ -1189,7 +1189,7 @@ def render_slim_jsonld(data: dict, top10_ids: list[str]) -> str:
             {
                 "@type": "ItemList",
                 "@id": f"{SITE}/#products",
-                "name": f"하루픽 리뷰·가격 데이터 기반 참고 TOP {len(items)} (전체 {fmt_count(counts['products'])}종 이상)",
+                "name": f"알뜰마켓 리뷰·가격 데이터 기반 참고 TOP {len(items)} (전체 {fmt_count(counts['products'])}종 이상)",
                 "numberOfItems": len(items),
                 "itemListOrder": "https://schema.org/ItemListOrderAscending",
                 "itemListElement": items,
@@ -1197,7 +1197,7 @@ def render_slim_jsonld(data: dict, top10_ids: list[str]) -> str:
             {
                 "@type": "ItemList",
                 "@id": f"{SITE}/#articles",
-                "name": f"하루픽 절약·경제 정보 글 {counts['info']}편",
+                "name": f"알뜰마켓 절약·경제 정보 글 {counts['info']}편",
                 "numberOfItems": counts["info"],
                 "itemListElement": articles,
             },
@@ -2859,13 +2859,13 @@ def render_hero_blocks(html: str, data: dict) -> str:
 
 
 # ---------------------------------------------------------------------------
-# v25.5: GA4(gtag.js) — 하루픽 웹 스트림(G-Y08EGM8ENF) 공통 태그
+# v25.5: GA4(gtag.js) — 알뜰마켓 웹 스트림(G-Y08EGM8ENF) 공통 태그
 #   · async 로드라 렌더 차단 0 · DOM 추가 0(CLS 영향 0) · 개인식별정보(PII) 파라미터 없음
 #   · 공개 HTML(index · all · p/* · guide/*)의 </head> 직전에 1회만 삽입(멱등)
 # ---------------------------------------------------------------------------
 GA4_MEASUREMENT_ID = "G-Y08EGM8ENF"
 GA4_SNIPPET = (
-    "<!-- BUILD:GA4_START · v25.5 GA4(gtag.js) 하루픽 웹 스트림 · 비동기 로드(CLS 영향 0) -->\n"
+    "<!-- BUILD:GA4_START · v25.5 GA4(gtag.js) 알뜰마켓 웹 스트림 · 비동기 로드(CLS 영향 0) -->\n"
     '<script async src="https://www.googletagmanager.com/gtag/js?id=G-Y08EGM8ENF"></script>\n'
     "<script>\n"
     "window.dataLayer = window.dataLayer || [];\n"
@@ -3052,7 +3052,7 @@ def render_drops_page(src: str, data: dict, root: Path, hist: dict) -> str:
     SITE = "https://harupick.github.io"
     og_img = f"{SITE}/{top_pct['img'].lstrip('./')}"
 
-    title = f"오늘 내린 상품 — {prev_md}→{cur_md} 가격 인하 {n}종 (관측 {compared}종 중) | 하루픽"
+    title = f"오늘 내린 상품 — {prev_md}→{cur_md} 가격 인하 {n}종 (관측 {compared}종 중) | 알뜰마켓"
     if top_diff["id"] == top_pct["id"]:
         desc = (f"{prev_md}·{cur_md} 양일 모두 가격이 기록된 {compared}종 중 {down_all}종이 내렸고, "
                 f"인하율 {pmin}% 미만 {excluded}종을 빼고 {n}종을 실었어요. "
@@ -3077,10 +3077,10 @@ def render_drops_page(src: str, data: dict, root: Path, hist: dict) -> str:
             },
         })
     q1 = "‘오늘 내린 상품’은 어떤 기준인가요?"
-    a1 = (f"하루픽이 기록한 가격 기록(price-history.json)에서 직전 관측일({prev_md})과 비교 관측일({cur_md})의 가격을 비교해, "
+    a1 = (f"알뜰마켓이 기록한 가격 기록(price-history.json)에서 직전 관측일({prev_md})과 비교 관측일({cur_md})의 가격을 비교해, "
           f"가격이 내려간 광고 상품만 모은 목록이에요. 인하율이 큰 순서이고, 인하율 {pmin}% 미만 소액 변동은 목록에서 뺐어요. "
           f"관측하지 않은 가격은 추정해서 넣지 않아요.")
-    q2 = f"{n}종이 하루픽 전체 {total:,}종 중 내린 상품 전부인가요?"
+    q2 = f"{n}종이 알뜰마켓 전체 {total:,}종 중 내린 상품 전부인가요?"
     a2_html = (f"아니에요. 두 날 모두 가격이 기록된 {compared}종만 비교할 수 있었고, 그중 {down_all}종이 내렸어요. "
                f"이 중 인하율 {pmin}% 미만 {excluded}종을 빼고 {n}종만 실었어요. "
                f"나머지는 하루만 기록됐거나 두 날 모두 기록이 없어 비교에서 빠졌어요. 기록이 쌓이면 비교 범위는 넓어집니다.")
@@ -3096,10 +3096,10 @@ def render_drops_page(src: str, data: dict, root: Path, hist: dict) -> str:
         "@graph": [
             {"@type": "CollectionPage", "@id": f"{SITE}/drops/#webpage", "url": f"{SITE}/drops/", "name": title,
              "description": desc, "inLanguage": "ko-KR", "dateModified": site_date,
-             "isPartOf": {"@type": "WebSite", "name": "하루픽 셀렉트샵", "url": f"{SITE}/"},
+             "isPartOf": {"@type": "WebSite", "name": "알뜰마켓", "url": f"{SITE}/"},
              "breadcrumb": {"@id": f"{SITE}/drops/#breadcrumb"}, "mainEntity": {"@id": f"{SITE}/drops/#itemlist"}},
             {"@type": "BreadcrumbList", "@id": f"{SITE}/drops/#breadcrumb", "itemListElement": [
-                {"@type": "ListItem", "position": 1, "name": "하루픽", "item": f"{SITE}/"},
+                {"@type": "ListItem", "position": 1, "name": "알뜰마켓", "item": f"{SITE}/"},
                 {"@type": "ListItem", "position": 2, "name": "오늘 내린 상품", "item": f"{SITE}/drops/"},
             ]},
             {"@type": "ItemList", "@id": f"{SITE}/drops/#itemlist",
@@ -3121,14 +3121,14 @@ def render_drops_page(src: str, data: dict, root: Path, hist: dict) -> str:
         f'<link rel="canonical" href="{SITE}/drops/">',
         '<link rel="icon" type="image/png" href="/img/logo.png">',
         '<meta property="og:type" content="website">',
-        '<meta property="og:site_name" content="하루픽">',
-        f'<meta property="og:title" content="{esc_attr(title[:-len(" | 하루픽")])}">',
+        '<meta property="og:site_name" content="알뜰마켓">',
+        f'<meta property="og:title" content="{esc_attr(title[:-len(" | 알뜰마켓")])}">',
         f'<meta property="og:description" content="{esc_attr(og_desc)}">',
         f'<meta property="og:url" content="{SITE}/drops/">',
         f'<meta property="og:image" content="{esc_attr(og_img)}">',
         '<meta property="og:locale" content="ko_KR">',
         '<meta name="twitter:card" content="summary_large_image">',
-        f'<meta name="twitter:title" content="{esc_attr(title[:-len(" | 하루픽")])}">',
+        f'<meta name="twitter:title" content="{esc_attr(title[:-len(" | 알뜰마켓")])}">',
         f'<meta name="twitter:description" content="{esc_attr(og_desc)}">',
         f'<meta name="twitter:image" content="{esc_attr(og_img)}">',
         '<script type="application/ld+json">',
@@ -3138,7 +3138,7 @@ def render_drops_page(src: str, data: dict, root: Path, hist: dict) -> str:
 
     crumb_block = "\n".join([
         '<nav class="crumb" aria-label="위치">',
-        f'    <a href="/">하루픽</a> <span class="sep" aria-hidden="true">/</span>',
+        f'    <a href="/">알뜰마켓</a> <span class="sep" aria-hidden="true">/</span>',
         f'    <a href="/drops/">오늘 내린 상품</a> <span class="sep" aria-hidden="true">/</span>',
         f'    <span class="cur" aria-current="page">{prev_md} → {cur_md} 비교 {n}종</span>',
         '  </nav>',
@@ -3147,10 +3147,10 @@ def render_drops_page(src: str, data: dict, root: Path, hist: dict) -> str:
     cov_pct = _pct1(compared / max(total, 1) * 100)
     down_pct = _pct1(down_all / max(compared, 1) * 100)
     hero_block = "\n".join([
-        f'    <span class="kicker">HARUPICK 가격 트래커 · {cur_date} 관측</span>',
+        f'    <span class="kicker">알뜰마켓 가격 트래커 · {cur_date} 관측</span>',
         '    <h1 id="dropsTitle">오늘 내린 상품</h1>',
-        f'    <p class="lead">하루픽 가격 기록(data/price-history.json)에서 직전 관측일({prev_md})과 비교 관측일({cur_md})의 가격을 비교해, 실제로 내려간 상품 중 인하율 {pmin}% 이상만 모았어요. 인하율이 큰 순서입니다.</p>',
-        f'    <p class="stamp">‘오늘’은 하루픽 비교 관측일 {cur_date}을 뜻해요 · 직전 관측일 {prev_date}와 비교 · 인하율 {pmin}% 이상만 · 가격 기록 {st["days"]}일({md_of(st["firstDate"])}~{md_of(st["lastDate"])})</p>',
+        f'    <p class="lead">알뜰마켓 가격 기록(data/price-history.json)에서 직전 관측일({prev_md})과 비교 관측일({cur_md})의 가격을 비교해, 실제로 내려간 상품 중 인하율 {pmin}% 이상만 모았어요. 인하율이 큰 순서입니다.</p>',
+        f'    <p class="stamp">‘오늘’은 알뜰마켓 비교 관측일 {cur_date}을 뜻해요 · 직전 관측일 {prev_date}와 비교 · 인하율 {pmin}% 이상만 · 가격 기록 {st["days"]}일({md_of(st["firstDate"])}~{md_of(st["lastDate"])})</p>',
         '    <ul class="kpis" aria-label="가격 인하 요약">',
         f'      <li class="kpi"><span class="kpi-k">인하 상품</span><b class="kpi-v">{n}종</b></li>',
         f'      <li class="kpi"><span class="kpi-k">최대 인하율</span><b class="kpi-v is-accent">-{maxpct}%</b></li>',
@@ -3159,7 +3159,7 @@ def render_drops_page(src: str, data: dict, root: Path, hist: dict) -> str:
         '    <aside class="coverage" id="coverage" aria-labelledby="covTitle">',
         '      <p class="cov-title" id="covTitle">이 숫자가 어디까지인지 먼저 알려드려요</p>',
         '      <ul>',
-        f'        <li><b>비교한 상품은 {compared}종</b> — 하루픽 전체 {total:,}종 가운데 {prev_md}·{cur_md} 두 날 모두 가격이 기록된 상품만 비교할 수 있어요. 전체의 {cov_pct}%예요.</li>',
+        f'        <li><b>비교한 상품은 {compared}종</b> — 알뜰마켓 전체 {total:,}종 가운데 {prev_md}·{cur_md} 두 날 모두 가격이 기록된 상품만 비교할 수 있어요. 전체의 {cov_pct}%예요.</li>',
         f'        <li><b>그 {compared}종 중 {down_all}종({down_pct}%)이 내렸어요</b> — 이 중 인하율 {pmin}% 미만 소액 변동 {excluded}종을 빼고 {n}종만 실었어요. {same}종은 그대로, {up}종은 올랐어요. 오른 상품은 이 표에 넣지 않았어요.</li>',
         f'        <li><span class="warn">나머지 {st["excludedTotal"]}종은 비교에서 빠졌어요</span> — {prev_md}만 기록 {st["prevOnly"]}종, {cur_md}만 기록 {st["curOnly"]}종, 두 날 모두 기록 없음 {st["neither"]}종이에요. 하루만 관측된 상품은 올랐는지 내렸는지 말할 수 없어서 ‘{n}종’은 {total:,}종 전체에서 내린 상품 수가 아닙니다.</li>',
         '      </ul>',
@@ -3183,11 +3183,11 @@ def render_drops_page(src: str, data: dict, root: Path, hist: dict) -> str:
         '    <h2 id="notesTitle">표를 읽는 법 · 계산 기준</h2>',
         '    <ul>',
         '      <li>인하율 = (이전가 − 현재가) ÷ 이전가 × 100을 소수 첫째 자리로 반올림했어요. 인하액 = 이전가 − 현재가(원 단위)예요.</li>',
-        f'      <li>이전가는 직전 관측일({prev_date}), 현재가는 비교 관측일({cur_date})에 하루픽이 기록한 가격이에요. 기록한 적 없는 가격은 추정해서 채우지 않았어요.</li>',
+        f'      <li>이전가는 직전 관측일({prev_date}), 현재가는 비교 관측일({cur_date})에 알뜰마켓이 기록한 가격이에요. 기록한 적 없는 가격은 추정해서 채우지 않았어요.</li>',
         '      <li>관측 시점·옵션·쿠폰에 따라 실제 판매가는 다를 수 있어요. 구매 전 링크에서 오늘 가격을 확인하세요.</li>',
         f'      <li>인하율 {pmin}% 이상인 상품만 표에 실어요 — {pmin}% 미만의 소액 변동은 체감하기 어려워 목록에서 뺐어요.</li>',
         f'      <li>비교 범위: {prev_md} 기록 {st["prevCount"]}종 · {cur_md} 기록 {st["curCount"]}종 → 두 날 모두 기록된 {compared}종 중 {down_all}종이 내렸어요({same}종 그대로 · {up}종 올라감). 이 중 인하율 {pmin}% 미만 {excluded}종을 빼고 {n}종을 실었어요. 나머지 {st["excludedTotal"]}종은 관측이 겹치지 않아 비교에서 빠졌어요.</li>',
-        f'      <li>하루픽 가격 기록은 현재 {st["days"]}일({st["firstDate"]}~{st["lastDate"]})치예요. 기록이 쌓일수록 비교 범위가 넓어져요.</li>',
+        f'      <li>알뜰마켓 가격 기록은 현재 {st["days"]}일({st["firstDate"]}~{st["lastDate"]})치예요. 기록이 쌓일수록 비교 범위가 넓어져요.</li>',
         '    </ul>',
         '  </section>',
     ])
@@ -3457,7 +3457,7 @@ def render_index(html: str, data: dict, root: Path, shelf_cache: dict | None = N
     html = render_hero_blocks(html, data)
     # v25.3: 날짜 kicker(#v12Today) 도 build 시점 KST 날짜로 갱신(정적 텍스트 stale 방지)
     if "<!-- BUILD:TODAY_START -->" in html:
-        html = replace_block(html, "TODAY", f'        <p class="v12-kicker" id="v12Today">{esc_text(kst_today()["label"])} · 하루픽 셀렉션</p>')
+        html = replace_block(html, "TODAY", f'        <p class="v12-kicker" id="v12Today">{esc_text(kst_today()["label"])} · 알뜰마켓 셀렉션</p>')
     # v24: #hpSlimMeta JSON + 해시 자산 링크
     metas = SLIM_META_RE.findall(html)
     if len(metas) != 1:
@@ -3811,8 +3811,8 @@ def apply_detail_page(src: str, p: dict | None) -> str:
         '<h2 id="buyTitle">쿠팡·토스에서 최신 가격 확인하기</h2>',
     )
     src = src.replace(
-        "아래 링크는 쿠팡 파트너스 제휴 링크로, 구매 시 하루픽이 일정액의 수수료를 제공받습니다.",
-        "아래 링크는 쿠팡 파트너스·토스쇼핑 쉐어링크 제휴 링크로, 구매 시 하루픽이 일정액의 수수료를 제공받습니다. 토스쇼핑 가격은 앱에서 확인할 수 있습니다.",
+        "아래 링크는 쿠팡 파트너스 제휴 링크로, 구매 시 알뜰마켓이 일정액의 수수료를 제공받습니다.",
+        "아래 링크는 쿠팡 파트너스·토스쇼핑 쉐어링크 제휴 링크로, 구매 시 알뜰마켓이 일정액의 수수료를 제공받습니다. 토스쇼핑 가격은 앱에서 확인할 수 있습니다.",
     )
 
     if "<!-- BUILD:STORE_HERO_START -->" in src:
@@ -4904,7 +4904,7 @@ def build_incremental(root: Path = ROOT, full: bool = False) -> int:
 
 
 def main(argv=None) -> int:
-    ap = argparse.ArgumentParser(description="하루픽 정적 사이트 빌더 (data/products.json → index.html·sitemap.xml·guide 링크·카탈로그 분할)")
+    ap = argparse.ArgumentParser(description="알뜰마켓 정적 사이트 빌더 (data/products.json → index.html·sitemap.xml·guide 링크·카탈로그 분할)")
     ap.add_argument("--check", action="store_true", help="전체 재생성 결과와 현재 파일이 다르면 exit 1 (증분 캐시 무시)")
     ap.add_argument("--full", action="store_true", help="증분 캐시를 무시하고 전체 재빌드")
     ap.add_argument("--fast", action="store_true",

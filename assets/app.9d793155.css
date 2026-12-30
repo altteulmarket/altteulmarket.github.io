@@ -573,7 +573,7 @@
   .f-opt:hover { border-color: var(--ink); color: var(--ink); }
   .f-opt.active { background: var(--ink); border-color: var(--ink); color: #FFFFFF; }
 
-  /* v7: electricity calculator (하루픽 시그니처) */
+  /* v7: electricity calculator (알뜰마켓 시그니처) */
   .calc-out { display: flex; align-items: center; gap: 12px 16px; flex-wrap: wrap; margin-top: 3px; padding: 12px 14px; border-radius: 14px; background: linear-gradient(135deg, #F7F7F5 0%, #F2F2EF 100%); border: 1px solid #D9DDE3; }
   .calc-main { display: flex; flex-direction: column; line-height: 1.2; }
   .calc-k { font-size: 12.5px; font-weight: 800; letter-spacing: .08em; color: var(--accent-ink); }
@@ -2119,7 +2119,7 @@
   .calc-diff { margin: 2px 0 0; font-size: 12.5px; line-height: 1.55; color: var(--sub); }
   .calc-diff b { color: var(--ink); font-weight: 700; }
   @media (max-width: 520px) { .calc-bars { padding: 10px 11px; } }
-  /* ============ v23: 전기세 계산기 — 하루픽 723종 W 자동 추출 · 평균 31종 · 2026 한전 슈퍼유저/계절 ============ */
+  /* ============ v23: 전기세 계산기 — 알뜰마켓 723종 W 자동 추출 · 평균 31종 · 2026 한전 슈퍼유저/계절 ============ */
   .calc-pick { display: flex; flex-direction: column; gap: 6px; flex: 1 1 auto; min-width: 0; }
   .calc-search { width: 100%; height: 38px; padding: 0 11px; border: 1px solid var(--line-strong); border-radius: 6px; background: var(--surface); color: var(--ink); font-size: 12.5px; font-weight: 600; -webkit-appearance: none; appearance: none; }
   .calc-search::placeholder { color: var(--muted); font-weight: 500; }
@@ -3459,7 +3459,7 @@ html.font-lg .hero-cons .hd-con { font-size: 12.5px; }
 }
 
 /* ==========================================================================
-   v25.4 — HARUPICK conversion refresh (adapted for theme · season · font-lg)
+   v25.4 — 알뜰마켓 conversion refresh (adapted for theme · season · font-lg)
    zip harupick-refresh.css 의 히어로/TOP 10 스타일을 v25.3 의 배경 테마 5종
    (white/paper/sage/blue/dark) · 포인트 컬러 · 시즌 자동(xmas 12/20~25) ·
    글자 크게(html.font-lg) 와 충돌하지 않도록 CSS 변수 기반으로 정리.
@@ -3636,7 +3636,7 @@ html.font-lg .hd-cell .hd-unit { font-size: 12.5px; }
 
 /* ==========================================================================
    v26 — 전체 리뉴얼: 8단 홈(브랜드·통합 검색 → TOP 5 → 맞대결 → AI 추천 → 카테고리 → 가이드 → 계산 도구 → 브랜드·제휴)
-   · 고정 상품번호(#042) 배지 · 확인일(가격·리뷰 M/D 기준) · 통합 검색(하루픽 893종 먼저 → 쿠팡에서 더 찾아보기)
+   · 고정 상품번호(#042) 배지 · 확인일(가격·리뷰 M/D 기준) · 통합 검색(알뜰마켓 893종 먼저 → 쿠팡에서 더 찾아보기)
    ========================================================================== */
 :root { --hp26-radius: 18px; }
 
@@ -3922,7 +3922,7 @@ html[data-theme="dark"] .qs-coupa-link { color: #FFFFFF; }
 }
 
 /* ==========================================================================
-   v26.1 — 홈 히어로 버튼 위계: ① 하루픽이 처음이신가요?(가벼운 아웃라인) → ② 3초 맞춤 픽(진한 메인 CTA)
+   v26.1 — 홈 히어로 버튼 위계: ① 알뜰마켓이 처음이신가요?(가벼운 아웃라인) → ② 3초 맞춤 픽(진한 메인 CTA)
    · 검색창 #qHero 바로 아래 · 추천 키워드 칩 제거 자리 · 360px 1줄 보장 · 터치 ≥ 48px
    ========================================================================== */
 #hp26Hero .v12-actions { display: flex; flex-direction: column; align-items: stretch; gap: 8px; width: 100%; max-width: 420px; margin: 14px auto 0; min-height: 0; }
@@ -4586,7 +4586,7 @@ html[data-theme="dark"] .dm-con .dm-pill.pass { background: var(--surface); bord
 html[data-theme="dark"] .dm-con-weak .dm-pill-txt { color: var(--sub); }
 
 /* ==========================================================================
-   v26.2.1 — 온보딩 '하루픽이 처음이신가요?' 3스텝 카드 (#onboardModal)
+   v26.2.1 — 온보딩 '알뜰마켓이 처음이신가요?' 3스텝 카드 (#onboardModal)
    · #guideStartBtn → 초간단 3스텝: 번호·이름 검색 → 장점·아쉬운 점 비교 → 나만의 화면·3초 맞춤 픽
    · 줄바꿈/닫기 쉬움 · 모바일 하단 시트(≤759) / PC 중앙 520px · 14종 테마 변수 기반
    ========================================================================== */

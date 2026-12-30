@@ -1,6 +1,6 @@
-# 하루픽 사이트 기여 가이드 (리코·코코 공통)
+# 알뜰마켓 사이트 기여 가이드 (리코·코코 공통)
 
-하루픽 사이트는 **단일 원본(`data/products.json`) → 자동 빌드(`scripts/build.py`) → 검증(`scripts/validate.py`)** 흐름으로 운영합니다.
+알뜰마켓 사이트는 **단일 원본(`data/products.json`) → 자동 빌드(`scripts/build.py`) → 검증(`scripts/validate.py`)** 흐름으로 운영합니다.
 
 ## 상품 추가·가격 수정 흐름
 

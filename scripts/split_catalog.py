@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""split_catalog.py — 하루픽 카테고리별 JSON 분할기 (1,000~5,000종 대응)
+"""split_catalog.py — 알뜰마켓 카테고리별 JSON 분할기 (1,000~5,000종 대응)
 
 단일 data/products.json (전체 상세) →
   · catalog-index.json       홈/검색/TOP 10/필터용 경량 요약 (최소 필드만)
@@ -299,7 +299,7 @@ def render_markdown(rows: list[dict], files: dict | None = None) -> str:
 
 def main(argv=None) -> int:
     here = Path(__file__).resolve().parent
-    ap = argparse.ArgumentParser(description="하루픽 카테고리별 JSON 분할기")
+    ap = argparse.ArgumentParser(description="알뜰마켓 카테고리별 JSON 분할기")
     ap.add_argument("--src", default=str(here / "input/products.json"))
     ap.add_argument("--out", default=str(here / "catalog"))
     ap.add_argument("--benchmark", action="store_true", help="120종 + 1,000/5,000종 합성 측정 리포트 생성")

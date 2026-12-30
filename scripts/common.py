@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""하루픽 1,000종 속도 개선 엔진 공통 상수·헬퍼.
+"""알뜰마켓 1,000종 속도 개선 엔진 공통 상수·헬퍼.
 
 split_catalog.py · fast_validate.py · lru_queue.py · merge_wave.py 가 함께 쓴다.
 (표준 라이브러리만 사용 — Python 3.12)

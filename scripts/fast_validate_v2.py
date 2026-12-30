@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""fast_validate_v2.py — 하루픽 2세대 초고속 링크 검증기 (Keep-Alive 풀 + 동적 워커 16~24 + --changed-only)
+"""fast_validate_v2.py — 알뜰마켓 2세대 초고속 링크 검증기 (Keep-Alive 풀 + 동적 워커 16~24 + --changed-only)
 
 1세대 `fast_validate.py`(ThreadPoolExecutor 12 + urllib.request, 요청마다 새 TLS 핸드셰이크)와
 같은 검사 항목·같은 판정 기준을 유지하면서 네트워크 계층만 2세대로 교체한다.
@@ -568,7 +568,7 @@ def _workers_arg(v: str):
 
 def main(argv=None) -> int:
     here = Path(__file__).resolve().parent
-    ap = argparse.ArgumentParser(description="하루픽 2세대 검증기 (Keep-Alive + 동적 워커 + changed-only)")
+    ap = argparse.ArgumentParser(description="알뜰마켓 2세대 검증기 (Keep-Alive + 동적 워커 + changed-only)")
     ap.add_argument("--repo", default=str(here.parent))   # v24: scripts/ 옆 = 저장소 루트
     ap.add_argument("--data", default=None)
     ap.add_argument("--cache", default=str(here / "verify_cache.json"))

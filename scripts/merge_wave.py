@@ -154,7 +154,7 @@ def normalize_candidate(cand: dict, ctx: dict, today: str) -> tuple[dict | None,
     cats = ctx["cat_labels"]
     if cat not in cats or cat == "info":
         reasons.append(f"unknown_category:{cat!r}")
-    # img: 로컬 경로가 원칙. thumb/imgUrl 이 하루픽 img/ URL 이면 로컬 경로를 유도
+    # img: 로컬 경로가 원칙. thumb/imgUrl 이 알뜰마켓 img/ URL 이면 로컬 경로를 유도
     if not isinstance(img, str) or not img.strip():
         if isinstance(img_url, str) and img_url.startswith(C.SITE + "/img/"):
             img = img_url[len(C.SITE) + 1:]
@@ -558,7 +558,7 @@ def merge_wave(
 def main(argv=None) -> int:
     here = Path(__file__).resolve().parent
     ws = here.parent.parent
-    ap = argparse.ArgumentParser(description="하루픽 Wave 후보 초고속 병합기")
+    ap = argparse.ArgumentParser(description="알뜰마켓 Wave 후보 초고속 병합기")
     ap.add_argument("--repo", default=str(ws / "work/harupick-shop-git"))
     ap.add_argument("--data", default=None, help="기본: {repo}/data/products.json (복사본 지정 가능)")
     ap.add_argument("--work-dir", default=str(ws / "work"))

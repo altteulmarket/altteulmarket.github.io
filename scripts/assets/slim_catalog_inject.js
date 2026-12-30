@@ -1,5 +1,5 @@
 /* =====================================================================
-   하루픽 2세대 경량 홈 — 클라이언트 즉시 렌더러 (build_slim_demo.py 가
+   알뜰마켓 2세대 경량 홈 — 클라이언트 즉시 렌더러 (build_slim_demo.py 가
    index.html 의 메인 IIFE 끝 `})();` 직전에 주입한다. IIFE 내부 스코프
    (cards · cardById · origOrder · shelves · applySort · applyFilter …) 를 그대로 쓴다.
 

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""하루픽 v26.5 — 한 번에 끝내는 고속 검증 진입점 (빌드 → 검증 3종 병렬).
+"""알뜰마켓 v26.5 — 한 번에 끝내는 고속 검증 진입점 (빌드 → 검증 3종 병렬).
 
 기존 순차 파이프라인:
     python3 scripts/build.py            (증분 빌드)
@@ -46,7 +46,7 @@ def _run(cmd: list[str], timeout: float | None = None) -> tuple[int, str, float]
 
 
 def main(argv=None) -> int:
-    ap = argparse.ArgumentParser(description="하루픽 고속 빌드+검증 통합 진입점 (v26.5)")
+    ap = argparse.ArgumentParser(description="알뜰마켓 고속 빌드+검증 통합 진입점 (v26.5)")
     ap.add_argument("--full", action="store_true", help="전체 재빌드(build.py --full)")
     ap.add_argument("--links", action="store_true", help="링크 네트워크 검증 포함(fast_validate_v2 --changed-only, 캐시 24h)")
     ap.add_argument("--no-build", action="store_true", help="빌드 생략 — 검증만")

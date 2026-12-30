@@ -265,7 +265,7 @@ def synthesize(data: dict, target: int) -> dict:
 
 def main(argv=None) -> int:
     here = Path(__file__).resolve().parent
-    ap = argparse.ArgumentParser(description="하루픽 순환 점검(LRU) 큐 생성기")
+    ap = argparse.ArgumentParser(description="알뜰마켓 순환 점검(LRU) 큐 생성기")
     ap.add_argument("--src", default=str(here / "input/products.json"))
     ap.add_argument("--price-history", default=str(here / "input/price-history.json"))
     ap.add_argument("--n", type=int, default=50)

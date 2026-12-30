@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""fast_validate.py — 하루픽 병렬 검증기 (ThreadPoolExecutor 12 + 24h 링크 캐시)
+"""fast_validate.py — 알뜰마켓 병렬 검증기 (ThreadPoolExecutor 12 + 24h 링크 캐시)
 
 검사 항목:
   1. 쿠팡 단축 링크 병렬 검증 — ThreadPoolExecutor(max_workers=12)
@@ -418,7 +418,7 @@ def run(args) -> int:
 def main(argv=None) -> int:
     here = Path(__file__).resolve().parent
     ws = here.parent.parent
-    ap = argparse.ArgumentParser(description="하루픽 병렬 검증기 (links + forbidden + orphans)")
+    ap = argparse.ArgumentParser(description="알뜰마켓 병렬 검증기 (links + forbidden + orphans)")
     ap.add_argument("--repo", default=str(ws / "work/harupick-shop-git"))
     ap.add_argument("--data", default=None, help="기본: {repo}/data/products.json (복사본 지정 가능)")
     ap.add_argument("--cache", default=str(here / "verify_cache.json"))

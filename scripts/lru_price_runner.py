@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""lru_price_runner.py — 하루픽 안전한 LRU 가격·리뷰 순환 점검 러너
+"""lru_price_runner.py — 알뜰마켓 안전한 LRU 가격·리뷰 순환 점검 러너
 
 `scripts/lru_queue.py`(회차당 오래된 N종 + 오늘 할인 + TOP 10 우선 선택)와 연동해
 1,000종 기준 **하루 4회(회차당 N=250)** 로 오래된 상품부터 순환 갱신하는 스케줄러.
@@ -278,7 +278,7 @@ class Runner:
 # CLI
 # ---------------------------------------------------------------------------
 def main(argv=None) -> int:
-    ap = argparse.ArgumentParser(description="하루픽 LRU 가격·리뷰 순환 점검 러너 (안전장치 포함)")
+    ap = argparse.ArgumentParser(description="알뜰마켓 LRU 가격·리뷰 순환 점검 러너 (안전장치 포함)")
     ap.add_argument("--repo", default=str(HERE.parent))   # v24: scripts/ 의 부모 = 저장소 루트
     ap.add_argument("--data", default=None, help="기본: <repo>/data/products.json")
     ap.add_argument("--price-history", default=None, help="기본: <repo>/data/price-history.json")
