@@ -1,10 +1,10 @@
 {
   "version": 1,
   "updatedAt": "2026-12-30",
-  "count": 52,
+  "count": 73,
   "readyCount": 0,
-  "heldCount": 19,
-  "appliedCount": 33,
+  "heldCount": 25,
+  "appliedCount": 48,
   "proposals": [
     {
       "code": "147",
@@ -167,6 +167,46 @@
       "applied_date": "2026-12-30"
     },
     {
+      "code": "152",
+      "id": "deskmat-yast-leather-wide",
+      "name": "야스트 가죽 데스크 매트 책상 패드 테이블 논슬립 와이드 대형 마우스 장패드, 라이트 그레이",
+      "status": "applied",
+      "change_type": "unchanged",
+      "verified": 2,
+      "first_observed_date": "2026-12-30",
+      "confirmed_date": "2026-12-30",
+      "product_id": "5597399414",
+      "match_method": "product_id",
+      "current": {
+        "price": 9700,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 15807
+      },
+      "proposed": {
+        "price": 9700,
+        "date": "2026-12-30",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 15807
+      },
+      "observation": {
+        "price": 9700,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "5597399414",
+        "productName": "야스트 가죽 데스크 매트 책상 패드 테이블 논슬립 와이드 대형 마우스 장패드"
+      },
+      "price_diff": 0,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-30T19:36:59+09:00",
+      "applied_date": "2026-12-30"
+    },
+    {
       "code": "153",
       "id": "deskorganizer-modernhouse-porta",
       "name": "모던하우스 포르타 컴팩트 책상 정리함, 아이보리, 1개",
@@ -204,6 +244,46 @@
       "reason_code": null,
       "applied": true,
       "applied_at": "2026-12-30T17:45:10+09:00",
+      "applied_date": "2026-12-30"
+    },
+    {
+      "code": "154",
+      "id": "bookend-sysmax-42300",
+      "name": "시스맥스 서랍 책꽂이 42300, 화이트",
+      "status": "applied",
+      "change_type": "unchanged",
+      "verified": 2,
+      "first_observed_date": "2026-12-30",
+      "confirmed_date": "2026-12-30",
+      "product_id": "2532098",
+      "match_method": "product_id",
+      "current": {
+        "price": 18070,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 13351
+      },
+      "proposed": {
+        "price": 18070,
+        "date": "2026-12-30",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 13351
+      },
+      "observation": {
+        "price": 18070,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "2532098",
+        "productName": "시스맥스 서랍 책꽂이 42300"
+      },
+      "price_diff": 0,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-30T19:36:59+09:00",
       "applied_date": "2026-12-30"
     },
     {
@@ -407,6 +487,46 @@
       "applied_date": "2026-12-30"
     },
     {
+      "code": "163",
+      "id": "slimdrawer-bonohouse-3tier-2",
+      "name": "보노하우스 모던 틈새 슬림 서랍장 3단, 투명, 2개",
+      "status": "applied",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-30",
+      "confirmed_date": "2026-12-30",
+      "product_id": "7751153244",
+      "match_method": "product_id",
+      "current": {
+        "price": 35810,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 2509
+      },
+      "proposed": {
+        "price": 20200,
+        "date": "2026-12-30",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 2509
+      },
+      "observation": {
+        "price": 20200,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "7751153244",
+        "productName": "보노하우스 모던 틈새 슬림 서랍장 3단"
+      },
+      "price_diff": -15610,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-30T19:36:59+09:00",
+      "applied_date": "2026-12-30"
+    },
+    {
       "code": "164",
       "id": "towel-cottoncloud-200g-5",
       "name": "코튼클라우드 호텔수건 200g 40수 코마사, 블루그레이, 5개",
@@ -564,6 +684,46 @@
       "reason_code": null,
       "applied": true,
       "applied_at": "2026-12-30T17:45:10+09:00",
+      "applied_date": "2026-12-30"
+    },
+    {
+      "code": "170",
+      "id": "topper-theriks-9zone-12cm",
+      "name": "더릭스홈 9존 토퍼 매트리스, 라벤더, 12cm",
+      "status": "applied",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2026-12-30",
+      "confirmed_date": "2026-12-30",
+      "product_id": "8284328169",
+      "match_method": "product_id",
+      "current": {
+        "price": 98010,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 16528
+      },
+      "proposed": {
+        "price": 125100,
+        "date": "2026-12-30",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 16528
+      },
+      "observation": {
+        "price": 125100,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "8284328169",
+        "productName": "더릭스홈 9존 토퍼 매트리스 메모리폼토퍼"
+      },
+      "price_diff": 27090,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-30T19:36:59+09:00",
       "applied_date": "2026-12-30"
     },
     {
@@ -727,6 +887,46 @@
       "applied_date": null
     },
     {
+      "code": "176",
+      "id": "bedpad-amante-fleece",
+      "name": "아망떼 소울메이트 장모 극세사 침대패드, 소프트핑크",
+      "status": "applied",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2026-12-30",
+      "confirmed_date": "2026-12-30",
+      "product_id": "6764152921",
+      "match_method": "product_id",
+      "current": {
+        "price": 18620,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 4210
+      },
+      "proposed": {
+        "price": 34230,
+        "date": "2026-12-30",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 4210
+      },
+      "observation": {
+        "price": 34230,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "6764152921",
+        "productName": "아망떼 소울메이트 장모 극세사 침대패드"
+      },
+      "price_diff": 15610,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-30T19:36:59+09:00",
+      "applied_date": "2026-12-30"
+    },
+    {
       "code": "177",
       "id": "mopcloth-cakecleanup-30x10",
       "name": "케이크린업 물걸레 청소포 30매, 10개",
@@ -841,6 +1041,86 @@
       },
       "price_diff": 17670,
       "reason": "가격 급변 가드: 14,820원 → 32,490원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "reason_code": "price_jump",
+      "applied": false,
+      "applied_at": null,
+      "applied_date": null
+    },
+    {
+      "code": "180",
+      "id": "mop-comet-set-2",
+      "name": "코멧 막대걸레 + 정전기 청소포 30매 4팩, 2세트",
+      "status": "applied",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-30",
+      "confirmed_date": "2026-12-30",
+      "product_id": "5171607878",
+      "match_method": "product_id",
+      "current": {
+        "price": 19380,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 6587
+      },
+      "proposed": {
+        "price": 9990,
+        "date": "2026-12-30",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 6587
+      },
+      "observation": {
+        "price": 9990,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "5171607878",
+        "productName": "코멧 막대걸레 + 정전기 청소포 30매 4팩"
+      },
+      "price_diff": -9390,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-30T19:36:59+09:00",
+      "applied_date": "2026-12-30"
+    },
+    {
+      "code": "183",
+      "id": "glasstissue-scart-30x20",
+      "name": "스카트 유리거울 이지앤퀵 청소티슈 30p, 20개",
+      "status": "held_review_required",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-30",
+      "confirmed_date": "2026-12-30",
+      "product_id": "8902083331",
+      "match_method": "product_id",
+      "current": {
+        "price": 42660,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 5385
+      },
+      "proposed": {
+        "price": 5400,
+        "date": "2026-12-30",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 5385
+      },
+      "observation": {
+        "price": 5400,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "8902083331",
+        "productName": "스카트 유리거울 이지앤퀵 청소티슈 30p"
+      },
+      "price_diff": -37260,
+      "reason": "가격 급변 가드: 42,660원 → 5,400원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
       "reason_code": "price_jump",
       "applied": false,
       "applied_at": null,
@@ -1125,6 +1405,46 @@
       "applied": false,
       "applied_at": null,
       "applied_date": null
+    },
+    {
+      "code": "191",
+      "id": "rice-ottogi-white-210x36",
+      "name": "오뚜기 오뚜기밥 흰밥, 210g, 36개",
+      "status": "applied",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-30",
+      "confirmed_date": "2026-12-30",
+      "product_id": "9052582961",
+      "match_method": "product_id",
+      "current": {
+        "price": 30500,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 900896
+      },
+      "proposed": {
+        "price": 21810,
+        "date": "2026-12-30",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 900896
+      },
+      "observation": {
+        "price": 21810,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "9052582961",
+        "productName": "오뚜기 흰밥"
+      },
+      "price_diff": -8690,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-30T19:36:59+09:00",
+      "applied_date": "2026-12-30"
     },
     {
       "code": "193",
@@ -1567,6 +1887,46 @@
       "applied_date": "2026-12-30"
     },
     {
+      "code": "214",
+      "id": "hipass-tipass-tl720c",
+      "name": "티패스 무선 하이패스 단말기 TL-720C, 화이트, 단품",
+      "status": "applied",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2026-12-30",
+      "confirmed_date": "2026-12-30",
+      "product_id": "1369895229",
+      "match_method": "product_id",
+      "current": {
+        "price": 40540,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 8276
+      },
+      "proposed": {
+        "price": 42810,
+        "date": "2026-12-30",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 8276
+      },
+      "observation": {
+        "price": 42810,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "1369895229",
+        "productName": "티패스 무선 하이패스 단말기 TL-720C"
+      },
+      "price_diff": 2270,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-30T19:36:59+09:00",
+      "applied_date": "2026-12-30"
+    },
+    {
       "code": "216",
       "id": "filter-hanil-c143-3",
       "name": "한일 활성탄 자동차 에어컨필터, c143, 3개",
@@ -1604,6 +1964,46 @@
       "reason_code": null,
       "applied": true,
       "applied_at": "2026-12-30T17:45:10+09:00",
+      "applied_date": "2026-12-30"
+    },
+    {
+      "code": "218",
+      "id": "towel-terryfarmer-200g-white-20",
+      "name": "테리파머 호텔 수건 200g 30수 면사, 화이트, 20개",
+      "status": "applied",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-30",
+      "confirmed_date": "2026-12-30",
+      "product_id": "1376984966",
+      "match_method": "product_id",
+      "current": {
+        "price": 54910,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 18402
+      },
+      "proposed": {
+        "price": 30580,
+        "date": "2026-12-30",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 18402
+      },
+      "observation": {
+        "price": 30580,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "1376984966",
+        "productName": "테리파머 호텔 수건 200g 30수 면사"
+      },
+      "price_diff": -24330,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-30T19:36:59+09:00",
       "applied_date": "2026-12-30"
     },
     {
@@ -1647,6 +2047,46 @@
       "applied_date": "2026-12-30"
     },
     {
+      "code": "222",
+      "id": "towel-cottonharmony-200g-pink-5",
+      "name": "코튼하모니 호텔수건 200g 40수 코마사, 캔디핑크, 5개",
+      "status": "held_review_required",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2026-12-30",
+      "confirmed_date": "2026-12-30",
+      "product_id": "8518591412",
+      "match_method": "product_id",
+      "current": {
+        "price": 20320,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 4190
+      },
+      "proposed": {
+        "price": 40640,
+        "date": "2026-12-30",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 4190
+      },
+      "observation": {
+        "price": 40640,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "8518591412",
+        "productName": "코튼하모니 패턴수건 200g 40수 코마사"
+      },
+      "price_diff": 20320,
+      "reason": "가격 급변 가드: 20,320원 → 40,640원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "reason_code": "price_jump",
+      "applied": false,
+      "applied_at": null,
+      "applied_date": null
+    },
+    {
       "code": "224",
       "id": "showerfilter-puresome-vita-3",
       "name": "퓨어썸 비타 샤워기 리필필터, 3개, 플라워가든향",
@@ -1687,6 +2127,86 @@
       "applied_date": null
     },
     {
+      "code": "225",
+      "id": "showerhead-daelimbas-waterboost-5",
+      "name": "대림바스 수압상승 샤워헤드, 5개, 크롬",
+      "status": "held_review_required",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-30",
+      "confirmed_date": "2026-12-30",
+      "product_id": "7475503400",
+      "match_method": "product_id",
+      "current": {
+        "price": 49500,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 3891
+      },
+      "proposed": {
+        "price": 10900,
+        "date": "2026-12-30",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 3891
+      },
+      "observation": {
+        "price": 10900,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "7475503400",
+        "productName": "대림바스 수압상승 샤워헤드"
+      },
+      "price_diff": -38600,
+      "reason": "가격 급변 가드: 49,500원 → 10,900원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "reason_code": "price_jump",
+      "applied": false,
+      "applied_at": null,
+      "applied_date": null
+    },
+    {
+      "code": "226",
+      "id": "hygrometer-novalliving-ml0758",
+      "name": "노바리빙 디지털 온습도계 ML0758, 블랙, 1개",
+      "status": "applied",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2026-12-30",
+      "confirmed_date": "2026-12-30",
+      "product_id": "136808537",
+      "match_method": "product_id",
+      "current": {
+        "price": 15200,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 5469
+      },
+      "proposed": {
+        "price": 16580,
+        "date": "2026-12-30",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 5469
+      },
+      "observation": {
+        "price": 16580,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "136808537",
+        "productName": "노바리빙 디지털 온습도계 ML0758"
+      },
+      "price_diff": 1380,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-30T19:36:59+09:00",
+      "applied_date": "2026-12-30"
+    },
+    {
       "code": "227",
       "id": "bathmat-dailylike-otter",
       "name": "데일리라이크 디자인 발매트, 위드 미 01 Otter",
@@ -1724,6 +2244,46 @@
       "reason_code": null,
       "applied": true,
       "applied_at": "2026-12-30T17:45:10+09:00",
+      "applied_date": "2026-12-30"
+    },
+    {
+      "code": "229",
+      "id": "bathmat-compoliving-90x150-sky",
+      "name": "컴포리빙 욕실 욕조 현관 미끄럼방지매트 일반 90 x 150 cm, 하늘, 1개",
+      "status": "applied",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2026-12-30",
+      "confirmed_date": "2026-12-30",
+      "product_id": "7375803434",
+      "match_method": "product_id",
+      "current": {
+        "price": 23330,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 1260
+      },
+      "proposed": {
+        "price": 23570,
+        "date": "2026-12-30",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 1260
+      },
+      "observation": {
+        "price": 23570,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "7375803434",
+        "productName": "컴포리빙 욕실 욕조 현관 미끄럼방지매트 일반 90 x 150 cm"
+      },
+      "price_diff": 240,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-30T19:36:59+09:00",
       "applied_date": "2026-12-30"
     },
     {
@@ -1801,6 +2361,46 @@
       },
       "price_diff": -46500,
       "reason": "가격 급변 가드: 56,000원 → 9,500원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "reason_code": "price_jump",
+      "applied": false,
+      "applied_at": null,
+      "applied_date": null
+    },
+    {
+      "code": "236",
+      "id": "tissueholder-spiderlock-shelf-2",
+      "name": "스파이더락 스마트접착 논슬립 선반 휴지걸이, 실버, 2개",
+      "status": "held_review_required",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-30",
+      "confirmed_date": "2026-12-30",
+      "product_id": "6595007926",
+      "match_method": "product_id",
+      "current": {
+        "price": 29800,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 1619
+      },
+      "proposed": {
+        "price": 14900,
+        "date": "2026-12-30",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 1619
+      },
+      "observation": {
+        "price": 14900,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "6595007926",
+        "productName": "스파이더락 스마트접착 논슬립 선반 휴지걸이"
+      },
+      "price_diff": -14900,
+      "reason": "가격 급변 가드: 29,800원 → 14,900원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
       "reason_code": "price_jump",
       "applied": false,
       "applied_at": null,
@@ -2081,6 +2681,246 @@
       },
       "price_diff": -23460,
       "reason": "가격 급변 가드: 35,180원 → 11,720원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "reason_code": "price_jump",
+      "applied": false,
+      "applied_at": null,
+      "applied_date": null
+    },
+    {
+      "code": "249",
+      "id": "bulb-blinglight-20w-daylight-50",
+      "name": "블링라이트 JS 삼파장 전구 20W, 주광색, 50개",
+      "status": "held_review_required",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-30",
+      "confirmed_date": "2026-12-30",
+      "product_id": "9083988287",
+      "match_method": "product_id",
+      "current": {
+        "price": 85250,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 5480
+      },
+      "proposed": {
+        "price": 41700,
+        "date": "2026-12-30",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 5480
+      },
+      "observation": {
+        "price": 41700,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "9083988287",
+        "productName": "블링라이트 JS 삼파장 전구 20W"
+      },
+      "price_diff": -43550,
+      "reason": "가격 급변 가드: 85,250원 → 41,700원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "reason_code": "price_jump",
+      "applied": false,
+      "applied_at": null,
+      "applied_date": null
+    },
+    {
+      "code": "250",
+      "id": "bedpad-bordrae-quilted-snow",
+      "name": "보드래 순면 누빔패드, 스노우",
+      "status": "applied",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2026-12-30",
+      "confirmed_date": "2026-12-30",
+      "product_id": "6944396",
+      "match_method": "product_id",
+      "current": {
+        "price": 19360,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 5754
+      },
+      "proposed": {
+        "price": 20570,
+        "date": "2026-12-30",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 5754
+      },
+      "observation": {
+        "price": 20570,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "6944396",
+        "productName": "보드래 순면 누빔패드"
+      },
+      "price_diff": 1210,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-30T19:36:59+09:00",
+      "applied_date": "2026-12-30"
+    },
+    {
+      "code": "251",
+      "id": "bedpad-matila-fixedband-ivory",
+      "name": "마틸라 스테이 고정밴드 침대패드, 아이보리",
+      "status": "applied",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2026-12-30",
+      "confirmed_date": "2026-12-30",
+      "product_id": "7905028276",
+      "match_method": "product_id",
+      "current": {
+        "price": 23920,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 3930
+      },
+      "proposed": {
+        "price": 39920,
+        "date": "2026-12-30",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 3930
+      },
+      "observation": {
+        "price": 39920,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "7905028276",
+        "productName": "마틸라 스테이 고정밴드 침대패드"
+      },
+      "price_diff": 16000,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-30T19:36:59+09:00",
+      "applied_date": "2026-12-30"
+    },
+    {
+      "code": "253",
+      "id": "pillowcover-miloandgaebi-dino",
+      "name": "밀로앤개비 애착 동물베개 커버 + 마이크로 베개솜 세트, 딜런(공룡)",
+      "status": "applied",
+      "change_type": "unchanged",
+      "verified": 2,
+      "first_observed_date": "2026-12-30",
+      "confirmed_date": "2026-12-30",
+      "product_id": "4896786122",
+      "match_method": "product_id",
+      "current": {
+        "price": 35340,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 2030
+      },
+      "proposed": {
+        "price": 35340,
+        "date": "2026-12-30",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 2030
+      },
+      "observation": {
+        "price": 35340,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "4896786122",
+        "productName": "밀로앤개비 애착 동물베개 커버 + 마이크로 베개솜 세트"
+      },
+      "price_diff": 0,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-30T19:36:59+09:00",
+      "applied_date": "2026-12-30"
+    },
+    {
+      "code": "254",
+      "id": "mattress-sensemom-signature9",
+      "name": "센스맘 라돈불검출 뉴 시그니처9 매트리스",
+      "status": "applied",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2026-12-30",
+      "confirmed_date": "2026-12-30",
+      "product_id": "7090790171",
+      "match_method": "product_id",
+      "current": {
+        "price": 110670,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 2940
+      },
+      "proposed": {
+        "price": 129000,
+        "date": "2026-12-30",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 2940
+      },
+      "observation": {
+        "price": 129000,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "7090790171",
+        "productName": "센스맘 라돈불검출 뉴 시그니처9 매트리스"
+      },
+      "price_diff": 18330,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-30T19:36:59+09:00",
+      "applied_date": "2026-12-30"
+    },
+    {
+      "code": "255",
+      "id": "stool-katz-folding-xl-10",
+      "name": "가쯔 다용도 콤팩트 스툴 접이식 의자 XL 2p, 라이트 그레이, 10개",
+      "status": "held_review_required",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-30",
+      "confirmed_date": "2026-12-30",
+      "product_id": "6613277932",
+      "match_method": "product_id",
+      "current": {
+        "price": 111200,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 4430
+      },
+      "proposed": {
+        "price": 23650,
+        "date": "2026-12-30",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 4430
+      },
+      "observation": {
+        "price": 23650,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "6613277932",
+        "productName": "가쯔 다용도 콤팩트 스툴 접이식 의자 XL 2p"
+      },
+      "price_diff": -87550,
+      "reason": "가격 급변 가드: 111,200원 → 23,650원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
       "reason_code": "price_jump",
       "applied": false,
       "applied_at": null,
