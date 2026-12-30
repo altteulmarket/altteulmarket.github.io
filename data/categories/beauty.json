@@ -2,7 +2,7 @@
   "schema": "harupick.category",
   "version": 1,
   "site": "https://altteulmarket.github.io",
-  "updatedAt": "2026-12-30",
+  "updatedAt": "2026-12-31",
   "category": {
     "id": "beauty",
     "label": "뷰티·헤어·바디",
@@ -14,9 +14,9 @@
       "피부 타입 — 보습크림(아토베리어365)·약산성 세안폼·알로에 수딩젤은 피부 타입에 맞춰 고르세요.",
       "호불호·소모 — 염색제 4개·파우더팩트 6개·선크림 3개는 쓰는 속도와 향·색상 호불호를 먼저 따져 보세요."
     ],
-    "count": 79
+    "count": 81
   },
-  "count": 79,
+  "count": 81,
   "order": [
     "hairdye-miseenscene-hellobubble-4",
     "shampoo-kerasys-perfume-980x15",
@@ -96,7 +96,9 @@
     "handsoup-ikekkeut-lemon-45l-2",
     "cetaphil-moisturizing-lotion",
     "senka-perfect-whip-facial-wash-fa",
-    "dove-beauty-cream-bar-soap"
+    "dove-beauty-cream-bar-soap",
+    "raonne-black-argan-hair-oil",
+    "kamill-hand-nail-cream-classic"
   ],
   "items": [
     {
@@ -4881,6 +4883,130 @@
       "code": "1018",
       "productId": "8059755411",
       "itemId": "27923704185"
+    },
+    {
+      "id": "raonne-black-argan-hair-oil",
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "name": "[비건뷰티] 라온느 블랙 아르간 헤어오일",
+      "brand": "라온느",
+      "price": 12900,
+      "priceText": "12,900원",
+      "unitPrice": "",
+      "reviews": 0,
+      "fit": "블랙 아르간 오일을 담은 라온느 블랙 아르간 헤어오일이에요.",
+      "con": "단점: 용량 표기가 없어 100ml당 가격을 가늠하기 어려움 · 패스: 헤어 미스트를 찾으면",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=8556550115&itemId=23703269127&vendorItemId=3031287626&traceid=V0-143-f3cbcc48474a8e64&pt=0&slot=14",
+      "img": "img/raonne-black-argan-hair-oil.jpg",
+      "imgUrl": "https://altteulmarket.github.io/img/raonne-black-argan-hair-oil.jpg",
+      "updatedAt": "2026-12-31",
+      "tags": [
+        "빠른배송",
+        "라온느",
+        "아르간오일",
+        "헤어오일",
+        "비건뷰티"
+      ],
+      "band": "low",
+      "search": "라온느 블랙 아르간 헤어오일",
+      "meta": "빠른배송 · 12월 31일 기준",
+      "imgAlt": "[비건뷰티] 라온느 블랙 아르간 헤어오일",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 현재가 확인",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=8556550115&itemId=23703269127&vendorItemId=3031287626&traceid=V0-143-f3cbcc48474a8e64&pt=0&slot=14",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "code": "1033",
+      "productId": "8556550115",
+      "itemId": "23703269127"
+    },
+    {
+      "id": "kamill-hand-nail-cream-classic",
+      "cat": "beauty",
+      "catLabel": "뷰티·헤어·바디",
+      "kind": "ad",
+      "name": "카밀 핸드 앤 네일 크림 클래식",
+      "brand": "카밀",
+      "price": 9010,
+      "priceText": "9,010원",
+      "unitPrice": "",
+      "reviews": 0,
+      "fit": "건조한 손과 손톱에 발라 주는 카밀 핸드 앤 네일 크림 클래식이에요.",
+      "con": "단점: 용량·개수 표기가 없어 100ml당 가격을 가늠하기 어려움 · 패스: 무향 핸드크림을 찾으면",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=9727610179&itemId=26571328841&vendorItemId=85072867800&traceid=V0-113-7b0edb3418755532&pt=0&slot=28",
+      "img": "img/kamill-hand-nail-cream-classic.jpg",
+      "imgUrl": "https://altteulmarket.github.io/img/kamill-hand-nail-cream-classic.jpg",
+      "updatedAt": "2026-12-31",
+      "tags": [
+        "빠른배송",
+        "카밀",
+        "핸드크림",
+        "네일크림",
+        "클래식"
+      ],
+      "band": "low",
+      "search": "카밀 핸드 앤 네일 크림 클래식",
+      "meta": "빠른배송 · 12월 31일 기준",
+      "imgAlt": "카밀 핸드 앤 네일 크림 클래식",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 현재가 확인",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=9727610179&itemId=26571328841&vendorItemId=85072867800&traceid=V0-113-7b0edb3418755532&pt=0&slot=28",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "code": "1034",
+      "productId": "9727610179",
+      "itemId": "26571328841"
     }
   ]
 }

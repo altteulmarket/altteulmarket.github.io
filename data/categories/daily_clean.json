@@ -2,7 +2,7 @@
   "schema": "harupick.category",
   "version": 1,
   "site": "https://altteulmarket.github.io",
-  "updatedAt": "2026-12-30",
+  "updatedAt": "2026-12-31",
   "category": {
     "id": "daily_clean",
     "label": "생필품·청소·세탁",
@@ -17,9 +17,9 @@
       "청소기 흡입력·무게 — 유선 MC607B 13,000Pa·2kg, 무선 WL05 6,000Pa·0.65kg·최대 20분.",
       "보관·관리 — 세제 2.5L×4개(10L)·화장지 30롤 보관 부피, 로봇청소기 먼지통·걸레 비움 확인."
     ],
-    "count": 116
+    "count": 118
   },
-  "count": 116,
+  "count": 118,
   "order": [
     "mc607b",
     "wl05",
@@ -136,7 +136,9 @@
     "sodiumpercarbonate-tamsa-bucket-5kg-4",
     "persil-deepclean-lavender-gel-max-drum-refill",
     "comet-magic-block-medium-100",
-    "comet-home-color-catcher-sheet-200"
+    "comet-home-color-catcher-sheet-200",
+    "tamsa-calcium-chloride-snow-melt",
+    "scotchbrite-baking-soda-cleanstick-sheet-40p"
   ],
   "items": [
     {
@@ -7094,6 +7096,130 @@
       "code": "1003",
       "productId": "7755865565",
       "itemId": "20903368185"
+    },
+    {
+      "id": "tamsa-calcium-chloride-snow-melt",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "탐사 순도74% 제설용 염화칼슘",
+      "brand": "탐사",
+      "price": 8390,
+      "priceText": "8,390원",
+      "unitPrice": "",
+      "reviews": 0,
+      "fit": "겨울철 눈과 얼어붙은 길을 녹이는 탐사 순도 74% 제설용 염화칼슘이에요.",
+      "con": "단점: 중량 표기가 없어 1kg당 가격을 가늠하기 어려움 · 패스: 친환경 제설제를 찾으면",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=7746232869&itemId=20853498062&vendorItemId=87921019527&traceid=V0-113-5857f44da83983e2&pt=0&slot=14",
+      "img": "img/tamsa-calcium-chloride-snow-melt.jpg",
+      "imgUrl": "https://altteulmarket.github.io/img/tamsa-calcium-chloride-snow-melt.jpg",
+      "updatedAt": "2026-12-31",
+      "tags": [
+        "빠른배송",
+        "탐사",
+        "제설제",
+        "염화칼슘",
+        "겨울철"
+      ],
+      "band": "low",
+      "search": "탐사 순도74% 제설용 염화칼슘",
+      "meta": "빠른배송 · 12월 31일 기준",
+      "imgAlt": "탐사 순도74% 제설용 염화칼슘",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 현재가 확인",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=7746232869&itemId=20853498062&vendorItemId=87921019527&traceid=V0-113-5857f44da83983e2&pt=0&slot=14",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "1021",
+      "productId": "7746232869",
+      "itemId": "20853498062"
+    },
+    {
+      "id": "scotchbrite-baking-soda-cleanstick-sheet-40p",
+      "cat": "daily_clean",
+      "catLabel": "생필품·청소·세탁",
+      "kind": "ad",
+      "name": "스카치브라이트 베이킹소다 톡톡 크린스틱 시트타입 본품 보라색 40p",
+      "brand": "스카치브라이트",
+      "price": 11400,
+      "priceText": "11,400원",
+      "unitPrice": "40개 · 1개당 285원",
+      "reviews": 0,
+      "fit": "물 없이 톡톡 문질러 싱크대·욕실을 닦는 스카치브라이트 베이킹소다 톡톡 크린스틱 시트타입 40p예요.",
+      "con": "단점: 시트타입이라 찌든 기름때는 세제가 함께 필요할 수 있음 · 패스: 스프레이형 클리너를 찾으면",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=1282841892&itemId=24663465146&vendorItemId=93584436379&traceid=V0-113-6a2b7df85c93254b&pt=0&slot=51",
+      "img": "img/scotchbrite-baking-soda-cleanstick-sheet-40p.jpg",
+      "imgUrl": "https://altteulmarket.github.io/img/scotchbrite-baking-soda-cleanstick-sheet-40p.jpg",
+      "updatedAt": "2026-12-31",
+      "tags": [
+        "빠른배송",
+        "스카치브라이트",
+        "베이킹소다",
+        "크린스틱",
+        "40p"
+      ],
+      "band": "low",
+      "search": "스카치브라이트 베이킹소다 톡톡 크린스틱 시트타입 40p",
+      "meta": "빠른배송 · 12월 31일 기준",
+      "imgAlt": "스카치브라이트 베이킹소다 톡톡 크린스틱 시트타입 본품 보라색 40p",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 현재가 확인",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=1282841892&itemId=24663465146&vendorItemId=93584436379&traceid=V0-113-6a2b7df85c93254b&pt=0&slot=51",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "1022",
+      "productId": "1282841892",
+      "itemId": "24663465146"
     }
   ]
 }

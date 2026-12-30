@@ -2,7 +2,7 @@
   "schema": "harupick.category",
   "version": 1,
   "site": "https://altteulmarket.github.io",
-  "updatedAt": "2026-12-26",
+  "updatedAt": "2026-12-31",
   "category": {
     "id": "sports",
     "label": "스포츠·홈트",
@@ -14,9 +14,9 @@
       "사이즈·착용 — 헬스장갑·양말 5족 세트·안면 쿨마스크는 사이즈와 착용감을 먼저 따져 보세요.",
       "묶음 단위가격 — 캡가드 10p×2, 양말 10세트, 요가블럭 8개, 골프공 12개입은 1개당 가격을 비교."
     ],
-    "count": 37
+    "count": 38
   },
-  "count": 37,
+  "count": 38,
   "order": [
     "facemask-blackyak-cool-3",
     "socks-puma-cushion-10sets",
@@ -54,7 +54,8 @@
     "badminton-smash-carbon-68g-6",
     "protein-shake-cellox-lactofree-72",
     "sneakers-lecaf-torino-le4r001",
-    "yogashirt-nokjok-amber-short"
+    "yogashirt-nokjok-amber-short",
+    "comet-outdoor-nonslip-chain-crampons"
   ],
   "items": [
     {
@@ -2291,6 +2292,66 @@
       "code": "984",
       "productId": "4387301566",
       "itemId": "5195697463"
+    },
+    {
+      "id": "comet-outdoor-nonslip-chain-crampons",
+      "cat": "sports",
+      "catLabel": "스포츠·홈트",
+      "kind": "ad",
+      "name": "코멧 아웃도어 논슬립 체인 아이젠",
+      "brand": "코멧",
+      "price": 14990,
+      "priceText": "14,990원",
+      "unitPrice": "",
+      "reviews": 0,
+      "fit": "눈·빙판을 걸을 때 신발에 씌워 미끄러짐을 줄이는 코멧 아웃도어 논슬립 체인 아이젠이에요.",
+      "con": "단점: 사이즈 표기가 없어 신발 크기에 맞는지 확인해야 함 · 패스: 등산화 전용 아이젠을 찾으면",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=6124286333&itemId=11631431308&vendorItemId=78905998575&traceid=V0-113-839546b233b9b206&pt=0&slot=33",
+      "img": "img/comet-outdoor-nonslip-chain-crampons.jpg",
+      "imgUrl": "https://altteulmarket.github.io/img/comet-outdoor-nonslip-chain-crampons.jpg",
+      "updatedAt": "2026-12-31",
+      "tags": [
+        "빠른배송",
+        "코멧",
+        "아이젠",
+        "체인아이젠",
+        "논슬립"
+      ],
+      "band": "low",
+      "search": "코멧 아웃도어 논슬립 체인 아이젠",
+      "meta": "빠른배송 · 12월 31일 기준",
+      "imgAlt": "코멧 아웃도어 논슬립 체인 아이젠",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 현재가 확인",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=6124286333&itemId=11631431308&vendorItemId=78905998575&traceid=V0-113-839546b233b9b206&pt=0&slot=33",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "camping",
+        "studio"
+      ],
+      "code": "1039",
+      "productId": "6124286333",
+      "itemId": "11631431308"
     }
   ]
 }

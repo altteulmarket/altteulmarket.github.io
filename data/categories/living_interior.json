@@ -2,7 +2,7 @@
   "schema": "harupick.category",
   "version": 1,
   "site": "https://altteulmarket.github.io",
-  "updatedAt": "2026-12-30",
+  "updatedAt": "2026-12-31",
   "category": {
     "id": "living_interior",
     "label": "욕실·수납·인테리어",
@@ -14,9 +14,9 @@
       "설치 폭·수납 — 이동식 틈새 선반은 놓을 자리 폭을 먼저 재고, 커튼·이불은 길이를 확인.",
       "조명·전원 — 캔들워머는 할로겐 전구 35W 발열, 무드등은 충전식·리모컨 여부를 확인."
     ],
-    "count": 119
+    "count": 121
   },
-  "count": 119,
+  "count": 121,
   "order": [
     "shower-kometh",
     "shelf-janbio",
@@ -136,7 +136,9 @@
     "floss-sistema-sponge-40m-30",
     "jeilbas-showerhose-pvc",
     "comet-home-basic-stand-hanger",
-    "homeplanet-silent-wallclock-300"
+    "homeplanet-silent-wallclock-300",
+    "milston-window-insulation-vinyl",
+    "glangan-nonslip-bathroom-slippers-men"
   ],
   "items": [
     {
@@ -7061,6 +7063,128 @@
       "code": "1011",
       "productId": "7414945933",
       "itemId": "19221027811"
+    },
+    {
+      "id": "milston-window-insulation-vinyl",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
+      "kind": "ad",
+      "name": "밀스턴 초강력 외풍차단 창문 방풍비닐",
+      "brand": "밀스턴",
+      "price": 14900,
+      "priceText": "14,900원",
+      "unitPrice": "",
+      "reviews": 0,
+      "fit": "창문에 붙여 겨울철 외풍을 막는 밀스턴 초강력 외풍차단 창문 방풍비닐이에요.",
+      "con": "단점: 표기된 크기가 없어 창문 규격에 맞는지 확인해야 함 · 패스: 이미 이중창·단열필름을 붙였으면",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=6795362843&itemId=16021948552&vendorItemId=96138401233&traceid=V0-143-87dcb3527c75886c&pt=0&slot=15",
+      "img": "img/milston-window-insulation-vinyl.jpg",
+      "imgUrl": "https://altteulmarket.github.io/img/milston-window-insulation-vinyl.jpg",
+      "updatedAt": "2026-12-31",
+      "tags": [
+        "빠른배송",
+        "밀스턴",
+        "방풍비닐",
+        "외풍차단",
+        "단열"
+      ],
+      "band": "low",
+      "search": "밀스턴 초강력 외풍차단 창문 방풍비닐",
+      "meta": "빠른배송 · 12월 31일 기준",
+      "imgAlt": "밀스턴 초강력 외풍차단 창문 방풍비닐",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 현재가 확인",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=6795362843&itemId=16021948552&vendorItemId=96138401233&traceid=V0-143-87dcb3527c75886c&pt=0&slot=15",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "1027",
+      "productId": "6795362843",
+      "itemId": "16021948552"
+    },
+    {
+      "id": "glangan-nonslip-bathroom-slippers-men",
+      "cat": "living_interior",
+      "catLabel": "욕실·수납·인테리어",
+      "kind": "ad",
+      "name": "글랑앤 미끄럼방지 욕실화 실내화 남성용",
+      "brand": "글랑앤",
+      "price": 5790,
+      "priceText": "5,790원",
+      "unitPrice": "",
+      "reviews": 0,
+      "fit": "욕실에서 미끄러지지 않게 신는 글랑앤 미끄럼방지 욕실화 남성용이에요.",
+      "con": "단점: 사이즈 표기가 없어 발 길이를 확인해야 함 · 패스: 여성용·가족용 욕실화를 찾으면",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=6267699231&itemId=12799889489&vendorItemId=80065914547&traceid=V0-113-6133d5c971e486c5&pt=0&slot=26",
+      "img": "img/glangan-nonslip-bathroom-slippers-men.jpg",
+      "imgUrl": "https://altteulmarket.github.io/img/glangan-nonslip-bathroom-slippers-men.jpg",
+      "updatedAt": "2026-12-31",
+      "tags": [
+        "빠른배송",
+        "글랑앤",
+        "욕실화",
+        "미끄럼방지",
+        "남성용"
+      ],
+      "band": "low",
+      "search": "글랑앤 미끄럼방지 욕실화 실내화 남성용",
+      "meta": "빠른배송 · 12월 31일 기준",
+      "imgAlt": "글랑앤 미끄럼방지 욕실화 실내화 남성용",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 현재가 확인",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=6267699231&itemId=12799889489&vendorItemId=80065914547&traceid=V0-113-6133d5c971e486c5&pt=0&slot=26",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "1028",
+      "productId": "6267699231",
+      "itemId": "12799889489"
     }
   ]
 }

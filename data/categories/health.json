@@ -2,7 +2,7 @@
   "schema": "harupick.category",
   "version": 1,
   "site": "https://altteulmarket.github.io",
-  "updatedAt": "2026-12-27",
+  "updatedAt": "2026-12-31",
   "category": {
     "id": "health",
     "label": "건강·영양제·마사지",
@@ -14,9 +14,9 @@
       "옵션·용량 — 마사지기 옵션 3종 가격 차이, 락토핏 200포는 매일 1포 200일 분량.",
       "유지 비용 — 매일 사용·복용할 수 있는지, 소량 체험분이 필요한지 먼저 따져 보세요."
     ],
-    "count": 32
+    "count": 33
   },
-  "count": 32,
+  "count": 33,
   "order": [
     "massager-zepa",
     "lactofit-plus",
@@ -49,7 +49,8 @@
     "painpatch-shinshin-pap-cool-5x20",
     "spotpatch-madeca-medipatch-51x6",
     "dressing-medifoam-thick-3x4",
-    "heatpad-zispa-cozy-sjh610z1l2"
+    "heatpad-zispa-cozy-sjh610z1l2",
+    "jambaegi-just-creatine-monohydrate"
   ],
   "items": [
     {
@@ -1927,6 +1928,68 @@
       "code": "897",
       "productId": "5623849873",
       "itemId": "357234553"
+    },
+    {
+      "id": "jambaegi-just-creatine-monohydrate",
+      "cat": "health",
+      "catLabel": "건강·영양제·마사지",
+      "kind": "ad",
+      "name": "잠백이 저스트 크레아틴 모노 하이드레이트 헬스보조제",
+      "brand": "잠백이",
+      "price": 24900,
+      "priceText": "24,900원",
+      "unitPrice": "",
+      "reviews": 0,
+      "fit": "운동할 때 챙겨 먹는 잠백이 저스트 크레아틴 모노 하이드레이트 헬스보조제예요.",
+      "con": "단점: 중량·1회 섭취량 표기가 없어 가성비를 가늠하기 어려움 · 패스: 맛 있는 크레아틴을 찾으면",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=8474008747&itemId=26487637570&vendorItemId=92807680144&traceid=V0-113-766b9e34fe8c8dcf&pt=0&slot=20",
+      "img": "img/jambaegi-just-creatine-monohydrate.jpg",
+      "imgUrl": "https://altteulmarket.github.io/img/jambaegi-just-creatine-monohydrate.jpg",
+      "updatedAt": "2026-12-31",
+      "tags": [
+        "빠른배송",
+        "잠백이",
+        "크레아틴",
+        "모노하이드레이트",
+        "헬스보조제"
+      ],
+      "band": "mid",
+      "search": "잠백이 저스트 크레아틴 모노 하이드레이트",
+      "meta": "빠른배송 · 12월 31일 기준",
+      "imgAlt": "잠백이 저스트 크레아틴 모노 하이드레이트 헬스보조제",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 현재가 확인",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=8474008747&itemId=26487637570&vendorItemId=92807680144&traceid=V0-113-766b9e34fe8c8dcf&pt=0&slot=20",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "code": "1040",
+      "productId": "8474008747",
+      "itemId": "26487637570"
     }
   ]
 }
