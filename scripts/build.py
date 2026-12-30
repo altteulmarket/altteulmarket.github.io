@@ -3080,7 +3080,7 @@ def render_drops_page(src: str, data: dict, root: Path, hist: dict) -> str:
     a1 = (f"알뜰마켓이 기록한 가격 기록(price-history.json)에서 직전 관측일({prev_md})과 비교 관측일({cur_md})의 가격을 비교해, "
           f"가격이 내려간 광고 상품만 모은 목록이에요. 인하율이 큰 순서이고, 인하율 {pmin}% 미만 소액 변동은 목록에서 뺐어요. "
           f"관측하지 않은 가격은 추정해서 넣지 않아요.")
-    q2 = f"{n}종이 알뜰마켓 전체 {total:,}종 중 내린 상품 전부인가요?"
+    q2 = f"{n}종이 알뜰마켓 전체 1,000종 이상 중 내린 상품 전부인가요?"
     a2_html = (f"아니에요. 두 날 모두 가격이 기록된 {compared}종만 비교할 수 있었고, 그중 {down_all}종이 내렸어요. "
                f"이 중 인하율 {pmin}% 미만 {excluded}종을 빼고 {n}종만 실었어요. "
                f"나머지는 하루만 기록됐거나 두 날 모두 기록이 없어 비교에서 빠졌어요. 기록이 쌓이면 비교 범위는 넓어집니다.")
@@ -3159,9 +3159,9 @@ def render_drops_page(src: str, data: dict, root: Path, hist: dict) -> str:
         '    <aside class="coverage" id="coverage" aria-labelledby="covTitle">',
         '      <p class="cov-title" id="covTitle">이 숫자가 어디까지인지 먼저 알려드려요</p>',
         '      <ul>',
-        f'        <li><b>비교한 상품은 {compared}종</b> — 알뜰마켓 전체 {total:,}종 가운데 {prev_md}·{cur_md} 두 날 모두 가격이 기록된 상품만 비교할 수 있어요. 전체의 {cov_pct}%예요.</li>',
+        f'        <li><b>비교한 상품은 {compared}종</b> — 알뜰마켓 전체 1,000종 이상 가운데 {prev_md}·{cur_md} 두 날 모두 가격이 기록된 상품만 비교할 수 있어요. 전체의 {cov_pct}%예요.</li>',
         f'        <li><b>그 {compared}종 중 {down_all}종({down_pct}%)이 내렸어요</b> — 이 중 인하율 {pmin}% 미만 소액 변동 {excluded}종을 빼고 {n}종만 실었어요. {same}종은 그대로, {up}종은 올랐어요. 오른 상품은 이 표에 넣지 않았어요.</li>',
-        f'        <li><span class="warn">나머지 {st["excludedTotal"]}종은 비교에서 빠졌어요</span> — {prev_md}만 기록 {st["prevOnly"]}종, {cur_md}만 기록 {st["curOnly"]}종, 두 날 모두 기록 없음 {st["neither"]}종이에요. 하루만 관측된 상품은 올랐는지 내렸는지 말할 수 없어서 ‘{n}종’은 {total:,}종 전체에서 내린 상품 수가 아닙니다.</li>',
+        f'        <li><span class="warn">나머지 {st["excludedTotal"]}종은 비교에서 빠졌어요</span> — {prev_md}만 기록 {st["prevOnly"]}종, {cur_md}만 기록 {st["curOnly"]}종, 두 날 모두 기록 없음 {st["neither"]}종이에요. 하루만 관측된 상품은 올랐는지 내렸는지 말할 수 없어서 ‘{n}종’은 전체 1,000종 이상에서 내린 상품 수가 아닙니다.</li>',
         '      </ul>',
         '    </aside>',
     ])

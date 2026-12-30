@@ -13,7 +13,7 @@
  * 이전 버전 캐시가 activate 단계에서 자동으로 지워진다.
  * ========================================================================== */
 
-var CACHE_VERSION = 'altteul-v4.0.7';
+var CACHE_VERSION = 'altteul-v4.0.8';
 var CACHE_PREFIX = 'am-';
 var CACHE_SHELL = CACHE_PREFIX + 'shell-' + CACHE_VERSION;   // 오프라인 껍데기·정적 자산
 var CACHE_IMG = CACHE_PREFIX + 'img-' + CACHE_VERSION;       // 상품 사진 (Cache-first)
