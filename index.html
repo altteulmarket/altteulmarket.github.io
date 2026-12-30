@@ -3870,7 +3870,9 @@ window.SAENGPILPUM_GA4_ID = 'G-Y08EGM8ENF';
      · window.AM_SEARCH_DEEPLINKS(또는 search_deeplinks.json)에
        { "라면": "https://link.coupang.com/...", ..., "_default": "https://link.coupang.com/..." }
        공식 딥링크가 있으면 그 링크로 연결하고, 없으면 일반 쿠팡 검색 URL로 연결한다.
-     · API 키는 프론트엔드에 두지 않고, 파일이 없으면 조용히 무시한다. */
+     · API 키는 프론트엔드에 두지 않고, 파일이 없으면 조용히 무시한다.
+     · "_default"는 자유 검색어에 쓰지 않는다(사용자가 친 검색어가 유실되므로).
+       매칭 없는 자유 검색어는 항상 www.coupang.com/np/search?q=<encoded>로 보낸다. */
   var COUPANG_SEARCH_URL = 'https://www.coupang.com/np/search?q=';
   var COUPANG_DEEPLINK_PREFIX = 'https://link.coupang.com/';
   var coupangDeeplinks = (window.AM_SEARCH_DEEPLINKS && typeof window.AM_SEARCH_DEEPLINKS === 'object' && !Array.isArray(window.AM_SEARCH_DEEPLINKS)) ? window.AM_SEARCH_DEEPLINKS : {};
@@ -3898,7 +3900,6 @@ window.SAENGPILPUM_GA4_ID = 'G-Y08EGM8ENF';
         }
         if (bestKey) href = map[bestKey];
       }
-      if (!href && validCoupangDeeplink(map._default)) href = map._default;
     }
     if (!href) href = COUPANG_SEARCH_URL + encodeURIComponent(raw);
     return href;
