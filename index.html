@@ -801,12 +801,6 @@ body.in-mine .panel { padding-bottom: 24px; }
 .sort select:focus-visible { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
 .sort svg { position: absolute; right: 10px; width: 15px; height: 15px; color: var(--sub); pointer-events: none; }
 .top-date { flex: none; display: inline-flex; align-items: center; height: 24px; padding: 0 8px; border-radius: 999px; background: var(--accent-soft); color: var(--accent-ink); font-size: 11.5px; font-weight: 800; letter-spacing: -0.01em; white-space: nowrap; }
-.c-rank { position: absolute; left: 8px; bottom: 8px; z-index: 2; display: inline-flex; align-items: center; height: 24px; padding: 0 8px; border-radius: 7px; background: var(--accent); color: var(--on-accent); font-size: 12px; font-weight: 800; letter-spacing: -0.01em; line-height: 1; pointer-events: none; box-shadow: 0 2px 8px rgba(20, 20, 19, .18); font-variant-numeric: tabular-nums; }
-.c-why { display: flex; align-items: flex-start; gap: 4px; min-width: 0; width: 100%; font-size: 12px; font-weight: 700; line-height: 1.35; letter-spacing: -0.015em; color: var(--accent-ink); }
-.c-why svg { flex: none; width: 11px; height: 11px; margin-top: 2px; }
-.c-why span { min-width: 0; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; word-break: keep-all; overflow-wrap: break-word; }
-html[data-font="lg"] .c-why { font-size: 13px; }
-html[data-font="lg"] .c-why span { -webkit-line-clamp: 3; }
 html[data-font="lg"] .why-line .why-t { -webkit-line-clamp: 3; }
 html[data-font="lg"] .c-title { display: block; -webkit-line-clamp: unset; -webkit-box-orient: initial; overflow: visible; min-height: 0; }
 html[data-font="lg"] .s-name { display: block; -webkit-line-clamp: unset; -webkit-box-orient: initial; overflow: visible; }
@@ -2043,8 +2037,8 @@ html[data-font="lg"] .s-why .why-t { -webkit-line-clamp: 2; }
 .s-acts { flex: none; display: flex; align-items: center; gap: 6px; margin-left: auto; }
 
 /* ============================================================
-   v3.9 — ① 상세 비슷한 상품 4선(2×2) ② 홈 분류별 인기 1위 레일
-   ③ 보관함 1개 찜 스마트 비교 제안
+   v3.9 — ① 상세 비슷한 상품 4선(2×2) ③ 보관함 1개 찜 스마트 비교 제안
+   (v4.0.9: ② 구 카테고리 베스트 레일 제거 → TOP 10 분류 탭으로 통합)
    ============================================================ */
 /* ① 상세창 비슷한 상품 4선 — 2×2 그리드 */
 .d-sim { margin-top: 22px; }
@@ -2062,63 +2056,102 @@ html[data-font="lg"] .s-why .why-t { -webkit-line-clamp: 2; }
 .sim-price { display: flex; align-items: baseline; font-family: var(--font-num); font-size: 14px; font-weight: 800; color: var(--ink); font-variant-numeric: tabular-nums; white-space: nowrap; }
 .sim-price .won { font-size: .74em; font-weight: 700; margin-left: 1px; color: var(--accent-ink); }
 
-/* ② 홈 — 분류별 인기 1위 (13색 파스텔 배지 · 가로 스와이프 레일) */
-.cbest { margin-top: 28px; }
-.cbest[hidden] { display: none; }
-.cbest-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 10px; margin-bottom: 10px; }
-.cbest-titles { min-width: 0; }
-.cbest-title { margin: 0; font-family: var(--font-display); font-size: 19px; font-weight: 800; letter-spacing: -0.02em; color: var(--ink); }
-.cbest-sub { margin: 4px 0 0; font-size: 12.5px; font-weight: 600; line-height: 1.4; color: var(--sub); word-break: keep-all; overflow-wrap: break-word; }
-.cbest-arrows { flex: none; display: flex; gap: 6px; }
-.cbest-arrow { position: relative; width: 44px; height: 44px; display: inline-flex; align-items: center; justify-content: center; border-radius: 999px; background: var(--surface); border: 1px solid var(--line-strong); color: var(--ink); font-size: 22px; font-weight: 700; line-height: 1; }
-.cbest-arrow:active { transform: scale(.94); }
-.cbest-arrow:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
-.cbest-arrow:disabled { opacity: .35; }
-.cbest-rail { display: flex; gap: 10px; overflow-x: auto; margin: 0 -14px; padding: 2px 14px 8px; scroll-snap-type: x proximity; scroll-padding-left: 14px; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
-.cbest-rail::-webkit-scrollbar { display: none; }
-.cbest-card { flex: none; width: 154px; min-width: 0; scroll-snap-align: start; display: flex; flex-direction: column; background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-card); overflow: hidden; }
-@media (min-width: 700px) { .cbest-card { width: 186px; } }
-.cbest-badge { position: relative; align-self: flex-start; display: inline-flex; align-items: center; min-height: 30px; margin: 8px 8px 0; padding: 0 10px; border-radius: 999px; background: var(--cat-bg, var(--accent-soft)); color: var(--cat-fg, var(--accent-ink)); font-size: 11.5px; font-weight: 800; letter-spacing: -0.01em; line-height: 1; white-space: nowrap; }
-.cbest-badge::after { content: ""; position: absolute; inset: -7px -4px; }
-.cbest-badge:active { transform: scale(.96); }
-.cbest-badge:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
-.cbest-hit { flex: 1; display: flex; flex-direction: column; gap: 5px; min-width: 0; padding: 6px 8px 10px; text-align: left; color: var(--ink); border-radius: 0; }
-.cbest-hit:active { opacity: .85; }
-.cbest-hit:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
-.cbest-media { position: relative; display: block; width: 100%; aspect-ratio: 1 / 1; background: #FFFFFF; border: 1px solid var(--line); border-radius: var(--r-inner); overflow: hidden; }
-.cbest-media img { display: block; width: 100%; height: 100%; object-fit: contain; padding: 6px; }
-.cbest-code { position: absolute; top: 6px; left: 6px; display: inline-flex; align-items: center; height: 22px; padding: 0 6px; border-radius: 6px; background: var(--surface); border: 1px solid var(--line-strong); font-size: 11px; font-weight: 800; line-height: 1; color: var(--ink); font-variant-numeric: tabular-nums; }
-.cbest-name { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; min-height: 2.76em; font-size: 12.5px; font-weight: 700; line-height: 1.38; color: var(--ink); word-break: keep-all; overflow-wrap: break-word; }
-.cbest-price { display: flex; align-items: baseline; font-family: var(--font-num); font-size: 14.5px; font-weight: 800; letter-spacing: -0.02em; color: var(--ink); font-variant-numeric: tabular-nums; white-space: nowrap; }
-.cbest-price .won { font-size: .72em; font-weight: 700; margin-left: 1px; color: var(--accent-ink); }
-.cbest-rev { font-size: 11px; font-weight: 600; color: var(--muted); white-space: nowrap; font-variant-numeric: tabular-nums; }
-/* 13색 파스텔 카테고리 배지 (카테고리 시트 cat-pick 과 동일 색상) */
-.cbest-card[data-cat="living_interior"] { --cat-bg: #CCFBF1; --cat-fg: #0F766E; }
-.cbest-card[data-cat="daily_clean"]     { --cat-bg: #E0F2FE; --cat-fg: #0369A1; }
-.cbest-card[data-cat="food"]            { --cat-bg: #FFEDD5; --cat-fg: #C2410C; }
-.cbest-card[data-cat="kitchen"]         { --cat-bg: #FEF3C7; --cat-fg: #B45309; }
-.cbest-card[data-cat="desk_office"]     { --cat-bg: #E2E8F0; --cat-fg: #334155; }
-.cbest-card[data-cat="appliance"]       { --cat-bg: #E0E7FF; --cat-fg: #4338CA; }
-.cbest-card[data-cat="beauty"]          { --cat-bg: #FCE7F3; --cat-fg: #BE185D; }
-.cbest-card[data-cat="digital"]         { --cat-bg: #DBEAFE; --cat-fg: #1D4ED8; }
-.cbest-card[data-cat="pet"]             { --cat-bg: #FFE4E6; --cat-fg: #BE123C; }
-.cbest-card[data-cat="outdoor"]         { --cat-bg: #ECFCCB; --cat-fg: #4D7C0F; }
-.cbest-card[data-cat="fashion"]         { --cat-bg: #F3E8FF; --cat-fg: #7E22CE; }
-.cbest-card[data-cat="sports"]          { --cat-bg: #CFFAFE; --cat-fg: #0E7490; }
-.cbest-card[data-cat="health"]          { --cat-bg: #DCFCE7; --cat-fg: #15803D; }
-html[data-tone="dark"] .cbest-card[data-cat="living_interior"] { --cat-bg: rgba(45,212,191,.20); --cat-fg: #5EEAD4; }
-html[data-tone="dark"] .cbest-card[data-cat="daily_clean"]     { --cat-bg: rgba(56,189,248,.20); --cat-fg: #7DD3FC; }
-html[data-tone="dark"] .cbest-card[data-cat="food"]            { --cat-bg: rgba(251,146,60,.20); --cat-fg: #FDBA74; }
-html[data-tone="dark"] .cbest-card[data-cat="kitchen"]         { --cat-bg: rgba(252,211,77,.20); --cat-fg: #FCD34D; }
-html[data-tone="dark"] .cbest-card[data-cat="desk_office"]     { --cat-bg: rgba(148,163,184,.20); --cat-fg: #CBD5E1; }
-html[data-tone="dark"] .cbest-card[data-cat="appliance"]       { --cat-bg: rgba(129,140,248,.20); --cat-fg: #A5B4FC; }
-html[data-tone="dark"] .cbest-card[data-cat="beauty"]          { --cat-bg: rgba(244,114,182,.20); --cat-fg: #F9A8D4; }
-html[data-tone="dark"] .cbest-card[data-cat="digital"]         { --cat-bg: rgba(96,165,250,.20); --cat-fg: #93C5FD; }
-html[data-tone="dark"] .cbest-card[data-cat="pet"]             { --cat-bg: rgba(251,113,133,.20); --cat-fg: #FDA4AF; }
-html[data-tone="dark"] .cbest-card[data-cat="outdoor"]         { --cat-bg: rgba(163,230,53,.20); --cat-fg: #BEF264; }
-html[data-tone="dark"] .cbest-card[data-cat="fashion"]         { --cat-bg: rgba(192,132,252,.20); --cat-fg: #D8B4FE; }
-html[data-tone="dark"] .cbest-card[data-cat="sports"]          { --cat-bg: rgba(34,211,238,.20); --cat-fg: #67E8F9; }
-html[data-tone="dark"] .cbest-card[data-cat="health"]          { --cat-bg: rgba(74,222,128,.20); --cat-fg: #86EFAC; }
+/* ============================================================
+   v4.0.9 — 오늘의 추천 TOP 10 최상급 카드 + 분류 탭
+   (v4.0.9: 구 카테고리 베스트 레일 삭제 → TOP 10 안의 분류 탭으로 통합)
+   ============================================================ */
+/* 섹션 헤더 — 타이틀 + '12.30 자동 선정' 알약 + 균형 잡힌 여백 */
+.bar.top-bar { align-items: center; padding: 16px 0 10px; gap: 10px; }
+.bar.top-bar .bar-left { align-items: center; gap: 10px; min-width: 0; flex-wrap: wrap; }
+.bar.top-bar #count { font-family: var(--font-display); font-size: 21px; font-weight: 800; letter-spacing: -0.035em; line-height: 1.25; white-space: normal; }
+.bar.top-bar #count .t-t10 { color: var(--accent-ink); }
+.bar.top-bar .top-date { height: 26px; padding: 0 10px; border: 1px solid color-mix(in srgb, var(--accent) 24%, transparent); font-size: 11.5px; font-weight: 800; }
+html[data-font="lg"] .bar.top-bar #count { font-size: 24px; }
+html[data-font="lg"] .bar.top-bar .top-date { height: 28px; font-size: 12.5px; }
+
+/* 슬림 1줄 가로 스크롤 분류 탭 (전체 + 13개 분류) */
+.ttabs { position: relative; display: flex; align-items: center; gap: 7px; overflow-x: auto; overflow-y: hidden; margin: 0 -14px; padding: 0 14px 12px; scrollbar-width: none; -ms-overflow-style: none; -webkit-overflow-scrolling: touch; scroll-snap-type: x proximity; }
+.ttabs::-webkit-scrollbar { display: none; }
+.ttabs.is-scroll { -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 26px), transparent); mask-image: linear-gradient(to right, #000 calc(100% - 26px), transparent); }
+@media (min-width: 700px) { .ttabs { margin: 0; padding: 0 0 14px; } }
+.ttab { flex: none; display: inline-flex; align-items: center; height: 36px; padding: 0 14px; border-radius: 999px; background: var(--surface); border: 1px solid var(--line-strong); color: var(--ink-2); font-size: 13px; font-weight: 700; letter-spacing: -0.015em; line-height: 1; white-space: nowrap; scroll-snap-align: start; transition: background-color 150ms ease, color 150ms ease, border-color 150ms ease, transform 100ms ease; }
+.ttab:active { transform: scale(.96); }
+.ttab:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.ttab.on { background: var(--ink); border-color: var(--ink); color: var(--bg); font-weight: 800; }
+html[data-font="lg"] .ttab { height: 40px; padding: 0 16px; font-size: 14.5px; }
+
+/* 최상급 TOP 10 카드 — 2열(모바일) / 4열(PC) · 모든 카드 하단선 수평 정렬 */
+html .grid.top-mode { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; max-width: none; margin: 0; }
+@media (min-width: 700px) { html .grid.top-mode { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; } }
+@media (min-width: 1060px) { html .grid.top-mode { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; } }
+html[data-layout="gallery"] .t-card { display: flex; flex-direction: column; }
+.t-card { position: relative; display: flex; flex-direction: column; min-width: 0; padding: 8px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-card); overflow: hidden; text-align: left; color: var(--ink); transition: transform 140ms ease, border-color 140ms ease, box-shadow 200ms var(--ease); }
+html[data-cardstyle="line"] .t-card { border-color: var(--line); box-shadow: none; }
+html[data-cardstyle="float"] .t-card { border-color: transparent; box-shadow: var(--shadow-card); }
+html[data-cardstyle="solid"] .t-card { border: 1px solid color-mix(in srgb, var(--accent) 28%, var(--line-strong)); box-shadow: 0 2px 8px rgba(20, 20, 19, .06); }
+html[data-tone="dark"][data-cardstyle="solid"] .t-card { box-shadow: 0 3px 10px rgba(0, 0, 0, .35); }
+.t-card:hover { border-color: var(--line-strong); }
+
+/* ① 상단 이미지 영역 — 깨끗한 흰 배경 · 1:1 · 은은한 라운드 */
+.t-media { position: relative; display: block; width: 100%; aspect-ratio: 1 / 1; background: #FFFFFF; border: 1px solid var(--line); border-radius: clamp(4px, calc(var(--r-card) - 4px), 14px); overflow: hidden; }
+.t-hit { position: absolute; inset: 0; z-index: 1; display: flex; align-items: center; justify-content: center; width: 100%; height: 100%; padding: 12px; }
+.t-hit img { width: 100%; height: 100%; object-fit: contain; pointer-events: none; transition: transform 250ms ease; }
+.t-hit:focus-visible { outline: 3px solid var(--accent); outline-offset: -3px; }
+@media (hover: hover) and (min-width: 700px) { .t-card:hover .t-hit img { transform: scale(1.04); } }
+.t-code { position: absolute; top: 8px; left: 8px; z-index: 2; display: inline-flex; align-items: center; height: 23px; padding: 0 8px; border-radius: 8px; background: var(--surface); border: 1px solid var(--line-strong); color: var(--ink); font-size: 11.5px; font-weight: 800; letter-spacing: 0.01em; line-height: 1; pointer-events: none; font-variant-numeric: tabular-nums; }
+.t-rank { position: absolute; left: 8px; bottom: 8px; z-index: 2; display: inline-flex; align-items: center; gap: 3px; height: 26px; padding: 0 10px; border-radius: 9px; font-size: 12px; font-weight: 800; letter-spacing: 0.01em; line-height: 1; pointer-events: none; font-variant-numeric: tabular-nums; box-shadow: 0 2px 8px rgba(20, 20, 19, .16); }
+.t-rank .t-rk { font-size: 9.5px; font-weight: 800; letter-spacing: 0.07em; opacity: .9; }
+.t-rank b { font-size: 14px; font-weight: 800; letter-spacing: -0.02em; }
+.t-rank.t-r1 { background: var(--accent); color: var(--on-accent); }
+.t-rank.t-r2 { background: #2B2A26; color: #FFFFFF; }
+.t-rank.t-r3 { background: var(--surface-2); color: var(--sub); border: 1px solid var(--line-strong); box-shadow: 0 1px 4px rgba(20, 20, 19, .1); }
+
+/* ② 상품명 — keep-all · 클램프/말줄임표 없음 */
+.t-body { display: flex; flex-direction: column; gap: 6px; width: 100%; padding: 12px 4px 0; text-align: left; color: var(--ink); border-radius: 0; }
+.t-body:focus-visible { outline: 3px solid var(--accent); outline-offset: -3px; }
+.t-name { display: block; font-family: var(--font-display); font-size: var(--f-title); font-weight: 700; line-height: 1.42; letter-spacing: -0.018em; color: var(--ink); word-break: keep-all; overflow-wrap: break-word; }
+/* ③ 추천 이유 — 깔끔한 1줄 핵심 이유 (✓) */
+.t-why { display: flex; align-items: center; gap: 4px; width: 100%; min-width: 0; min-height: 16px; font-size: 11.5px; font-weight: 700; line-height: 1.4; letter-spacing: -0.015em; color: var(--accent-ink); }
+.t-why svg { flex: none; width: 11px; height: 11px; }
+.t-why-t { min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; word-break: keep-all; }
+/* ④ 가격 + 단위가격 알약 */
+.t-pricing { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; margin-top: auto; padding: 8px 4px 0; }
+.t-price { display: flex; align-items: baseline; font-family: var(--font-num); font-size: var(--f-price); font-weight: 800; letter-spacing: -0.035em; line-height: 1.15; color: var(--ink); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.t-price .t-won { font-size: .72em; font-weight: 700; margin-left: 2px; color: var(--accent-ink); letter-spacing: -0.01em; }
+.t-unit { align-self: flex-start; max-width: 100%; padding: 4px 9px; border-radius: 999px; background: var(--accent-soft); color: var(--accent-ink); font-size: var(--f-unit); font-weight: 700; line-height: 1.3; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-variant-numeric: tabular-nums; word-break: keep-all; }
+.t-unit:empty { display: block; visibility: hidden; min-height: 25px; }
+/* ⑤ 하단 CTA 행 — 후기 수 + 솔리드 테라코타 '현재가 보기' (margin-top:auto → 하단선 수평 정렬) */
+.t-foot { display: flex; align-items: center; gap: 6px; padding: 10px 2px 2px; }
+.t-rev { flex: 0 1 auto; min-width: 0; font-size: 11.5px; font-weight: 600; line-height: 1.4; letter-spacing: -0.01em; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-variant-numeric: tabular-nums; }
+.t-buy { position: relative; flex: none; margin-left: auto; display: inline-flex; align-items: center; justify-content: center; height: 34px; padding: 0 11px; border-radius: 999px; background: var(--accent); border: 1px solid var(--accent); color: var(--on-accent); font-size: 12.5px; font-weight: 800; letter-spacing: -0.02em; line-height: 1; white-space: nowrap; box-shadow: 0 2px 8px color-mix(in srgb, var(--accent) 26%, transparent); transition: transform 100ms ease, filter 150ms ease; }
+.t-buy::after { content: ""; position: absolute; inset: -5px; border-radius: 999px; }
+.t-buy:active { transform: scale(.97); filter: brightness(.94); }
+.t-buy:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+/* 큰 글씨(data-font=lg) — 무잘림: 이유·단위가격 줄바꿈 허용, CTA 행 2줄 스택 */
+html[data-font="lg"] .t-why { align-items: flex-start; font-size: 13px; }
+html[data-font="lg"] .t-why svg { margin-top: 3px; }
+html[data-font="lg"] .t-why-t { white-space: normal; overflow: visible; text-overflow: clip; }
+html[data-font="lg"] .t-unit { white-space: normal; border-radius: 12px; }
+html[data-font="lg"] .t-foot { flex-wrap: wrap; row-gap: 6px; }
+html[data-font="lg"] .t-rev { flex: 1 1 100%; font-size: var(--f-meta); }
+html[data-font="lg"] .t-buy { flex: 1 1 100%; margin-left: 0; height: 42px; font-size: 14px; }
+
+@media (min-width: 700px) {
+  .ttabs { gap: 6px; }
+  .ttab { padding: 0 11px; }
+  .t-card { padding: 9px; }
+  .t-body { padding: 13px 5px 0; }
+  .t-pricing { padding: 9px 5px 0; }
+  .t-foot { padding: 12px 3px 3px; }
+  .t-name { font-size: calc(var(--f-title) + 1px); }
+  .t-price { font-size: calc(var(--f-price) + 2px); }
+  .t-rev { font-size: 12px; }
+  .t-buy { height: 38px; padding: 0 15px; font-size: 13px; }
+  .t-rank { height: 28px; padding: 0 11px; }
+  .t-rank b { font-size: 15px; }
+  .t-code { height: 25px; padding: 0 9px; font-size: 12px; }
+}
 
 /* ③ 보관함 1개 찜 스마트 비교 제안 */
 .wish-cmp-btn.solo { font-size: 15px; }
@@ -2244,22 +2277,10 @@ body.has-dock .ft { padding-bottom: calc(96px + var(--bnav-full)); }
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
       </label>
     </div>
+    <div class="ttabs" id="topTabs" role="tablist" aria-label="TOP 10 분류" hidden></div>
     <div class="grid" id="grid"></div>
     <button type="button" class="browse-all" id="browseAll" hidden><span>전체 1,000종 이상 둘러보기</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
 
-    <section class="cbest" id="catBest" aria-labelledby="catBestTitle" hidden>
-      <div class="cbest-head">
-        <div class="cbest-titles">
-          <h2 class="cbest-title" id="catBestTitle">분류별 인기 1위</h2>
-          <p class="cbest-sub">13개 분류에서 후기가 가장 많은 대표 상품</p>
-        </div>
-        <div class="cbest-arrows">
-          <button type="button" class="cbest-arrow" id="catBestPrev" aria-label="분류별 인기 1위 왼쪽으로 이동"><span aria-hidden="true">‹</span></button>
-          <button type="button" class="cbest-arrow" id="catBestNext" aria-label="분류별 인기 1위 오른쪽으로 이동"><span aria-hidden="true">›</span></button>
-        </div>
-      </div>
-      <div class="cbest-rail" id="catBestRail" role="list" aria-label="분류별 인기 1위 상품"></div>
-    </section>
     <div class="empty" id="empty" hidden>
       <p class="empty-t">찾는 상품이 없어요</p>
       <p class="empty-s">다른 검색어로 찾아보거나 전체 상품을 둘러보세요.</p>
@@ -2821,6 +2842,7 @@ window.SAENGPILPUM_GA4_ID = 'G-Y08EGM8ENF';
     showAll: false,
     catSet: null,
     catSetName: '',
+    topCat: 'all',
     quickApply: false,
     palTab: 'presets'
   };
@@ -2979,10 +3001,7 @@ window.SAENGPILPUM_GA4_ID = 'G-Y08EGM8ENF';
   var wishTabRecentN = $('wishTabRecentN');
   var hotChips = $('hotChips');
   var sSort = $('sSort');
-  var catBestSec = $('catBest');
-  var catBestRail = $('catBestRail');
-  var catBestPrev = $('catBestPrev');
-  var catBestNext = $('catBestNext');
+  var topTabs = $('topTabs');
 
   /* ---------- Preferences state ---------- */
   function stored(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
@@ -4904,64 +4923,92 @@ window.SAENGPILPUM_GA4_ID = 'G-Y08EGM8ENF';
     }
   }
 
-  /* ---------- v3.9 홈: 분류별 인기 1위 (13종) ---------- */
-  var CAT_BEST = null, catBestBuilt = false;
-  function buildCatBest() {
-    if (CAT_BEST) return CAT_BEST;
-    CAT_BEST = [];
+  /* ---------- v4.0.9 홈: TOP 10 분류 탭 + 카테고리별 인기 TOP 10 ---------- */
+  var CAT_TOP_CACHE = {};
+  function catTopScore(p) {
+    var sc = Math.log((p.reviews || 0) + 1) * 10;
+    if (p.rocket) sc += 8;
+    if (unitLine(p)) sc += 6;
+    if (p.fit) sc += 4;
+    if (p.con) sc += 2;
+    return sc;
+  }
+  function top10ForCat(catId) {
+    if (CAT_TOP_CACHE[catId]) return CAT_TOP_CACHE[catId];
+    var phSet = {};
+    ((DATA.meta && DATA.meta.placeholderCodes) || []).forEach(function (c) { phSet[normalizeCode(c)] = 1; });
+    var arr = [];
+    for (var i = 0; i < PRODUCTS.length; i++) {
+      var p = PRODUCTS[i];
+      if (p.cat !== catId || !livePhoto(p)) continue;
+      if (phSet[normalizeCode(p.code)] || TOP10_EXCLUDE[normalizeCode(p.code)]) continue;
+      arr.push(p);
+    }
+    arr.sort(function (a, b) {
+      return catTopScore(b) - catTopScore(a) || (b.reviews || 0) - (a.reviews || 0) || (a.code < b.code ? -1 : 1);
+    });
+    CAT_TOP_CACHE[catId] = arr.slice(0, TOP_N);
+    return CAT_TOP_CACHE[catId];
+  }
+  function buildTopTabs() {
+    if (!topTabs) return;
+    var html = '<button type="button" class="ttab on" data-topcat="all" role="tab" aria-selected="true">전체</button>';
     for (var i = 0; i < CATS.length; i++) {
-      var cat = CATS[i], best = null, alt = null;
-      for (var j = 0; j < PRODUCTS.length; j++) {
-        var p = PRODUCTS[j];
-        if (p.cat !== cat.id || p.soldout) continue;
-        if (livePhoto(p)) {
-          if (!best || (p.reviews || 0) > (best.reviews || 0) || ((p.reviews || 0) === (best.reviews || 0) && p.code < best.code)) best = p;
-        } else if (!alt || (p.reviews || 0) > (alt.reviews || 0) || ((p.reviews || 0) === (alt.reviews || 0) && p.code < alt.code)) {
-          alt = p;
-        }
+      var c = CATS[i];
+      html += '<button type="button" class="ttab" data-topcat="' + esc(c.id) + '" role="tab" aria-selected="false">' + esc(c.short || c.label) + '</button>';
+    }
+    topTabs.innerHTML = html;
+  }
+  function syncTopTabs(scrollOn) {
+    if (!topTabs || topTabs.hidden) return;
+    var btns = topTabs.querySelectorAll('.ttab');
+    for (var i = 0; i < btns.length; i++) {
+      var on = (btns[i].getAttribute('data-topcat') || 'all') === state.topCat;
+      btns[i].classList.toggle('on', on);
+      btns[i].setAttribute('aria-selected', on ? 'true' : 'false');
+      if (on && scrollOn) {
+        var l = btns[i].offsetLeft, r = l + btns[i].offsetWidth;
+        if (l < topTabs.scrollLeft) topTabs.scrollLeft = Math.max(0, l - 14);
+        else if (r > topTabs.scrollLeft + topTabs.clientWidth) topTabs.scrollLeft = r - topTabs.clientWidth + 14;
       }
-      /* 실사진 상품 우선. 미니앱 검수본처럼 실사진이 없는 분류는 빈 사진(placeholder) 상품 중 후기 1위로 채움 */
-      var pick = best || alt;
-      if (pick) CAT_BEST.push({ cat: cat, p: pick });
     }
-    return CAT_BEST;
+    topTabs.classList.toggle('is-scroll', topTabs.scrollWidth > topTabs.clientWidth + 2);
   }
-  function renderCatBest() {
-    if (!catBestSec || !catBestRail) return;
-    if (!catBestBuilt) {
-      var list = buildCatBest();
-      catBestRail.innerHTML = list.map(function (it) {
-        var c = it.cat, p = it.p;
-        return '<article class="cbest-card" role="listitem" data-cat="' + esc(c.id) + '">' +
-          '<button type="button" class="cbest-badge" data-cbest-cat="' + esc(c.id) + '" aria-label="' + esc(c.short || c.label) + ' 분류 상품 보기">' + esc(c.short || c.label) + '</button>' +
-          '<button type="button" class="cbest-hit" data-code="' + esc(p.code) + '" aria-label="' + esc(p.name) + ', ' + fmt(p.price) + '원 자세히 보기">' +
-            '<span class="cbest-media"><img src="' + esc(p.img) + '" alt="" width="240" height="240" loading="lazy" decoding="async"><span class="cbest-code">#' + esc(p.code) + '</span></span>' +
-            '<span class="cbest-name">' + esc(shortName(p.name)) + '</span>' +
-            '<span class="cbest-price">' + fmt(p.price) + '<span class="won">원</span></span>' +
-            '<span class="cbest-rev">후기 ' + cardReviews(p.reviews) + '개</span>' +
-          '</button></article>';
-      }).join('');
-      catBestBuilt = true;
-    }
-    syncCatBestArrows();
-  }
-  function syncCatBestArrows() {
-    if (!catBestSec || catBestSec.hidden || !catBestRail || !catBestPrev || !catBestNext) return;
-    var max = catBestRail.scrollWidth - catBestRail.clientWidth;
-    catBestPrev.disabled = catBestRail.scrollLeft <= 2;
-    catBestNext.disabled = catBestRail.scrollLeft >= max - 2;
-  }
-  function cbestStep(dir) {
-    if (!catBestRail) return;
-    var card = catBestRail.querySelector('.cbest-card');
-    var step = card ? (card.getBoundingClientRect().width + 10) * 2 : 320;
-    var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    if (catBestRail.scrollBy) catBestRail.scrollBy({ left: dir * step, behavior: reduce ? 'auto' : 'smooth' });
-    else catBestRail.scrollLeft += dir * step;
+  function topCardHTML(p, rank) {
+    var unit = unitLine(p);
+    var badge = p.soldout
+      ? '<span class="c-badge out">일시품절</span>'
+      : (p.rocket ? '<span class="c-badge fast">빠른배송</span>' : '');
+    var wt = whyText(p);
+    var why = wt ? '<span class="t-why">' + WHY_SVG + '<span class="t-why-t">' + esc(wt) + '</span></span>' : '<span class="t-why" aria-hidden="true"></span>';
+    var rk = rank <= 1 ? ' t-r1' : (rank <= 3 ? ' t-r2' : ' t-r3');
+    var on = wishHas(p.code);
+    return '<article class="card t-card"' + (rank <= 3 ? ' data-podium="' + rank + '"' : '') + '>' +
+      '<div class="t-media">' +
+        '<button type="button" class="t-hit" data-code="' + esc(p.code) + '" aria-label="' + esc(p.name) + ', ' + fmt(p.price) + '원 자세히 보기">' +
+          '<img src="' + esc(p.img) + '" alt="" width="300" height="300" loading="lazy" decoding="async">' +
+        '</button>' +
+        '<span class="t-code">#' + esc(p.code) + '</span>' + badge +
+        '<span class="t-rank' + rk + '"><span class="t-rk">TOP</span><b>' + rank + '</b></span>' +
+        '<button type="button" class="c-wish t-wish' + (on ? ' on' : '') + '" data-wish="' + esc(p.code) + '" data-wname="' + esc(p.name) + '" aria-pressed="' + (on ? 'true' : 'false') + '" aria-label="' + wishAria(p.name, on) + '">' + HEART_SVG + '</button>' +
+      '</div>' +
+      '<button type="button" class="t-body" data-code="' + esc(p.code) + '" aria-label="' + esc(p.name) + ', ' + fmt(p.price) + '원 자세히 보기">' +
+        '<span class="t-name">' + esc(prettyName(p.name)) + '</span>' +
+        why +
+      '</button>' +
+      '<div class="t-pricing">' +
+        '<span class="t-price">' + fmt(p.price) + '<span class="t-won">원</span></span>' +
+        '<span class="t-unit">' + esc(unit) + '</span>' +
+      '</div>' +
+      '<div class="t-foot">' +
+        '<span class="t-rev">후기 ' + cardReviews(p.reviews) + '</span>' +
+        '<a class="t-buy" href="' + esc(p.link || '#') + '" target="_blank" rel="noopener noreferrer sponsored" aria-label="' + esc(p.name) + ' 쿠팡에서 현재가 보기">현재가 보기</a>' +
+      '</div>' +
+    '</article>';
   }
 
   /* ---------- Render: product grid ---------- */
-  function cardHTML(p, rank, isTop) {
+  function cardHTML(p) {
     var unit = unitLine(p);
     var badge = p.soldout
       ? '<span class="c-badge out">일시품절</span>'
@@ -4969,20 +5016,17 @@ window.SAENGPILPUM_GA4_ID = 'G-Y08EGM8ENF';
     var fit = p.fit ? '<span class="c-fit"><b>장점</b>' + esc(p.fit) + '</span>' : '';
     var con = p.con ? '<span class="c-con"><b>참고</b>' + esc(p.con) + '</span>' : '';
     var link = p.link || '#';
-    var rankHTML = rank ? '<span class="c-rank">TOP ' + rank + '</span>' : '';
-    var wt = isTop && prefs.layout !== 'gallery' ? whyText(p) : '';
-    var why = wt ? '<span class="c-why">' + WHY_SVG + '<span>' + esc(wt) + '</span></span>' : '';
-    return '<article class="card' + (p.soldout ? ' out' : '') + (isTop ? ' top-card' : '') + '">' +
+    return '<article class="card' + (p.soldout ? ' out' : '') + '">' +
       '<div class="c-media">' +
         '<button type="button" class="c-hit" data-code="' + esc(p.code) + '" aria-label="' + esc(p.name) + ', ' + fmt(p.price) + '원 자세히 보기">' +
           '<img src="' + esc(p.img) + '" alt="" width="300" height="300" loading="lazy" decoding="async">' +
         '</button>' +
-        '<span class="c-tag">#' + esc(p.code) + '</span>' + badge + rankHTML +
+        '<span class="c-tag">#' + esc(p.code) + '</span>' + badge +
         '<button type="button" class="c-wish' + (wishHas(p.code) ? ' on' : '') + '" data-wish="' + esc(p.code) + '" data-wname="' + esc(p.name) + '" aria-pressed="' + (wishHas(p.code) ? 'true' : 'false') + '" aria-label="' + wishAria(p.name, wishHas(p.code)) + '">' + HEART_SVG + '</button>' +
       '</div>' +
       '<button type="button" class="c-body" data-code="' + esc(p.code) + '" aria-label="' + esc(p.name) + ', ' + fmt(p.price) + '원 자세히 보기">' +
         '<span class="c-title">' + esc(prettyName(p.name)) + '</span>' +
-        why + fit + con +
+        fit + con +
         '<span class="c-price">' + fmt(p.price) + '<span class="won">원</span></span>' +
         '<span class="c-unit">' + esc(unit) + '</span>' +
       '</button>' +
@@ -5026,22 +5070,31 @@ window.SAENGPILPUM_GA4_ID = 'G-Y08EGM8ENF';
 
   function renderProducts() {
     syncQuickPill();
-    if (catBestSec) catBestSec.hidden = !isTopMode();
     if (isTopMode()) {
       var top = getTodayTop();
-      grid.innerHTML = top.list.map(function (p, idx) { return cardHTML(p, idx + 1, true); }).join('');
+      var curCat = (state.topCat !== 'all' && CATMAP[state.topCat]) ? CATMAP[state.topCat] : null;
+      var topList = curCat ? top10ForCat(curCat.id) : top.list;
+      grid.classList.add('top-mode');
+      grid.innerHTML = topList.map(function (p, idx) { return topCardHTML(p, idx + 1); }).join('');
       grid.hidden = false;
       emptyEl.hidden = true;
       moreBtn.hidden = true;
-      countEl.textContent = '오늘의 추천 TOP 10';
+      countEl.innerHTML = curCat
+        ? esc(curCat.short || curCat.label) + ' 인기 <span class="t-t10">TOP 10</span>'
+        : '오늘의 추천 <span class="t-t10">TOP 10</span>';
       if (topDate) { topDate.textContent = top.date.slice(5).replace('-', '.') + ' 자동 선정'; topDate.hidden = false; }
       if (sortWrap) sortWrap.hidden = true;
       if (browseAll) browseAll.hidden = false;
-      renderCatBest();
+      if (pBar) pBar.classList.add('top-bar');
+      if (topTabs) { topTabs.hidden = false; syncTopTabs(true); }
       if (hintEl) { hintEl.hidden = true; hintEl.textContent = ''; }
       fRocket.hidden = !state.rocketOnly;
       return;
     }
+    state.topCat = 'all';
+    grid.classList.remove('top-mode');
+    if (pBar) pBar.classList.remove('top-bar');
+    if (topTabs) topTabs.hidden = true;
     if (topDate) topDate.hidden = true;
     if (sortWrap) sortWrap.hidden = false;
     if (browseAll) browseAll.hidden = true;
@@ -6253,17 +6306,18 @@ window.SAENGPILPUM_GA4_ID = 'G-Y08EGM8ENF';
   });
   if (sSort) sSort.addEventListener('change', function () { renderSearchSheet(); });
 
-  /* ---------- v3.9 분류별 인기 1위 레일 이벤트 ---------- */
-  if (catBestRail) catBestRail.addEventListener('click', function (e) {
-    var badge = e.target.closest ? e.target.closest('[data-cbest-cat]') : null;
-    if (badge) { goCategory(badge.getAttribute('data-cbest-cat')); return; }
-    var hit = e.target.closest ? e.target.closest('.cbest-hit') : null;
-    if (hit) openDetail(hit.getAttribute('data-code'));
+  /* ---------- v4.0.9 TOP 10 분류 탭 이벤트 ---------- */
+  if (topTabs) topTabs.addEventListener('click', function (e) {
+    var tb = e.target.closest ? e.target.closest('.ttab') : null;
+    if (!tb) return;
+    var id = tb.getAttribute('data-topcat') || 'all';
+    if (id === state.topCat) return;
+    state.topCat = id;
+    renderProducts();
   });
-  if (catBestRail) catBestRail.addEventListener('scroll', function () { syncCatBestArrows(); }, { passive: true });
-  if (catBestPrev) catBestPrev.addEventListener('click', function () { cbestStep(-1); });
-  if (catBestNext) catBestNext.addEventListener('click', function () { cbestStep(1); });
-  window.addEventListener('resize', function () { syncCatBestArrows(); });
+  window.addEventListener('resize', function () {
+    if (topTabs && !topTabs.hidden) syncTopTabs(false);
+  });
 
   /* Broken image -> clean placeholder */
   document.addEventListener('error', function (e) {
@@ -6279,6 +6333,7 @@ window.SAENGPILPUM_GA4_ID = 'G-Y08EGM8ENF';
   buildCustomizer();
   applyAllToDOM();
   buildChips();
+  buildTopTabs();
   buildVsChips();
   buildMenuCats();
   buildSChips();
