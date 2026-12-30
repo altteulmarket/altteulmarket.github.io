@@ -126,7 +126,7 @@ def _trim_keyword_to_len(text: str, max_len: int) -> str:
     return cut
 
 
-def _ensure_brand_in_keyword(keyword: str, brand: str, max_len: int) -> str:
+def _ensure_brand_in_keyword(keyword: str, brand: str, max_len: int) -> str:  # noqa: D401
     brand_s = _collapse_ws(brand)
     if not brand_s or _keyword_compare_key(brand_s) in _keyword_compare_key(keyword):
         return keyword
@@ -158,6 +158,68 @@ def _ensure_model_in_keyword(keyword: str, source: str, max_len: int) -> str:
         if len(candidate) <= max_len and _keyword_compare_key(model) in _keyword_compare_key(candidate):
             return candidate
     return keyword
+
+
+# 홍보성 수식어 — 검색어(쿼리)에서는 걸러 낸다(상품명 매칭 자체에는 영향 없음)
+_PROMO_WORDS = frozenset({
+    "무료배송", "당일배송", "당일발송", "빠른배송", "로켓배송", "정품", "정식", "공식",
+    "증정", "사은품", "한정", "특가", "최저가", "쿠폰", "할인", "기획", "단독", "역대급",
+})
+# 쉼표 기준으로 옵션 절을 나눈다 (모델명 안의 붙여 쓴 슬래시 "HX4039/23"나
+# "현미·흑미·보리" 같은 이름 속 가운뎃점은 보존)
+_CLAUSE_SPLIT_RE = re.compile(r"[,，]+")
+
+
+def _strip_brackets(text: str) -> str:
+    cleaned = _BRACKET_CLAUSE_RE.sub(" ", text)
+    cleaned = _STRAY_BRACKET_RE.sub(" ", cleaned)
+    return _collapse_ws(cleaned).strip(_KEYWORD_EDGE_CHARS)
+
+
+def core_clause(name: Any) -> str:
+    """상품명에서 옵션 절(색상·수량·용량 등)을 떼어 낸 '핵심 상품명' — 첫 번째 절.
+
+    예: "락앤락 음식물 쓰레기통, 브라운, 2개" → "락앤락 음식물 쓰레기통"
+        "쾌청 책상 ... 라운딩, 투명, 60cm x 60cm x 2mm, 1개" → "쾌청 책상 ... 라운딩"
+    괄호 부가설명과 홍보 수식어도 함께 걷어 낸다.
+    """
+    s = _collapse_ws(name)
+    if not s:
+        return ""
+    cleaned = _strip_brackets(s)
+    for part in _CLAUSE_SPLIT_RE.split(cleaned or s):
+        words = [w for w in part.split() if w.strip(".,").lower() not in _PROMO_WORDS]
+        clause = _collapse_ws(" ".join(words)).strip(_KEYWORD_EDGE_CHARS)
+        if clause:
+            return clause
+    return (cleaned or s).strip(_KEYWORD_EDGE_CHARS)
+
+
+def build_core_search_keyword(name: str, brand: str = "", max_len: int = MAX_KEYWORD_LENGTH) -> str:
+    """검색 API에 보낼 '핵심 쿼리' — 브랜드 + 핵심 상품명(옵션 절 제거) + 모델명(영문+숫자 코드).
+
+    옵션 절(색상·수량·용량)까지 붙은 긴 상품명을 그대로 검색하면 쿠팡 검색 결과가
+    흩어지기 쉬워, 첫 절(핵심 상품명)만 남기고 브랜드·모델명을 보장한다.
+    결과는 항상 max_len(기본 50)자 이하이며, 너무 짧으면 전체 상품명 정규화로 대체한다.
+    """
+    try:
+        limit = max(1, int(max_len))
+    except (TypeError, ValueError):
+        limit = MAX_KEYWORD_LENGTH
+    s = _collapse_ws(name)
+    if not s:
+        return ""
+    clause = core_clause(s)
+    if not clause:
+        clause = s
+    kw = _trim_keyword_to_len(clause, limit)
+    kw = _ensure_brand_in_keyword(kw, brand, limit)
+    kw = _ensure_model_in_keyword(kw, s, limit)
+    if len(kw) > limit:
+        kw = kw[:limit].rstrip()
+    if len(_keyword_compare_key(kw)) < 2:
+        return normalize_search_keyword(s, brand=brand, max_len=limit)
+    return kw
 
 
 def normalize_search_keyword(name: str, brand: str = "", max_len: int = MAX_KEYWORD_LENGTH) -> str:

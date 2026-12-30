@@ -640,10 +640,17 @@ class TestMatching(unittest.TestCase):
         self.assertEqual(m.reason, "ambiguous_match")
 
     def test_low_similarity_does_not_match(self):
-        cands = [cand(111, "퐁퐁 주방세제 500ml 1개", 2000, rocket=False)]
+        cands = [cand(111, "퐁퐁 주방세제", 2000, rocket=False)]
         m = sp.match_product(self.P, cands)
         self.assertIsNone(m.candidate)
         self.assertEqual(m.reason, "no_confident_match")
+
+    def test_spec_conflict_candidate_is_blocked(self):
+        # 용량·개수가 정면 충돌(1.2L×2개 vs 500ml 1개) → 점수와 무관하게 차단
+        cands = [cand(111, "퐁퐁 주방세제 500ml 1개", 2000, rocket=False)]
+        m = sp.match_product(self.P, cands)
+        self.assertIsNone(m.candidate)
+        self.assertEqual(m.reason, "spec_conflict")
 
     def test_brand_mismatch_does_not_match(self):
         cands = [cand(111, "베이킹소다 주방세제 깔끔한 민트향 리필형 1.2L x 2개", 4990, rocket=True)]
@@ -670,6 +677,116 @@ class TestMatching(unittest.TestCase):
         self.assertLessEqual(len(kw), 50)  # 쿠팡 API keyword 최대 50자
         self.assertGreater(len(kw), 0)
         self.assertEqual(sp.build_keyword(prod, "커스텀 검색어"), "커스텀 검색어")
+
+
+# ===========================================================================
+# 5-2. 매칭 v2 — 옵션 절 제거 · 양방향 토큰 커버리지 · 스펙 충돌 차단
+#      (2026-12-30 Run 52698033366 '이름 유사도 미달' 60종 분석 기반)
+# ===========================================================================
+class TestMatchingV2(unittest.TestCase):
+    def test_option_suffix_in_store_name_still_matches(self):
+        p = make_product(code="160", name="락앤락 음식물 쓰레기통, 브라운, 2개", brand="락앤락")
+        cands = [cand(111, "락앤락 음식물 쓰레기통", 8900, rocket=True)]
+        m = sp.match_product(p, cands)
+        self.assertEqual(m.method, "name_fuzzy")
+        self.assertEqual(str(m.candidate["productId"]), "111")
+        self.assertIsNone(m.reason)
+        self.assertGreaterEqual(sp.name_match_score(p["name"], cands[0]["productName"]), 0.85)
+
+    def test_candidate_with_option_variant_name_matches_the_right_one(self):
+        p = make_product(code="175", name="코코도르 디퓨저, 프렌치라벤더, 200ml, 5개", brand="코코도르")
+        cands = [
+            cand(1, "코코도르 디퓨저 리필 우디호텔 500ml", 9900, rocket=True),
+            cand(2, "코코도르 디퓨저 프렌치라벤더 200ml", 19900, rocket=True),
+            cand(3, "코코도르 디퓨저 리필액 너의 비누향 200ml", 7700, rocket=True),
+        ]
+        m = sp.match_product(p, cands)
+        self.assertEqual(m.method, "name_fuzzy")
+        self.assertEqual(str(m.candidate["productId"]), "2")
+
+    def test_word_order_and_spacing_variation_passes(self):
+        p = make_product(code="223", name="송월타월 호텔 수건 200g 40수 코마사, 화이트, 10개", brand="송월타월")
+        cands = [cand(111, "송월타월 호텔수건 40수 코마사 200g 화이트", 32000, rocket=True)]
+        m = sp.match_product(p, cands)
+        self.assertEqual(m.method, "name_fuzzy")
+        self.assertIsNone(m.reason)
+
+    def test_quantity_conflict_blocks(self):
+        p = make_product(code="171", name="오스람 안정기내장형램프 20W E26, 주광색, 25개", brand="오스람")
+        cands = [cand(111, "오스람 안정기내장형램프 20W E26, 주광색, 6개", 38840, rocket=True)]
+        m = sp.match_product(p, cands)
+        self.assertIsNone(m.candidate)
+        self.assertEqual(m.reason, "spec_conflict")
+        self.assertIn("cnt", sp.spec_conflicts(p["name"], cands[0]["productName"]))
+
+    def test_volume_conflict_blocks(self):
+        p = make_product(code="184", name="피죤 레귤러 섬유유연제 핑크로즈 리필, 2.1L, 6개", brand="피죤")
+        cands = [cand(111, "피죤 레귤러 섬유유연제 핑크로즈 리필 1.5L 6개", 15000, rocket=True)]
+        m = sp.match_product(p, cands)
+        self.assertIsNone(m.candidate)
+        self.assertIn("vol", sp.spec_conflicts(p["name"], cands[0]["productName"]))
+
+    def test_weight_conflict_blocks(self):
+        p = make_product(code="220", name="송월타월 호텔 수건 180g 40수 코마사, 진청, 10개", brand="송월타월")
+        cands = [cand(111, "송월타월 호텔수건 170g 40수 코마사, 화이트, 10개", 26000, rocket=True)]
+        m = sp.match_product(p, cands)
+        self.assertIsNone(m.candidate)
+        self.assertIn("wt", sp.spec_conflicts(p["name"], cands[0]["productName"]))
+
+    def test_dimension_conflict_blocks(self):
+        p = make_product(code="229", name="컴포리빙 욕실 욕조 현관 미끄럼방지매트 일반 90 x 150 cm, 하늘, 1개", brand="컴포리빙")
+        cands = [cand(111, "컴포리빙 욕실 욕조 현관 미끄럼방지매트 일반 120 x 150 cm", 25000, rocket=True)]
+        m = sp.match_product(p, cands)
+        self.assertIsNone(m.candidate)
+        self.assertIn("dims", sp.spec_conflicts(p["name"], cands[0]["productName"]))
+
+    def test_model_code_conflict_blocks(self):
+        p = make_product(
+            code="159",
+            name="아이리스 국내생산 시스템 수납함 슬라이딩 서랍장 BC-370, 1단, 클리어 + 화이트, 3개",
+            brand="아이리스",
+        )
+        cands = [cand(111, "아이리스 시스템 수납함 슬라이딩 서랍장 BC-380 1단", 45000, rocket=True)]
+        m = sp.match_product(p, cands)
+        self.assertIsNone(m.candidate)
+        self.assertIn("model", sp.spec_conflicts(p["name"], cands[0]["productName"]))
+
+    def test_shape_variant_conflict_blocks(self):
+        p = make_product(code="230", name="미리내 변기커버 O자, 화이트, 3개", brand="미리내")
+        cands = [cand(111, "미리내 변기커버 D자 화이트", 12000, rocket=True)]
+        m = sp.match_product(p, cands)
+        self.assertIsNone(m.candidate)
+        self.assertIn("model", sp.spec_conflicts(p["name"], cands[0]["productName"]))
+
+    def test_pinned_candidate_with_spec_conflict_is_blocked(self):
+        p = make_product(code="171", name="오스람 안정기내장형램프 20W E26, 주광색, 25개", brand="오스람")
+        cands = [cand(111, "오스람 안정기내장형램프 20W E26, 주광색, 6개", 38840, rocket=True)]
+        m = sp.match_product(p, cands, pinned_product_id="111")
+        self.assertIsNone(m.candidate)
+        self.assertEqual(m.reason, "spec_conflict")
+
+    def test_missing_option_on_candidate_is_not_a_conflict(self):
+        self.assertEqual(sp.spec_conflicts("락앤락 음식물 쓰레기통, 브라운, 2개", "락앤락 음식물 쓰레기통"), [])
+        self.assertEqual(sp.spec_conflicts("코코도르 디퓨저, 프렌치라벤더, 200ml, 5개", "코코도르 디퓨저 프렌치라벤더 200ml"), [])
+
+    def test_extract_spec_attributes_normalizes_units(self):
+        a = sp.extract_spec_attributes("퐁퐁 주방세제, 1.2L × 2개")
+        self.assertEqual(a["vol"], {1200.0})
+        self.assertEqual(a["cnt"], {2})
+        b = sp.extract_spec_attributes("매트 90 x 150 cm, 두께 12mm")
+        self.assertEqual(b["dims"], {(900, 1500)})
+        self.assertEqual(b["len"], {12})
+        c = sp.extract_spec_attributes("수건 180g 40수 코마사")
+        self.assertEqual(c["wt"], {180.0})
+        self.assertEqual(c["tier"], {40})
+
+    def test_core_name_strips_option_clause_brackets_and_promo(self):
+        self.assertEqual(sp.core_name("락앤락 음식물 쓰레기통, 브라운, 2개"), "락앤락 음식물 쓰레기통")
+        self.assertEqual(
+            sp.core_name("삼성전자 블루스카이 3100 공기청정기 33.1㎡ AP70F03102RTD (그레이지+어스브라운)"),
+            "삼성전자 블루스카이 3100 공기청정기 33.1㎡ AP70F03102RTD",
+        )
+        self.assertEqual(sp.core_name("코코도르 디퓨저 무료배송, 프렌치라벤더"), "코코도르 디퓨저")
 
 
 # ===========================================================================
@@ -769,6 +886,74 @@ class TestKeywordLimit(unittest.TestCase):
             self.assertIn(brand, kw, f"#{code} 브랜드 누락")
             self.assertEqual(kw, sp.normalize_search_keyword(kw))  # 멱등
             self.assertEqual(sp.build_keyword(prod), kw)           # 하위호환 별칭
+
+    def test_core_query_drops_option_clause(self):
+        p = make_product(code="175", name="코코도르 디퓨저, 프렌치라벤더, 200ml, 5개", brand="코코도르")
+        self.assertEqual(sp.build_search_keyword(p), "코코도르 디퓨저")
+        p151 = make_product(code="151", name=self.LONG_CASES["151"][0], brand="쾌청")
+        kw = sp.build_search_keyword(p151)
+        self.assertEqual(kw, "쾌청 책상 유리대용 테이블 매트 데스크 패드 모서리 라운딩")
+        self.assertNotIn("60cm", kw)
+        self.assertNotIn("투명", kw)
+
+    def test_core_query_keeps_model_code_from_option_clause(self):
+        p = make_product(
+            code="147",
+            name="PLEIGO 무선 저소음 휴대용 파스텔 슬림 블루투스 키보드, 블랙, KB10, 제조사축",
+            brand="PLEIGO",
+        )
+        kw = sp.build_search_keyword(p)
+        self.assertIn("PLEIGO", kw)
+        self.assertIn("KB10", kw)
+        self.assertNotIn("블랙", kw)
+        self.assertLessEqual(len(kw), 50)
+
+    def test_alt_keyword_prefers_model_code_then_first_tokens(self):
+        p159 = make_product(code="159", name=self.LONG_CASES["159"][0], brand="아이리스")
+        self.assertEqual(sp.build_alt_search_keyword(p159, sp.build_search_keyword(p159)), "아이리스 BC-370")
+        p208 = make_product(
+            code="208",
+            name="아머렉스 UV자외선차단 3단자동우산 접이식 암막 우양산 자동 3단 우산",
+            brand="아머렉스",
+        )
+        self.assertEqual(
+            sp.build_alt_search_keyword(p208, sp.build_search_keyword(p208)),
+            "아머렉스 UV자외선차단 3단자동우산 접이식",
+        )
+        # 보조 검색어가 핵심 검색어와 같아지면 빈 문자열(중복 호출 방지)
+        p = make_product(name="락앤락 음식물 쓰레기통", brand="락앤락")
+        kw = sp.build_search_keyword(p)
+        self.assertEqual(sp.build_alt_search_keyword(p, kw), "")
+
+    def test_live_sync_retries_with_alt_keyword_after_no_confident_match(self):
+        tmpdir = Path(tempfile.mkdtemp())
+        product = make_product()
+        data_path = write_data(tmpdir, [product])
+        report_dir = tmpdir / "reports"
+        good = cand(111, "퐁퐁 베이킹소다 주방세제 깔끔한 민트향 리필형 1.2L x 2개", 4990, rocket=True)
+        wrong = cand(999, "전혀 다른 상품", 1000, rocket=False)
+        transport = FakeTransport([json_resp(search_ok([wrong])), json_resp(search_ok([good]))])
+        code, out, _clock = run_main(
+            [
+                "--data", str(data_path),
+                "--report-dir", str(report_dir),
+                "--min-interval", "0",
+                "--today", "2026-12-30",
+                "--codes", "087",
+            ],
+            transport,
+        )
+        self.assertEqual(code, 0)
+        self.assertEqual(len(transport.calls), 2)
+        primary = urllib.parse.parse_qs(transport.calls[0]["url"].split("?", 1)[1])["keyword"][0]
+        alt = urllib.parse.parse_qs(transport.calls[1]["url"].split("?", 1)[1])["keyword"][0]
+        self.assertEqual(primary, sp.build_search_keyword(product))
+        self.assertEqual(alt, sp.build_alt_search_keyword(product, primary))
+        self.assertNotEqual(primary, alt)
+        self.assertIn("[재검색] #087", out)
+        report = json.loads((report_dir / "diff_report.json").read_text(encoding="utf-8"))
+        self.assertEqual(report["records"][0]["status"], "pending_1of2")
+        self.assertEqual(report["summary"]["alt_queries"], 1)
 
     def test_long_override_keyword_is_also_clamped(self):
         prod = make_product()
@@ -1022,6 +1207,35 @@ class TestValidateOutput(unittest.TestCase):
         errs = sp.validate_output(self.data, new, allowed_changed_codes=set())
         self.assertTrue(any("상품 외 항목" in e for e in errs))
 
+    def test_recomputed_date_counts_pass_validation(self):
+        new = copy.deepcopy(self.data)
+        sp.recompute_meta_date_counts(new)
+        self.assertEqual(sp.validate_output(self.data, new, allowed_changed_codes=set()), [])
+        self.assertEqual(new["meta"]["dateCounts"], {"2026-12-26": 2})
+        self.assertEqual(new["meta"]["latestDate"], "2026-12-26")
+        self.assertEqual(new["meta"]["latestCount"], 2)
+
+    def test_wrong_date_counts_are_rejected(self):
+        new = copy.deepcopy(self.data)
+        new["meta"]["dateCounts"] = {"2026-12-26": 1}
+        errs = sp.validate_output(self.data, new, allowed_changed_codes=set())
+        self.assertTrue(any("dateCounts" in e for e in errs))
+
+    def test_recompute_date_counts_uses_actual_dates(self):
+        data = make_data(
+            [
+                make_product(code="087", date="2026-12-26"),
+                make_product(code="089", pid="x", date="2026-12-30"),
+                make_product(code="091", pid="y", date="2026-12-30"),
+            ]
+        )
+        data["meta"].update({"dateCounts": {"2026-12-26": 99}, "latestDate": "2026-12-26", "latestCount": 99})
+        counts = sp.recompute_meta_date_counts(data)
+        self.assertEqual(counts, {"2026-12-26": 1, "2026-12-30": 2})
+        self.assertEqual(data["meta"]["dateCounts"], {"2026-12-26": 1, "2026-12-30": 2})
+        self.assertEqual(data["meta"]["latestDate"], "2026-12-30")
+        self.assertEqual(data["meta"]["latestCount"], 2)
+
 
 # ===========================================================================
 # 9. 동기화 플로우 — 2회 연속 일치 → 제안 → 반영
@@ -1163,6 +1377,10 @@ class TestSyncFlow(unittest.TestCase):
         self.assertIn("가격 인하", md)
         self.assertIn("2회 연속 일치", md.replace("2회 연속 같은 값", "2회 연속 일치"))
         self.assertIn("인하", md)
+        # data.js를 기록할 때 meta.dateCounts가 실제 날짜 분포로 자동 재계산된다
+        self.assertEqual(out_data["meta"]["dateCounts"], {"2026-12-31": 1})
+        self.assertEqual(out_data["meta"]["latestDate"], "2026-12-31")
+        self.assertEqual(out_data["meta"]["latestCount"], 1)
 
     def test_changed_value_resets_pending_and_needs_two_fresh_matches(self):
         r1 = search_ok([cand(111, self.good_name, 4990, rocket=True)])
@@ -1538,7 +1756,8 @@ class TestDocsAndWorkflow(unittest.TestCase):
         yml_path = self._workflow_yml_path()
         self.assertTrue(yml_path.exists(), f"워크플로 파일을 찾지 못함: {yml_path}")
         text = yml_path.read_text(encoding="utf-8")
-        self.assertIn("0 21 * * *", text)  # 06:00 KST
+        self.assertIn("0 */2 * * *", text)  # 매 2시간마다 (UTC 0분) = 하루 12회
+        self.assertNotIn("0 21 * * *", text)  # 기존 1일 1회 스케줄 제거
         self.assertIn("workflow_dispatch", text)
         self.assertIn("secrets.COUPANG_ACCESS_KEY", text)
         self.assertIn("secrets.COUPANG_SECRET_KEY", text)

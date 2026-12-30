@@ -1,10 +1,11 @@
 # 🔌 쿠팡 Open API 자동 가격 갱신 — 설치 3단계 가이드
 
-셀렉트마켓 `data.js`의 **가격 · 빠른배송 · 품절 · 리뷰**를 매일 **06:00 KST**에 자동으로 확인합니다.
+셀렉트마켓 `data.js`의 **가격 · 빠른배송 · 품절 · 리뷰**를 **매 2시간마다(하루 12회 × 100종 = 최대 1,200종/일 · 06:00 KST부터 2시간 간격으로 04:00 KST까지)** 자동으로 확인합니다.
+→ 1,020종 전체가 **매일 한 바퀴** 돕니다(UTC `0 */2 * * *`). 회당 100종·약 2분 45초라 쿠팡 API·GitHub Actions 무료 한도 모두 여유롭습니다.
 핵심 원칙은 하나입니다 — **한 번 관측했다고 바로 바꾸지 않습니다.**
 같은 값이 **2회 연속** 관측돼야 `proposed_updates.json`에 제안이 생기고, `--apply`일 때만 `data.js`에 반영합니다.
 
-> 현재 위치: `work/coupang_api_sync/` (초안 보관 폴더). **`repos/altteulmarket.github.io/`는 아직 건드리지 않았습니다.**
+> 설치 위치: `repos/altteulmarket.github.io/scripts/coupang_api_sync/` · 워크플로 `.github/workflows/coupang-api-sync.yml`
 
 ---
 

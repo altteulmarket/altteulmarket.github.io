@@ -124,6 +124,7 @@ REASON_KR = {
     "pinned_product_id_not_found": "매칭된 productId가 검색 결과에 없음 (품절·순위 이탈 가능 — 추정 금지, 기존 값 보존)",
     "no_confident_match": "이름 유사도 기준 미달 (일치 상품 미확인)",
     "ambiguous_match": "비슷한 후보가 2개 이상이라 어느 쪽인지 모호",
+    "spec_conflict": "후보가 수량·용량·모델 등 스펙과 달라 차단 (오매칭 방지)",
     "invalid_price": "응답의 상품가격이 없거나 0 이하 (모호 응답)",
 }
 
@@ -361,6 +362,7 @@ def _bigrams(s: str) -> set[str]:
 
 
 def name_similarity(a: Any, b: Any) -> float:
+    """문자열 전체(기호 제거) 기준 유사도 — 하위호환·참고용 지표."""
     na, nb = normalize_name(a), normalize_name(b)
     if not na or not nb:
         return 0.0
@@ -369,6 +371,153 @@ def name_similarity(a: Any, b: Any) -> float:
     union = ba | bb
     jac = (len(ba & bb) / len(union)) if union else 0.0
     return max(seq, jac)
+
+
+# ---------------------------------------------------------------------------
+# 이름 매칭 v2 — 옵션 절(색상·수량·용량) 걷어 내고 '핵심 토큰' 양방향 커버리지로 판정
+#   · 쿠팡 상품명은 옵션(색상/수량/용량)이 빠진 경우가 많아 전체 문자열 유사도(0.85)로는
+#     멀쩡한 상품도 자주 떨어졌다(2026-12-30 Run 52698033366: 60/100 미달).
+#   · 그래서 상품의 '핵심 절'(첫 쉼표 앞) 토큰이 후보에 얼마나 덮이는지(fa),
+#     후보의 '핵심 절' 토큰이 우리 상품명 전체(옵션 포함)에 얼마나 덮이는지(fb)의
+#     조화평균(F1)으로 점수를 낸다.
+#   · 오매칭 방지: 브랜드 불일치·모델코드 충돌·수량/용량/중량/규격/단·존·수 충돌은
+#     점수와 무관하게 후보에서 제외한다(spec_conflict).
+# ---------------------------------------------------------------------------
+_ATTR_DIM_RE = re.compile(
+    r"(\d+(?:\.\d+)?)\s*(mm|cm|m)?\s*[x×*]\s*(\d+(?:\.\d+)?)\s*(mm|cm|m)?"
+    r"(?:\s*[x×*]\s*(\d+(?:\.\d+)?)\s*(mm|cm|m)?)?"
+)
+_ATTR_LEN_RE = re.compile(r"(\d+(?:\.\d+)?)\s*(mm|cm)(?![0-9a-z])")
+_ATTR_VOL_RE = re.compile(r"(\d+(?:\.\d+)?)\s*(ml|l)(?![0-9a-z])")
+_ATTR_WT_RE = re.compile(r"(\d+(?:\.\d+)?)\s*(kg|mg|g)(?![0-9a-z])")
+_ATTR_CNT_RE = re.compile(r"(\d+)\s*(개입|개|입|세트|팩|박스|묶음|매입|매|정|캔|봉|롤|장|p)(?![0-9a-z])")
+_ATTR_TIER_RE = re.compile(r"(\d+)\s*(단|존|수|겹)")
+_ATTR_MM = {"mm": 1, "cm": 10, "m": 1000}
+_MODEL_CODE_RE = re.compile(r"^(?=.*[A-Za-z])(?=.*\d)[A-Za-z0-9][A-Za-z0-9\-_/+.]{2,}$")
+_MODEL_UNIT_RE = re.compile(
+    r"^\d+(?:\.\d+)?(?:mah|w|v|a|cm|mm|m|kg|mg|g|ml|l|gb|tb|p|hz|인치|호|개|입|세트)$", re.IGNORECASE
+)
+_MODEL_SHAPE_RE = re.compile(r"^[a-z]자$")  # 변기커버 O자/D자 같은 모양 구분 토큰
+
+
+def _ws_tokens(text: Any) -> list[str]:
+    """영문·숫자·한글 덩어리 토큰(소문자). '1.2L×2개' → ['1.2l','2개']."""
+    s = unicodedata.normalize("NFKC", str(text or "")).lower().replace("×", "x")
+    return re.findall(r"[0-9a-z가-힣]+", s)
+
+
+def core_name(text: Any) -> str:
+    """상품명의 핵심 절(첫 쉼표 앞) — 괄호 부가설명·홍보 수식어 제거."""
+    return cc.core_clause(text)
+
+
+def extract_model_codes(text: Any) -> set[str]:
+    """모델명(영문+숫자 코드, 예: BC-370 · HX4039/23 · c143 · O자)을 뽑는다. 단위 토큰은 제외(원문 대소문자 보존)."""
+    codes: set[str] = set()
+    for raw in unicodedata.normalize("NFKC", str(text or "")).split():
+        tok = raw.strip("()[]{},/.")
+        if not tok:
+            continue
+        low = tok.lower()
+        if _MODEL_CODE_RE.match(tok) and not _MODEL_UNIT_RE.match(low):
+            codes.add(tok)
+        elif _MODEL_SHAPE_RE.match(low):
+            codes.add(tok)
+    return codes
+
+
+def extract_spec_attributes(text: Any) -> dict[str, set]:
+    """수량·용량·중량·규격·단/존/수 같은 '스펙 토큰'을 정규화해 집합으로 뽑는다."""
+    s = unicodedata.normalize("NFKC", str(text or "")).lower().replace("×", "x")
+    dims: set[tuple] = set()
+    for m in _ATTR_DIM_RE.finditer(s):
+        ua = m.group(2) or m.group(4) or "cm"
+        ub = m.group(4) or ua
+        if ua not in _ATTR_MM or ub not in _ATTR_MM:
+            continue
+        tup = [round(float(m.group(1)) * _ATTR_MM[ua]), round(float(m.group(3)) * _ATTR_MM[ub])]
+        if m.group(5):
+            uc = m.group(6) or ub
+            if uc in _ATTR_MM:
+                tup.append(round(float(m.group(5)) * _ATTR_MM[uc]))
+        dims.add(tuple(tup))
+    rest = _ATTR_DIM_RE.sub(" ", s)
+    lens = {round(float(m.group(1)) * _ATTR_MM[m.group(2)]) for m in _ATTR_LEN_RE.finditer(rest)}
+    vol: set = set()
+    for m in _ATTR_VOL_RE.finditer(rest):
+        v = float(m.group(1))
+        vol.add(round(v * 1000) if m.group(2) == "l" else round(v, 1))
+    wt: set = set()
+    for m in _ATTR_WT_RE.finditer(rest):
+        v = float(m.group(1))
+        unit = m.group(2)
+        wt.add(round(v * 1000) if unit == "kg" else (round(v / 1000, 3) if unit == "mg" else round(v, 1)))
+    cnt = {int(m.group(1)) for m in _ATTR_CNT_RE.finditer(rest)}
+    tier = {int(m.group(1)) for m in _ATTR_TIER_RE.finditer(rest)}
+    return {"dims": dims, "len": lens, "vol": vol, "wt": wt, "cnt": cnt, "tier": tier}
+
+
+SPEC_ATTR_LABELS = {
+    "dims": "규격",
+    "len": "길이",
+    "vol": "용량",
+    "wt": "중량",
+    "cnt": "개수",
+    "tier": "단/존/수",
+}
+
+
+def spec_conflicts(a: Any, b: Any) -> list[str]:
+    """두 이름의 스펙 토큰이 서로 충돌하는 항목 목록(양쪽에 다 있을 때만 비교).
+
+    예: 25개 vs 6개 → ['cnt'], 200ml vs 500ml → ['vol'], 90 x 150 cm vs 120 x 150 cm → ['dims'].
+    한쪽에 아예 없는 항목은 충돌이 아니다(쿠팡 상품명에 옵션이 빠진 경우가 흔함).
+    """
+    A = extract_spec_attributes(a)
+    B = extract_spec_attributes(b)
+    conflicts: list[str] = []
+    for key in ("dims", "len", "vol", "wt", "cnt", "tier"):
+        if A[key] and B[key] and A[key].isdisjoint(B[key]):
+            conflicts.append(key)
+    codes_a = {c.lower() for c in extract_model_codes(a)}
+    codes_b = {c.lower() for c in extract_model_codes(b)}
+    if codes_a and codes_b and codes_a.isdisjoint(codes_b):
+        conflicts.append("model")
+    return conflicts
+
+
+def name_match_score(a: Any, b: Any) -> float:
+    """매칭 점수(0~1) — 핵심 절 토큰의 양방향 커버리지 F1.
+
+    fa: 우리 상품의 핵심 절 토큰이 후보 상품명 전체에 덮이는 비율(글자수 가중)
+    fb: 후보의 핵심 절 토큰이 우리 상품명 전체(옵션 포함)에 덮이는 비율
+    → 후보에 옵션(색상·수량)이 붙어 있어도, 우리 옵션이 후보명에 없어도 점수가 깨지지 않는다.
+    짧은 토큰(1글자·숫자)은 부분문자열이 아니라 토큰 일치로만 인정한다.
+    """
+    ta = _ws_tokens(core_name(a))
+    tb = _ws_tokens(core_name(b))
+    if not ta or not tb:
+        return 0.0
+    full_a = _ws_tokens(a)
+    full_b = _ws_tokens(b)
+    join_a, join_b = "".join(full_a), "".join(full_b)
+    set_a, set_b = set(full_a), set(full_b)
+
+    def covered(tok: str, other_set: set[str], other_joined: str) -> bool:
+        if len(tok) <= 1 or tok.isdigit():
+            return tok in other_set
+        return tok in other_joined or tok in other_set
+
+    def coverage(tokens: list[str], other_set: set[str], other_joined: str) -> float:
+        total = sum(len(t) for t in tokens) or 1
+        got = sum(len(t) for t in tokens if covered(t, other_set, other_joined))
+        return got / total
+
+    fa = coverage(ta, set_b, join_b)
+    fb = coverage(tb, set_a, join_a)
+    if fa + fb == 0:
+        return 0.0
+    return round(2 * fa * fb / (fa + fb), 4)
 
 
 @dataclass
@@ -396,29 +545,41 @@ def match_product(
             continue
         normalized.append((dict(c), pid, parse_positive_int(c.get("productPrice"))))
 
+    name = product.get("name", "")
+
     # 1) 이미 확인해 둔 productId가 있으면 그것만 믿는다.
+    #    (단, 수량·용량 같은 스펙이 기존 상품과 정면 충돌하면 과거 오매칭으로 보고 차단)
     if pinned_product_id:
         want = str(pinned_product_id).strip()
         for cand, pid, price in normalized:
             if pid == want:
+                if spec_conflicts(name, cand.get("productName") or ""):
+                    return MatchResult(None, "none", "spec_conflict")
                 if price is None:
                     return MatchResult(cand, "product_id", "invalid_price")
                 return MatchResult(cand, "product_id", None)
         return MatchResult(None, "none", "pinned_product_id_not_found")
 
-    # 2) 첫 매칭은 브랜드 + 이름 유사도 + 2등과의 차이(마진)까지 확인한다.
+    # 2) 첫 매칭은 브랜드 + 스펙 충돌 차단 + 핵심 토큰 커버리지 점수 + 2등과의 차이(마진)까지 확인한다.
     brand = normalize_name(product.get("brand"))
-    name = product.get("name", "")
     scored: list[tuple[float, dict[str, Any], str, Optional[int]]] = []
+    conflict_hits = 0
     for cand, pid, price in normalized:
         cname = str(cand.get("productName") or "")
         if brand and brand not in normalize_name(cname):
             continue
-        scored.append((name_similarity(name, cname), cand, pid, price))
+        if spec_conflicts(name, cname):
+            conflict_hits += 1
+            continue
+        scored.append((name_match_score(name, cname), cand, pid, price))
     scored.sort(key=lambda row: row[0], reverse=True)
 
-    if not scored or scored[0][0] < threshold:
+    if not scored:
+        if conflict_hits:
+            return MatchResult(None, "none", "spec_conflict")
         return MatchResult(None, "none", "no_confident_match")
+    if scored[0][0] < threshold:
+        return MatchResult(None, "none", "spec_conflict" if conflict_hits else "no_confident_match")
     if len(scored) > 1 and scored[1][0] >= threshold and (scored[0][0] - scored[1][0]) < min_margin:
         return MatchResult(None, "none", "ambiguous_match")
     _best_sim, best_cand, _pid, best_price = scored[0]
@@ -445,15 +606,51 @@ def build_search_keyword(
     override: Optional[str] = None,
     max_len: int = MAX_SEARCH_KEYWORD_LEN,
 ) -> str:
-    """쿠팡 검색 API로 보낼 검색어 생성 — 50자 자동 축약 포함.
+    """쿠팡 검색 API로 보낼 '핵심' 검색어 — 브랜드 + 핵심 상품명(옵션 절 제거) + 모델명, 50자 이하.
 
-    우선순위: 매핑에 지정된 keyword(override) > 상품명.
-    반환값은 항상 1~50자(빈 이름이면 빈 문자열).
+    우선순위: 매핑에 지정된 keyword(override) > 상품명의 핵심 절.
+    옵션 절(색상·수량·용량)까지 붙은 긴 이름을 그대로 검색하면 결과가 흩어지므로,
+    첫 절(핵심 상품명)만 남긴다. 반환값은 항상 1~50자(빈 이름이면 빈 문자열).
     """
     brand = str(product.get("brand") or "")
     if override and str(override).strip():
         return normalize_search_keyword(str(override).strip(), brand=brand, max_len=max_len)
-    return normalize_search_keyword(str(product.get("name") or ""), brand=brand, max_len=max_len)
+    name = str(product.get("name") or "")
+    kw = cc.build_core_search_keyword(name, brand=brand, max_len=max_len)
+    return normalize_search_keyword(kw, brand=brand, max_len=max_len) if kw else ""
+
+
+def build_alt_search_keyword(
+    product: Mapping[str, Any],
+    primary: str = "",
+    max_len: int = MAX_SEARCH_KEYWORD_LEN,
+) -> str:
+    """보조 검색어 — 핵심 쿼리로 일치 상품을 못 찾았을 때 한 번 더 찾아보는 더 짧은 쿼리.
+
+    모델명(영문+숫자 코드)이 있으면 '브랜드 + 모델코드', 없으면 '브랜드 + 핵심 낱말 앞 3개'.
+    핵심 쿼리와 같아지면 빈 문자열을 돌려 불필요한 중복 호출을 막는다.
+    """
+    brand = str(product.get("brand") or "").strip()
+    name = str(product.get("name") or "")
+    if not name.strip():
+        return ""
+    clause = core_name(name)
+    tokens = [t for t in clause.split() if t.strip(".,").lower() != brand.lower()]
+    if not tokens:
+        tokens = clause.split()
+    codes = sorted(extract_model_codes(name))
+    if codes:
+        alt = cc._collapse_ws(f"{brand} {' '.join(c for c in codes[:2])}")
+    else:
+        alt = cc._collapse_ws(f"{brand} {' '.join(tokens[:3])}")
+    alt = normalize_search_keyword(alt.strip(), brand=brand, max_len=max_len)
+    if not alt or alt == primary:
+        # 핵심 검색어가 너무 짧아 보조 쿼리가 같아지면, 옵션까지 붙은 전체 상품명으로 한 번 더 시도
+        full = normalize_search_keyword(name, brand=brand, max_len=max_len)
+        alt = full if full and full != primary else ""
+    if alt == primary:
+        return ""
+    return alt
 
 
 def build_keyword(product: Mapping[str, Any], override: Optional[str] = None) -> str:
@@ -829,7 +1026,7 @@ def apply_candidate(
     today: str,
     max_change_ratio: float = DEFAULT_MAX_CHANGE_RATIO,
     match_method: str = "name_fuzzy",
-) -> dict[str, Any]:
+) -> dict[str, Any]:  # noqa: D401
     """'검증을 이미 통과한' 후보 하나를 product에 반영하고 레코드를 반환한다.
 
     - 가격이 없거나 0 이하 → 실패(보존)
@@ -946,6 +1143,37 @@ def apply_candidate(
 
 
 # ---------------------------------------------------------------------------
+# meta.dateCounts 자동 재계산 — data.js 실제 PRODUCTS[].date 분포와 항상 일치시키기
+# ---------------------------------------------------------------------------
+DERIVED_META_KEYS = ("dateCounts", "latestDate", "latestCount")
+
+
+def compute_date_counts(products: Sequence[Mapping[str, Any]]) -> dict[str, int]:
+    """PRODUCTS[].date 분포 계산 → {날짜: 개수} (날짜 오름차순)."""
+    counts: dict[str, int] = {}
+    for p in products:
+        d = str(p.get("date") or "").strip()
+        if not d:
+            continue
+        counts[d] = counts.get(d, 0) + 1
+    return dict(sorted(counts.items()))
+
+
+def recompute_meta_date_counts(data: Mapping[str, Any]) -> dict[str, int]:
+    """data['meta']의 dateCounts·latestDate·latestCount를 실제 상품 날짜 분포에서 다시 계산한다."""
+    meta = data.get("meta") if isinstance(data, Mapping) else None
+    products = list(data.get("products") or []) if isinstance(data, Mapping) else []
+    counts = compute_date_counts(products)
+    if isinstance(meta, dict):
+        meta["dateCounts"] = dict(counts)
+        if counts:
+            latest = max(counts)
+            meta["latestDate"] = latest
+            meta["latestCount"] = counts[latest]
+    return counts
+
+
+# ---------------------------------------------------------------------------
 # 출력 검증 (기록 전 안전 점검)
 # ---------------------------------------------------------------------------
 def validate_output(
@@ -963,8 +1191,36 @@ def validate_output(
     if len(old_products) != len(new_products):
         return [f"상품 수가 달라졌습니다: {len(old_products)} → {len(new_products)}"]
 
+    expected_counts = compute_date_counts(new_products)
     for extra_key in set(original_data) | set(new_data):
         if extra_key == "products":
+            continue
+        if extra_key == "meta":
+            old_meta = original_data.get("meta") or {}
+            new_meta = new_data.get("meta") or {}
+            for mk in set(old_meta) | set(new_meta):
+                if old_meta.get(mk) == new_meta.get(mk):
+                    continue
+                if mk in DERIVED_META_KEYS:
+                    continue  # 파생 값 — 아래에서 실제 상품 분포와 대조한다
+                errors.append(f"상품 외 항목이 바뀌었습니다: meta.{mk}")
+            if (
+                new_meta.get("dateCounts") != old_meta.get("dateCounts")
+                and new_meta.get("dateCounts") != expected_counts
+            ):
+                errors.append("meta.dateCounts가 실제 상품 날짜 분포와 다릅니다")
+            if expected_counts:
+                latest = max(expected_counts)
+                if (
+                    new_meta.get("latestDate") != old_meta.get("latestDate")
+                    and new_meta.get("latestDate") != latest
+                ):
+                    errors.append("meta.latestDate가 실제 최신 날짜와 다릅니다")
+                if (
+                    new_meta.get("latestCount") != old_meta.get("latestCount")
+                    and new_meta.get("latestCount") != expected_counts[latest]
+                ):
+                    errors.append("meta.latestCount가 실제 최신 날짜 개수와 다릅니다")
             continue
         if original_data.get(extra_key) != new_data.get(extra_key):
             errors.append(f"상품 외 항목이 바뀌었습니다: {extra_key}")
@@ -1249,6 +1505,7 @@ def run_live_sync(
     skipped_codes: list[str] = []
     stop_reason: Optional[str] = None
     total = len(targets)
+    alt_queries = 0
 
     for idx, orig in enumerate(targets, 1):
         code = str(orig.get("code"))
@@ -1271,34 +1528,60 @@ def run_live_sync(
             records.append(preserved_record(product, "failed_api_error", "검색어가 비어 있어 호출하지 않음"))
             log(f"  [실패] #{code} 검색어가 비어 있음 — 기존 값 보존")
             continue
-        try:
-            payload = client.search_products(keyword, limit=cc.MAX_SEARCH_LIMIT)
-            candidates = cc.extract_product_data(payload)
-        except cc.RateLimitStop as exc:
-            stop_reason = f"rate_limited: {exc}"
-            pending.pop(code, None)  # 관측 실패 → 연속성 초기화
-            records.append(preserved_record(product, "failed_rate_limited", str(exc)))
-            log(f"  [중단] #{code} 호출 차단 감지 — 남은 대상 건너뜀 ({exc})")
+
+        # 핵심 쿼리로 일치 상품을 못 찾으면(스펙 충돌 포함) 보조 쿼리로 한 번 더 찾는다.
+        # 이미 productId를 고정해 둔 상품은 보조 쿼리를 쓰지 않는다(기존 동작 유지).
+        alt_keyword = "" if entry.get("productId") else build_alt_search_keyword(product, keyword)
+        queries = [keyword] + ([alt_keyword] if alt_keyword else [])
+        match: Optional[MatchResult] = None
+        search_failed = False
+        for qi, kw in enumerate(queries):
+            if qi > 0:
+                alt_queries += 1
+                log(f"  [재검색] #{code} 보조 검색어 '{kw}'")
+            try:
+                payload = client.search_products(kw, limit=cc.MAX_SEARCH_LIMIT)
+                candidates = cc.extract_product_data(payload)
+            except cc.RateLimitStop as exc:
+                stop_reason = f"rate_limited: {exc}"
+                pending.pop(code, None)  # 관측 실패 → 연속성 초기화
+                records.append(preserved_record(product, "failed_rate_limited", str(exc)))
+                log(f"  [중단] #{code} 호출 차단 감지 — 남은 대상 건너뜀 ({exc})")
+                search_failed = True
+                break
+            except cc.BudgetExhausted as exc:
+                stop_reason = f"budget_exhausted: {exc}"
+                pending.pop(code, None)
+                records.append(preserved_record(product, "skipped_budget", str(exc)))
+                log(f"  [중단] {exc}")
+                search_failed = True
+                break
+            except cc.CoupangError as exc:
+                pending.pop(code, None)  # 관측 실패 → 연속성 초기화
+                records.append(preserved_record(product, "failed_api_error", str(exc)))
+                log(f"  [실패] #{code} {exc}")
+                search_failed = True
+                break
+
+            match = match_product(
+                orig,
+                candidates,
+                pinned_product_id=entry.get("productId"),
+                threshold=cfg.match_threshold,
+                min_margin=cfg.min_margin,
+            )
+            if match.candidate is not None:
+                break
+            if qi == 0 and len(queries) > 1 and match.reason in ("no_confident_match", "spec_conflict"):
+                continue  # 보조 검색어로 한 번 더 시도
+            break
+        if search_failed:
             continue
-        except cc.BudgetExhausted as exc:
-            stop_reason = f"budget_exhausted: {exc}"
+        if match is None:  # 방어적 — 정상 흐름에서는 도달하지 않는다
             pending.pop(code, None)
-            records.append(preserved_record(product, "skipped_budget", str(exc)))
-            log(f"  [중단] {exc}")
-            continue
-        except cc.CoupangError as exc:
-            pending.pop(code, None)  # 관측 실패 → 연속성 초기화
-            records.append(preserved_record(product, "failed_api_error", str(exc)))
-            log(f"  [실패] #{code} {exc}")
+            records.append(preserved_record(product, "failed_api_error", "검색 결과 처리 실패"))
             continue
 
-        match = match_product(
-            orig,
-            candidates,
-            pinned_product_id=entry.get("productId"),
-            threshold=cfg.match_threshold,
-            min_margin=cfg.min_margin,
-        )
         if match.candidate is None:
             reason_code = match.reason or "no_confident_match"
             status = "held_ambiguous" if reason_code == "ambiguous_match" else "unmatched"
@@ -1486,6 +1769,7 @@ def run_live_sync(
         pending_saved=len(pending),
     )
     summary["links_changed"] = links_changed
+    summary["alt_queries"] = alt_queries
 
     return {
         "report_type": "coupang_api_sync",
@@ -1509,6 +1793,7 @@ def run_live_sync(
             "제휴 링크(link.coupang.com)는 절대 수정하지 않습니다.",
             "배송 표기는 `빠른배송`으로 통일합니다.",
             "기존가 대비 2배 이상(또는 1/2 이하) 급변은 자동 반영 보류(held_review_required)입니다.",
+            "핵심 검색어로 일치를 못 찾으면 보조 검색어로 1회 더 찾고, 수량·용량·모델 충돌 후보는 제외(spec_conflict)합니다.",
         ],
     }
 
@@ -1769,6 +2054,9 @@ def main(
     report["map_path"] = str(map_path)
 
     applied_codes = set(report.get("applied_codes") or [])
+    # data.js를 기록할 때는 meta.dateCounts(·latestDate·latestCount)를 실제 날짜 분포에서 다시 계산한다.
+    if cfg.apply and report["summary"]["applied"] > 0:
+        recompute_meta_date_counts(work_data)
     errors = validate_output(data, work_data, allowed_changed_codes=applied_codes)
     if report["summary"].get("links_changed", 0):
         errors.append("제휴 링크가 변경된 상품이 있습니다")
