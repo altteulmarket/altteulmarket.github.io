@@ -714,6 +714,12 @@ html[data-tone="dark"] .search-box:focus-within { box-shadow: 0 0 0 4px var(--ac
 .ac-price { font-weight: 800; color: var(--ink); font-variant-numeric: tabular-nums; flex: none; }
 .ac-unit { color: var(--accent-ink); font-weight: 700; white-space: normal; overflow: visible; text-overflow: clip; word-break: keep-all; overflow-wrap: break-word; font-variant-numeric: tabular-nums; }
 .ac-why { display: flex; width: fit-content; max-width: 100%; margin-top: 4px; }
+/* v4.0.3 — 검색 자동완성 드롭다운 하단 쿠팡 바로 검색 1줄 행 */
+.ac-cp { display: flex; align-items: center; gap: 6px; min-height: 44px; margin-top: 4px; padding: 8px 10px; border-top: 1px solid var(--line); border-radius: 10px; font-size: 13px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.3; color: var(--accent-ink); }
+.ac-cp:hover, .ac-cp:focus-visible { background: var(--accent-soft); outline: none; }
+.ac-cp:active { opacity: .72; }
+.ac-cp span { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+html[data-font="lg"] .ac-cp { font-size: 14px; }
 .why-line { display: inline-flex; align-items: flex-start; gap: 4px; max-width: 100%; min-width: 0; padding: 2px 7px 2px 5px; border-radius: 7px; background: var(--accent-soft); color: var(--accent-ink); font-family: Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif; font-size: 12px; font-weight: 700; line-height: 1.35; letter-spacing: -0.015em; text-align: left; }
 .why-line .why-ic { flex: none; width: 12px; height: 12px; margin-top: 2px; display: block; }
 .why-line .why-t { min-width: 0; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; word-break: keep-all; overflow-wrap: break-word; }
@@ -1433,6 +1439,19 @@ html[data-font="lg"] .s-guide .s-chip { font-size: 14px; }
 .s-empty-chip { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0 14px; border-radius: 999px; background: var(--surface-2); border: 1px solid var(--line-strong); color: var(--ink); font-size: 13.5px; font-weight: 800; letter-spacing: -0.02em; white-space: nowrap; transition: background-color 150ms ease, transform 100ms ease; }
 .s-empty-chip:active{  transform: scale(.98); }
 .s-empty-chip:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+/* v4.0.3 — 검색 시트 쿠팡 바로 검색 (결과 하단 컴팩트 카드 · 0건 테라코타 버튼) */
+.s-cp-card { margin: 14px 6px 10px; padding: 14px 14px 12px; border: 1px solid var(--line-strong); border-radius: 16px; background: var(--surface-2); text-align: center; }
+.s-cp-card-t { margin: 0 0 9px; font-size: 13.5px; font-weight: 800; letter-spacing: -0.02em; color: var(--ink); }
+.s-cp-go { display: flex; align-items: center; justify-content: center; gap: 6px; width: 100%; min-height: 48px; padding: 10px 16px; border-radius: 999px; background: var(--accent); color: var(--on-accent); font-size: 14px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.3; text-align: center; word-break: keep-all; overflow-wrap: anywhere; transition: transform 100ms ease, filter 150ms ease; }
+.s-cp-go:active { transform: scale(.98); filter: brightness(.96); }
+.s-cp-go:focus-visible { outline: 2px solid var(--accent-ink); outline-offset: 2px; }
+.s-cp-note { margin: 7px 0 0; font-size: 11.5px; font-weight: 600; color: var(--muted); letter-spacing: -0.01em; }
+.s-cp-zero { margin: 18px auto 0; max-width: 420px; }
+.s-cp-zero[hidden] { display: none; }
+.s-cp-zero .s-cp-go { min-height: 52px; }
+html[data-font="lg"] .s-cp-card-t { font-size: 14.5px; }
+html[data-font="lg"] .s-cp-go { font-size: 15px; }
+html[data-font="lg"] .s-cp-note { font-size: 12.5px; }
 .bs-scroll { flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; -webkit-overflow-scrolling: touch; padding: 8px 14px calc(12px + env(safe-area-inset-bottom)); }
 .cat-guide { margin: 2px 4px 4px; font-size: 14.5px; font-weight: 800; line-height: 1.45; color: var(--ink); word-break: keep-all; letter-spacing: -0.02em; }
 .quick-head { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; margin: 12px 4px 6px; }
@@ -2311,6 +2330,10 @@ html[data-tone="dark"] .cbest-card[data-cat="health"]          { --cat-bg: rgba(
     <div class="s-empty" id="sEmpty" hidden>
       <p class="s-empty-t">찾는 상품이 없어요</p>
       <p class="s-empty-s">상품명이나 번호(#042)로 다시 검색하거나, 아래 추천어를 눌러 보세요.</p>
+      <div class="s-cp-zero" id="sCoupangZero" hidden>
+        <a class="s-cp-go" id="sCoupangZeroA" target="_blank" rel="nofollow sponsored noopener"></a>
+        <p class="s-cp-note">쿠팡 검색 결과로 이동합니다</p>
+      </div>
       <div class="s-empty-chips" id="sEmptyChips" role="group" aria-label="추천 검색어"></div>
     </div>
     <p class="s-note" id="sNote">가격 확인일 12.27 · 버튼 누르면 쿠팡으로 이동해요</p>
@@ -2845,6 +2868,8 @@ window.SAENGPILPUM_GA4_ID = 'G-Y08EGM8ENF';
   var sHint = $('sHint');
   var sResults = $('sResults');
   var sEmpty = $('sEmpty');
+  var sCoupangZero = $('sCoupangZero');
+  var sCoupangZeroA = $('sCoupangZeroA');
   var sEmptyChips = $('sEmptyChips');
   var catScrim = $('catScrim');
   var catBd = $('catBd');
@@ -3841,6 +3866,79 @@ window.SAENGPILPUM_GA4_ID = 'G-Y08EGM8ENF';
     else out.sort(function (a, b) { return (b.reviews || 0) - (a.reviews || 0) || (a.code < b.code ? -1 : 1); });
     return out;
   }
+  /* ---------- v4.0.3 — 쿠팡 바로 검색 + 공식 검색 딥링크 수익 집계 ----------
+     · window.AM_SEARCH_DEEPLINKS(또는 search_deeplinks.json)에
+       { "라면": "https://link.coupang.com/...", ..., "_default": "https://link.coupang.com/..." }
+       공식 딥링크가 있으면 그 링크로 연결하고, 없으면 일반 쿠팡 검색 URL로 연결한다.
+     · API 키는 프론트엔드에 두지 않고, 파일이 없으면 조용히 무시한다. */
+  var COUPANG_SEARCH_URL = 'https://www.coupang.com/np/search?q=';
+  var COUPANG_DEEPLINK_PREFIX = 'https://link.coupang.com/';
+  var coupangDeeplinks = (window.AM_SEARCH_DEEPLINKS && typeof window.AM_SEARCH_DEEPLINKS === 'object' && !Array.isArray(window.AM_SEARCH_DEEPLINKS)) ? window.AM_SEARCH_DEEPLINKS : {};
+  window.AM_SEARCH_DEEPLINKS = coupangDeeplinks;
+  function normalizeCoupangKey(s) {
+    return String(s == null ? '' : s).replace(/\s+/g, ' ').trim().toLowerCase();
+  }
+  function validCoupangDeeplink(u) {
+    return typeof u === 'string' && u.indexOf(COUPANG_DEEPLINK_PREFIX) === 0;
+  }
+  function getCoupangSearchHref(rawQuery) {
+    var raw = String(rawQuery == null ? '' : rawQuery).trim();
+    var q = normalizeCoupangKey(raw);
+    var map = coupangDeeplinks || {};
+    var href = '';
+    if (q) {
+      if (q.charAt(0) !== '_' && Object.prototype.hasOwnProperty.call(map, q) && validCoupangDeeplink(map[q])) href = map[q];
+      if (!href) {
+        var bestKey = '', bestLen = 0;
+        for (var k in map) {
+          if (!Object.prototype.hasOwnProperty.call(map, k)) continue;
+          var nk = normalizeCoupangKey(k);
+          if (!nk || nk.charAt(0) === '_' || !validCoupangDeeplink(map[k])) continue;
+          if (nk !== q && q.indexOf(nk) !== -1 && nk.length > bestLen) { bestKey = k; bestLen = nk.length; }
+        }
+        if (bestKey) href = map[bestKey];
+      }
+      if (!href && validCoupangDeeplink(map._default)) href = map._default;
+    }
+    if (!href) href = COUPANG_SEARCH_URL + encodeURIComponent(raw);
+    return href;
+  }
+  function coupangSearchLabel(q) {
+    return '쿠팡에서 "' + q + '" 바로 검색 →';
+  }
+  window.getCoupangSearchHref = getCoupangSearchHref;
+  function coupangSearchCardHTML(q) {
+    return '<div class="s-cp-card">' +
+      '<p class="s-cp-card-t">찾는 상품이 없나요?</p>' +
+      '<a class="s-cp-go" href="' + esc(getCoupangSearchHref(q)) + '" target="_blank" rel="nofollow sponsored noopener">' + esc(coupangSearchLabel(q)) + '</a>' +
+      '<p class="s-cp-note">쿠팡 검색 결과로 이동합니다</p>' +
+    '</div>';
+  }
+  function syncCoupangZero(q) {
+    if (!sCoupangZero || !sCoupangZeroA) return;
+    if (!q) { sCoupangZero.hidden = true; sCoupangZeroA.removeAttribute('href'); return; }
+    sCoupangZeroA.href = getCoupangSearchHref(q);
+    sCoupangZeroA.textContent = coupangSearchLabel(q);
+    sCoupangZero.hidden = false;
+  }
+  function loadCoupangDeeplinks() {
+    if (typeof fetch !== 'function') return;
+    fetch('search_deeplinks.json', { cache: 'no-store' })
+      .then(function (r) { return (r && r.ok) ? r.json() : null; })
+      .then(function (data) {
+        if (!data || typeof data !== 'object' || Array.isArray(data)) return;
+        var added = false;
+        for (var k in data) {
+          if (Object.prototype.hasOwnProperty.call(data, k) && validCoupangDeeplink(data[k])) { coupangDeeplinks[k] = data[k]; added = true; }
+        }
+        if (!added) return;
+        try {
+          if (qInput && qInput.value.trim() && ac && !ac.hidden) renderAC(qInput.value);
+          if (bsOpen === 'search') renderSearchSheet();
+        } catch (e) {}
+      })
+      .catch(function () {});
+  }
   function renderSearchSheet() {
     var q = sq.value.trim();
     sqClear.hidden = !q;
@@ -3868,13 +3966,16 @@ window.SAENGPILPUM_GA4_ID = 'G-Y08EGM8ENF';
       sResults.innerHTML = '';
       sResults.hidden = true;
       sEmpty.hidden = false;
+      syncCoupangZero(q);
       return;
     }
     var MAX = 60;
     sEmpty.hidden = true;
     sResults.hidden = false;
+    syncCoupangZero('');
     var html = list.slice(0, MAX).map(searchResultRow).join('');
     if (list.length > MAX) html += '<p class="s-more">상위 ' + MAX + '개만 보여요. 조건을 바꿔 보거나 홈 검색창에서 이어서 찾아보세요.</p>';
+    if (q) html += coupangSearchCardHTML(q);
     sResults.innerHTML = html;
     sResults.scrollTop = 0;
   }
@@ -4922,8 +5023,7 @@ window.SAENGPILPUM_GA4_ID = 'G-Y08EGM8ENF';
     if (!q) { hideAC(); return; }
     var sr = searchProducts(q);
     var list = sr.list.slice(0, 6);
-    if (!list.length) { hideAC(); return; }
-    var html = sr.corrected ? '<div class="ac-note">\'' + esc(sr.corrected) + '\' 검색 결과</div>' : '';
+    var html = (list.length && sr.corrected) ? '<div class="ac-note">\'' + esc(sr.corrected) + '\' 검색 결과</div>' : '';
     html += list.map(function (p) {
       var unit = unitLine(p);
       return '<button type="button" class="ac-item" role="option" data-code="' + esc(p.code) + '">' +
@@ -4934,6 +5034,7 @@ window.SAENGPILPUM_GA4_ID = 'G-Y08EGM8ENF';
           whyHTML(p, 'ac-why') +
         '</span></button>';
     }).join('');
+    html += '<a class="ac-cp" href="' + esc(getCoupangSearchHref(q)) + '" target="_blank" rel="nofollow sponsored noopener"><span>🔍 ' + esc(coupangSearchLabel(q)) + '</span></a>';
     ac.innerHTML = html;
     ac.hidden = false;
   }
@@ -6091,6 +6192,7 @@ window.SAENGPILPUM_GA4_ID = 'G-Y08EGM8ENF';
   syncFilterToggle();
   setPalPreview(false);
   chipsInit();
+  loadCoupangDeeplinks();
 
   /* Daily TOP 10 auto-rotation: check KST date every minute while the page stays open */
   setInterval(function () {
