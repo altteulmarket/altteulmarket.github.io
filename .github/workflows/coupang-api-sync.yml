@@ -19,7 +19,7 @@ name: Coupang API Price Sync
 on:
   schedule:
     # 06:00 KST = 21:00 UTC (전일)
-    - cron: '0 21 * * *'
+    - cron: '0 */2 * * *'
   workflow_dispatch:
     inputs:
       dry_run:
