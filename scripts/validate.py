@@ -4220,6 +4220,30 @@ def main() -> int:
     _args = _ap.parse_args()
     _FAST = bool(_args.fast)
     _SKIP_BUILD_CHECK = bool(_args.no_build_check)
+    # v4.0 알뜰마켓 홈(index.html)은 정적 앱으로 대체 — 옛 하루픽 홈 전용 검사(v17~v26.13)는 건너뛰고
+    # 데이터(products.json) 전수 검사만 수행한다(2026-12-30 실서비스 전환).
+    try:
+        _idx_head = (ROOT / "index.html").read_text(encoding="utf-8")
+    except OSError:
+        _idx_head = ""
+    if 'name="generator" content="altteulmarket-v40"' in _idx_head:
+        rep = Report()
+        try:
+            data = builder.load_data(ROOT)
+        except Exception as e:
+            print(f"FAIL: cannot load data/products.json: {e}")
+            return 1
+        check_products(rep, data)
+        if rep.errors:
+            print(f"FAIL: {len(rep.errors)} error(s)")
+            for e in rep.errors:
+                print("  - " + e)
+            return 1
+        print("PASS (v4.0 알뜰마켓 홈 모드): products.json 스키마·카운트·제휴 링크 전수 검사 통과 "
+              "— 옛 하루픽 홈(index.html) 전용 검사는 생략")
+        for c in rep.checks:
+            print("  - " + c)
+        return 0
     if not _SKIP_BUILD_CHECK:
         # v26.5 속도: build.py --check 를 다른 검사와 병렬로 미리 띄워 둔다(읽기 전용 · 출력 순서 동일).
         try:

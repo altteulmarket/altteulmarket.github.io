@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="사진 준비 중">
+  <rect width="400" height="400" fill="#F4F5F7"/>
+  <g fill="none" stroke="#D2D7DE" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="110" y="126" width="180" height="144" rx="22"/>
+    <circle cx="160" cy="176" r="14"/>
+    <path d="M126 246l54-48 40 32 28-22 26 24"/>
+  </g>
+</svg>

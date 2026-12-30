@@ -4585,6 +4585,16 @@ def count_guide_detail_links(texts) -> int:
     return sum(len(DETAIL_LINK_RE.findall(t)) for t in texts)
 
 
+V4_INDEX_MARKER = 'name="generator" content="altteulmarket-v40"'
+
+
+def is_v4_index(html_text: str) -> bool:
+    """v4.0 알뜰마켓 홈(정적 앱)인지 판별.
+    v4 홈은 work/altteulmarket-prod-v40/src/build.py 가 조립하며, 이 빌더는 index.html·sitemap.xml·
+    옛 홈 전용 검사를 건너뛰고 /p/·/guide/·/vs/·/drops/·en·zh 등 나머지 페이지만 갱신한다."""
+    return V4_INDEX_MARKER in html_text
+
+
 def build(root: Path = ROOT, check: bool = False) -> int:
     data = load_data(root)
     DATA_PATH = root / "data" / "products.json"
@@ -4598,7 +4608,8 @@ def build(root: Path = ROOT, check: bool = False) -> int:
     trends = price_trends(load_price_history(root))
     top10_ids = pick_top10(data, trends)
     bundle = compute_asset_bundle()
-    index_after = render_index(index_before, data, root, bundle=bundle)
+    v4 = is_v4_index(index_before)
+    index_after = index_before if v4 else render_index(index_before, data, root, bundle=bundle)
 
     codes_path = root / "data" / "product-codes.json"
     codes_before = codes_path.read_text(encoding="utf-8") if codes_path.exists() else ""
@@ -4606,7 +4617,7 @@ def build(root: Path = ROOT, check: bool = False) -> int:
 
     sitemap_path = root / "sitemap.xml"
     sitemap_before = sitemap_path.read_text(encoding="utf-8") if sitemap_path.exists() else ""
-    sitemap_after = render_sitemap(data, root)
+    sitemap_after = sitemap_before if v4 else render_sitemap(data, root)
 
     guide_updates = compute_guide_updates(data, root)
     detail_updates = compute_detail_updates(data, root)
@@ -4682,7 +4693,7 @@ def build(root: Path = ROOT, check: bool = False) -> int:
     guide_links = count_guide_detail_links(
         [f.read_text(encoding="utf-8") for f in sorted((root / "guide").glob("*.html"))]
     )
-    issues = slim_check_issues(root, data, top10_ids, bundle) if not check or not changed else []
+    issues = [] if v4 else (slim_check_issues(root, data, top10_ids, bundle) if not check or not changed else [])
     summary = (
         f"cards={counts['total']} (products={counts['products']}, info={counts['info']}), "
         f"categories={counts['categories']}, detail_links_home={len(detail)}, "
@@ -4768,7 +4779,8 @@ def build_incremental(root: Path = ROOT, full: bool = False) -> int:
     trends = price_trends(load_price_history(root))
     top10_ids = pick_top10(data, trends)
     bundle = compute_asset_bundle()
-    index_after = render_index(index_before, data, root, bundle=bundle)
+    v4 = is_v4_index(index_before)
+    index_after = index_before if v4 else render_index(index_before, data, root, bundle=bundle)
     if index_before != index_after:
         changed.append("index.html")
         index_path.write_text(index_after, encoding="utf-8")
@@ -4786,7 +4798,7 @@ def build_incremental(root: Path = ROOT, full: bool = False) -> int:
 
     sitemap_path = root / "sitemap.xml"
     sitemap_before = sitemap_path.read_text(encoding="utf-8") if sitemap_path.exists() else ""
-    sitemap_after = render_sitemap(data, root, p_ids=p_ids)
+    sitemap_after = sitemap_before if v4 else render_sitemap(data, root, p_ids=p_ids)
     if sitemap_before != sitemap_after:
         changed.append("sitemap.xml")
         sitemap_path.write_text(sitemap_after, encoding="utf-8")
@@ -4861,7 +4873,7 @@ def build_incremental(root: Path = ROOT, full: bool = False) -> int:
         "fast_inputs": fast_inputs_fingerprint(root),
     })
 
-    issues = slim_check_issues(root, data, top10_ids, bundle)
+    issues = [] if v4 else slim_check_issues(root, data, top10_ids, bundle)
     elapsed_ms = (time.perf_counter() - t0) * 1000
     counts = compute_counts(data)
     detail = detail_set
