@@ -499,8 +499,22 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
   "use strict";
   var topBtn = document.getElementById("toTop");
   if(topBtn){
-    var onScroll = function(){ topBtn.classList.toggle("show", (window.scrollY || 0) > 480); };
+    var supBtn = document.querySelector("#support .support-btn");
+    /* v4.0.14 — ↑ 버튼이 '문의·협업 폼 열기' 버튼을 가리지 않게: 겹치는 스크롤 위치에서는 잠시 숨깐다 */
+    var hitsSupport = function(){
+      if(!supBtn) return false;
+      var b = supBtn.getBoundingClientRect();
+      if(b.bottom <= 0 || b.top >= window.innerHeight) return false;
+      var cs = getComputedStyle(topBtn);
+      var r = parseFloat(cs.right) || 0, bt = parseFloat(cs.bottom) || 0;
+      var w = topBtn.offsetWidth || 44, h = topBtn.offsetHeight || 44;
+      var left = window.innerWidth - r - w, right = window.innerWidth - r;
+      var top = window.innerHeight - bt - h, bottom = window.innerHeight - bt;
+      return left < b.right && right > b.left && top < b.bottom && bottom > b.top;
+    };
+    var onScroll = function(){ topBtn.classList.toggle("show", (window.scrollY || 0) > 480 && !hitsSupport()); };
     window.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("resize", onScroll, { passive: true });
     topBtn.addEventListener("click", function(){ window.scrollTo({ top: 0, behavior: "smooth" }); });
     onScroll();
   }
