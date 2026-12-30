@@ -1,7 +1,7 @@
 {
   "version": 1,
   "updatedAt": "2026-12-30",
-  "count": 20,
+  "count": 24,
   "observations": {
     "150": {
       "price": 9990,
@@ -63,6 +63,18 @@
       "count": 1,
       "matchMethod": "name_fuzzy"
     },
+    "175": {
+      "price": 23840,
+      "rocket": true,
+      "soldout": null,
+      "reviews": null,
+      "productId": "7154449918",
+      "productName": "코코도르 디퓨저",
+      "observedAt": "2026-12-30",
+      "firstSeenAt": "2026-12-30",
+      "count": 1,
+      "matchMethod": "name_fuzzy"
+    },
     "176": {
       "price": 63200,
       "rocket": true,
@@ -118,6 +130,42 @@
       "reviews": null,
       "productId": "8902083331",
       "productName": "스카트 유리거울 이지앤퀵 청소티슈 30p",
+      "observedAt": "2026-12-30",
+      "firstSeenAt": "2026-12-30",
+      "count": 1,
+      "matchMethod": "name_fuzzy"
+    },
+    "185": {
+      "price": 12500,
+      "rocket": true,
+      "soldout": null,
+      "reviews": null,
+      "productId": "9646766283",
+      "productName": "액츠 퍼펙트 실내건조 액상세제 일반용",
+      "observedAt": "2026-12-30",
+      "firstSeenAt": "2026-12-30",
+      "count": 1,
+      "matchMethod": "name_fuzzy"
+    },
+    "193": {
+      "price": 8110,
+      "rocket": true,
+      "soldout": null,
+      "reviews": null,
+      "productId": "8533621700",
+      "productName": "카누 미니 다크 로스트 아메리카노 원두커피믹스",
+      "observedAt": "2026-12-30",
+      "firstSeenAt": "2026-12-30",
+      "count": 1,
+      "matchMethod": "name_fuzzy"
+    },
+    "198": {
+      "price": 5910,
+      "rocket": true,
+      "soldout": null,
+      "reviews": null,
+      "productId": "7769994860",
+      "productName": "[로켓프레시] 종가 아삭아삭 맛있게 썰어담은 맛김치",
       "observedAt": "2026-12-30",
       "firstSeenAt": "2026-12-30",
       "count": 1,

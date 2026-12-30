@@ -1,7 +1,7 @@
 {
   "version": 1,
   "updatedAt": "2026-12-30",
-  "productCount": 27,
+  "productCount": 31,
   "products": {
     "147": {
       "productId": "8190240952",
@@ -63,6 +63,11 @@
       "productName": "순수 코일 현관매트 120 x 100 cm 두께 12mm, 초코, 1개",
       "matchedAt": "2026-12-30"
     },
+    "175": {
+      "productId": "7154449918",
+      "productName": "코코도르 디퓨저",
+      "matchedAt": "2026-12-30"
+    },
     "176": {
       "productId": "6764152921",
       "productName": "아망떼 소울메이트 장모 극세사 침대패드",
@@ -86,6 +91,21 @@
     "183": {
       "productId": "8902083331",
       "productName": "스카트 유리거울 이지앤퀵 청소티슈 30p",
+      "matchedAt": "2026-12-30"
+    },
+    "185": {
+      "productId": "9646766283",
+      "productName": "액츠 퍼펙트 실내건조 액상세제 일반용",
+      "matchedAt": "2026-12-30"
+    },
+    "193": {
+      "productId": "8533621700",
+      "productName": "카누 미니 다크 로스트 아메리카노 원두커피믹스",
+      "matchedAt": "2026-12-30"
+    },
+    "198": {
+      "productId": "7769994860",
+      "productName": "[로켓프레시] 종가 아삭아삭 맛있게 썰어담은 맛김치",
       "matchedAt": "2026-12-30"
     },
     "204": {
