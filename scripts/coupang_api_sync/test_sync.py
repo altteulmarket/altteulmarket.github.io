@@ -1,0 +1,1429 @@
+#!/usr/bin/env python3
+"""test_sync.py — coupang_client / sync_prices mock 단위 테스트 (네트워크 호출 0회)
+
+실행:  python3 test_sync.py
+검증 범위
+  · HMAC-SHA256 CEA 서명 포맷(고정 시각 독립 재계산) · 엔드포인트/쿼리 인코딩
+  · 레이트 리밋 간격 · 지수 백오프 · 429/403/401 즉시 회로 차단
+  · 키 마스킹(로그·예외·stdout·파일에 키 원문 0건)
+  · 1회 관측은 data.js를 바꾸지 않음 · 2회 연속 일치 → proposed_updates.json ready → --apply 반영
+  · 값이 다르면 pending 리셋 · 2배 이상 급변 보류 · 모호 응답/미매칭/오류 시 기존 값 보존
+  · `빠른배송` 표기 통일 · 제휴 링크(link.coupang.com) 무손상 · 기록 전 검증
+"""
+from __future__ import annotations
+
+import contextlib
+import copy
+import hashlib
+import hmac
+import io
+import json
+import logging
+import os
+import re
+import sys
+import tempfile
+import unittest
+import urllib.error
+import urllib.parse
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+from unittest import mock
+
+HERE = Path(__file__).resolve().parent
+if str(HERE) not in sys.path:
+    sys.path.insert(0, str(HERE))
+
+import coupang_client as cc  # noqa: E402
+import sync_prices as sp  # noqa: E402
+
+
+def _resolve_reference_data_path() -> Path:
+    """참조 data.js 탐색: env 오버라이드 → 저장소 루트(CI 레이아웃) → 작업 폴더 참조본."""
+    override = (os.environ.get("COUPANG_TEST_DATA_JS") or "").strip()
+    if override:
+        return Path(override).expanduser().resolve()
+    repo_root_candidate = HERE.parent.parent / "data.js"          # scripts/coupang_api_sync → repo 루트 data.js
+    work_candidate = HERE.parent / "altteulmarket-v39-prod" / "data.js"  # work/coupang_api_sync → work 참조본
+    for candidate in (repo_root_candidate, work_candidate):
+        if candidate.exists():
+            return candidate.resolve()
+    return work_candidate.resolve()
+
+
+REFERENCE_DATA_PATH = _resolve_reference_data_path()
+# sync_prices 모듈도 같은 참조 파일을 보게 맞진다 (resolve_data_path 기본값과 동일).
+sp.REFERENCE_DATA_PATH = REFERENCE_DATA_PATH
+
+# 테스트 출력에서 의도적인 경고 로그(429/5xx 시나리오)를 조용히 한다.
+logging.getLogger(cc.LOGGER_NAME).setLevel(logging.CRITICAL + 1)
+
+ACCESS_KEY = "AK_TEST_RAW_ACCESS_1234"
+SECRET_KEY = "SK_TEST_RAW_SECRET_5678"
+CREDS_ENV = {"COUPANG_ACCESS_KEY": ACCESS_KEY, "COUPANG_SECRET_KEY": SECRET_KEY}
+FIXED_NOW = datetime(2026, 12, 30, 3, 0, 0, tzinfo=timezone.utc)
+
+
+# ---------------------------------------------------------------------------
+# 공용 헬퍼 (가짜 시계 · 가짜 전송 · 작은 data.js)
+# ---------------------------------------------------------------------------
+class FakeClock:
+    def __init__(self) -> None:
+        self.t = 0.0
+        self.sleeps: list[float] = []
+
+    def monotonic(self) -> float:
+        return self.t
+
+    def sleep(self, seconds: float) -> None:
+        self.sleeps.append(seconds)
+        self.t += seconds
+
+
+class FakeTransport:
+    """응답 목록을 순서대로 돌려주는 가짜 전송. 호출 기록을 남긴다."""
+
+    def __init__(self, responses, clock: FakeClock | None = None) -> None:
+        self.responses = list(responses)
+        self.calls: list[dict] = []
+        self.clock = clock
+
+    def __call__(self, method, url, headers, body, timeout):
+        self.calls.append(
+            {
+                "method": method,
+                "url": url,
+                "headers": dict(headers),
+                "body": body,
+                "timeout": timeout,
+                "t": self.clock.t if self.clock else None,
+            }
+        )
+        if not self.responses:
+            raise AssertionError("예상치 못한 추가 네트워크 호출이 발생했습니다")
+        item = self.responses.pop(0)
+        if isinstance(item, Exception):
+            raise item
+        if callable(item):
+            item = item(method, url, headers, body)
+        return item
+
+
+def json_resp(payload, status: int = 200) -> cc.TransportResponse:
+    return cc.TransportResponse(
+        status=status,
+        body=json.dumps(payload, ensure_ascii=False).encode("utf-8"),
+        headers={"Content-Type": "application/json"},
+    )
+
+
+def search_ok(items) -> dict:
+    return {
+        "rCode": "0",
+        "rMessage": "",
+        "data": {
+            "landingUrl": "https://link.coupang.com/re/AFFSRP?x=1",
+            "productData": items,
+        },
+    }
+
+
+def cand(pid, name, price, *, rocket=None, **extra) -> dict:
+    d = {"productId": pid, "productName": name, "productPrice": price}
+    if rocket is not None:
+        d["isRocket"] = rocket
+    d.update(extra)
+    return d
+
+
+def make_product(
+    code: str = "087",
+    name: str = "퐁퐁 베이킹소다 주방세제 깔끔한 민트향 리필형, 1.2L × 2개",
+    brand: str = "퐁퐁",
+    price: int = 5490,
+    reviews: int = 76127,
+    rocket: int = 1,
+    soldout: int = 0,
+    date: str = "2026-12-26",
+    meta: str | None = None,
+    link: str | None = None,
+    pid: str = "dishsoap-pongpong",
+) -> dict:
+    if meta is None:
+        meta = f"리뷰 {reviews:,}개 · 1.2L×2개(총 2.4L) · 빠른배송 · 12월 26일 기준"
+    if link is None:
+        link = f"https://link.coupang.com/a/test{code}"
+    return {
+        "code": code,
+        "id": pid,
+        "cat": "kitchen",
+        "name": name,
+        "brand": brand,
+        "price": price,
+        "unit": "100ml당 약 229원",
+        "reviews": reviews,
+        "fit": "테스트",
+        "con": "테스트",
+        "pass": "테스트",
+        "link": link,
+        "img": f"img/{pid}.jpg",
+        "date": date,
+        "rocket": rocket,
+        "soldout": soldout,
+        "meta": meta,
+        "kw": "테스트",
+        "ph": 0,
+    }
+
+
+def make_data(products: list[dict]) -> dict:
+    return {
+        "meta": {"schema": "test", "productCount": len(products)},
+        "categories": [],
+        "products": products,
+        "pairs": [],
+        "guides": [],
+        "catGuides": {},
+    }
+
+
+def write_data(dirpath: Path, products: list[dict], name: str = "data.js") -> Path:
+    path = dirpath / name
+    path.write_text(sp.dump_data_js(make_data(products)), encoding="utf-8")
+    return path
+
+
+def run_main(argv, transport, *, env=CREDS_ENV, clock: FakeClock | None = None):
+    clock = clock or FakeClock()
+    buf = io.StringIO()
+    with contextlib.redirect_stdout(buf):
+        code = sp.main(
+            argv,
+            env=env,
+            transport=transport,
+            sleep=clock.sleep,
+            monotonic=clock.monotonic,
+            jitter_ratio=0.0,
+        )
+    return code, buf.getvalue(), clock
+
+
+class CaptureHandler(logging.Handler):
+    def __init__(self) -> None:
+        super().__init__()
+        self.lines: list[str] = []
+
+    def emit(self, record: logging.LogRecord) -> None:
+        self.lines.append(self.format(record))
+
+
+def make_capture_logger(name: str):
+    logger = logging.getLogger(name)
+    logger.handlers[:] = []
+    logger.propagate = False
+    logger.setLevel(logging.DEBUG)
+    handler = CaptureHandler()
+    handler.setFormatter(logging.Formatter("%(message)s"))
+    logger.addHandler(handler)
+    return logger, handler
+
+
+# ===========================================================================
+# 1. HMAC 서명 · 엔드포인트
+# ===========================================================================
+class TestHmacAndEndpoints(unittest.TestCase):
+    def test_authorization_format_exact(self):
+        query = "keyword=%ED%90%81%ED%90%81&limit=10"
+        auth = cc.generate_authorization(
+            "GET", cc.SEARCH_PATH, query, "AKTEST1234", "SKTEST5678", now=FIXED_NOW
+        )
+        expected_sig = hmac.new(
+            b"SKTEST5678",
+            ("261230T030000Z" + "GET" + cc.SEARCH_PATH + query).encode("utf-8"),
+            hashlib.sha256,
+        ).hexdigest()
+        self.assertEqual(
+            auth,
+            "CEA algorithm=HmacSHA256, access-key=AKTEST1234, "
+            f"signed-date=261230T030000Z, signature={expected_sig}",
+        )
+        self.assertRegex(auth, r"^CEA algorithm=HmacSHA256, access-key=.+, signed-date=\d{6}T\d{6}Z, signature=[0-9a-f]{64}$")
+
+    def test_signed_date_converts_kst_to_utc(self):
+        kst_noon = datetime(2026, 12, 30, 12, 0, 0, tzinfo=timezone(timedelta(hours=9)))
+        self.assertEqual(cc.signed_date(kst_noon), "261230T030000Z")
+
+    def test_signature_message_method_path_query(self):
+        self.assertEqual(
+            cc.build_signature_message("261230T030000Z", "post", cc.DEEPLINK_PATH, ""),
+            "261230T030000Z" + "POST" + cc.DEEPLINK_PATH,
+        )
+        self.assertEqual(
+            cc.SEARCH_PATH,
+            "/v2/providers/affiliate_open_api/apis/openapi/v1/products/search",
+        )
+        self.assertEqual(cc.DEEPLINK_PATH, "/v2/providers/affiliate_open_api/apis/openapi/v1/deeplink")
+
+    def test_build_query_is_stable_and_url_encoded(self):
+        q = cc.build_query({"keyword": "퐁퐁 세제", "limit": 10, "srpLinkOnly": True, "subId": None})
+        expected = "keyword=" + urllib.parse.quote("퐁퐁 세제") + "&limit=10&srpLinkOnly=true"
+        self.assertEqual(q, expected)
+        self.assertNotIn("+", q)
+        self.assertEqual(cc.build_query(None), "")
+        self.assertEqual(cc.build_query({}), "")
+
+    def test_search_request_uses_signature_over_sent_query_and_clamps_limit(self):
+        transport = FakeTransport(
+            [json_resp(search_ok([cand(111, "퐁퐁 베이킹소다 주방세제", 4990, rocket=True)]))]
+        )
+        client = cc.CoupangClient(
+            "AKTEST1234", "SKTEST5678", transport=transport,
+            utcnow=lambda: FIXED_NOW, sleep=lambda s: None, monotonic=lambda: 0.0, jitter_ratio=0.0,
+        )
+        payload = client.search_products("퐁퐁 세제", limit=50)
+        call = transport.calls[0]
+        url = call["url"]
+        self.assertTrue(url.startswith(cc.API_HOST + cc.SEARCH_PATH + "?"))
+        sent_query = url.split("?", 1)[1]
+        self.assertIn("limit=10", sent_query)  # 50 → 10 클램프
+        expected_auth = cc.generate_authorization(
+            "GET", cc.SEARCH_PATH, sent_query, "AKTEST1234", "SKTEST5678", now=FIXED_NOW
+        )
+        self.assertEqual(call["headers"]["Authorization"], expected_auth)
+        sig = call["headers"]["Authorization"].split("signature=")[1]
+        independent = hmac.new(
+            b"SKTEST5678",
+            ("261230T030000Z" + "GET" + cc.SEARCH_PATH + sent_query).encode("utf-8"),
+            hashlib.sha256,
+        ).hexdigest()
+        self.assertEqual(sig, independent)
+        self.assertEqual(cc.extract_product_data(payload)[0]["productPrice"], 4990)
+        self.assertEqual(client.call_count, 1)
+
+    def test_deeplink_post_body_and_signature(self):
+        transport = FakeTransport(
+            [json_resp({"rCode": "0", "rMessage": "", "data": [{"shortenUrl": "https://link.coupang.com/a/x"}]})]
+        )
+        client = cc.CoupangClient(
+            "AKTEST1234", "SKTEST5678", sub_id="SUB1", transport=transport,
+            utcnow=lambda: FIXED_NOW, sleep=lambda s: None, monotonic=lambda: 0.0, jitter_ratio=0.0,
+        )
+        client.deeplink(["https://www.coupang.com/vp/products/1"])
+        call = transport.calls[0]
+        self.assertEqual(call["method"], "POST")
+        self.assertEqual(call["url"], cc.API_HOST + cc.DEEPLINK_PATH)
+        self.assertEqual(
+            json.loads(call["body"].decode("utf-8")),
+            {"coupangUrls": ["https://www.coupang.com/vp/products/1"], "subId": "SUB1"},
+        )
+        expected = cc.generate_authorization(
+            "POST", cc.DEEPLINK_PATH, "", "AKTEST1234", "SKTEST5678", now=FIXED_NOW
+        )
+        self.assertEqual(call["headers"]["Authorization"], expected)
+
+    def test_best_categories_and_report_paths(self):
+        transport = FakeTransport(
+            [json_resp({"rCode": "0", "data": []}), json_resp({"rCode": "0", "data": []})]
+        )
+        client = cc.CoupangClient(
+            "AKTEST1234", "SKTEST5678", transport=transport,
+            utcnow=lambda: FIXED_NOW, sleep=lambda s: None, monotonic=lambda: 0.0, jitter_ratio=0.0,
+        )
+        client.best_categories(1001, limit=5)
+        self.assertEqual(
+            transport.calls[0]["url"],
+            cc.API_HOST + cc.BEST_CATEGORIES_PATH + "/1001?limit=5",
+        )
+        client.report("clicks", "20261201", "20261230")
+        self.assertIn("/reports/clicks?", transport.calls[1]["url"])
+        self.assertIn("startDate=20261201", transport.calls[1]["url"])
+        self.assertIn("endDate=20261230", transport.calls[1]["url"])
+        with self.assertRaises(ValueError):
+            client.report("unknown", "20261201", "20261230")
+        with self.assertRaises(ValueError):
+            client.report("clicks", "2026-12-01", "20261230")
+
+    def test_http_200_with_nonzero_rcode_is_error(self):
+        transport = FakeTransport([json_resp({"rCode": "400", "rMessage": "url convert failed"})])
+        client = cc.CoupangClient(
+            "AKTEST1234", "SKTEST5678", transport=transport,
+            utcnow=lambda: FIXED_NOW, sleep=lambda s: None, monotonic=lambda: 0.0, jitter_ratio=0.0,
+        )
+        with self.assertRaises(cc.CoupangAPIError) as ctx:
+            client.deeplink(["https://www.coupang.com/vp/products/1"])
+        self.assertEqual(ctx.exception.r_code, "400")
+        self.assertIn("url convert failed", str(ctx.exception))
+
+    def test_http_200_html_body_is_error(self):
+        transport = FakeTransport([cc.TransportResponse(status=200, body=b"<html>oops</html>")])
+        client = cc.CoupangClient(
+            "AKTEST1234", "SKTEST5678", transport=transport,
+            utcnow=lambda: FIXED_NOW, sleep=lambda s: None, monotonic=lambda: 0.0, jitter_ratio=0.0,
+        )
+        with self.assertRaises(cc.CoupangAPIError):
+            client.search_products("x")
+
+
+# ===========================================================================
+# 2. 레이트 리밋 · 지수 백오프
+# ===========================================================================
+class TestRateLimiterAndBackoff(unittest.TestCase):
+    def test_rate_limiter_min_interval(self):
+        clock = FakeClock()
+        limiter = cc.RateLimiter(1.5, sleep=clock.sleep, monotonic=clock.monotonic)
+        limiter.acquire()
+        self.assertEqual(clock.t, 0.0)
+        limiter.acquire()
+        self.assertEqual(clock.t, 1.5)
+        limiter.acquire()
+        self.assertEqual(clock.t, 3.0)
+        self.assertEqual(clock.sleeps, [1.5, 1.5])
+        self.assertEqual(limiter.calls, 3)
+
+    def test_rate_limiter_max_calls(self):
+        clock = FakeClock()
+        limiter = cc.RateLimiter(0.0, max_calls=2, sleep=clock.sleep, monotonic=clock.monotonic)
+        limiter.acquire()
+        limiter.acquire()
+        with self.assertRaises(cc.BudgetExhausted):
+            limiter.acquire()
+
+    def test_client_spaces_calls_by_min_interval(self):
+        clock = FakeClock()
+        transport = FakeTransport(
+            [json_resp(search_ok([])) for _ in range(3)], clock=clock
+        )
+        client = cc.CoupangClient(
+            "AKTEST1234", "SKTEST5678", transport=transport,
+            min_interval_sec=1.5, sleep=clock.sleep, monotonic=clock.monotonic,
+            utcnow=lambda: FIXED_NOW, jitter_ratio=0.0,
+        )
+        for _ in range(3):
+            client.search_products("x")
+        self.assertEqual([c["t"] for c in transport.calls], [0.0, 1.5, 3.0])
+
+    def test_exponential_backoff_on_5xx_then_success(self):
+        clock = FakeClock()
+        transport = FakeTransport(
+            [
+                json_resp({"message": "err"}, status=500),
+                json_resp({"message": "err"}, status=503),
+                json_resp(search_ok([cand(1, "상품", 1000)])),
+            ],
+            clock=clock,
+        )
+        client = cc.CoupangClient(
+            "AKTEST1234", "SKTEST5678", transport=transport,
+            min_interval_sec=0.5, backoff_base_sec=1.0, max_retries=3, jitter_ratio=0.0,
+            sleep=clock.sleep, monotonic=clock.monotonic, utcnow=lambda: FIXED_NOW,
+        )
+        payload = client.search_products("x")
+        self.assertEqual(payload["rCode"], "0")
+        self.assertEqual(client.call_count, 3)
+        self.assertEqual(client.retry_count, 2)
+        self.assertEqual(clock.sleeps, [1.0, 2.0])
+        self.assertEqual([c["t"] for c in transport.calls], [0.0, 1.0, 3.0])
+
+    def test_backoff_exhausted_raises(self):
+        clock = FakeClock()
+        transport = FakeTransport([json_resp({"message": "err"}, status=500) for _ in range(4)], clock=clock)
+        client = cc.CoupangClient(
+            "AKTEST1234", "SKTEST5678", transport=transport,
+            min_interval_sec=0.0, backoff_base_sec=1.0, max_retries=3, jitter_ratio=0.0,
+            sleep=clock.sleep, monotonic=clock.monotonic, utcnow=lambda: FIXED_NOW,
+        )
+        with self.assertRaises(cc.CoupangAPIError) as ctx:
+            client.search_products("x")
+        self.assertEqual(ctx.exception.status, 500)
+        self.assertEqual(clock.sleeps, [1.0, 2.0, 4.0])
+        self.assertEqual(client.call_count, 4)
+
+    def test_network_error_is_retried(self):
+        clock = FakeClock()
+        transport = FakeTransport(
+            [urllib.error.URLError("boom"), json_resp(search_ok([cand(1, "상품", 1000)]))],
+            clock=clock,
+        )
+        client = cc.CoupangClient(
+            "AKTEST1234", "SKTEST5678", transport=transport,
+            min_interval_sec=0.0, backoff_base_sec=1.0, max_retries=2, jitter_ratio=0.0,
+            sleep=clock.sleep, monotonic=clock.monotonic, utcnow=lambda: FIXED_NOW,
+        )
+        self.assertEqual(client.search_products("x")["rCode"], "0")
+        self.assertEqual(client.retry_count, 1)
+        self.assertEqual(clock.sleeps, [1.0])
+
+    def test_backoff_jitter_bounds(self):
+        client = cc.CoupangClient(
+            "AKTEST1234", "SKTEST5678", transport=FakeTransport([]), jitter_ratio=0.1,
+            backoff_base_sec=2.0, backoff_max_sec=30.0,
+            sleep=lambda s: None, monotonic=lambda: 0.0,
+        )
+        for attempt in range(5):
+            base = min(30.0, 2.0 * (2 ** attempt))
+            delay = client._backoff_delay(attempt)  # noqa: SLF001 — 테스트에서만 내부 확인
+            self.assertGreaterEqual(delay, base)
+            self.assertLessEqual(delay, base * 1.1)
+
+
+# ===========================================================================
+# 3. 429/403 즉시 회로 차단
+# ===========================================================================
+class TestRateLimitStop(unittest.TestCase):
+    def _client(self, responses, clock=None):
+        clock = clock or FakeClock()
+        transport = FakeTransport(responses, clock=clock)
+        client = cc.CoupangClient(
+            ACCESS_KEY, SECRET_KEY, transport=transport,
+            min_interval_sec=0.0, max_retries=3, jitter_ratio=0.0,
+            sleep=clock.sleep, monotonic=clock.monotonic, utcnow=lambda: FIXED_NOW,
+        )
+        return client, transport, clock
+
+    def test_429_stops_immediately_without_retry_and_opens_circuit(self):
+        client, transport, clock = self._client(
+            [
+                json_resp({"rCode": "429", "rMessage": "Too many requests"}, status=429),
+                json_resp(search_ok([])),
+            ]
+        )
+        with self.assertRaises(cc.RateLimitStop):
+            client.search_products("x")
+        self.assertEqual(len(transport.calls), 1)  # 재시도 없음
+        self.assertEqual(clock.sleeps, [])         # 백오프 sleep도 없음
+        self.assertIn("429", client.stopped_reason or "")
+        # 회로가 열린 뒤에는 전송 계층을 아예 부르지 않는다
+        with self.assertRaises(cc.RateLimitStop):
+            client.search_products("x")
+        self.assertEqual(len(transport.calls), 1)
+        self.assertEqual(client.call_count, 1)
+
+    def test_403_stops_immediately(self):
+        client, transport, _ = self._client([json_resp({"message": "Forbidden"}, status=403)])
+        with self.assertRaises(cc.RateLimitStop):
+            client.search_products("x")
+        self.assertEqual(len(transport.calls), 1)
+        self.assertIn("403", client.stopped_reason or "")
+
+    def test_401_stops_immediately_without_retry_and_opens_circuit(self):
+        client, transport, clock = self._client(
+            [
+                json_resp({"rCode": "401", "rMessage": "invalid access key"}, status=401),
+                json_resp(search_ok([])),
+            ]
+        )
+        with self.assertRaises(cc.CoupangAuthError) as ctx:
+            client.search_products("x")
+        self.assertIsInstance(ctx.exception, cc.RateLimitStop)  # 429/403과 동일한 회로 차단 예외로도 잡힘
+        self.assertEqual(len(transport.calls), 1)  # 재시도 없음
+        self.assertEqual(clock.sleeps, [])         # 백오프 sleep도 없음
+        self.assertIn("401", client.stopped_reason or "")
+        # 회로가 열린 뒤에는 전송 계층을 아예 부르지 않는다
+        with self.assertRaises(cc.RateLimitStop):
+            client.search_products("x")
+        self.assertEqual(len(transport.calls), 1)
+        self.assertEqual(client.call_count, 1)
+
+    def test_rcode_429_with_http_200_stops(self):
+        client, transport, _ = self._client([json_resp({"rCode": "429", "rMessage": "rate limit exceeded"})])
+        with self.assertRaises(cc.RateLimitStop):
+            client.search_products("x")
+        self.assertEqual(len(transport.calls), 1)
+        with self.assertRaises(cc.RateLimitStop):
+            client.search_products("x")
+        self.assertEqual(len(transport.calls), 1)
+
+    def test_rate_limit_error_does_not_leak_keys(self):
+        client, _, _ = self._client(
+            [json_resp({"rCode": "429", "rMessage": f"limit for {ACCESS_KEY}"}, status=429)]
+        )
+        with self.assertRaises(cc.RateLimitStop) as ctx:
+            client.search_products("x")
+        self.assertNotIn(ACCESS_KEY, str(ctx.exception))
+        self.assertNotIn(SECRET_KEY, str(ctx.exception))
+
+
+# ===========================================================================
+# 4. 키 마스킹
+# ===========================================================================
+class TestKeyMasking(unittest.TestCase):
+    def test_mask_key_formats(self):
+        self.assertEqual(cc.mask_key("ABCDEFGH1234"), "****1234")
+        self.assertEqual(cc.mask_key("1234"), "****")
+        self.assertEqual(cc.mask_key(""), "(미설정)")
+        self.assertEqual(cc.mask_key(None), "(미설정)")
+
+    def test_redact_secrets_replaces_raw_values(self):
+        text = f"Authorization: CEA access-key={ACCESS_KEY}, secret={SECRET_KEY}, signature=deadbeef"
+        out = cc.redact_secrets(text, [SECRET_KEY, ACCESS_KEY])
+        self.assertNotIn(ACCESS_KEY, out)
+        self.assertNotIn(SECRET_KEY, out)
+        self.assertIn("****1234", out)
+        self.assertIn("****5678", out)
+
+    def test_logs_and_exceptions_never_contain_raw_keys(self):
+        logger, handler = make_capture_logger("test_mask_client_logger")
+        transport = FakeTransport(
+            [
+                urllib.error.URLError(f"network fail {ACCESS_KEY}"),
+                json_resp({"rCode": "401", "rMessage": f"bad key {SECRET_KEY} / {ACCESS_KEY}"}, status=401),
+            ]
+        )
+        client = cc.CoupangClient(
+            ACCESS_KEY, SECRET_KEY, transport=transport, logger=logger,
+            max_retries=1, backoff_base_sec=0.01, min_interval_sec=0.0, jitter_ratio=0.0,
+            sleep=lambda s: None, monotonic=lambda: 0.0, utcnow=lambda: FIXED_NOW,
+        )
+        with self.assertRaises(cc.CoupangAuthError) as ctx:
+            client.search_products("테스트")
+        combined = "\n".join(handler.lines) + "\n" + str(ctx.exception)
+        self.assertNotIn(ACCESS_KEY, combined)
+        self.assertNotIn(SECRET_KEY, combined)
+        self.assertNotIn("signature=", combined)  # Authorization 헤더 자체를 로그에 남기지 않음
+        self.assertIn("****5678", combined)       # 마스킹된 형태는 남는다
+
+    def test_masked_credentials_property(self):
+        client = cc.CoupangClient(
+            ACCESS_KEY, SECRET_KEY, transport=FakeTransport([]),
+            sleep=lambda s: None, monotonic=lambda: 0.0,
+        )
+        masked = client.masked_credentials
+        self.assertNotIn(ACCESS_KEY, masked)
+        self.assertNotIn(SECRET_KEY, masked)
+        self.assertIn("****1234", masked)
+
+    def test_missing_credentials_raise_on_init(self):
+        with self.assertRaises(cc.MissingCredentialsError):
+            cc.CoupangClient("", "", transport=FakeTransport([]))
+        self.assertIn("--dry-run", cc.missing_credentials_guidance())
+
+
+# ===========================================================================
+# 5. 이름 매칭
+# ===========================================================================
+class TestMatching(unittest.TestCase):
+    P = make_product()
+    NAME = P["name"]
+
+    def test_pinned_product_id_wins(self):
+        cands = [
+            cand(999, "전혀 다른 상품", 1000, rocket=False),
+            cand(111, "다른 이름이지만 같은 productId", 4990, rocket=True),
+        ]
+        m = sp.match_product(self.P, cands, pinned_product_id="111")
+        self.assertEqual(m.method, "product_id")
+        self.assertEqual(str(m.candidate["productId"]), "111")
+
+    def test_pinned_product_id_missing_is_not_fuzzy_matched(self):
+        cands = [cand(111, self.NAME, 4990, rocket=True)]
+        m = sp.match_product(self.P, cands, pinned_product_id="222")
+        self.assertIsNone(m.candidate)
+        self.assertEqual(m.reason, "pinned_product_id_not_found")
+
+    def test_fuzzy_match_when_confident(self):
+        cands = [
+            cand(111, "퐁퐁 베이킹소다 주방세제 깔끔한 민트향 리필형 1.2L x 2개", 4990, rocket=True),
+            cand(555, "다른 브랜드 세제 1L", 3000, rocket=False),
+        ]
+        m = sp.match_product(self.P, cands)
+        self.assertEqual(m.method, "name_fuzzy")
+        self.assertEqual(str(m.candidate["productId"]), "111")
+        self.assertIsNone(m.reason)
+
+    def test_ambiguous_candidates_are_held(self):
+        cands = [
+            cand(111, "퐁퐁 베이킹소다 주방세제 깔끔한 민트향 리필형 1.2L x 2개", 4990, rocket=True),
+            cand(222, "퐁퐁 베이킹소다 주방세제 깔끔한 민트향 리필형 1.2L x 2개", 5290, rocket=True),
+        ]
+        m = sp.match_product(self.P, cands)
+        self.assertIsNone(m.candidate)
+        self.assertEqual(m.reason, "ambiguous_match")
+
+    def test_low_similarity_does_not_match(self):
+        cands = [cand(111, "퐁퐁 주방세제 500ml 1개", 2000, rocket=False)]
+        m = sp.match_product(self.P, cands)
+        self.assertIsNone(m.candidate)
+        self.assertEqual(m.reason, "no_confident_match")
+
+    def test_brand_mismatch_does_not_match(self):
+        cands = [cand(111, "베이킹소다 주방세제 깔끔한 민트향 리필형 1.2L x 2개", 4990, rocket=True)]
+        m = sp.match_product(self.P, cands)
+        self.assertIsNone(m.candidate)
+        self.assertEqual(m.reason, "no_confident_match")
+
+    def test_invalid_price_on_pinned_candidate_is_flagged(self):
+        cands = [cand(111, self.NAME, 0, rocket=True)]
+        m = sp.match_product(self.P, cands, pinned_product_id="111")
+        self.assertEqual(m.method, "product_id")
+        self.assertEqual(m.reason, "invalid_price")
+        self.assertIsNotNone(m.candidate)
+        rec = sp.apply_candidate(dict(self.P), m.candidate, today="2026-12-30")
+        self.assertEqual(rec["status"], "failed_invalid_response")
+        self.assertEqual(rec["reason_code"], "invalid_price")
+
+    def test_name_similarity_normalizes_symbols(self):
+        self.assertGreater(sp.name_similarity(self.P["name"], "퐁퐁 베이킹소다 주방세제 깔끔한 민트향 리필형 1.2L x 2개"), 0.95)
+
+    def test_build_keyword_truncates(self):
+        prod = make_product(name="가" * 50 + " " + "나" * 50)
+        kw = sp.build_keyword(prod)
+        self.assertLessEqual(len(kw), 70)
+        self.assertEqual(sp.build_keyword(prod, "커스텀 검색어"), "커스텀 검색어")
+
+
+# ===========================================================================
+# 6. 문구(meta) 규칙 — 빠른배송 통일
+# ===========================================================================
+class TestMetaRules(unittest.TestCase):
+    def test_sanitize_delivery_wording(self):
+        self.assertEqual(sp.sanitize_delivery_wording("로켓배송"), "빠른배송")
+        self.assertEqual(sp.sanitize_delivery_wording("로켓 배송 상품"), "빠른배송 상품")
+        self.assertEqual(sp.sanitize_delivery_wording("로켓"), "빠른")
+        self.assertNotIn("로켓", sp.sanitize_delivery_wording("로켓배송 · 로켓 배송 · 로켓"))
+
+    def test_set_meta_delivery_inserts_before_price_note_or_date(self):
+        base = "리뷰 10개 · 1.5L · 가격 변동 가능 · 12월 26일 기준"
+        self.assertEqual(
+            sp.set_meta_delivery(base, True),
+            "리뷰 10개 · 1.5L · 빠른배송 · 가격 변동 가능 · 12월 26일 기준",
+        )
+        plain = "리뷰 10개 · 1.5L · 12월 26일 기준"
+        self.assertEqual(sp.set_meta_delivery(plain, True), "리뷰 10개 · 1.5L · 빠른배송 · 12월 26일 기준")
+        with_fast = "리뷰 10개 · 빠른배송 · 12월 26일 기준"
+        self.assertEqual(sp.set_meta_delivery(with_fast, False), "리뷰 10개 · 12월 26일 기준")
+
+    def test_legacy_wording_in_meta_is_replaced(self):
+        out = sp.set_meta_delivery("리뷰 10개 · 로켓배송 · 12월 25일 기준", True)
+        self.assertEqual(out, "리뷰 10개 · 빠른배송 · 12월 25일 기준")
+        self.assertNotIn("로켓", out)
+
+    def test_set_meta_date(self):
+        self.assertEqual(sp.set_meta_date("리뷰 10개 · 12월 26일 기준", "2026-12-30"), "리뷰 10개 · 12월 30일 기준")
+        self.assertEqual(sp.set_meta_date("리뷰 10개", "2027-01-05"), "리뷰 10개 · 1월 5일 기준")
+
+    def test_set_meta_reviews_only_when_token_exists(self):
+        self.assertEqual(
+            sp.set_meta_reviews("리뷰 76,127개 · 1.2L · 12월 26일 기준", 77000),
+            "리뷰 77,000개 · 1.2L · 12월 26일 기준",
+        )
+        self.assertEqual(sp.set_meta_reviews("1.2L · 12월 26일 기준", 77000), "1.2L · 12월 26일 기준")
+
+    def test_set_meta_soldout_prefix(self):
+        self.assertEqual(sp.set_meta_soldout("리뷰 10개 · 12월 26일 기준", 1), "일시품절 · 리뷰 10개 · 12월 26일 기준")
+        self.assertEqual(sp.set_meta_soldout("일시품절 · 리뷰 10개 · 12월 26일 기준", 0), "리뷰 10개 · 12월 26일 기준")
+
+
+# ===========================================================================
+# 7. apply_candidate 단위 — 보존 · 급변 가드 · 링크 · 빠른배송
+# ===========================================================================
+class TestApplyCandidate(unittest.TestCase):
+    def test_invalid_price_preserves_everything(self):
+        p = make_product()
+        before = copy.deepcopy(p)
+        rec = sp.apply_candidate(p, cand(111, p["name"], 0, rocket=True), today="2026-12-30")
+        self.assertEqual(rec["status"], "failed_invalid_response")
+        self.assertEqual(p, before)
+        self.assertTrue(rec["link_preserved"])
+
+    def test_price_jump_guard_ratio_boundary(self):
+        self.assertFalse(sp.is_price_jump(10000, 19999, 2.0))
+        self.assertTrue(sp.is_price_jump(10000, 20000, 2.0))   # 2.0배 → 보류
+        self.assertTrue(sp.is_price_jump(10000, 5000, 2.0))    # 1/2 → 보류
+        self.assertFalse(sp.is_price_jump(10000, 5001, 2.0))
+        self.assertFalse(sp.is_price_jump(10000, 99999, 0))    # 0 = 비활성
+        self.assertFalse(sp.is_price_jump(None, 99999, 2.0))
+
+    def test_price_jump_is_held_and_preserved(self):
+        p = make_product(price=10000)
+        before = copy.deepcopy(p)
+        rec = sp.apply_candidate(p, cand(111, p["name"], 20000, rocket=True), today="2026-12-30")
+        self.assertEqual(rec["status"], "held_price_jump")
+        self.assertEqual(rec["api_price"], 20000)
+        self.assertEqual(p, before)
+
+    def test_confirmed_update_keeps_link_and_unifies_fast_delivery(self):
+        p = make_product()
+        old_link = p["link"]
+        c = cand(
+            111, p["name"], 4990, rocket=True,
+            productUrl="https://link.coupang.com/re/AFFSDP?different=yes&itemId=1",
+        )
+        rec = sp.apply_candidate(p, c, today="2026-12-30")
+        self.assertEqual(rec["status"], "price_down")
+        self.assertEqual(rec["from_price"], 5490)
+        self.assertEqual(rec["to_price"], 4990)
+        self.assertEqual(rec["price_diff"], -500)
+        self.assertEqual(rec["from_date"], "2026-12-26")
+        self.assertEqual(rec["to_date"], "2026-12-30")
+        self.assertEqual(p["link"], old_link)                 # 링크 무손상 (API productUrl로 바꾸지 않음)
+        self.assertTrue(p["link"].startswith("https://link.coupang.com/"))
+        self.assertEqual(p["price"], 4990)
+        self.assertEqual(p["date"], "2026-12-30")
+        self.assertIn("빠른배송", p["meta"])
+        self.assertIn("12월 30일 기준", p["meta"])
+        self.assertNotIn("로켓", json.dumps(p, ensure_ascii=False))
+        self.assertTrue(rec["link_preserved"])
+
+    def test_rocket_false_soldout_true_reviews_update(self):
+        p = make_product()
+        c = cand(
+            111, p["name"], 5490, rocket=False, isSoldOut=True, productReviewCount=77000,
+        )
+        rec = sp.apply_candidate(p, c, today="2026-12-30")
+        self.assertEqual(rec["status"], "updated_other")
+        self.assertEqual(p["rocket"], 0)
+        self.assertEqual(p["soldout"], 1)
+        self.assertEqual(p["reviews"], 77000)
+        self.assertTrue(p["meta"].startswith("일시품절 · "))
+        self.assertNotIn("빠른배송", p["meta"])
+        self.assertIn("리뷰 77,000개", p["meta"])
+        self.assertIn("12월 30일 기준", p["meta"])
+
+    def test_soldout_cleared_and_rocket_restored(self):
+        p = make_product(
+            rocket=1, soldout=1, reviews=100,
+            meta="일시품절 · 리뷰 100개 · 빠른배송 · 12월 26일 기준",
+        )
+        c = cand(111, p["name"], 5490, rocket=True, isSoldOut=False, productReviewCount=100)
+        rec = sp.apply_candidate(p, c, today="2026-12-30")
+        self.assertEqual(rec["status"], "updated_other")
+        self.assertEqual(p["soldout"], 0)
+        self.assertFalse(p["meta"].startswith("일시품절"))
+        self.assertIn("빠른배송", p["meta"])
+        self.assertIn("12월 30일 기준", p["meta"])
+
+    def test_unchanged_price_refreshes_date_only(self):
+        p = make_product()
+        rec = sp.apply_candidate(p, cand(111, p["name"], 5490, rocket=True), today="2026-12-30")
+        self.assertEqual(rec["status"], "unchanged")
+        self.assertEqual(p["price"], 5490)
+        self.assertEqual(p["date"], "2026-12-30")
+        self.assertIn("12월 30일 기준", p["meta"])
+
+    def test_legacy_rocket_word_in_meta_gets_sanitized(self):
+        p = make_product(meta="리뷰 76,127개 · 로켓배송 · 12월 25일 기준")
+        rec = sp.apply_candidate(p, cand(111, p["name"], 5490, rocket=True), today="2026-12-30")
+        self.assertIn(rec["status"], sp.CHANGE_TYPES)
+        self.assertEqual(p["meta"], "리뷰 76,127개 · 빠른배송 · 12월 30일 기준")
+        self.assertNotIn("로켓", json.dumps(p, ensure_ascii=False))
+
+
+# ===========================================================================
+# 8. 기록 전 검증(validate_output)
+# ===========================================================================
+class TestValidateOutput(unittest.TestCase):
+    def setUp(self):
+        self.data = make_data([make_product(code="087"), make_product(code="089", pid="water", brand="석수", name="석수 무라벨 생수 2L × 24개", link="https://link.coupang.com/a/test089")])
+
+    def test_unchanged_passes(self):
+        self.assertEqual(sp.validate_output(self.data, copy.deepcopy(self.data), allowed_changed_codes=set()), [])
+
+    def test_link_change_is_rejected(self):
+        new = copy.deepcopy(self.data)
+        new["products"][0]["link"] = "https://www.coupang.com/vp/products/1"
+        errs = sp.validate_output(self.data, new, allowed_changed_codes={"087"})
+        self.assertTrue(any("제휴 링크" in e for e in errs))
+
+    def test_unallowed_product_change_is_rejected(self):
+        new = copy.deepcopy(self.data)
+        new["products"][1]["price"] = 1
+        errs = sp.validate_output(self.data, new, allowed_changed_codes={"087"})
+        self.assertTrue(any("#089" in e for e in errs))
+
+    def test_forbidden_delivery_word_is_rejected(self):
+        new = copy.deepcopy(self.data)
+        new["products"][0]["meta"] = "리뷰 10개 · 로켓배송 · 12월 30일 기준"
+        errs = sp.validate_output(self.data, new, allowed_changed_codes={"087"})
+        self.assertTrue(any("금지 배송 표기" in e for e in errs))
+
+    def test_bad_price_is_rejected(self):
+        new = copy.deepcopy(self.data)
+        new["products"][0]["price"] = 0
+        errs = sp.validate_output(self.data, new, allowed_changed_codes={"087"})
+        self.assertTrue(any("가격이 양의 정수" in e for e in errs))
+
+    def test_top_level_meta_change_is_rejected(self):
+        new = copy.deepcopy(self.data)
+        new["meta"]["schema"] = "changed"
+        errs = sp.validate_output(self.data, new, allowed_changed_codes=set())
+        self.assertTrue(any("상품 외 항목" in e for e in errs))
+
+
+# ===========================================================================
+# 9. 동기화 플로우 — 2회 연속 일치 → 제안 → 반영
+# ===========================================================================
+class TestSyncFlow(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.dir = Path(self.tmp.name)
+        self.product = make_product()
+        self.data_path = write_data(self.dir, [self.product])
+        self.out_path = self.dir / "out" / "data.js"
+        self.report_dir = self.dir / "reports"
+        self.good_name = "퐁퐁 베이킹소다 주방세제 깔끔한 민트향 리필형 1.2L x 2개"
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def _argv(self, today: str, *extra: str):
+        args = [
+            "--data", str(self.data_path),
+            "--report-dir", str(self.report_dir),
+            "--min-interval", "0",
+            "--today", today,
+        ]
+        args.extend(extra)
+        return args
+
+    def _read_json(self, name: str) -> dict:
+        return json.loads((self.report_dir / name).read_text(encoding="utf-8"))
+
+    def _stdout_json(self, today: str, responses, *extra: str):
+        transport = FakeTransport(responses)
+        code, out, clock = run_main(self._argv(today, *extra), transport)
+        return code, out, clock, transport
+
+    def test_single_observation_never_changes_data_js(self):
+        resp = search_ok([cand(111, self.good_name, 4990, rocket=True)])
+        code, out, _clock, transport = self._stdout_json(
+            "2026-12-30", [json_resp(resp)], "--apply", "--out", str(self.out_path), "--codes", "087"
+        )
+        self.assertEqual(code, 0)
+        self.assertEqual(len(transport.calls), 1)
+        self.assertFalse(self.out_path.exists())  # 1회 관측으로는 data.js 미변경
+        self.assertEqual(
+            sp.load_data_js(self.data_path)[1],
+            sp.dump_data_js(make_data([self.product])),
+        )
+        report = self._read_json("diff_report.json")
+        self.assertEqual(report["summary"]["pending"], 1)
+        self.assertEqual(report["summary"]["confirmed"], 0)
+        self.assertEqual(report["summary"]["applied"], 0)
+        self.assertFalse(report["data_written"])
+        self.assertEqual(report["records"][0]["status"], "pending_1of2")
+        pending = self._read_json("pending_observations.json")
+        self.assertEqual(pending["count"], 1)
+        self.assertEqual(pending["observations"]["087"]["price"], 4990)
+        self.assertEqual(pending["observations"]["087"]["count"], 1)
+        proposals = self._read_json("proposed_updates.json")
+        self.assertEqual(proposals["count"], 0)
+        self.assertIn("[대기 1/2] #087", out)
+
+    def test_two_consecutive_matches_create_ready_proposal_without_apply(self):
+        resp = search_ok([cand(111, self.good_name, 4990, rocket=True)])
+        self._stdout_json("2026-12-30", [json_resp(resp)], "--codes", "087")
+        code, out, _clock, _ = self._stdout_json("2026-12-31", [json_resp(resp)], "--codes", "087")
+        self.assertEqual(code, 0)
+        self.assertFalse(self.out_path.exists())  # --apply가 없으면 data.js 미기록
+        report = self._read_json("diff_report.json")
+        rec = report["records"][0]
+        self.assertEqual(rec["status"], "proposal_ready")
+        self.assertEqual(rec["change_type"], "price_down")
+        self.assertEqual(rec["from_price"], 5490)
+        self.assertEqual(rec["to_price"], 4990)
+        self.assertEqual(rec["observation_count"], 2)
+        self.assertEqual(report["summary"]["confirmed"], 1)
+        self.assertEqual(report["summary"]["applied"], 0)
+        self.assertEqual(report["summary"]["price_down"], 1)
+        self.assertFalse(report["data_written"])
+        proposals = self._read_json("proposed_updates.json")
+        self.assertEqual(proposals["readyCount"], 1)
+        prop = proposals["proposals"][0]
+        self.assertEqual(prop["code"], "087")
+        self.assertEqual(prop["status"], "ready")
+        self.assertEqual(prop["verified"], 2)
+        self.assertEqual(prop["proposed"]["price"], 4990)
+        self.assertEqual(prop["current"]["price"], 5490)
+        self.assertEqual(prop["product_id"], "111")
+        self.assertEqual(self._read_json("pending_observations.json")["count"], 0)
+        self.assertIn("[검증통과 2/2] #087", out)
+        # 입력 data.js는 그대로
+        self.assertEqual(self.data_path.read_text(encoding="utf-8"), sp.dump_data_js(make_data([self.product])))
+
+    def test_two_consecutive_matches_then_apply_writes_out_data_js(self):
+        resp = search_ok([cand(111, self.good_name, 4990, rocket=True)])
+        self._stdout_json(
+            "2026-12-30", [json_resp(resp)], "--apply", "--out", str(self.out_path), "--codes", "087"
+        )
+        self.assertFalse(self.out_path.exists())
+        code, out, _clock, _ = self._stdout_json(
+            "2026-12-31", [json_resp(resp)], "--apply", "--out", str(self.out_path), "--codes", "087"
+        )
+        self.assertEqual(code, 0)
+        self.assertTrue(self.out_path.exists())
+        self.assertIn("[반영] #087", out)
+
+        out_data, out_text = sp.load_data_js(self.out_path)
+        product = out_data["products"][0]
+        self.assertEqual(product["price"], 4990)
+        self.assertEqual(product["date"], "2026-12-31")
+        self.assertEqual(product["link"], self.product["link"])
+        self.assertIn("빠른배송", product["meta"])
+        self.assertIn("12월 31일 기준", product["meta"])
+        self.assertNotIn("로켓", out_text)
+
+        report = self._read_json("diff_report.json")
+        self.assertTrue(report["data_written"])
+        self.assertEqual(report["summary"]["applied"], 1)
+        self.assertEqual(report["summary"]["confirmed"], 1)
+        self.assertEqual(report["summary"]["price_down"], 1)
+        self.assertEqual(report["summary"]["links_changed"], 0)
+        self.assertEqual(report["records"][0]["status"], "proposal_applied")
+        self.assertTrue(report["records"][0]["applied"])
+        self.assertEqual(report["applied_codes"], ["087"])
+
+        proposals = self._read_json("proposed_updates.json")
+        self.assertEqual(proposals["readyCount"], 0)
+        self.assertEqual(proposals["appliedCount"], 1)
+        self.assertEqual(proposals["proposals"][0]["status"], "applied")
+        self.assertTrue(proposals["proposals"][0]["applied"])
+        self.assertEqual(proposals["proposals"][0]["applied_date"], "2026-12-31")
+
+        # 입력(읽기 전용 참조) 파일은 여전히 원본 그대로
+        self.assertEqual(
+            self.data_path.read_text(encoding="utf-8"),
+            sp.dump_data_js(make_data([self.product])),
+        )
+        # 마크다운 요약 생성 확인
+        md = (self.report_dir / "price_changes_summary.md").read_text(encoding="utf-8")
+        self.assertIn("가격 인하", md)
+        self.assertIn("2회 연속 일치", md.replace("2회 연속 같은 값", "2회 연속 일치"))
+        self.assertIn("인하", md)
+
+    def test_changed_value_resets_pending_and_needs_two_fresh_matches(self):
+        r1 = search_ok([cand(111, self.good_name, 4990, rocket=True)])
+        r2 = search_ok([cand(111, self.good_name, 4890, rocket=True)])
+        self._stdout_json("2026-12-30", [json_resp(r1)], "--codes", "087")
+        code, _out, _clock, _ = self._stdout_json("2026-12-31", [json_resp(r2)], "--codes", "087")
+        report = self._read_json("diff_report.json")
+        self.assertEqual(report["records"][0]["status"], "pending_changed_reset")
+        pending = self._read_json("pending_observations.json")
+        self.assertEqual(pending["observations"]["087"]["price"], 4890)
+        self.assertEqual(pending["observations"]["087"]["count"], 1)
+        self.assertEqual(self._read_json("proposed_updates.json")["count"], 0)
+
+        self._stdout_json("2027-01-01", [json_resp(r2)], "--codes", "087")
+        report = self._read_json("diff_report.json")
+        self.assertEqual(report["records"][0]["status"], "proposal_ready")
+        self.assertEqual(report["records"][0]["to_price"], 4890)
+        self.assertEqual(self._read_json("proposed_updates.json")["readyCount"], 1)
+
+    def test_price_double_jump_is_held_not_auto_applied(self):
+        resp = search_ok([cand(111, self.good_name, 12000, rocket=True)])  # 5490 → 12000 (2.18배)
+        self._stdout_json(
+            "2026-12-30", [json_resp(resp)], "--apply", "--out", str(self.out_path), "--codes", "087"
+        )
+        code, out, _clock, _ = self._stdout_json(
+            "2026-12-31", [json_resp(resp)], "--apply", "--out", str(self.out_path), "--codes", "087"
+        )
+        self.assertEqual(code, 0)
+        self.assertFalse(self.out_path.exists())  # 급변 → 반영 안 함
+        report = self._read_json("diff_report.json")
+        self.assertEqual(report["records"][0]["status"], "held_price_jump")
+        self.assertEqual(report["summary"]["held"], 1)
+        self.assertEqual(report["summary"]["confirmed"], 0)
+        self.assertEqual(report["summary"]["applied"], 0)
+        proposals = self._read_json("proposed_updates.json")
+        self.assertEqual(proposals["readyCount"], 0)
+        self.assertEqual(proposals["heldCount"], 1)
+        self.assertEqual(proposals["proposals"][0]["status"], "held_review_required")
+        self.assertIn("급변", proposals["proposals"][0]["reason"])
+        self.assertIn("보류", out)
+
+    def test_ambiguous_response_preserves_and_clears_pending(self):
+        cands = [
+            cand(111, self.good_name, 4990, rocket=True),
+            cand(222, self.good_name, 5290, rocket=True),
+        ]
+        code, out, _clock, _ = self._stdout_json(
+            "2026-12-30", [json_resp(search_ok(cands))], "--apply", "--out", str(self.out_path), "--codes", "087"
+        )
+        self.assertEqual(code, 0)
+        self.assertFalse(self.out_path.exists())
+        report = self._read_json("diff_report.json")
+        self.assertEqual(report["records"][0]["status"], "held_ambiguous")
+        self.assertEqual(report["summary"]["held"], 1)
+        self.assertEqual(report["summary"]["confirmed"], 0)
+        self.assertEqual(self._read_json("pending_observations.json")["count"], 0)
+        self.assertEqual(self._read_json("proposed_updates.json")["count"], 0)
+
+    def test_pinned_product_id_missing_preserves(self):
+        good = search_ok([cand(111, self.good_name, 4990, rocket=True)])
+        other = search_ok([cand(999, self.good_name, 4990, rocket=True)])
+        self._stdout_json("2026-12-30", [json_resp(good)], "--codes", "087")
+        self.assertEqual(self._read_json("coupang_product_map.json")["products"]["087"]["productId"], "111")
+        code, _out, _clock, _ = self._stdout_json("2026-12-31", [json_resp(other)], "--codes", "087")
+        self.assertEqual(code, 0)
+        report = self._read_json("diff_report.json")
+        rec = report["records"][0]
+        self.assertEqual(rec["status"], "unmatched")
+        self.assertEqual(rec["reason_code"], "pinned_product_id_not_found")
+        self.assertEqual(report["summary"]["failed"], 1)
+        self.assertEqual(self._read_json("pending_observations.json")["count"], 0)
+        self.assertEqual(self._read_json("proposed_updates.json")["count"], 0)
+
+    def test_zero_price_response_preserves(self):
+        resp = search_ok([cand(111, self.good_name, 0, rocket=True)])
+        code, _out, _clock, _ = self._stdout_json(
+            "2026-12-30", [json_resp(resp)], "--apply", "--out", str(self.out_path), "--codes", "087"
+        )
+        self.assertEqual(code, 0)
+        self.assertFalse(self.out_path.exists())
+        report = self._read_json("diff_report.json")
+        self.assertEqual(report["records"][0]["status"], "failed_invalid_response")
+        self.assertEqual(report["summary"]["failed"], 1)
+
+    def test_rcode_error_and_5xx_preserve_and_backoff(self):
+        code, _out, clock, transport = self._stdout_json(
+            "2026-12-30", [json_resp({"rCode": "400", "rMessage": "bad request"})], "--codes", "087"
+        )
+        self.assertEqual(code, 0)
+        report = self._read_json("diff_report.json")
+        self.assertEqual(report["records"][0]["status"], "failed_api_error")
+        self.assertEqual(len(transport.calls), 1)  # rCode 오류는 재시도 안 함
+
+        code, _out, clock, transport = self._stdout_json(
+            "2026-12-30",
+            [json_resp({"message": "oops"}, status=500) for _ in range(4)],
+            "--codes", "087",
+        )
+        self.assertEqual(code, 0)
+        self.assertEqual(len(transport.calls), 4)  # 최초 1 + 재시도 3
+        self.assertEqual(clock.sleeps, [2.0, 4.0, 8.0])
+        report = self._read_json("diff_report.json")
+        self.assertEqual(report["records"][0]["status"], "failed_api_error")
+        self.assertEqual(report["summary"]["failed"], 1)
+        self.assertFalse(self.out_path.exists())
+
+    def test_rate_limit_stops_remaining_targets(self):
+        self.data_path = write_data(
+            self.dir,
+            [
+                make_product(),
+                make_product(
+                    code="089", pid="water-suksu", brand="석수",
+                    name="석수 무라벨 생수 2L × 24개", price=13520,
+                    meta="리뷰 89,753개 · 2L×24개 · 빠른배송 · 12월 26일 기준",
+                ),
+                make_product(
+                    code="091", pid="test-091", brand="테스트",
+                    name="테스트 상품 091", price=1000,
+                    meta="리뷰 1개 · 12월 26일 기준",
+                ),
+            ],
+            name="data3.js",
+        )
+        self._stdout_json  # noqa: B018 — 아래에서 직접 호출
+        transport = FakeTransport(
+            [
+                json_resp(search_ok([cand(111, self.good_name, 4990, rocket=True)])),
+                json_resp({"rCode": "429", "rMessage": "Too many requests"}, status=429),
+            ]
+        )
+        code, out, _clock = run_main(
+            [
+                "--data", str(self.data_path),
+                "--report-dir", str(self.report_dir),
+                "--min-interval", "0",
+                "--today", "2026-12-30",
+                "--apply", "--out", str(self.out_path),
+                "--codes", "087,089,091",
+            ],
+            transport,
+        )
+        self.assertEqual(code, 0)
+        self.assertEqual(len(transport.calls), 2)  # 3번째 상품은 호출하지 않음
+        report = self._read_json("diff_report.json")
+        statuses = [r["status"] for r in report["records"]]
+        self.assertEqual(statuses, ["pending_1of2", "failed_rate_limited"])
+        self.assertEqual(report["skipped_codes"], ["091"])
+        self.assertIn("rate_limited", report["stop_reason"])
+        self.assertEqual(report["summary"]["pending"], 1)
+        self.assertEqual(report["summary"]["failed"], 1)
+        self.assertEqual(report["summary"]["skipped"], 1)
+        self.assertEqual(list(self._read_json("pending_observations.json")["observations"]), ["087"])
+        self.assertIn("호출 차단", out)
+
+    def test_401_auth_error_stops_remaining_targets(self):
+        self.data_path = write_data(
+            self.dir,
+            [
+                make_product(),
+                make_product(
+                    code="089", pid="water-suksu", brand="석수",
+                    name="석수 무라벨 생수 2L × 24개", price=13520,
+                    meta="리뷰 89,753개 · 2L×24개 · 빠른배송 · 12월 26일 기준",
+                ),
+                make_product(
+                    code="091", pid="test-091", brand="테스트",
+                    name="테스트 상품 091", price=1000,
+                    meta="리뷰 1개 · 12월 26일 기준",
+                ),
+            ],
+            name="data3.js",
+        )
+        transport = FakeTransport(
+            [
+                json_resp(search_ok([cand(111, self.good_name, 4990, rocket=True)])),
+                json_resp({"rCode": "401", "rMessage": "expired key"}, status=401),
+            ]
+        )
+        code, out, _clock = run_main(
+            [
+                "--data", str(self.data_path),
+                "--report-dir", str(self.report_dir),
+                "--min-interval", "0",
+                "--today", "2026-12-30",
+                "--apply", "--out", str(self.out_path),
+                "--codes", "087,089,091",
+            ],
+            transport,
+        )
+        self.assertEqual(code, 0)
+        self.assertEqual(len(transport.calls), 2)  # 401 이후 3번째 상품은 호출하지 않음
+        report = self._read_json("diff_report.json")
+        statuses = [r["status"] for r in report["records"]]
+        self.assertEqual(statuses, ["pending_1of2", "failed_rate_limited"])
+        self.assertEqual(report["skipped_codes"], ["091"])
+        self.assertIn("rate_limited", report["stop_reason"])
+        self.assertIn("401", report["stop_reason"])
+        self.assertIn("호출 차단", out)
+        self.assertNotIn(ACCESS_KEY, out)
+        self.assertNotIn(SECRET_KEY, out)
+
+    def test_stdout_and_files_never_contain_raw_keys(self):
+        resp = search_ok([cand(111, self.good_name, 4990, rocket=True)])
+        argv1 = self._argv("2026-12-30", "--apply", "--out", str(self.out_path), "--codes", "087")
+        argv2 = self._argv("2026-12-31", "--apply", "--out", str(self.out_path), "--codes", "087")
+        c1 = FakeClock()
+        c2 = FakeClock()
+        buf1, buf2 = io.StringIO(), io.StringIO()
+        with contextlib.redirect_stdout(buf1):
+            sp.main(argv1, env=CREDS_ENV, transport=FakeTransport([json_resp(resp)], c1),
+                    sleep=c1.sleep, monotonic=c1.monotonic, jitter_ratio=0.0)
+        with contextlib.redirect_stdout(buf2):
+            sp.main(argv2, env=CREDS_ENV, transport=FakeTransport([json_resp(resp)], c2),
+                    sleep=c2.sleep, monotonic=c2.monotonic, jitter_ratio=0.0)
+        stdout_all = buf1.getvalue() + buf2.getvalue()
+        self.assertNotIn(ACCESS_KEY, stdout_all)
+        self.assertNotIn(SECRET_KEY, stdout_all)
+        self.assertNotIn("signature=", stdout_all)
+        self.assertIn("****1234", stdout_all)
+        self.assertIn("****5678", stdout_all)
+        self.assertTrue(self.out_path.exists())
+
+        blobs = [stdout_all, self.out_path.read_text(encoding="utf-8")]
+        for path in self.report_dir.iterdir():
+            if path.is_file():
+                blobs.append(path.read_text(encoding="utf-8"))
+        for blob in blobs:
+            self.assertNotIn(ACCESS_KEY, blob)
+            self.assertNotIn(SECRET_KEY, blob)
+            self.assertNotIn("Authorization", blob)
+
+
+# ===========================================================================
+# 10. dry-run · 환경변수 없음 · 실제 data.js 검증
+# ===========================================================================
+class TestDryRunEnvAndReferenceData(unittest.TestCase):
+    def test_reference_data_roundtrip_and_safety_baseline(self):
+        self.assertTrue(sp.REFERENCE_DATA_PATH.exists())
+        data, text = sp.load_data_js(sp.REFERENCE_DATA_PATH)
+        self.assertEqual(sp.dump_data_js(data), text)  # 재직렬화해도 바이트 동일
+        self.assertEqual(len(data["products"]), 1000)
+        self.assertTrue(all(p["link"].startswith("https://link.coupang.com/") for p in data["products"]))
+        self.assertNotIn("로켓", text)
+        self.assertEqual(sp.resolve_data_path(None), sp.REFERENCE_DATA_PATH.resolve())
+
+    def test_dry_run_zero_network_no_writes_and_codes_filter(self):
+        tmpdir = Path(tempfile.mkdtemp())
+        report_dir = tmpdir / "never_created"
+        transport = FakeTransport([])  # 호출되면 AssertionError
+        argv = [
+            "--data", str(sp.REFERENCE_DATA_PATH),
+            "--report-dir", str(report_dir),
+            "--codes", "087,089",
+            "--dry-run",
+        ]
+        code, out, clock = run_main(argv, transport, env={})
+        self.assertEqual(code, 0)
+        self.assertEqual(transport.calls, [])
+        self.assertEqual(clock.sleeps, [])
+        self.assertIn("#087", out)
+        self.assertIn("#089", out)
+        self.assertNotIn("#001", out)
+        self.assertFalse(report_dir.exists())
+
+    def test_dry_run_limit_five(self):
+        transport = FakeTransport([])
+        code, out, _ = run_main(
+            ["--data", str(sp.REFERENCE_DATA_PATH), "--limit", "5", "--dry-run"], transport, env={}
+        )
+        self.assertEqual(code, 0)
+        rows = [ln for ln in out.splitlines() if re.match(r"^\s+\d+\. #\d+", ln)]
+        self.assertEqual(len(rows), 5)
+        # 가장 오래된 기준일(2026-12-25)부터
+        self.assertTrue(all("(2026-12-25)" in r for r in rows))
+
+    def test_missing_env_exits_safely_with_guidance(self):
+        tmpdir = Path(tempfile.mkdtemp())
+        report_dir = tmpdir / "never_created"
+        transport = FakeTransport([])
+        code, out, _ = run_main(
+            [
+                "--data", str(sp.REFERENCE_DATA_PATH),
+                "--limit", "1",
+                "--report-dir", str(report_dir),
+            ],
+            transport,
+            env={},
+        )
+        self.assertEqual(code, 0)
+        self.assertIn("--dry-run", out)
+        self.assertIn("COUPANG_ACCESS_KEY", out)
+        self.assertEqual(transport.calls, [])
+        self.assertFalse(report_dir.exists())
+
+    def test_unknown_code_returns_error(self):
+        transport = FakeTransport([])
+        code, _out, _ = run_main(
+            ["--data", str(sp.REFERENCE_DATA_PATH), "--codes", "99999", "--dry-run"], transport, env={}
+        )
+        self.assertEqual(code, 2)
+
+    def test_in_place_requires_explicit_flag_for_same_path(self):
+        code, _out, _ = run_main(
+            ["--data", str(sp.REFERENCE_DATA_PATH), "--out", str(sp.REFERENCE_DATA_PATH), "--dry-run"],
+            FakeTransport([]),
+            env={},
+        )
+        self.assertEqual(code, 2)
+
+    def test_real_reference_data_two_run_apply_keeps_links_and_wording(self):
+        tmpdir = Path(tempfile.mkdtemp())
+        report_dir = tmpdir / "reports"
+        out_path = tmpdir / "out_data.js"
+        before_sha = hashlib.sha256(sp.REFERENCE_DATA_PATH.read_bytes()).hexdigest()
+        real_data, _ = sp.load_data_js(sp.REFERENCE_DATA_PATH)
+        target = next(p for p in real_data["products"] if p["code"] == "087")
+        candidate = cand(6123456789, "퐁퐁 베이킹소다 주방세제 깔끔한 민트향 리필형 1.2L x 2개", 4990, rocket=True)
+        base = [
+            "--data", str(sp.REFERENCE_DATA_PATH),
+            "--report-dir", str(report_dir),
+            "--min-interval", "0",
+            "--codes", "087",
+            "--apply", "--out", str(out_path),
+        ]
+        code1, _o1, _c1 = run_main(base + ["--today", "2026-12-30"], FakeTransport([json_resp(search_ok([candidate]))]))
+        self.assertEqual(code1, 0)
+        self.assertFalse(out_path.exists())
+        code2, out2, _c2 = run_main(base + ["--today", "2026-12-31"], FakeTransport([json_resp(search_ok([candidate]))]))
+        self.assertEqual(code2, 0)
+        self.assertTrue(out_path.exists())
+        self.assertIn("[반영] #087", out2)
+
+        out_data, out_text = sp.load_data_js(out_path)
+        self.assertEqual(len(out_data["products"]), 1000)
+        newp = next(p for p in out_data["products"] if p["code"] == "087")
+        self.assertEqual(newp["price"], 4990)
+        self.assertEqual(newp["date"], "2026-12-31")
+        self.assertEqual(newp["link"], target["link"])
+        self.assertIn("빠른배송", newp["meta"])
+        self.assertIn("12월 31일 기준", newp["meta"])
+        self.assertNotIn("로켓", out_text)
+        # 모든 상품 링크가 원본과 완전히 동일
+        self.assertEqual(
+            [p["link"] for p in out_data["products"]],
+            [p["link"] for p in real_data["products"]],
+        )
+        # 087 외 다른 상품은 완전히 동일
+        changed = [a["code"] for a, b in zip(real_data["products"], out_data["products"]) if a != b]
+        self.assertEqual(changed, ["087"])
+        # 참조 data.js는 무수정
+        after_sha = hashlib.sha256(sp.REFERENCE_DATA_PATH.read_bytes()).hexdigest()
+        self.assertEqual(before_sha, after_sha)
+
+
+# ===========================================================================
+# 11. 부속 문서 · 워크플로 파일 점검
+# ===========================================================================
+class TestDocsAndWorkflow(unittest.TestCase):
+    @staticmethod
+    def _workflow_yml_path() -> Path:
+        """워크플로 파일 탐색: 작업 폴더(work/coupang_api_sync) → CI 레이아웃(.github/workflows)."""
+        candidates = [
+            HERE / "coupang-api-sync.yml",
+            HERE.parent.parent / ".github" / "workflows" / "coupang-api-sync.yml",
+        ]
+        for candidate in candidates:
+            if candidate.exists():
+                return candidate
+        return candidates[0]
+
+    def test_workflow_yaml_content(self):
+        yml_path = self._workflow_yml_path()
+        self.assertTrue(yml_path.exists(), f"워크플로 파일을 찾지 못함: {yml_path}")
+        text = yml_path.read_text(encoding="utf-8")
+        self.assertIn("0 21 * * *", text)  # 06:00 KST
+        self.assertIn("workflow_dispatch", text)
+        self.assertIn("secrets.COUPANG_ACCESS_KEY", text)
+        self.assertIn("secrets.COUPANG_SECRET_KEY", text)
+        self.assertIn("steps.secrets_check.outputs.present == 'true'", text)
+        self.assertIn("sync_prices.py", text)
+        self.assertIn("test_sync.py", text)
+        self.assertIn("proposed_updates.json", text)
+        self.assertIn("--apply", text)
+        self.assertIn("git pull --rebase origin main", text)  # 커밋 후 푸시 전 원격 rebase
+        self.assertIn("50~100", text)  # 초기 운영 권장 limit 안내
+        self.assertNotIn(ACCESS_KEY, text)
+        try:
+            import yaml  # type: ignore
+        except ImportError:
+            return
+        doc = yaml.safe_load(text)
+        self.assertIsInstance(doc, dict)
+        steps = doc["jobs"]["sync"]["steps"]
+        names = [s.get("name") for s in steps]
+        self.assertIn("Check Coupang Secrets", names)
+        self.assertIn("Sync prices from Coupang Open API", names)
+        sync_step = next(s for s in steps if s.get("name") == "Sync prices from Coupang Open API")
+        self.assertIn("--apply", sync_step["run"])
+        self.assertIn("steps.secrets_check.outputs.present == 'true'", str(sync_step.get("if")))
+
+    def test_readme_has_three_step_guide_and_constraints(self):
+        text = (HERE / "README_SETUP.md").read_text(encoding="utf-8")
+        for needle in [
+            "COUPANG_ACCESS_KEY",
+            "COUPANG_SECRET_KEY",
+            "COUPANG_PARTNER_ID",
+            "--limit 5 --dry-run",
+            "2회 연속",
+            "proposed_updates.json",
+            "pending_observations.json",
+            "빠른배송",
+            "link.coupang.com",
+            "06:00 KST",
+            "재고",
+            "2배 이상",
+        ]:
+            self.assertIn(needle, text, f"README에 '{needle}' 누락")
+
+    def test_client_cli_missing_and_present_env(self):
+        buf = io.StringIO()
+        with mock.patch.dict(os.environ, {"COUPANG_ACCESS_KEY": "", "COUPANG_SECRET_KEY": ""}, clear=False):
+            with contextlib.redirect_stdout(buf):
+                self.assertEqual(cc._cli(["--dry-run"]), 0)  # noqa: SLF001
+        self.assertIn("dry-run", buf.getvalue())
+
+        buf2 = io.StringIO()
+        with mock.patch.dict(os.environ, CREDS_ENV, clear=False):
+            with contextlib.redirect_stdout(buf2):
+                self.assertEqual(cc._cli(["--dry-run"]), 0)  # noqa: SLF001
+        out = buf2.getvalue()
+        self.assertIn("****1234", out)
+        self.assertNotIn(ACCESS_KEY, out)
+        self.assertNotIn(SECRET_KEY, out)
+
+
+if __name__ == "__main__":
+    unittest.main(verbosity=2)
