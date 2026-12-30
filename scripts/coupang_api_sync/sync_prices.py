@@ -506,7 +506,15 @@ def name_match_score(a: Any, b: Any) -> float:
     def covered(tok: str, other_set: set[str], other_joined: str) -> bool:
         if len(tok) <= 1 or tok.isdigit():
             return tok in other_set
-        return tok in other_joined or tok in other_set
+        if tok in other_joined or tok in other_set:
+            return True
+        # 철자 한 글자 차이의 동의어(타월↔타올 등)는 어근이 같으면 통과
+        if len(tok) >= 3:
+            for o in other_set:
+                if len(o) >= 3 and abs(len(o) - len(tok)) <= 1:
+                    if difflib.SequenceMatcher(None, tok, o).ratio() >= 0.72:
+                        return True
+        return False
 
     def coverage(tokens: list[str], other_set: set[str], other_joined: str) -> float:
         total = sum(len(t) for t in tokens) or 1

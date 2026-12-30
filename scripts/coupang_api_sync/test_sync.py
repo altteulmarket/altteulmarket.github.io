@@ -711,6 +711,18 @@ class TestMatchingV2(unittest.TestCase):
         self.assertEqual(m.method, "name_fuzzy")
         self.assertIsNone(m.reason)
 
+    def test_one_syllable_spelling_variant_passes(self):
+        # 2026-12-30 실측 #223: '세면타월' vs '세면타올' 같은 한 글자 차이는 통과
+        p = make_product(
+            code="223",
+            name="송월타월 클린무지 세면타월 150g 30수 면사, 화이트, 10개",
+            brand="송월타월",
+        )
+        cands = [cand(111, "송월타월 클린무지 세면타올 150g 30수 면사", 32000, rocket=True)]
+        m = sp.match_product(p, cands)
+        self.assertEqual(m.method, "name_fuzzy")
+        self.assertIsNone(m.reason)
+
     def test_quantity_conflict_blocks(self):
         p = make_product(code="171", name="오스람 안정기내장형램프 20W E26, 주광색, 25개", brand="오스람")
         cands = [cand(111, "오스람 안정기내장형램프 20W E26, 주광색, 6개", 38840, rocket=True)]
