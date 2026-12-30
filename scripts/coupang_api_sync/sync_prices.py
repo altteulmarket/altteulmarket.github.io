@@ -584,9 +584,11 @@ def match_product(
     brand = normalize_name(product.get("brand"))
     scored: list[tuple[float, dict[str, Any], str, Optional[int]]] = []
     conflict_rows: list[tuple[float, dict[str, Any], str, Optional[int]]] = []
+    brand_miss_rows: list[tuple[float, dict[str, Any], str, Optional[int]]] = []
     for cand, pid, price in normalized:
         cname = str(cand.get("productName") or "")
         if brand and brand not in normalize_name(cname):
+            brand_miss_rows.append((0.0, cand, pid, price))
             continue
         if spec_conflicts(name, cname):
             conflict_rows.append((0.0, cand, pid, price))
@@ -597,6 +599,8 @@ def match_product(
     if not scored:
         if conflict_rows:
             return MatchResult(None, "none", "spec_conflict", _top_alternatives(conflict_rows))
+        if brand_miss_rows:
+            return MatchResult(None, "none", "no_confident_match", _top_alternatives(brand_miss_rows))
         return MatchResult(None, "none", "no_confident_match")
     if scored[0][0] < threshold:
         return MatchResult(
