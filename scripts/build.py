@@ -3322,7 +3322,7 @@ def render_vs_index_today(src: str, data: dict, root: Path) -> str:
         '<span class="vs-badge" aria-hidden="true">VS</span>',
         pane("B", b, pair["shortB"], pair.get("brandB") or b.get("brand") or ""),
         '</div>',
-        f'<div class="btns"><a class="btn primary" href="{esc_attr(link)}">오늘의 맞대결 자세히 보기 →</a><a class="btn ghost" href="/#heroSection">홈에서 퀴즈로 풀기 →</a></div>',
+        f'<div class="btns"><a class="btn primary" href="{esc_attr(link)}">오늘의 맞대결 자세히 보기 →</a><a class="btn ghost" href="/?tab=compare">홈 비교 탭에서 보기 →</a></div>',
         '</section>',
     ])
     return VS_TODAY_RE.sub(lambda m: block, src, count=1)
