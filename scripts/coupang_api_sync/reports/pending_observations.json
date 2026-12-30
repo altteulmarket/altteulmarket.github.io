@@ -1,7 +1,7 @@
 {
   "version": 1,
   "updatedAt": "2026-12-30",
-  "count": 61,
+  "count": 62,
   "observations": {
     "150": {
       "price": 9990,
@@ -550,6 +550,18 @@
       "reviews": null,
       "productId": "8518591412",
       "productName": "코튼하모니 호텔수건 200g 40수 코마사",
+      "observedAt": "2026-12-30",
+      "firstSeenAt": "2026-12-30",
+      "count": 1,
+      "matchMethod": "name_fuzzy"
+    },
+    "223": {
+      "price": 10200,
+      "rocket": true,
+      "soldout": null,
+      "reviews": null,
+      "productId": "2111435762",
+      "productName": "송월타월 클린무지 세면타올 150g 30수 면사",
       "observedAt": "2026-12-30",
       "firstSeenAt": "2026-12-30",
       "count": 1,

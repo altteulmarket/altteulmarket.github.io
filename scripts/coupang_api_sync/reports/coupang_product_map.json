@@ -1,7 +1,7 @@
 {
   "version": 1,
   "updatedAt": "2026-12-30",
-  "productCount": 72,
+  "productCount": 73,
   "products": {
     "147": {
       "productId": "8190240952",
@@ -286,6 +286,11 @@
     "222": {
       "productId": "8518591412",
       "productName": "코튼하모니 호텔수건 200g 40수 코마사",
+      "matchedAt": "2026-12-30"
+    },
+    "223": {
+      "productId": "2111435762",
+      "productName": "송월타월 클린무지 세면타올 150g 30수 면사",
       "matchedAt": "2026-12-30"
     },
     "224": {
