@@ -768,6 +768,30 @@ html[data-tone="dark"] .search-box:focus-within { box-shadow: 0 0 0 2px var(--ac
 }
 .q-go:active{  transform: scale(.98); }
 .q-go:focus-visible { outline: 2px solid var(--accent-ink); outline-offset: 2px; }
+/* v4.0.12 — 홈 검색창 바로 아래 '쿠팡에서 바로 구매' 슬림 1줄 바로가기 (공식 수익 딥링크) */
+.cp-direct {
+  display: flex; align-items: center; gap: 8px;
+  width: 100%; max-width: 680px; height: 46px; margin: 10px auto 0; padding: 0 12px 0 8px;
+  background: var(--surface); border: 1px solid color-mix(in srgb, var(--accent) 26%, var(--line-strong)); border-radius: 15px;
+  color: var(--ink-2); font-size: 13.5px; font-weight: 700; letter-spacing: -0.025em; line-height: 1.2;
+  text-decoration: none;
+  box-shadow: 0 2px 8px rgba(20, 20, 19, .05);
+  transition: transform 100ms ease, border-color 150ms ease, background-color 150ms ease;
+}
+html[data-tone="dark"] .cp-direct { box-shadow: 0 2px 10px rgba(0, 0, 0, .35); }
+.cp-direct-ic {
+  flex: none; width: 30px; height: 30px; border-radius: 10px;
+  display: inline-flex; align-items: center; justify-content: center;
+  background: var(--accent-soft); color: var(--accent-ink);
+}
+.cp-direct-ic svg { width: 18px; height: 18px; display: block; }
+.cp-direct-t { flex: 1 1 auto; min-width: 0; white-space: nowrap; display: block; }
+.cp-direct-t b { font-weight: 800; color: var(--accent-ink); letter-spacing: -0.03em; }
+.cp-direct-arrow { flex: none; width: 18px; height: 18px; color: var(--accent-ink); display: block; }
+.cp-direct:hover { border-color: var(--accent); }
+.cp-direct:active { transform: scale(.99); background: var(--surface-2); }
+.cp-direct:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+html[data-font="lg"] .cp-direct { font-size: 14px; }
 
 .ac {
   position: absolute; left: 0; right: 0; top: calc(100% + 8px); z-index: 70;
@@ -775,7 +799,9 @@ html[data-tone="dark"] .search-box:focus-within { box-shadow: 0 0 0 2px var(--ac
   box-shadow: var(--shadow-pop); padding: 0 6px 6px; max-height: min(460px, 62vh); overflow-y: auto; overscroll-behavior: contain;
 }
 .ac-note { padding: 8px 10px 4px; font-size: 13.5px; font-weight: 700; color: var(--accent-ink); }
-.ac-item { display: flex; align-items: center; gap: 11px; width: 100%; min-height: 60px; padding: 8px 9px; border-radius: 13px; text-align: left; }
+.ac-item { display: grid; grid-template-columns: 46px minmax(0, 1fr); align-items: start; column-gap: 11px; row-gap: 6px; width: 100%; min-height: 60px; padding: 8px 9px; border-radius: 13px; text-align: left; }
+.ac-item > .ac-thumb { grid-column: 1; grid-row: 1; }
+.ac-item > .ac-main { grid-column: 2; grid-row: 1; }
 .ac-item:hover, .ac-item:focus-visible { background: var(--surface-2); outline: none; }
 .ac-thumb { width: 46px; height: 46px; aspect-ratio: 1 / 1; border-radius: var(--r-inner); background: #FFFFFF; border: 1px solid var(--line); object-fit: contain; flex: none; padding: 2px; }
 .ac-main { flex: 1; min-width: 0; display: block; }
@@ -1266,11 +1292,14 @@ body.has-dock .toast { bottom: calc(96px + var(--bnav-full)); }
 .d-cmp:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .d-summary { margin-top: 14px; border-top: 1px solid var(--line); }
 .d-pro { margin-top: 16px; padding: 14px 15px 15px; border-radius: var(--r-card); background: var(--accent-soft); border: 1px solid var(--accent); transition: background-color 220ms var(--ease), border-color 220ms var(--ease), border-radius 220ms var(--ease); }
-.d-pro-lbl { display: inline-flex; align-items: center; height: 26px; padding: 0 9px; border-radius: 7px; background: var(--accent); color: var(--on-accent); font-size: 12.5px; font-weight: 800; line-height: 1; letter-spacing: -0.01em; white-space: nowrap; }
+.d-pro-lbl { display: inline-flex; align-items: center; gap: 4px; height: 26px; padding: 0 9px; border-radius: 7px; background: var(--accent); color: var(--on-accent); font-size: 12.5px; font-weight: 800; line-height: 1; letter-spacing: -0.01em; white-space: nowrap; }
+.d-pro-lbl .pc-ic, .d-con-lbl .pc-ic { width: 12px; height: 12px; margin: 0; vertical-align: 0; }
 .d-pro p { margin: 10px 0 0; font-size: var(--f-body); line-height: 1.6; font-weight: 700; color: var(--ink); word-break: keep-all; overflow-wrap: break-word; }
-.d-con { margin-top: 8px; padding: 10px 13px 11px; border-radius: var(--r-inner); background: var(--surface-2); transition: background-color 220ms var(--ease), border-radius 220ms var(--ease); }
-.d-con-lbl { display: inline-flex; align-items: center; height: 22px; padding: 0 7px; border-radius: 6px; background: var(--surface); border: 1px solid var(--line-strong); color: var(--sub); font-size: 12px; font-weight: 800; line-height: 1; letter-spacing: -0.01em; white-space: nowrap; }
-.d-con p { margin: 7px 0 0; font-size: calc(var(--f-body) - 1.5px); line-height: 1.55; font-weight: 500; color: var(--sub); word-break: keep-all; overflow-wrap: break-word; }
+.d-con { margin-top: 8px; padding: 13px 15px 14px; border-radius: var(--r-card); background: var(--surface-2); border: 1px solid color-mix(in srgb, var(--line-strong) 70%, var(--surface-2)); transition: background-color 220ms var(--ease), border-radius 220ms var(--ease); }
+.d-con-lbl { display: inline-flex; align-items: center; gap: 4px; height: 26px; padding: 0 9px; border-radius: 7px; background: var(--sub); color: var(--surface); font-size: 12.5px; font-weight: 800; line-height: 1; letter-spacing: -0.01em; white-space: nowrap; }
+.d-con p { margin: 10px 0 0; font-size: var(--f-body); line-height: 1.6; font-weight: 700; color: var(--ink-2); word-break: keep-all; overflow-wrap: break-word; }
+.d-con p.d-con-pass { margin-top: 9px; padding-top: 9px; border-top: 1px dashed color-mix(in srgb, var(--line-strong) 75%, transparent); font-size: calc(var(--f-body) - 2px); line-height: 1.5; font-weight: 600; color: var(--sub); }
+.d-con p.d-con-pass b { display: inline-block; margin-right: 0; font-weight: 800; color: var(--ink-2); }
 .d-block { padding: 12px 0 6px; border-bottom: 1px solid var(--line); }
 .d-lbl { display: inline-flex; align-items: center; height: 24px; padding: 0 8px; border-radius: 7px; font-size: 12.5px; font-weight: 800; line-height: 1; white-space: nowrap; letter-spacing: -0.01em; }
 .d-lbl.good { background: var(--accent-soft); color: var(--accent-ink); }
@@ -2119,6 +2148,37 @@ html[data-tone="dark"][data-cardstyle="solid"] .t-card { box-shadow: 0 3px 10px 
 .t-why { display: flex; align-items: flex-start; gap: 2px; width: 100%; min-width: 0; min-height: 16px; font-size: 11px; font-weight: 700; line-height: 1.42; letter-spacing: -0.04em; color: var(--accent-ink); }
 .t-why svg { flex: none; width: 10px; height: 10px; margin-top: 2.5px; }
 .t-why-t { flex: 1; min-width: 0; white-space: normal; word-break: keep-all; overflow-wrap: break-word; overflow: visible; text-overflow: unset; }
+/* v4.0.12 — ✓ 장점 / △ 단점 2행 미니 리스트 (TOP10·일반 카드·자동완성·검색 결과·상세 공용) */
+.pc-list { display: flex; flex-direction: column; gap: 3px; width: 100%; min-width: 0; text-align: left; }
+.pc-row { display: block; width: 100%; min-width: 0; font-size: 12px; font-weight: 600; line-height: 1.42; letter-spacing: -0.02em; word-break: keep-all; overflow-wrap: break-word; }
+.pc-ic { display: inline-block; flex: none; width: 10px; height: 10px; margin-right: 2px; vertical-align: -1px; }
+.pc-lbl { display: inline; font-weight: 800; margin-right: 1px; letter-spacing: -0.03em; white-space: nowrap; }
+.pc-t { display: inline; }
+.pc-pro { color: var(--accent-ink); }
+.pc-con { color: var(--sub); }
+/* TOP10 카드 · 일반 카드 — 좌우 2열 좁은 폭에서도 2줄 이내 단정하게 */
+.t-pc { margin: 1px -4px 0; width: calc(100% + 8px); gap: 2px; }
+.t-pc .pc-row { font-size: 11px; line-height: 1.4; letter-spacing: -0.035em; }
+.t-pc .pc-ic { width: 9px; height: 9px; margin-right: 1px; }
+.t-pc .pc-lbl { margin-right: 0; }
+html[data-font="lg"] .t-pc .pc-ic { width: 10px; height: 10px; }
+/* 일반 상품 카드 */
+.c-pc { margin: 0 -12px; width: calc(100% + 24px); gap: 2px; }
+.c-pc .pc-row { font-size: 11px; line-height: 1.4; letter-spacing: -0.035em; }
+.c-pc .pc-ic { width: 9px; height: 9px; margin-right: 1px; }
+.c-pc .pc-lbl { margin-right: 0; }
+html[data-font="lg"] .c-pc .pc-ic { width: 10px; height: 10px; }
+html[data-layout="gallery"] .c-pc { margin: 2px 0 0; width: 100%; gap: 4px; }
+html[data-layout="gallery"] .c-pc .pc-row { font-size: 13.5px; line-height: 1.45; letter-spacing: -0.02em; }
+html[data-layout="gallery"] .c-pc .pc-ic { width: 12px; height: 12px; margin-right: 3px; }
+html[data-layout="gallery"] .c-pc .pc-lbl { margin-right: 2px; }
+html[data-font="lg"][data-layout="gallery"] .c-pc .pc-row { font-size: 15px; }
+/* 검색 결과 시트 행 */
+.s-pc { padding: 0 2px; gap: 4px; }
+html[data-font="lg"] .s-pc .pc-row { font-size: 13.5px; }
+/* 검색 자동완성 드롭다운 */
+.ac-pc { grid-column: 1 / -1; grid-row: 2; gap: 4px; padding-top: 6px; border-top: 1px dashed var(--line); }
+html[data-font="lg"] .ac-pc .pc-row { font-size: 13.5px; }
 /* ④ 가격 + 단위가격 알약 */
 .t-pricing { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; margin-top: auto; padding: 8px 4px 0; }
 .t-price { display: flex; align-items: baseline; font-family: var(--font-num); font-size: var(--f-price); font-weight: 800; letter-spacing: -0.035em; line-height: 1.15; color: var(--ink); font-variant-numeric: tabular-nums; white-space: nowrap; }
@@ -2264,6 +2324,11 @@ body.has-dock .ft { padding-bottom: calc(96px + var(--bnav-full)); }
       </div>
       <div class="ac" id="ac" role="listbox" aria-label="검색 추천" hidden></div>
     </div>
+    <a class="cp-direct" id="homeCoupangDirect" href="https://link.coupang.com/a/jTCS6A6ECW" target="_blank" rel="noopener noreferrer sponsored">
+      <span class="cp-direct-ic" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h2.2l1.6 8.2a1.5 1.5 0 0 0 1.5 1.2h7.9a1.5 1.5 0 0 0 1.46-1.16L20 7.2H7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="9.8" cy="18.6" r="1.35" fill="currentColor"/><circle cx="17" cy="18.6" r="1.35" fill="currentColor"/></svg></span>
+      <span class="cp-direct-t">찾는 물건이 없다면? <b>쿠팡에서 바로 구매</b></span>
+      <svg class="cp-direct-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M12 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </a>
     <div class="bar" id="pBar">
       <div class="bar-left">
         <strong id="count">오늘의 추천 TOP 10</strong>
@@ -2978,6 +3043,7 @@ window.SAENGPILPUM_GA4_ID = 'G-Y08EGM8ENF';
   var sCoupangStrip = $('sCoupangStrip');
   var sCoupangStripA = $('sCoupangStripA');
   var sCoupangStripTxt = $('sCoupangStripTxt');
+  var sHomeCoupangDirect = $('homeCoupangDirect');
   var sEmptyChips = $('sEmptyChips');
   var catScrim = $('catScrim');
   var catBd = $('catBd');
@@ -3344,6 +3410,53 @@ window.SAENGPILPUM_GA4_ID = 'G-Y08EGM8ENF';
 
   /* ---------- "왜 사야 하나요" one-line reason (data.js fit / real fields only) ---------- */
   var WHY_SVG = '<svg class="why-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  /* v4.0.12 — 장점(✓)·단점(△) 2행 미니 리스트 (TOP10 카드·자동완성·검색 결과·일반 카드 공용, data.js fit/con 실제 문구만 사용) */
+  var PC_CHK_SVG = '<svg class="pc-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  var PC_TRI_SVG = '<svg class="pc-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5.2l8.6 14.6H3.4z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 10v4.2" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><circle cx="12" cy="17" r="1.05" fill="currentColor"/></svg>';
+  var PC_NARROW_MAX = 26;
+  var PC_CLAUSE_END = /(?:고|며|므로|으니|지만|라|라서|면|하면|되고|하며|이라|해도|어도|아도|습니다|해요|있어요|없이|다|요)$/;
+  var PC_DANGLE_END = /(?:어야|해야|하면|할|될|울|기|는|은|이|가|지|어|아|여|해|하|면|수)$/;
+  function pcClean(v) { return String(v == null ? '' : v).replace(/\s+/g, ' ').trim(); }
+  /* 좌우 2열 TOP10 카드처럼 좁은 폭에서는 '…' 없이 절(節) 경계에서 자연스럽게 짧게 보여 준다 (data.js 원문 범위 안에서만) */
+  function pcShort(v, max) {
+    var s = pcClean(v);
+    if (!max || s.length <= max) return s;
+    var cm = s.match(/^(.*?),(?!\d)/);
+    if (cm) {
+      var first = cm[1].replace(/[,\.\s]+$/, '').trim();
+      if (first.length >= 6 && first.length <= max) return first;
+    }
+    var words = s.split(' '), out = '', clause = '';
+    for (var i = 0; i < words.length; i++) {
+      var nxt = out ? out + ' ' + words[i] : words[i];
+      if (nxt.length > max) break;
+      out = nxt;
+      var w = words[i].replace(/[,\.]+$/, '');
+      if (PC_CLAUSE_END.test(w) && nxt.length >= 9) clause = nxt;
+    }
+    if (!out) return words[0].slice(0, max);
+    if (clause && clause.length >= Math.min(max * 0.45, 12)) return clause;
+    var ow = out.split(' ');
+    while (ow.length > 1) {
+      var lw = ow[ow.length - 1];
+      if (PC_DANGLE_END.test(lw)) { ow.pop(); continue; }
+      var pm = lw.match(/(?:을|를|의|에|로|도|만|과|와|나|까지|부터)$/);
+      if (pm && lw.length - pm[0].length >= 1) { ow[ow.length - 1] = lw.slice(0, lw.length - pm[0].length); break; }
+      break;
+    }
+    var res = ow.join(' ').replace(/[\s,·\-]+$/, '');
+    return res.length >= 8 ? res : out;
+  }
+  function pcListHTML(p, cls, maxLen) {
+    var fit = pcClean(p && p.fit), con = pcClean(p && p.con);
+    if (maxLen) { fit = fit ? pcShort(fit, maxLen) : ''; con = con ? pcShort(con, maxLen) : ''; }
+    if (!fit && !con) return '';
+    var h = '<span class="pc-list' + (cls ? ' ' + cls : '') + '">';
+    if (fit) h += '<span class="pc-row pc-pro">' + PC_CHK_SVG + '<b class="pc-lbl">장점</b> <span class="pc-t">' + esc(fit) + '</span></span>';
+    if (con) h += '<span class="pc-row pc-con">' + PC_TRI_SVG + '<b class="pc-lbl">단점</b> <span class="pc-t">' + esc(con) + '</span></span>';
+    h += '</span>';
+    return h;
+  }
   /* v3.6 — '…' 없이 2~3줄(26자 이내) 자연 문구: 쉼표 뒤 이유 절 우선, 어절 끝 정리(조사·어미 제거) */
   var WHY_FULL_END = /(?:좋아요|이에요|예요|있어요|추천|때|구성|편|됩니다|해요|습니다|없이|다)$/;
   var WHY_STRONG_END = WHY_FULL_END;
@@ -3974,8 +4087,8 @@ window.SAENGPILPUM_GA4_ID = 'G-Y08EGM8ENF';
           '<span class="s-sub"><span class="s-price">' + fmt(p.price) + '<span class="won">원</span></span>' + (unit ? '<span class="s-unit">' + esc(unit) + '</span>' : '') + '</span>' +
         '</span>' +
       '</button>' +
+      pcListHTML(p, 's-pc') +
       '<div class="s-foot" data-code="' + esc(p.code) + '">' +
-        '<span class="s-why-wrap">' + whyHTML(p, 's-why') + '</span>' +
         '<span class="s-acts">' +
           '<button type="button" class="s-wish' + (wishHas(p.code) ? ' on' : '') + '" data-wish="' + esc(p.code) + '" data-wname="' + esc(p.name) + '" aria-pressed="' + (wishHas(p.code) ? 'true' : 'false') + '" aria-label="' + wishAria(p.name, wishHas(p.code)) + '">' + HEART_SVG + '</button>' +
           '<a class="s-buy" href="' + esc(p.link || '#') + '" target="_blank" rel="noopener noreferrer sponsored" aria-label="' + esc(p.name) + ' 쿠팡에서 현재가 보기">현재가 보기</a>' +
@@ -4043,6 +4156,36 @@ window.SAENGPILPUM_GA4_ID = 'G-Y08EGM8ENF';
     return '쿠팡에서 "' + q + '" 바로 검색 →';
   }
   window.getCoupangSearchHref = getCoupangSearchHref;
+  /* v4.0.12 — 홈 검색창 하단 '쿠팡에서 바로 구매' 버튼: 검색어에 맞는 공식 키워드 딥링크가 있으면 교체, 없으면 _default 유지(www.coupang.com 으로 보내지 않음) */
+  var HOME_COUPANG_DEFAULT_DEEPLINK = 'https://link.coupang.com/a/jTCS6A6ECW';
+  function getHomeCoupangDirectHref(rawQuery) {
+    var raw = String(rawQuery == null ? '' : rawQuery).trim();
+    var q = normalizeCoupangKey(raw);
+    var map = coupangDeeplinks || {};
+    var href = '';
+    if (q) {
+      if (q.charAt(0) !== '_' && Object.prototype.hasOwnProperty.call(map, q) && validCoupangDeeplink(map[q])) href = map[q];
+      if (!href) {
+        var bestKey = '', bestLen = 0;
+        for (var k in map) {
+          if (!Object.prototype.hasOwnProperty.call(map, k)) continue;
+          var nk = normalizeCoupangKey(k);
+          if (!nk || nk.charAt(0) === '_' || !validCoupangDeeplink(map[k])) continue;
+          if (nk !== q && q.indexOf(nk) !== -1 && nk.length > bestLen) { bestKey = k; bestLen = nk.length; }
+        }
+        if (bestKey) href = map[bestKey];
+      }
+    }
+    if (!href) href = validCoupangDeeplink(map._default) ? map._default : HOME_COUPANG_DEFAULT_DEEPLINK;
+    if (!validCoupangDeeplink(href)) href = HOME_COUPANG_DEFAULT_DEEPLINK;
+    return href;
+  }
+  function syncHomeCoupangDirect() {
+    if (!sHomeCoupangDirect) return;
+    var href = getHomeCoupangDirectHref(qInput ? qInput.value : '');
+    if (sHomeCoupangDirect.getAttribute('href') !== href) sHomeCoupangDirect.setAttribute('href', href);
+  }
+  window.getHomeCoupangDirectHref = getHomeCoupangDirectHref;
   function coupangSearchCardHTML(q) {
     return '<div class="s-cp-card">' +
       '<p class="s-cp-card-t">찾는 상품이 없나요?</p>' +
@@ -4075,6 +4218,7 @@ window.SAENGPILPUM_GA4_ID = 'G-Y08EGM8ENF';
         for (var k in data) {
           if (Object.prototype.hasOwnProperty.call(data, k) && validCoupangDeeplink(data[k])) { coupangDeeplinks[k] = data[k]; added = true; }
         }
+        syncHomeCoupangDirect();
         if (!added) return;
         try {
           if (qInput && qInput.value.trim() && ac && !ac.hidden) renderAC(qInput.value);
@@ -5002,8 +5146,7 @@ window.SAENGPILPUM_GA4_ID = 'G-Y08EGM8ENF';
     var badge = p.soldout
       ? '<span class="c-badge out">일시품절</span>'
       : (p.rocket ? '<span class="c-badge fast">빠른배송</span>' : '');
-    var wt = whyText(p);
-    var why = wt ? '<span class="t-why">' + WHY_SVG + '<span class="t-why-t">' + esc(wt) + '</span></span>' : '<span class="t-why" aria-hidden="true"></span>';
+    var pc = pcListHTML(p, 't-pc', PC_NARROW_MAX);
     var rk = rank <= 1 ? ' t-r1' : (rank <= 3 ? ' t-r2' : ' t-r3');
     var on = wishHas(p.code);
     return '<article class="card t-card"' + (rank <= 3 ? ' data-podium="' + rank + '"' : '') + '>' +
@@ -5017,7 +5160,7 @@ window.SAENGPILPUM_GA4_ID = 'G-Y08EGM8ENF';
       '</div>' +
       '<button type="button" class="t-body" data-code="' + esc(p.code) + '" aria-label="' + esc(p.name) + ', ' + fmt(p.price) + '원 자세히 보기">' +
         '<span class="t-name">' + esc(prettyName(p.name)) + '</span>' +
-        why +
+        pc +
       '</button>' +
       '<div class="t-pricing">' +
         '<span class="t-price">' + fmt(p.price) + '<span class="t-won">원</span></span>' +
@@ -5036,8 +5179,7 @@ window.SAENGPILPUM_GA4_ID = 'G-Y08EGM8ENF';
     var badge = p.soldout
       ? '<span class="c-badge out">일시품절</span>'
       : (p.rocket ? '<span class="c-badge fast">빠른배송</span>' : '');
-    var fit = p.fit ? '<span class="c-fit"><b>장점</b>' + esc(p.fit) + '</span>' : '';
-    var con = p.con ? '<span class="c-con"><b>참고</b>' + esc(p.con) + '</span>' : '';
+    var pc = pcListHTML(p, 'c-pc', PC_NARROW_MAX);
     var link = p.link || '#';
     return '<article class="card' + (p.soldout ? ' out' : '') + '">' +
       '<div class="c-media">' +
@@ -5049,7 +5191,7 @@ window.SAENGPILPUM_GA4_ID = 'G-Y08EGM8ENF';
       '</div>' +
       '<button type="button" class="c-body" data-code="' + esc(p.code) + '" aria-label="' + esc(p.name) + ', ' + fmt(p.price) + '원 자세히 보기">' +
         '<span class="c-title">' + esc(prettyName(p.name)) + '</span>' +
-        fit + con +
+        pc +
         '<span class="c-price">' + fmt(p.price) + '<span class="won">원</span></span>' +
         '<span class="c-unit">' + esc(unit) + '</span>' +
       '</button>' +
@@ -5093,6 +5235,7 @@ window.SAENGPILPUM_GA4_ID = 'G-Y08EGM8ENF';
 
   function renderProducts() {
     syncQuickPill();
+    syncHomeCoupangDirect();
     if (isTopMode()) {
       var top = getTodayTop();
       var curCat = (state.topCat !== 'all' && CATMAP[state.topCat]) ? CATMAP[state.topCat] : null;
@@ -5228,8 +5371,9 @@ window.SAENGPILPUM_GA4_ID = 'G-Y08EGM8ENF';
         '<span class="ac-main">' +
           '<span class="ac-top"><span class="ac-code">#' + esc(p.code) + '</span><span class="ac-name">' + esc(niceName(p.name)) + '</span></span>' +
           '<span class="ac-sub"><span class="ac-price">' + fmt(p.price) + '원</span>' + (unit ? '<span class="ac-unit">' + esc(unit) + '</span>' : '') + '</span>' +
-          whyHTML(p, 'ac-why') +
-        '</span></button>';
+        '</span>' +
+        pcListHTML(p, 'ac-pc') +
+      '</button>';
     }).join('');
     ac.innerHTML = html;
     ac.hidden = false;
@@ -5336,10 +5480,9 @@ window.SAENGPILPUM_GA4_ID = 'G-Y08EGM8ENF';
         '<button type="button" class="d-cmp" data-cmp="' + esc(p.code) + '" data-name="' + esc(p.name) + '" aria-pressed="' + (on ? 'true' : 'false') + '"><span class="cmp-txt">' + (on ? '✓ 비교함에 담김' : '+ 비교함에 담기') + '</span></button>' +
         '<button type="button" class="d-wish' + (wishHas(p.code) ? ' on' : '') + '" data-wish="' + esc(p.code) + '" data-wname="' + esc(p.name) + '" aria-pressed="' + (wishHas(p.code) ? 'true' : 'false') + '" aria-label="' + wishAria(p.name, wishHas(p.code)) + '">' + HEART_SVG + '<span>찜</span></button>' +
       '</div>' +
-      '<div class="d-pro"><span class="d-pro-lbl">장점 · 추천 이유</span>' + (p.fit ? '<p>' + esc(p.fit).replace(/\u00b7/g, '\u2060\u00b7\u2060') + '</p>' : '<p>등록된 추천 이유가 없어요.</p>') + '</div>' +
-      (p.con ? '<div class="d-con"><span class="d-con-lbl">아쉬운 점</span><p>' + esc(p.con) + '</p></div>' : '') +
+      '<div class="d-pro"><span class="d-pro-lbl">' + PC_CHK_SVG + '장점 · 추천 이유</span>' + (p.fit ? '<p>' + esc(p.fit).replace(/\u00b7/g, '\u2060\u00b7\u2060') + '</p>' : '<p>등록된 추천 이유가 없어요.</p>') + '</div>' +
+      '<div class="d-con"><span class="d-con-lbl">' + PC_TRI_SVG + '단점 · 구매 전 참고</span>' + (p.con ? '<p>' + esc(p.con) + '</p>' : '') + (p.pass ? '<p class="d-con-pass"><b>이런 분께는 비추천</b> ' + esc(p.pass) + '</p>' : '') + '</div>' +
       '<div class="d-summary">' +
-        (p.pass ? '<div class="d-block"><span class="d-lbl plain">이런 분께는 비추천</span><p>' + esc(p.pass) + '</p></div>' : '') +
         (p.meta ? '<div class="d-block"><span class="d-lbl plain">제품 정보</span><p class="d-meta-p">' + esc(p.meta) + '</p></div>' : '') +
       '</div>' +
       simHTML +
