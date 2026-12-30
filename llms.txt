@@ -16,121 +16,121 @@
 
 ## 페이지 주소 규칙 (URL patterns)
 
-- 홈: https://harupick.github.io/
-- 카테고리: https://harupick.github.io/?cat={category_id}
-- 상품 상세: https://harupick.github.io/?code={3자리 코드} (예: https://harupick.github.io/?code=118)
-- 추천 비교: https://harupick.github.io/?tab=compare&pair={A코드}-{B코드} (예: https://harupick.github.io/?tab=compare&pair=113-290)
-- 꿀팁노트: https://harupick.github.io/?guide={slug}
-- 검색: https://harupick.github.io/?q={검색어}
+- 홈: https://altteulmarket.github.io/
+- 카테고리: https://altteulmarket.github.io/?cat={category_id}
+- 상품 상세: https://altteulmarket.github.io/?code={3자리 코드} (예: https://altteulmarket.github.io/?code=118)
+- 추천 비교: https://altteulmarket.github.io/?tab=compare&pair={A코드}-{B코드} (예: https://altteulmarket.github.io/?tab=compare&pair=113-290)
+- 꿀팁노트: https://altteulmarket.github.io/?guide={slug}
+- 검색: https://altteulmarket.github.io/?q={검색어}
 
 ## 카테고리 (13)
 
-- [욕실·수납·인테리어 (116종)](https://harupick.github.io/?cat=living_interior): 디퓨저, 호텔수건, 방수 매트리스커버, 수납박스, 바지걸이
-- [생필품·청소·세탁 (113종)](https://harupick.github.io/?cat=daily_clean): 화장지, 키친타월, 섬유유연제, 세탁세제, 핸드워시, 배수구 세정제
-- [식품·생수·간편식 (112종)](https://harupick.github.io/?cat=food): 우유, 즉석밥, 라면, 보리차, 생수, 방울토마토
-- [주방·조리·식기 (109종)](https://harupick.github.io/?cat=kitchen): 주방세제, 캡슐커피, 텀블러, 프라이팬, 전자레인지, 도마
-- [사무·문구·책상템 (99종)](https://harupick.github.io/?cat=desk_office): 볼펜, 무선마우스, 모니터암, 데스크 매트, 책상 정리함, 복사용지
-- [생활·계절가전 (78종)](https://harupick.github.io/?cat=appliance): 전기요, 전기장판, 가습기, 핫팩, 온풍기, 멀티탭
-- [뷰티·헤어·바디 (76종)](https://harupick.github.io/?cat=beauty): 염색제, 샴푸, 핸드워시, 클렌징오일, 컨디셔너, 립밤
-- [디지털·PC·주변기기 (72종)](https://harupick.github.io/?cat=digital): C타입 케이블, 강화유리 필름, 무선 키보드, 멀티탭, 외장하드, 무선마우스
-- [반려동물 (61종)](https://harupick.github.io/?cat=pet): 배변패드, 강아지 사료, 고양이 사료, 고양이 간식, 강아지 간식
-- [차량·캠핑·아웃도어 (58종)](https://harupick.github.io/?cat=outdoor): 와이퍼, 자동차 에어컨필터, 캠핑의자, 장작, 차량용 디퓨저, 캠핑 랜턴
-- [패션·잡화 (37종)](https://harupick.github.io/?cat=fashion): 양말, 신발깔창, 운동화, 우산, 넥워머, 기모내의, 방한장갑
-- [스포츠·홈트 (37종)](https://harupick.github.io/?cat=sports): 요가매트, 라텍스밴드, 헬스장갑, 아령, 요가블럭, 배드민턴 라켓
-- [건강·영양제·마사지 (32종)](https://harupick.github.io/?cat=health): 비타민C, 마사지기, 파스, KF94 마스크, 무릎보호대, 반창고
+- [욕실·수납·인테리어 (116종)](https://altteulmarket.github.io/?cat=living_interior): 디퓨저, 호텔수건, 방수 매트리스커버, 수납박스, 바지걸이
+- [생필품·청소·세탁 (113종)](https://altteulmarket.github.io/?cat=daily_clean): 화장지, 키친타월, 섬유유연제, 세탁세제, 핸드워시, 배수구 세정제
+- [식품·생수·간편식 (112종)](https://altteulmarket.github.io/?cat=food): 우유, 즉석밥, 라면, 보리차, 생수, 방울토마토
+- [주방·조리·식기 (109종)](https://altteulmarket.github.io/?cat=kitchen): 주방세제, 캡슐커피, 텀블러, 프라이팬, 전자레인지, 도마
+- [사무·문구·책상템 (99종)](https://altteulmarket.github.io/?cat=desk_office): 볼펜, 무선마우스, 모니터암, 데스크 매트, 책상 정리함, 복사용지
+- [생활·계절가전 (78종)](https://altteulmarket.github.io/?cat=appliance): 전기요, 전기장판, 가습기, 핫팩, 온풍기, 멀티탭
+- [뷰티·헤어·바디 (76종)](https://altteulmarket.github.io/?cat=beauty): 염색제, 샴푸, 핸드워시, 클렌징오일, 컨디셔너, 립밤
+- [디지털·PC·주변기기 (72종)](https://altteulmarket.github.io/?cat=digital): C타입 케이블, 강화유리 필름, 무선 키보드, 멀티탭, 외장하드, 무선마우스
+- [반려동물 (61종)](https://altteulmarket.github.io/?cat=pet): 배변패드, 강아지 사료, 고양이 사료, 고양이 간식, 강아지 간식
+- [차량·캠핑·아웃도어 (58종)](https://altteulmarket.github.io/?cat=outdoor): 와이퍼, 자동차 에어컨필터, 캠핑의자, 장작, 차량용 디퓨저, 캠핑 랜턴
+- [패션·잡화 (37종)](https://altteulmarket.github.io/?cat=fashion): 양말, 신발깔창, 운동화, 우산, 넥워머, 기모내의, 방한장갑
+- [스포츠·홈트 (37종)](https://altteulmarket.github.io/?cat=sports): 요가매트, 라텍스밴드, 헬스장갑, 아령, 요가블럭, 배드민턴 라켓
+- [건강·영양제·마사지 (32종)](https://altteulmarket.github.io/?cat=health): 비타민C, 마사지기, 파스, KF94 마스크, 무릎보호대, 반창고
 
 ## 꿀팁노트 (11)
 
-- [무선청소기 7종 비교: 최대모드 7~15분, 최소모드 29~80분](https://harupick.github.io/?guide=kca-wireless-vacuum) — 작성 2026-12-26 · 8분
-- [캡슐형 세탁세제 8종: 1회 세탁비 157원~950원, 최대 6배 차이](https://harupick.github.io/?guide=kca-capsule-detergent) — 작성 2026-12-26 · 8분
-- [탄소전기매트 10종: 최대 표면 39~64℃, 발열속도 12~49분 차이](https://harupick.github.io/?guide=kca-carbon-mat) — 작성 2026-12-26 · 8분
-- [제습기 9종: 1일 제습량 12.2~21.1ℓ, 표시와 실측 차이부터 확인](https://harupick.github.io/?guide=kca-dehumidifier) — 작성 2026-12-26 · 9분
-- [공기청정기 호환필터 20종: 정품의 30~56%, 성능 기준 충족은 4종·8종](https://harupick.github.io/?guide=kca-airpurifier-filter) — 작성 2026-12-26 · 10분
-- [원룸·자취 소형 청소기 비교: 유선 MC607B vs 무선 WL05 vs 미홀 M22](https://harupick.github.io/?guide=vacuum-comparison) — 작성 2026-12-23 · 7분
-- [겨울 난방·보온 가전 전기세 비교: 전기요·전기방석 vs 히터 (총 6종)](https://harupick.github.io/?guide=winter-heating-cost) — 작성 2026-12-23 · 10분
-- [2027 설날 효도·실용 선물 가성비 비교: 3만 원 이하부터 5만 원 이상까지 10종](https://harupick.github.io/?guide=seollal-gifts-2027) — 작성 2026-12-23 · 9분
-- [자취·원룸 소형 주방가전 비교: 에어프라이어·전자레인지·밥솥·초퍼·토스터기·저울 6종](https://harupick.github.io/?guide=kitchen-appliances) — 작성 2026-12-23 · 9분
-- [10만 원 안팎 데스크테리어·재택근무 세팅: 모니터암·스크린바·마우스·장패드 조합](https://harupick.github.io/?guide=desk-setup-under-100k) — 작성 2026-12-23 · 11분
-- [자취·원룸 가성비 필수템 8종 — 방별로 고르고 총액으로 확인](https://harupick.github.io/?guide=studio-essentials) — 작성 2026-12-23 · 5분
+- [무선청소기 7종 비교: 최대모드 7~15분, 최소모드 29~80분](https://altteulmarket.github.io/?guide=kca-wireless-vacuum) — 작성 2026-12-26 · 8분
+- [캡슐형 세탁세제 8종: 1회 세탁비 157원~950원, 최대 6배 차이](https://altteulmarket.github.io/?guide=kca-capsule-detergent) — 작성 2026-12-26 · 8분
+- [탄소전기매트 10종: 최대 표면 39~64℃, 발열속도 12~49분 차이](https://altteulmarket.github.io/?guide=kca-carbon-mat) — 작성 2026-12-26 · 8분
+- [제습기 9종: 1일 제습량 12.2~21.1ℓ, 표시와 실측 차이부터 확인](https://altteulmarket.github.io/?guide=kca-dehumidifier) — 작성 2026-12-26 · 9분
+- [공기청정기 호환필터 20종: 정품의 30~56%, 성능 기준 충족은 4종·8종](https://altteulmarket.github.io/?guide=kca-airpurifier-filter) — 작성 2026-12-26 · 10분
+- [원룸·자취 소형 청소기 비교: 유선 MC607B vs 무선 WL05 vs 미홀 M22](https://altteulmarket.github.io/?guide=vacuum-comparison) — 작성 2026-12-23 · 7분
+- [겨울 난방·보온 가전 전기세 비교: 전기요·전기방석 vs 히터 (총 6종)](https://altteulmarket.github.io/?guide=winter-heating-cost) — 작성 2026-12-23 · 10분
+- [2027 설날 효도·실용 선물 가성비 비교: 3만 원 이하부터 5만 원 이상까지 10종](https://altteulmarket.github.io/?guide=seollal-gifts-2027) — 작성 2026-12-23 · 9분
+- [자취·원룸 소형 주방가전 비교: 에어프라이어·전자레인지·밥솥·초퍼·토스터기·저울 6종](https://altteulmarket.github.io/?guide=kitchen-appliances) — 작성 2026-12-23 · 9분
+- [10만 원 안팎 데스크테리어·재택근무 세팅: 모니터암·스크린바·마우스·장패드 조합](https://altteulmarket.github.io/?guide=desk-setup-under-100k) — 작성 2026-12-23 · 11분
+- [자취·원룸 가성비 필수템 8종 — 방별로 고르고 총액으로 확인](https://altteulmarket.github.io/?guide=studio-essentials) — 작성 2026-12-23 · 5분
 
 ## 추천 비교 (63쌍)
 
-- [화장지 비교: 크리넥스 화장지 vs 코디 화장지](https://harupick.github.io/?tab=compare&pair=113-290) — 결론: 리뷰 좋은 건 A · 가성비·가격 좋은 건 B
-- [섬유유연제 비교: 피죤 섬유유연제 vs 스너글 섬유유연제](https://harupick.github.io/?tab=compare&pair=184-862) — 결론: 12.6L·리뷰·가성비 모두 A 추천
-- [우유 비교: 소화가잘되는우유 vs 맛있는우유GT](https://harupick.github.io/?tab=compare&pair=419-740) — 결론: 리뷰 좋은 건 A · 190ml·가성비 좋은 건 B
-- [섬유유연제 비교: 피죤 섬유유연제 vs 다우니 섬유유연제](https://harupick.github.io/?tab=compare&pair=860-951) — 결론: 9.2L·리뷰·가성비 모두 A 추천
-- [염색제 비교: 미쟝센 염색제 vs 리엔 염색제](https://harupick.github.io/?tab=compare&pair=334-661) — 결론: 거품형·리뷰 좋은 건 A · 새치·가성비 좋은 건 B
-- [디퓨저 비교: 쿤달 디퓨저 vs 에이센트 디퓨저](https://harupick.github.io/?tab=compare&pair=240-244) — 결론: 2L·리뷰 좋은 건 A · 8개 원하면 B
-- [캡슐커피 비교: 스타벅스 캡슐커피 vs 돌체구스토 캡슐커피](https://harupick.github.io/?tab=compare&pair=323-599) — 결론: 8.5g·리뷰 좋은 건 A · 60개입 원하면 B
-- [섬유유연제 비교: 다우니 섬유유연제 vs 샤프란 섬유유연제](https://harupick.github.io/?tab=compare&pair=283-996) — 결론: 리뷰 좋은 건 A · 3.1L·가성비 좋은 건 B
-- [우유 비교: 남양유업 우유 vs 맛있는우유GT](https://harupick.github.io/?tab=compare&pair=192-644) — 결론: 리뷰 좋은 건 A · 저지방·가격 좋은 건 B
-- [주방세제 비교: 트리오 주방세제 vs 프릴 주방세제](https://harupick.github.io/?tab=compare&pair=259-273) — 결론: 10개·리뷰·가격 모두 A 추천
-- [고양이 간식 비교: 굿밸런스 짜먹는 간식 vs 동원 모이스트루 습식](https://harupick.github.io/?tab=compare&pair=347-489) — 결론: 리뷰 좋은 건 A · 80g·가성비 좋은 건 B
-- [주방세제 비교: 순샘 주방세제 vs 참그린 주방세제](https://harupick.github.io/?tab=compare&pair=848-849) — 결론: 1.4L·리뷰·가성비 모두 A 추천
-- [양말 비교: 베이스알파에센셜 양말 vs ROJI 양말](https://harupick.github.io/?tab=compare&pair=206-451) — 결론: 무지·리뷰 좋은 건 A · 컬러 원하면 B
-- [세탁세제 비교: 아토세이프 액상세제 vs 피지 세탁세제](https://harupick.github.io/?tab=compare&pair=861-948) — 결론: 100ml당·리뷰 좋은 건 A · 총액 낮은 건 B
-- [캡슐커피 비교: 스타벅스 캡슐커피 vs 돌체구스토 캡슐커피](https://harupick.github.io/?tab=compare&pair=513-771) — 결론: 리뷰 좋은 건 A · 디카페인·가격 좋은 건 B
-- [캡슐커피 비교: 돌체구스토 캡슐커피 vs 일리 캡슐커피](https://harupick.github.io/?tab=compare&pair=667-668) — 결론: 리뷰·가격 좋은 건 A · 42개입·가성비 좋은 건 B
-- [양말 비교: 두발로 양말 vs 삭피엔스 양말](https://harupick.github.io/?tab=compare&pair=078-905) — 결론: 10켤레·가성비 좋은 건 A · 골지 원하면 B
-- [디퓨저 비교: 뷰카 디퓨저 vs 코코도르 디퓨저](https://harupick.github.io/?tab=compare&pair=241-242) — 결론: 리뷰·가격 좋은 건 A · 1L 원하면 B
-- [고양이 간식 비교: 사조 러브잇 간식캔 vs 파티믹스 고양이 간식](https://harupick.github.io/?tab=compare&pair=348-591) — 결론: 24개·리뷰·가성비 모두 A 추천
-- [핫팩 비교: 해피데이 핫팩 vs 불곰하사 핫팩](https://harupick.github.io/?tab=compare&pair=824-825) — 결론: 리뷰 좋은 건 A · 200개·가성비 좋은 건 B
-- [키친타월 비교: 코멧 키친타월 vs 크리넥스 키친타월](https://harupick.github.io/?tab=compare&pair=114-723) — 결론: 리뷰·가성비·가격 모두 A 추천
-- [주방세제 비교: 순샘 주방세제 vs 자연퐁 주방세제](https://harupick.github.io/?tab=compare&pair=260-267) — 결론: 3개·리뷰 좋은 건 A · 6.08L 원하면 B
-- [청소포 비교: 케이크린업 청소포 vs 스카치브라이트 청소포](https://harupick.github.io/?tab=compare&pair=177-178) — 결론: 300매·리뷰 좋은 건 A · 가격 좋은 건 B
-- [고양이 간식 비교: ANF 고양이 캔 생선 vs 동원 뉴트리플랜 캔](https://harupick.github.io/?tab=compare&pair=760-966) — 결론: 리뷰 좋은 건 A · 160g·가성비 좋은 건 B
-- [키친타월 비교: 코디 기름먹는 천연펄프 키친타올 vs 모나리자 에어볼 키친타올](https://harupick.github.io/?tab=compare&pair=538-815) — 결론: 리뷰 좋은 건 A · 가성비·가격 좋은 건 B
-- [텀블러 비교: 스탠리 텀블러 vs 락앤락 텀블러](https://harupick.github.io/?tab=compare&pair=030-391) — 결론: 손잡이·리뷰 좋은 건 A · 밀폐·가격 좋은 건 B
-- [가습기 비교: 홈플래닛 가습기 vs 한경희생활과학 가습기](https://harupick.github.io/?tab=compare&pair=010-903) — 결론: 리뷰·가격 좋은 건 A · 저소음 원하면 B
-- [멀티탭 비교: 써지오 멀티탭 vs 스윗홈 멀티탭](https://harupick.github.io/?tab=compare&pair=058-309) — 결론: 개별스위치·리뷰 좋은 건 A · 4구·가격 좋은 건 B
-- [주방세제 비교: 순샘 주방세제 vs 프릴 주방세제](https://harupick.github.io/?tab=compare&pair=262-266) — 결론: 12L·리뷰 좋은 건 A · 6개 원하면 B
-- [도마 비교: 도블레 도마 vs 모도리 도마](https://harupick.github.io/?tab=compare&pair=325-672) — 결론: 항균·리뷰 좋은 건 A · 2개 원하면 B
-- [모니터암 받침대 비교: 노스바유 모니터암 vs 카멜 모니터암](https://harupick.github.io/?tab=compare&pair=046-149) — 결론: 32인치·리뷰 모두 A 추천
-- [핸드워시 비교: 아이깨끗해 휴대용 핸드워시 레몬향 vs 크리넥스 폼솝 핸드워시](https://harupick.github.io/?tab=compare&pair=581-746) — 결론: 5개·리뷰 좋은 건 A · 8L·가성비 좋은 건 B
-- [마스크 비교: 블랙야크 마스크 vs 나인에프엑스 마스크](https://harupick.github.io/?tab=compare&pair=366-369) — 결론: 3개·리뷰 좋은 건 A · 가격 좋은 건 B
-- [볼펜 비교: 제트스트림 볼펜 vs 자바펜 볼펜](https://harupick.github.io/?tab=compare&pair=357-410) — 결론: 리뷰 좋은 건 A · 108개·가성비 좋은 건 B
-- [세탁세제 비교: 터치 세탁세제 vs 액츠 실내건조 세제](https://harupick.github.io/?tab=compare&pair=085-185) — 결론: 10L·가성비 좋은 건 A · 리뷰 좋은 건 B
-- [전기요 비교: 곰표한일 전기장판 vs PERFFIER 전기요](https://harupick.github.io/?tab=compare&pair=132-904) — 결론: 리뷰·가격 모두 A 추천
-- [텀블러 비교: 오슬로 텀블러 vs 락앤락 텀블러](https://harupick.github.io/?tab=compare&pair=331-517) — 결론: 리뷰·가격 좋은 건 A · 700ml 원하면 B
-- [마스크 비교: 크리넥스 마스크 vs 미마 마스크](https://harupick.github.io/?tab=compare&pair=111-430) — 결론: 가성비·가격 좋은 건 A · 50개입·리뷰 좋은 건 B
-- [청소포 비교: 코멧 청소포 vs 몬스터겔 청소포](https://harupick.github.io/?tab=compare&pair=180-276) — 결론: 120매·리뷰·가격 모두 A 추천
-- [수건 비교: 테리파머 수건 vs 송월타월 수건](https://harupick.github.io/?tab=compare&pair=218-220) — 결론: 20개·리뷰 좋은 건 A · 가격 좋은 건 B
-- [냄비 비교: 쿠킨 냄비 vs 시샘 냄비](https://harupick.github.io/?tab=compare&pair=515-778) — 결론: 인덕션·리뷰 좋은 건 A · 2개 원하면 B
-- [볼펜 비교: 프릭션 볼펜 vs 모나미 볼펜](https://harupick.github.io/?tab=compare&pair=364-624) — 결론: 3색·리뷰 좋은 건 A · 36개·가성비 좋은 건 B
-- [코팅필름 비교: 로드메일코리아 코팅필름 vs 현대오피스 코팅필름](https://harupick.github.io/?tab=compare&pair=404-541) — 결론: 400개·리뷰 좋은 건 A · 가격 좋은 건 B
-- [수건 비교: 코튼클라우드 호텔수건 vs 코튼하모니 호텔수건](https://harupick.github.io/?tab=compare&pair=219-222) — 결론: 리뷰 좋은 건 A · 가성비·가격 좋은 건 B
-- [양말 비교: 베이스알파 양말 vs 두발로 양말](https://harupick.github.io/?tab=compare&pair=450-458) — 결론: 골지·리뷰 좋은 건 A · 발목 원하면 B
-- [보풀제거기 비교: 필립스 보풀제거기 vs 델루체 보풀제거기](https://harupick.github.io/?tab=compare&pair=310-461) — 결론: 리뷰 좋은 건 A · 가격 좋은 건 B
-- [에어프라이어 비교: OYEAH 에어프라이어 vs 자일렉 에어프라이어](https://harupick.github.io/?tab=compare&pair=017-131) — 결론: 저소음·리뷰 좋은 건 A · 18L 원하면 B
-- [냄비 비교: 탐사 냄비 vs 쿠킨 냄비](https://harupick.github.io/?tab=compare&pair=333-676) — 결론: 리뷰·가격 좋은 건 A · 20cm 원하면 B
-- [볼펜 비교: 파이롯트 볼펜 vs 제트스트림 볼펜](https://harupick.github.io/?tab=compare&pair=797-930) — 결론: 20개 원하면 A · 3색·리뷰 좋은 건 B
-- [청소포 비교: 기본에 청소포 vs 스카치브라이트 청소포](https://harupick.github.io/?tab=compare&pair=274-852) — 결론: 리뷰·가격 좋은 건 A · 더블액션 원하면 B
-- [주방세제 비교: 퐁퐁 주방세제 vs 세이프 주방세제](https://harupick.github.io/?tab=compare&pair=847-928) — 결론: 가성비 좋은 건 A · 리뷰·가격 좋은 건 B
-- [전기요 비교: 한일의료기 전기요 150W vs 한일플러스 전기요](https://harupick.github.io/?tab=compare&pair=009-138) — 결론: 탄소열선·리뷰 좋은 건 A · 양면 원하면 B
-- [마우스 장패드 비교: 레토 마우스 장패드 vs 야스트 마우스 장패드](https://harupick.github.io/?tab=compare&pair=048-152) — 결론: 짱구 원하면 A · 가죽·리뷰 좋은 건 B
-- [키보드 비교: COX 키보드 vs 앱코 키보드](https://harupick.github.io/?tab=compare&pair=305-507) — 결론: 청축·리뷰 좋은 건 A · 적축·가격 좋은 건 B
-- [빨래건조대 비교: 코멧 빨래건조대 vs 팬물산 빨래건조대](https://harupick.github.io/?tab=compare&pair=007-855) — 결론: 리뷰 좋은 건 A · 스텐·가격 좋은 건 B
-- [마사지기 비교: 휴플러스 마사지기 vs 오므론 마사지기](https://harupick.github.io/?tab=compare&pair=110-434) — 결론: 무선·가격 좋은 건 A · 리뷰 좋은 건 B
-- [스팀다리미 비교: 신일 스팀다리미 vs 필립스 스팀다리미](https://harupick.github.io/?tab=compare&pair=321-918) — 결론: 유무선 원하면 A · 접이식·리뷰 좋은 건 B
-- [키보드 비교: PLEIGO 키보드 vs 로지텍 키보드](https://harupick.github.io/?tab=compare&pair=147-306) — 결론: 저소음·가격 좋은 건 A · 유선·리뷰 좋은 건 B
-- [키보드 비교: COX 키보드 vs 아이노트 키보드](https://harupick.github.io/?tab=compare&pair=704-789) — 결론: 유선·리뷰 좋은 건 A · 멀티페어링 원하면 B
-- [요가매트 비교: 아리프 요가매트 vs 멜킨스포츠 요가매트](https://harupick.github.io/?tab=compare&pair=372-802) — 결론: 리뷰·가격 좋은 건 A · 3개 원하면 B
-- [충전기 비교: 굿밸류 충전기 vs 볼틱 충전기](https://harupick.github.io/?tab=compare&pair=035-619) — 결론: 65W 원하면 A · 케이블·가격 좋은 건 B
-- [모니터암 받침대 비교: 홈플래닛 모니터 받침대 vs 아임홈리빙 심플C 모니터 받침대](https://harupick.github.io/?tab=compare&pair=043-150) — 결론: 3단 원하면 A · 가격 좋은 건 B
-- [히터 온풍기 비교: 홈플래닛 온풍기 vs 한경희생활과학 온풍기](https://harupick.github.io/?tab=compare&pair=133-833) — 결론: 리모컨·리뷰·가격 모두 A 추천
+- [화장지 비교: 크리넥스 화장지 vs 코디 화장지](https://altteulmarket.github.io/?tab=compare&pair=113-290) — 결론: 리뷰 좋은 건 A · 가성비·가격 좋은 건 B
+- [섬유유연제 비교: 피죤 섬유유연제 vs 스너글 섬유유연제](https://altteulmarket.github.io/?tab=compare&pair=184-862) — 결론: 12.6L·리뷰·가성비 모두 A 추천
+- [우유 비교: 소화가잘되는우유 vs 맛있는우유GT](https://altteulmarket.github.io/?tab=compare&pair=419-740) — 결론: 리뷰 좋은 건 A · 190ml·가성비 좋은 건 B
+- [섬유유연제 비교: 피죤 섬유유연제 vs 다우니 섬유유연제](https://altteulmarket.github.io/?tab=compare&pair=860-951) — 결론: 9.2L·리뷰·가성비 모두 A 추천
+- [염색제 비교: 미쟝센 염색제 vs 리엔 염색제](https://altteulmarket.github.io/?tab=compare&pair=334-661) — 결론: 거품형·리뷰 좋은 건 A · 새치·가성비 좋은 건 B
+- [디퓨저 비교: 쿤달 디퓨저 vs 에이센트 디퓨저](https://altteulmarket.github.io/?tab=compare&pair=240-244) — 결론: 2L·리뷰 좋은 건 A · 8개 원하면 B
+- [캡슐커피 비교: 스타벅스 캡슐커피 vs 돌체구스토 캡슐커피](https://altteulmarket.github.io/?tab=compare&pair=323-599) — 결론: 8.5g·리뷰 좋은 건 A · 60개입 원하면 B
+- [섬유유연제 비교: 다우니 섬유유연제 vs 샤프란 섬유유연제](https://altteulmarket.github.io/?tab=compare&pair=283-996) — 결론: 리뷰 좋은 건 A · 3.1L·가성비 좋은 건 B
+- [우유 비교: 남양유업 우유 vs 맛있는우유GT](https://altteulmarket.github.io/?tab=compare&pair=192-644) — 결론: 리뷰 좋은 건 A · 저지방·가격 좋은 건 B
+- [주방세제 비교: 트리오 주방세제 vs 프릴 주방세제](https://altteulmarket.github.io/?tab=compare&pair=259-273) — 결론: 10개·리뷰·가격 모두 A 추천
+- [고양이 간식 비교: 굿밸런스 짜먹는 간식 vs 동원 모이스트루 습식](https://altteulmarket.github.io/?tab=compare&pair=347-489) — 결론: 리뷰 좋은 건 A · 80g·가성비 좋은 건 B
+- [주방세제 비교: 순샘 주방세제 vs 참그린 주방세제](https://altteulmarket.github.io/?tab=compare&pair=848-849) — 결론: 1.4L·리뷰·가성비 모두 A 추천
+- [양말 비교: 베이스알파에센셜 양말 vs ROJI 양말](https://altteulmarket.github.io/?tab=compare&pair=206-451) — 결론: 무지·리뷰 좋은 건 A · 컬러 원하면 B
+- [세탁세제 비교: 아토세이프 액상세제 vs 피지 세탁세제](https://altteulmarket.github.io/?tab=compare&pair=861-948) — 결론: 100ml당·리뷰 좋은 건 A · 총액 낮은 건 B
+- [캡슐커피 비교: 스타벅스 캡슐커피 vs 돌체구스토 캡슐커피](https://altteulmarket.github.io/?tab=compare&pair=513-771) — 결론: 리뷰 좋은 건 A · 디카페인·가격 좋은 건 B
+- [캡슐커피 비교: 돌체구스토 캡슐커피 vs 일리 캡슐커피](https://altteulmarket.github.io/?tab=compare&pair=667-668) — 결론: 리뷰·가격 좋은 건 A · 42개입·가성비 좋은 건 B
+- [양말 비교: 두발로 양말 vs 삭피엔스 양말](https://altteulmarket.github.io/?tab=compare&pair=078-905) — 결론: 10켤레·가성비 좋은 건 A · 골지 원하면 B
+- [디퓨저 비교: 뷰카 디퓨저 vs 코코도르 디퓨저](https://altteulmarket.github.io/?tab=compare&pair=241-242) — 결론: 리뷰·가격 좋은 건 A · 1L 원하면 B
+- [고양이 간식 비교: 사조 러브잇 간식캔 vs 파티믹스 고양이 간식](https://altteulmarket.github.io/?tab=compare&pair=348-591) — 결론: 24개·리뷰·가성비 모두 A 추천
+- [핫팩 비교: 해피데이 핫팩 vs 불곰하사 핫팩](https://altteulmarket.github.io/?tab=compare&pair=824-825) — 결론: 리뷰 좋은 건 A · 200개·가성비 좋은 건 B
+- [키친타월 비교: 코멧 키친타월 vs 크리넥스 키친타월](https://altteulmarket.github.io/?tab=compare&pair=114-723) — 결론: 리뷰·가성비·가격 모두 A 추천
+- [주방세제 비교: 순샘 주방세제 vs 자연퐁 주방세제](https://altteulmarket.github.io/?tab=compare&pair=260-267) — 결론: 3개·리뷰 좋은 건 A · 6.08L 원하면 B
+- [청소포 비교: 케이크린업 청소포 vs 스카치브라이트 청소포](https://altteulmarket.github.io/?tab=compare&pair=177-178) — 결론: 300매·리뷰 좋은 건 A · 가격 좋은 건 B
+- [고양이 간식 비교: ANF 고양이 캔 생선 vs 동원 뉴트리플랜 캔](https://altteulmarket.github.io/?tab=compare&pair=760-966) — 결론: 리뷰 좋은 건 A · 160g·가성비 좋은 건 B
+- [키친타월 비교: 코디 기름먹는 천연펄프 키친타올 vs 모나리자 에어볼 키친타올](https://altteulmarket.github.io/?tab=compare&pair=538-815) — 결론: 리뷰 좋은 건 A · 가성비·가격 좋은 건 B
+- [텀블러 비교: 스탠리 텀블러 vs 락앤락 텀블러](https://altteulmarket.github.io/?tab=compare&pair=030-391) — 결론: 손잡이·리뷰 좋은 건 A · 밀폐·가격 좋은 건 B
+- [가습기 비교: 홈플래닛 가습기 vs 한경희생활과학 가습기](https://altteulmarket.github.io/?tab=compare&pair=010-903) — 결론: 리뷰·가격 좋은 건 A · 저소음 원하면 B
+- [멀티탭 비교: 써지오 멀티탭 vs 스윗홈 멀티탭](https://altteulmarket.github.io/?tab=compare&pair=058-309) — 결론: 개별스위치·리뷰 좋은 건 A · 4구·가격 좋은 건 B
+- [주방세제 비교: 순샘 주방세제 vs 프릴 주방세제](https://altteulmarket.github.io/?tab=compare&pair=262-266) — 결론: 12L·리뷰 좋은 건 A · 6개 원하면 B
+- [도마 비교: 도블레 도마 vs 모도리 도마](https://altteulmarket.github.io/?tab=compare&pair=325-672) — 결론: 항균·리뷰 좋은 건 A · 2개 원하면 B
+- [모니터암 받침대 비교: 노스바유 모니터암 vs 카멜 모니터암](https://altteulmarket.github.io/?tab=compare&pair=046-149) — 결론: 32인치·리뷰 모두 A 추천
+- [핸드워시 비교: 아이깨끗해 휴대용 핸드워시 레몬향 vs 크리넥스 폼솝 핸드워시](https://altteulmarket.github.io/?tab=compare&pair=581-746) — 결론: 5개·리뷰 좋은 건 A · 8L·가성비 좋은 건 B
+- [마스크 비교: 블랙야크 마스크 vs 나인에프엑스 마스크](https://altteulmarket.github.io/?tab=compare&pair=366-369) — 결론: 3개·리뷰 좋은 건 A · 가격 좋은 건 B
+- [볼펜 비교: 제트스트림 볼펜 vs 자바펜 볼펜](https://altteulmarket.github.io/?tab=compare&pair=357-410) — 결론: 리뷰 좋은 건 A · 108개·가성비 좋은 건 B
+- [세탁세제 비교: 터치 세탁세제 vs 액츠 실내건조 세제](https://altteulmarket.github.io/?tab=compare&pair=085-185) — 결론: 10L·가성비 좋은 건 A · 리뷰 좋은 건 B
+- [전기요 비교: 곰표한일 전기장판 vs PERFFIER 전기요](https://altteulmarket.github.io/?tab=compare&pair=132-904) — 결론: 리뷰·가격 모두 A 추천
+- [텀블러 비교: 오슬로 텀블러 vs 락앤락 텀블러](https://altteulmarket.github.io/?tab=compare&pair=331-517) — 결론: 리뷰·가격 좋은 건 A · 700ml 원하면 B
+- [마스크 비교: 크리넥스 마스크 vs 미마 마스크](https://altteulmarket.github.io/?tab=compare&pair=111-430) — 결론: 가성비·가격 좋은 건 A · 50개입·리뷰 좋은 건 B
+- [청소포 비교: 코멧 청소포 vs 몬스터겔 청소포](https://altteulmarket.github.io/?tab=compare&pair=180-276) — 결론: 120매·리뷰·가격 모두 A 추천
+- [수건 비교: 테리파머 수건 vs 송월타월 수건](https://altteulmarket.github.io/?tab=compare&pair=218-220) — 결론: 20개·리뷰 좋은 건 A · 가격 좋은 건 B
+- [냄비 비교: 쿠킨 냄비 vs 시샘 냄비](https://altteulmarket.github.io/?tab=compare&pair=515-778) — 결론: 인덕션·리뷰 좋은 건 A · 2개 원하면 B
+- [볼펜 비교: 프릭션 볼펜 vs 모나미 볼펜](https://altteulmarket.github.io/?tab=compare&pair=364-624) — 결론: 3색·리뷰 좋은 건 A · 36개·가성비 좋은 건 B
+- [코팅필름 비교: 로드메일코리아 코팅필름 vs 현대오피스 코팅필름](https://altteulmarket.github.io/?tab=compare&pair=404-541) — 결론: 400개·리뷰 좋은 건 A · 가격 좋은 건 B
+- [수건 비교: 코튼클라우드 호텔수건 vs 코튼하모니 호텔수건](https://altteulmarket.github.io/?tab=compare&pair=219-222) — 결론: 리뷰 좋은 건 A · 가성비·가격 좋은 건 B
+- [양말 비교: 베이스알파 양말 vs 두발로 양말](https://altteulmarket.github.io/?tab=compare&pair=450-458) — 결론: 골지·리뷰 좋은 건 A · 발목 원하면 B
+- [보풀제거기 비교: 필립스 보풀제거기 vs 델루체 보풀제거기](https://altteulmarket.github.io/?tab=compare&pair=310-461) — 결론: 리뷰 좋은 건 A · 가격 좋은 건 B
+- [에어프라이어 비교: OYEAH 에어프라이어 vs 자일렉 에어프라이어](https://altteulmarket.github.io/?tab=compare&pair=017-131) — 결론: 저소음·리뷰 좋은 건 A · 18L 원하면 B
+- [냄비 비교: 탐사 냄비 vs 쿠킨 냄비](https://altteulmarket.github.io/?tab=compare&pair=333-676) — 결론: 리뷰·가격 좋은 건 A · 20cm 원하면 B
+- [볼펜 비교: 파이롯트 볼펜 vs 제트스트림 볼펜](https://altteulmarket.github.io/?tab=compare&pair=797-930) — 결론: 20개 원하면 A · 3색·리뷰 좋은 건 B
+- [청소포 비교: 기본에 청소포 vs 스카치브라이트 청소포](https://altteulmarket.github.io/?tab=compare&pair=274-852) — 결론: 리뷰·가격 좋은 건 A · 더블액션 원하면 B
+- [주방세제 비교: 퐁퐁 주방세제 vs 세이프 주방세제](https://altteulmarket.github.io/?tab=compare&pair=847-928) — 결론: 가성비 좋은 건 A · 리뷰·가격 좋은 건 B
+- [전기요 비교: 한일의료기 전기요 150W vs 한일플러스 전기요](https://altteulmarket.github.io/?tab=compare&pair=009-138) — 결론: 탄소열선·리뷰 좋은 건 A · 양면 원하면 B
+- [마우스 장패드 비교: 레토 마우스 장패드 vs 야스트 마우스 장패드](https://altteulmarket.github.io/?tab=compare&pair=048-152) — 결론: 짱구 원하면 A · 가죽·리뷰 좋은 건 B
+- [키보드 비교: COX 키보드 vs 앱코 키보드](https://altteulmarket.github.io/?tab=compare&pair=305-507) — 결론: 청축·리뷰 좋은 건 A · 적축·가격 좋은 건 B
+- [빨래건조대 비교: 코멧 빨래건조대 vs 팬물산 빨래건조대](https://altteulmarket.github.io/?tab=compare&pair=007-855) — 결론: 리뷰 좋은 건 A · 스텐·가격 좋은 건 B
+- [마사지기 비교: 휴플러스 마사지기 vs 오므론 마사지기](https://altteulmarket.github.io/?tab=compare&pair=110-434) — 결론: 무선·가격 좋은 건 A · 리뷰 좋은 건 B
+- [스팀다리미 비교: 신일 스팀다리미 vs 필립스 스팀다리미](https://altteulmarket.github.io/?tab=compare&pair=321-918) — 결론: 유무선 원하면 A · 접이식·리뷰 좋은 건 B
+- [키보드 비교: PLEIGO 키보드 vs 로지텍 키보드](https://altteulmarket.github.io/?tab=compare&pair=147-306) — 결론: 저소음·가격 좋은 건 A · 유선·리뷰 좋은 건 B
+- [키보드 비교: COX 키보드 vs 아이노트 키보드](https://altteulmarket.github.io/?tab=compare&pair=704-789) — 결론: 유선·리뷰 좋은 건 A · 멀티페어링 원하면 B
+- [요가매트 비교: 아리프 요가매트 vs 멜킨스포츠 요가매트](https://altteulmarket.github.io/?tab=compare&pair=372-802) — 결론: 리뷰·가격 좋은 건 A · 3개 원하면 B
+- [충전기 비교: 굿밸류 충전기 vs 볼틱 충전기](https://altteulmarket.github.io/?tab=compare&pair=035-619) — 결론: 65W 원하면 A · 케이블·가격 좋은 건 B
+- [모니터암 받침대 비교: 홈플래닛 모니터 받침대 vs 아임홈리빙 심플C 모니터 받침대](https://altteulmarket.github.io/?tab=compare&pair=043-150) — 결론: 3단 원하면 A · 가격 좋은 건 B
+- [히터 온풍기 비교: 홈플래닛 온풍기 vs 한경희생활과학 온풍기](https://altteulmarket.github.io/?tab=compare&pair=133-833) — 결론: 리모컨·리뷰·가격 모두 A 추천
 
 ## 인기 상품 TOP 10 (리뷰 수 기준, 일시품절·사진 준비 중·주의 상품 제외)
 
-1. [서울우유 1급A우유, 2.3L, 3개](https://harupick.github.io/?code=118) — 22,170원 · 100ml당 약 321원 · 식품·생수·간편식 · 리뷰 1,710,168개
-2. [오뚜기 오뚜기밥 흰밥, 210g, 36개](https://harupick.github.io/?code=191) — 30,500원 · 1개당 약 847원 (30,500원÷36) · 식품·생수·간편식 · 리뷰 900,896개
-3. [남양유업 맛있는 우유 GT, 900ml, 4개](https://harupick.github.io/?code=192) — 8,880원 · 100ml당 약 247원 · 식품·생수·간편식 · 리뷰 691,217개
-4. [오뚜기 진라면 매운맛 120g, 75개](https://harupick.github.io/?code=116) — 45,500원 · 100g당 약 506원 · 식품·생수·간편식 · 리뷰 595,235개
-5. [농심 신 라면, 20개](https://harupick.github.io/?code=377) — 13,440원 · 20개 (100g당 560원) · 식품·생수·간편식 · 리뷰 449,252개
-6. [곰곰 대추방울토마토, 2kg, 3개](https://harupick.github.io/?code=417) — 28,830원 · 100g당 약 481원 · 식품·생수·간편식 · 리뷰 410,466개
-7. [국내산 알배기, 1개입, 5개](https://harupick.github.io/?code=418) — 9,410원 · 1개당 약 1,882원 · 식품·생수·간편식 · 리뷰 405,273개
-8. [크리넥스 3겹 천연펄프 데코앤소프트 와이드 고급 롤 화장지, 33m, 24개입, 2개](https://harupick.github.io/?code=113) — 36,480원 · 10m당 약 230원 · 생필품·청소·세탁 · 리뷰 335,619개
-9. [하늘보리, 1.5L, 72개](https://harupick.github.io/?code=117) — 89,400원 · 100ml당 약 83원 · 식품·생수·간편식 · 리뷰 326,790개
-10. [스미후루 감숙왕 바나나, 1.2kg 내외, 3개](https://harupick.github.io/?code=378) — 12,660원 · 1.2kg × 3개 (100g당 352원) · 식품·생수·간편식 · 리뷰 291,830개
+1. [서울우유 1급A우유, 2.3L, 3개](https://altteulmarket.github.io/?code=118) — 22,170원 · 100ml당 약 321원 · 식품·생수·간편식 · 리뷰 1,710,168개
+2. [오뚜기 오뚜기밥 흰밥, 210g, 36개](https://altteulmarket.github.io/?code=191) — 30,500원 · 1개당 약 847원 (30,500원÷36) · 식품·생수·간편식 · 리뷰 900,896개
+3. [남양유업 맛있는 우유 GT, 900ml, 4개](https://altteulmarket.github.io/?code=192) — 8,880원 · 100ml당 약 247원 · 식품·생수·간편식 · 리뷰 691,217개
+4. [오뚜기 진라면 매운맛 120g, 75개](https://altteulmarket.github.io/?code=116) — 45,500원 · 100g당 약 506원 · 식품·생수·간편식 · 리뷰 595,235개
+5. [농심 신 라면, 20개](https://altteulmarket.github.io/?code=377) — 13,440원 · 20개 (100g당 560원) · 식품·생수·간편식 · 리뷰 449,252개
+6. [곰곰 대추방울토마토, 2kg, 3개](https://altteulmarket.github.io/?code=417) — 28,830원 · 100g당 약 481원 · 식품·생수·간편식 · 리뷰 410,466개
+7. [국내산 알배기, 1개입, 5개](https://altteulmarket.github.io/?code=418) — 9,410원 · 1개당 약 1,882원 · 식품·생수·간편식 · 리뷰 405,273개
+8. [크리넥스 3겹 천연펄프 데코앤소프트 와이드 고급 롤 화장지, 33m, 24개입, 2개](https://altteulmarket.github.io/?code=113) — 36,480원 · 10m당 약 230원 · 생필품·청소·세탁 · 리뷰 335,619개
+9. [하늘보리, 1.5L, 72개](https://altteulmarket.github.io/?code=117) — 89,400원 · 100ml당 약 83원 · 식품·생수·간편식 · 리뷰 326,790개
+10. [스미후루 감숙왕 바나나, 1.2kg 내외, 3개](https://altteulmarket.github.io/?code=378) — 12,660원 · 1.2kg × 3개 (100g당 352원) · 식품·생수·간편식 · 리뷰 291,830개
 
 ## 자주 묻는 질문
 
@@ -152,7 +152,7 @@
 
 ## 인용·표기 안내
 
-- 인용 표기 예: "출처: 알뜰마켓(https://harupick.github.io/), 가격 확인일 2026-12-27 기준".
+- 인용 표기 예: "출처: 알뜰마켓(https://altteulmarket.github.io/), 가격 확인일 2026-12-27 기준".
 - 표시 가격은 확인일 시점의 판매가이며 실시간 가격이 아닙니다. '현재 판매가'로 단정하지 말고 '확인일 기준 판매가'로 적어 주세요.
 - 알뜰마켓은 쿠팡과 별개로 운영되는 가격 정보 사이트이며, 상품명·가격·배송·재고의 최종 기준은 쿠팡입니다.
 - 대가성 고지: 이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.
@@ -161,4 +161,4 @@
 
 - 사이트 구성: 정적 단일 HTML + data.js (GitHub Pages 호스팅).
 - 크롤러 정책: robots.txt 에 Googlebot·Yeti·Bingbot·OAI-SearchBot·ClaudeBot 허용 명시.
-- 사이트맵: https://harupick.github.io/sitemap.xml
+- 사이트맵: https://altteulmarket.github.io/sitemap.xml

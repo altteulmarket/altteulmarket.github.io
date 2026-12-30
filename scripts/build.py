@@ -43,7 +43,7 @@ from functools import lru_cache
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-SITE = "https://harupick.github.io"
+SITE = "https://altteulmarket.github.io"
 
 # ---------------------------------------------------------------------------
 # v24: 초경량 홈(2세대 속도 개선 엔진)
@@ -3049,7 +3049,7 @@ def render_drops_page(src: str, data: dict, root: Path, hist: dict) -> str:
     top_pct = items[0]
     top_diff = max(items, key=lambda x: (x["diff"], x["pct"]))
     maxpct, maxdiff = top_pct["pctText"], top_diff["diff"]
-    SITE = "https://harupick.github.io"
+    SITE = "https://altteulmarket.github.io"
     og_img = f"{SITE}/{top_pct['img'].lstrip('./')}"
 
     title = f"오늘 내린 상품 — {prev_md}→{cur_md} 가격 인하 {n}종 (관측 {compared}종 중) | 알뜰마켓"

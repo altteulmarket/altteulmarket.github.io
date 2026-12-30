@@ -107,7 +107,7 @@ def _save_scan_cache() -> None:
 sys.path.insert(0, str(SCRIPTS_DIR))
 import build as builder  # noqa: E402
 
-SITE = "https://harupick.github.io"
+SITE = "https://altteulmarket.github.io"
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 ID_RE = re.compile(r"^[a-z0-9][a-z0-9-]*$")
 COUPANG_RE = re.compile(r"^https://link\.coupang\.com/a/[A-Za-z0-9]+$")
@@ -719,7 +719,7 @@ def check_site(rep: Report, data: dict):
         if not (ROOT / rel).is_file():
             rep.err(f"protected file missing: {rel}")
     robots = (ROOT / "robots.txt").read_text(encoding="utf-8") if (ROOT / "robots.txt").exists() else ""
-    if "Sitemap: https://harupick.github.io/sitemap.xml" not in robots:
+    if "Sitemap: https://altteulmarket.github.io/sitemap.xml" not in robots:
         rep.err("robots.txt missing Sitemap line")
     for rel in ("google1e5d11ba7a3a1269.html", "naver154840d21e8ed106ba0238bd2286e79d.html"):
         if (ROOT / rel).is_file() and not (ROOT / rel).read_text(encoding="utf-8").strip():
@@ -2236,7 +2236,7 @@ def check_v17(rep: Report):
                  'function isMobileShare(){', 'function share알뜰마켓(){', 'if(navigator.share && isMobileShare()){', 'navigator.share(payload)',
                  'title: "알뜰마켓"',
                  'text: "매일 발견하는 더 나은 선택. 살까 말까 고민될 때, 가격부터 단점까지 비교하고 후회 없는 선택을 하세요."',
-                 'const url = "https://harupick.github.io/";', 'url: url',
+                 'const url = "https://altteulmarket.github.io/";', 'url: url',
                  'err && err.name === "AbortError"',
                  '"링크를 복사했어요!"', 'if(b) b.addEventListener("click", share알뜰마켓);',
                  'function initShare(){'):
@@ -2731,7 +2731,7 @@ def check_v20(rep: Report, data: dict):
     if (ROOT / ".nojekyll").exists():
         rep.err("v20_security: .nojekyll must be absent so GitHub Pages Jekyll exclude takes effect")
     robots = (ROOT / "robots.txt").read_text(encoding="utf-8") if (ROOT / "robots.txt").exists() else ""
-    for need in ("Disallow: /scripts/", "Disallow: /CONTRIBUTING.md", "Sitemap: https://harupick.github.io/sitemap.xml"):
+    for need in ("Disallow: /scripts/", "Disallow: /CONTRIBUTING.md", "Sitemap: https://altteulmarket.github.io/sitemap.xml"):
         if need not in robots:
             rep.err(f"v20_security: robots.txt missing: {need}")
 
@@ -3134,7 +3134,7 @@ def check_v25(rep: Report, data: dict):
     for need in ('function ucParseName(', 'function ucParseUnitPrice(', 'function ucCompute(', 'function ucApplyProduct(',
                  'function openUnitCalc(', 'function initUnitCalc(',
                  'const RECENT_KEY = "hp_recent";', 'const RECENT_MAX = 10;', 'function recordRecent(', 'function renderRecent(',
-                 'function downloadIcs(', 'BEGIN:VCALENDAR', 'harupick-refill-', '"https://harupick.github.io/#" + encodeURIComponent(id)',
+                 'function downloadIcs(', 'BEGIN:VCALENDAR', 'harupick-refill-', '"https://altteulmarket.github.io/#" + encodeURIComponent(id)',
                  'function icsSuggestCycle(', 'function icsConsumable(', 'function openIcsModal(',
                  'function pcSvg(', 'const rangeLabel = range > 0 ? ("최근 " + range + "일 동안") : ("기록 " + pts.length + "일 동안");',
                  'aria-label="\' + rangeLabel + \' 기록된 가격 흐름 그래프"',
@@ -3887,7 +3887,7 @@ def check_v267(rep: Report):
     for need in ('data-hqz="A"', 'data-hqz="B"', 'class="hqz-q"', 'class="hqz-share"', '친구한테 도전장 보내기', 'aria-live="polite"'):
         if need not in idx:
             rep.err(f"v267_quiz: index.html missing: {need}")
-    for need in ('hp_quiz_streak', 'hp_quiz_today', 'https://harupick.github.io/#heroSection',
+    for need in ('hp_quiz_streak', 'hp_quiz_today', 'https://altteulmarket.github.io/#heroSection',
                  '일 연속 절약 감각 체크', '이 둘 중 단위당 실제로 더 싼 쪽은?', '친구한테 도전장 보내기',
                  'heroQuizHtml', 'quizLanding'):
         if need not in js:

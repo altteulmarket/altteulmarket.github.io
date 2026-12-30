@@ -1,7 +1,7 @@
 {
   "schema": "harupick.category-guides",
   "version": 1,
-  "site": "https://harupick.github.io",
+  "site": "https://altteulmarket.github.io",
   "updatedAt": "2026-12-26",
   "source": "work/v26.6-inputs/geonwoo-research.md (건우 님 피클 조사 · 2026-12-26)",
   "note": "v26.6 — 새 13개 쇼핑 카테고리별 '구매 전 체크 3줄'. 카테고리 선반 접이식 카드(<details class=\"shelf-guide\">)와 /p/ 상세 해당 카테고리 섹션에 노출된다.",

@@ -1,7 +1,7 @@
 {
   "schema": "harupick.p-buychecks",
   "version": 1,
-  "site": "https://harupick.github.io",
+  "site": "https://altteulmarket.github.io",
   "updatedAt": "2026-12-27",
   "note": "v26.9 — /p/ 상세 60종 상품별 '구매 전 체크 3줄'. 카테고리 공통 체크(data/category-guides.json)가 주방세제에 열원 호환·우유에 에어프라이어처럼 상품과 엉키던 오결합을 상품 단위 문구로 교정. /p/ 구매 전 체크 3줄 섹션과 FAQ 3문답에 쓰인다.",
   "products": {

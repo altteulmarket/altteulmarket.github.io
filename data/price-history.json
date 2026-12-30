@@ -2,7 +2,7 @@
   "schema": "harupick.price-history",
   "version": 1,
   "currency": "KRW",
-  "site": "https://harupick.github.io",
+  "site": "https://altteulmarket.github.io",
   "source": "index.html",
   "updatedAt": "2026-12-27T14:17:08+09:00",
   "dates": [

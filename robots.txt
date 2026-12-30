@@ -1,6 +1,6 @@
 # 알뜰마켓 — robots.txt
 # 생성: work/seo-launch-pack-20261230/build_seo_pack.py
-# Sitemap: https://harupick.github.io/sitemap.xml · AI 안내 문서: https://harupick.github.io/llms.txt
+# Sitemap: https://altteulmarket.github.io/sitemap.xml · AI 안내 문서: https://altteulmarket.github.io/llms.txt
 # 상품·카테고리·비교·가이드 딥링크(/?code= · /?cat= · /?pair= · /?guide=)는 모두 크롤을 허용합니다.
 # 차단할 운영 경로가 생기면 아래 Disallow 주석을 해제해 추가하세요.
 
@@ -39,4 +39,4 @@ Allow: /
 # Disallow: /scripts/
 # Disallow: /api/
 
-Sitemap: https://harupick.github.io/sitemap.xml
+Sitemap: https://altteulmarket.github.io/sitemap.xml

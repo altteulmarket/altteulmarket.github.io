@@ -1,7 +1,7 @@
 {
   "schema": "harupick.product-codes",
   "version": 1,
-  "site": "https://harupick.github.io",
+  "site": "https://altteulmarket.github.io",
   "updatedAt": "2026-12-27",
   "digits": 3,
   "count": 1000,

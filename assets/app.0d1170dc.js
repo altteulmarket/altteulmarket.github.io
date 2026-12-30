@@ -875,7 +875,7 @@
      · data-q = "mode|winner|basis|diff|lowTot" (u=단위당, t=총액 · winner '=' 은 동점) */
   const QUIZ_STREAK_KEY = "hp_quiz_streak";
   const QUIZ_TODAY_KEY = "hp_quiz_today";
-  const QUIZ_SHARE_URL = "https://harupick.github.io/#heroSection";
+  const QUIZ_SHARE_URL = "https://altteulmarket.github.io/#heroSection";
   function pickDiverseQuiz(pair){
     const base = Array.isArray(pair.quiz) ? pair.quiz : ["t", "=", "", 0, ""];
     const ca = cardById.get(pair.a), cb = cardById.get(pair.b);
@@ -2927,7 +2927,7 @@
   });
 
   /* ============ v7: deep link / share / recent / finder / calculator / app bar ============ */
-  const SITE_BASE = (location.protocol === "file:") ? "https://harupick.github.io/" : (location.origin + location.pathname);
+  const SITE_BASE = (location.protocol === "file:") ? "https://altteulmarket.github.io/" : (location.origin + location.pathname);
   const RECENT_KEY = "hp_recent";
   let toastTimer = null;
 
@@ -3879,7 +3879,7 @@
     } catch(e){ return false; }
   }
   function share알뜰마켓(){
-    const url = "https://harupick.github.io/";
+    const url = "https://altteulmarket.github.io/";
     const payload = { title: "알뜰마켓", text: "매일 발견하는 더 나은 선택. 살까 말까 고민될 때, 가격부터 단점까지 비교하고 후회 없는 선택을 하세요.", url: url };
     const copyFallback = () => {
       const done = ok => showToast(ok ? "링크를 복사했어요!" : url);
@@ -5092,7 +5092,7 @@
     const end = "" + ed.getUTCFullYear() + pad2(ed.getUTCMonth() + 1) + pad2(ed.getUTCDate());
     const now = new Date();
     const stamp = "" + now.getUTCFullYear() + pad2(now.getUTCMonth() + 1) + pad2(now.getUTCDate()) + "T" + pad2(now.getUTCHours()) + pad2(now.getUTCMinutes()) + pad2(now.getUTCSeconds()) + "Z";
-    const url = "https://harupick.github.io/#" + encodeURIComponent(id);
+    const url = "https://altteulmarket.github.io/#" + encodeURIComponent(id);
     const lines = [
       "BEGIN:VCALENDAR",
       "VERSION:2.0",
@@ -5100,7 +5100,7 @@
       "CALSCALE:GREGORIAN",
       "METHOD:PUBLISH",
       "BEGIN:VEVENT",
-      "UID:harupick-refill-" + id + "-" + start + "@harupick.github.io",
+      "UID:harupick-refill-" + id + "-" + start + "@altteulmarket.github.io",
       "DTSTAMP:" + stamp,
       "DTSTART;VALUE=DATE:" + start,
       "DTEND;VALUE=DATE:" + end,
@@ -5346,7 +5346,7 @@
 
   /* ============ v26.6: UX 5종 (검색 엔진은 상단 공용 모듈) · 벤치마킹 4종 ============ */
   const HP_LAST_VIEWED = "hp_last_viewed";
-  const HP_SITE_FALLBACK = "https://harupick.github.io/";
+  const HP_SITE_FALLBACK = "https://altteulmarket.github.io/";
   var savedPickSel = new Set();
   var abCompareIds = [];
 

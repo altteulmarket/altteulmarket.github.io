@@ -1,1131 +1,1131 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- 알뜰마켓 sitemap.xml : build_seo_pack.py 자동 생성, 데이터 기준 2026-12-27 (KST), 도메인 https://harupick.github.io/ -->
+<!-- 알뜰마켓 sitemap.xml : build_seo_pack.py 자동 생성, 데이터 기준 2026-12-27 (KST), 도메인 https://altteulmarket.github.io/ -->
 <!-- 구성: 홈 1 + 카테고리 13 + 추천 비교 63 + 꿀팁노트 11 + 인기 상품 100 = 188 URL -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://harupick.github.io/</loc>
+    <loc>https://altteulmarket.github.io/</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?cat=living_interior</loc>
+    <loc>https://altteulmarket.github.io/?cat=living_interior</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?cat=daily_clean</loc>
+    <loc>https://altteulmarket.github.io/?cat=daily_clean</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?cat=food</loc>
+    <loc>https://altteulmarket.github.io/?cat=food</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?cat=kitchen</loc>
+    <loc>https://altteulmarket.github.io/?cat=kitchen</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?cat=desk_office</loc>
+    <loc>https://altteulmarket.github.io/?cat=desk_office</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?cat=appliance</loc>
+    <loc>https://altteulmarket.github.io/?cat=appliance</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?cat=beauty</loc>
+    <loc>https://altteulmarket.github.io/?cat=beauty</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?cat=digital</loc>
+    <loc>https://altteulmarket.github.io/?cat=digital</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?cat=pet</loc>
+    <loc>https://altteulmarket.github.io/?cat=pet</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?cat=outdoor</loc>
+    <loc>https://altteulmarket.github.io/?cat=outdoor</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?cat=fashion</loc>
+    <loc>https://altteulmarket.github.io/?cat=fashion</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?cat=sports</loc>
+    <loc>https://altteulmarket.github.io/?cat=sports</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?cat=health</loc>
+    <loc>https://altteulmarket.github.io/?cat=health</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?tab=compare&amp;pair=113-290</loc>
+    <loc>https://altteulmarket.github.io/?tab=compare&amp;pair=113-290</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?tab=compare&amp;pair=184-862</loc>
+    <loc>https://altteulmarket.github.io/?tab=compare&amp;pair=184-862</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?tab=compare&amp;pair=419-740</loc>
+    <loc>https://altteulmarket.github.io/?tab=compare&amp;pair=419-740</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?tab=compare&amp;pair=860-951</loc>
+    <loc>https://altteulmarket.github.io/?tab=compare&amp;pair=860-951</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?tab=compare&amp;pair=334-661</loc>
+    <loc>https://altteulmarket.github.io/?tab=compare&amp;pair=334-661</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?tab=compare&amp;pair=240-244</loc>
+    <loc>https://altteulmarket.github.io/?tab=compare&amp;pair=240-244</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?tab=compare&amp;pair=323-599</loc>
+    <loc>https://altteulmarket.github.io/?tab=compare&amp;pair=323-599</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?tab=compare&amp;pair=283-996</loc>
+    <loc>https://altteulmarket.github.io/?tab=compare&amp;pair=283-996</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?tab=compare&amp;pair=192-644</loc>
+    <loc>https://altteulmarket.github.io/?tab=compare&amp;pair=192-644</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?tab=compare&amp;pair=259-273</loc>
+    <loc>https://altteulmarket.github.io/?tab=compare&amp;pair=259-273</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?tab=compare&amp;pair=347-489</loc>
+    <loc>https://altteulmarket.github.io/?tab=compare&amp;pair=347-489</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?tab=compare&amp;pair=848-849</loc>
+    <loc>https://altteulmarket.github.io/?tab=compare&amp;pair=848-849</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?tab=compare&amp;pair=206-451</loc>
+    <loc>https://altteulmarket.github.io/?tab=compare&amp;pair=206-451</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?tab=compare&amp;pair=861-948</loc>
+    <loc>https://altteulmarket.github.io/?tab=compare&amp;pair=861-948</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?tab=compare&amp;pair=513-771</loc>
+    <loc>https://altteulmarket.github.io/?tab=compare&amp;pair=513-771</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?tab=compare&amp;pair=667-668</loc>
+    <loc>https://altteulmarket.github.io/?tab=compare&amp;pair=667-668</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?tab=compare&amp;pair=078-905</loc>
+    <loc>https://altteulmarket.github.io/?tab=compare&amp;pair=078-905</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?tab=compare&amp;pair=241-242</loc>
+    <loc>https://altteulmarket.github.io/?tab=compare&amp;pair=241-242</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?tab=compare&amp;pair=348-591</loc>
+    <loc>https://altteulmarket.github.io/?tab=compare&amp;pair=348-591</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?tab=compare&amp;pair=824-825</loc>
+    <loc>https://altteulmarket.github.io/?tab=compare&amp;pair=824-825</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?tab=compare&amp;pair=114-723</loc>
+    <loc>https://altteulmarket.github.io/?tab=compare&amp;pair=114-723</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?tab=compare&amp;pair=260-267</loc>
+    <loc>https://altteulmarket.github.io/?tab=compare&amp;pair=260-267</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?tab=compare&amp;pair=177-178</loc>
+    <loc>https://altteulmarket.github.io/?tab=compare&amp;pair=177-178</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?tab=compare&amp;pair=760-966</loc>
+    <loc>https://altteulmarket.github.io/?tab=compare&amp;pair=760-966</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?tab=compare&amp;pair=538-815</loc>
+    <loc>https://altteulmarket.github.io/?tab=compare&amp;pair=538-815</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?tab=compare&amp;pair=030-391</loc>
+    <loc>https://altteulmarket.github.io/?tab=compare&amp;pair=030-391</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?tab=compare&amp;pair=010-903</loc>
+    <loc>https://altteulmarket.github.io/?tab=compare&amp;pair=010-903</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?tab=compare&amp;pair=058-309</loc>
+    <loc>https://altteulmarket.github.io/?tab=compare&amp;pair=058-309</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?tab=compare&amp;pair=262-266</loc>
+    <loc>https://altteulmarket.github.io/?tab=compare&amp;pair=262-266</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?tab=compare&amp;pair=325-672</loc>
+    <loc>https://altteulmarket.github.io/?tab=compare&amp;pair=325-672</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?tab=compare&amp;pair=046-149</loc>
+    <loc>https://altteulmarket.github.io/?tab=compare&amp;pair=046-149</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?tab=compare&amp;pair=581-746</loc>
+    <loc>https://altteulmarket.github.io/?tab=compare&amp;pair=581-746</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?tab=compare&amp;pair=366-369</loc>
+    <loc>https://altteulmarket.github.io/?tab=compare&amp;pair=366-369</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?tab=compare&amp;pair=357-410</loc>
+    <loc>https://altteulmarket.github.io/?tab=compare&amp;pair=357-410</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?tab=compare&amp;pair=085-185</loc>
+    <loc>https://altteulmarket.github.io/?tab=compare&amp;pair=085-185</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?tab=compare&amp;pair=132-904</loc>
+    <loc>https://altteulmarket.github.io/?tab=compare&amp;pair=132-904</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?tab=compare&amp;pair=331-517</loc>
+    <loc>https://altteulmarket.github.io/?tab=compare&amp;pair=331-517</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?tab=compare&amp;pair=111-430</loc>
+    <loc>https://altteulmarket.github.io/?tab=compare&amp;pair=111-430</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?tab=compare&amp;pair=180-276</loc>
+    <loc>https://altteulmarket.github.io/?tab=compare&amp;pair=180-276</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?tab=compare&amp;pair=218-220</loc>
+    <loc>https://altteulmarket.github.io/?tab=compare&amp;pair=218-220</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?tab=compare&amp;pair=515-778</loc>
+    <loc>https://altteulmarket.github.io/?tab=compare&amp;pair=515-778</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?tab=compare&amp;pair=364-624</loc>
+    <loc>https://altteulmarket.github.io/?tab=compare&amp;pair=364-624</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?tab=compare&amp;pair=404-541</loc>
+    <loc>https://altteulmarket.github.io/?tab=compare&amp;pair=404-541</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?tab=compare&amp;pair=219-222</loc>
+    <loc>https://altteulmarket.github.io/?tab=compare&amp;pair=219-222</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?tab=compare&amp;pair=450-458</loc>
+    <loc>https://altteulmarket.github.io/?tab=compare&amp;pair=450-458</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?tab=compare&amp;pair=310-461</loc>
+    <loc>https://altteulmarket.github.io/?tab=compare&amp;pair=310-461</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?tab=compare&amp;pair=017-131</loc>
+    <loc>https://altteulmarket.github.io/?tab=compare&amp;pair=017-131</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?tab=compare&amp;pair=333-676</loc>
+    <loc>https://altteulmarket.github.io/?tab=compare&amp;pair=333-676</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?tab=compare&amp;pair=797-930</loc>
+    <loc>https://altteulmarket.github.io/?tab=compare&amp;pair=797-930</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?tab=compare&amp;pair=274-852</loc>
+    <loc>https://altteulmarket.github.io/?tab=compare&amp;pair=274-852</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?tab=compare&amp;pair=847-928</loc>
+    <loc>https://altteulmarket.github.io/?tab=compare&amp;pair=847-928</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?tab=compare&amp;pair=009-138</loc>
+    <loc>https://altteulmarket.github.io/?tab=compare&amp;pair=009-138</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?tab=compare&amp;pair=048-152</loc>
+    <loc>https://altteulmarket.github.io/?tab=compare&amp;pair=048-152</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?tab=compare&amp;pair=305-507</loc>
+    <loc>https://altteulmarket.github.io/?tab=compare&amp;pair=305-507</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?tab=compare&amp;pair=007-855</loc>
+    <loc>https://altteulmarket.github.io/?tab=compare&amp;pair=007-855</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?tab=compare&amp;pair=110-434</loc>
+    <loc>https://altteulmarket.github.io/?tab=compare&amp;pair=110-434</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?tab=compare&amp;pair=321-918</loc>
+    <loc>https://altteulmarket.github.io/?tab=compare&amp;pair=321-918</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?tab=compare&amp;pair=147-306</loc>
+    <loc>https://altteulmarket.github.io/?tab=compare&amp;pair=147-306</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?tab=compare&amp;pair=704-789</loc>
+    <loc>https://altteulmarket.github.io/?tab=compare&amp;pair=704-789</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?tab=compare&amp;pair=372-802</loc>
+    <loc>https://altteulmarket.github.io/?tab=compare&amp;pair=372-802</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?tab=compare&amp;pair=035-619</loc>
+    <loc>https://altteulmarket.github.io/?tab=compare&amp;pair=035-619</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?tab=compare&amp;pair=043-150</loc>
+    <loc>https://altteulmarket.github.io/?tab=compare&amp;pair=043-150</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?tab=compare&amp;pair=133-833</loc>
+    <loc>https://altteulmarket.github.io/?tab=compare&amp;pair=133-833</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?guide=kca-wireless-vacuum</loc>
+    <loc>https://altteulmarket.github.io/?guide=kca-wireless-vacuum</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?guide=kca-capsule-detergent</loc>
+    <loc>https://altteulmarket.github.io/?guide=kca-capsule-detergent</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?guide=kca-carbon-mat</loc>
+    <loc>https://altteulmarket.github.io/?guide=kca-carbon-mat</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?guide=kca-dehumidifier</loc>
+    <loc>https://altteulmarket.github.io/?guide=kca-dehumidifier</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?guide=kca-airpurifier-filter</loc>
+    <loc>https://altteulmarket.github.io/?guide=kca-airpurifier-filter</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?guide=vacuum-comparison</loc>
+    <loc>https://altteulmarket.github.io/?guide=vacuum-comparison</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?guide=winter-heating-cost</loc>
+    <loc>https://altteulmarket.github.io/?guide=winter-heating-cost</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?guide=seollal-gifts-2027</loc>
+    <loc>https://altteulmarket.github.io/?guide=seollal-gifts-2027</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?guide=kitchen-appliances</loc>
+    <loc>https://altteulmarket.github.io/?guide=kitchen-appliances</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?guide=desk-setup-under-100k</loc>
+    <loc>https://altteulmarket.github.io/?guide=desk-setup-under-100k</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?guide=studio-essentials</loc>
+    <loc>https://altteulmarket.github.io/?guide=studio-essentials</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=118</loc>
+    <loc>https://altteulmarket.github.io/?code=118</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=191</loc>
+    <loc>https://altteulmarket.github.io/?code=191</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=192</loc>
+    <loc>https://altteulmarket.github.io/?code=192</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=116</loc>
+    <loc>https://altteulmarket.github.io/?code=116</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=377</loc>
+    <loc>https://altteulmarket.github.io/?code=377</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=417</loc>
+    <loc>https://altteulmarket.github.io/?code=417</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=418</loc>
+    <loc>https://altteulmarket.github.io/?code=418</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=113</loc>
+    <loc>https://altteulmarket.github.io/?code=113</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=117</loc>
+    <loc>https://altteulmarket.github.io/?code=117</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=378</loc>
+    <loc>https://altteulmarket.github.io/?code=378</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=527</loc>
+    <loc>https://altteulmarket.github.io/?code=527</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=857</loc>
+    <loc>https://altteulmarket.github.io/?code=857</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=379</loc>
+    <loc>https://altteulmarket.github.io/?code=379</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=114</loc>
+    <loc>https://altteulmarket.github.io/?code=114</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=380</loc>
+    <loc>https://altteulmarket.github.io/?code=380</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=637</loc>
+    <loc>https://altteulmarket.github.io/?code=637</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=290</loc>
+    <loc>https://altteulmarket.github.io/?code=290</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=381</loc>
+    <loc>https://altteulmarket.github.io/?code=381</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=547</loc>
+    <loc>https://altteulmarket.github.io/?code=547</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=283</loc>
+    <loc>https://altteulmarket.github.io/?code=283</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=195</loc>
+    <loc>https://altteulmarket.github.io/?code=195</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=334</loc>
+    <loc>https://altteulmarket.github.io/?code=334</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=345</loc>
+    <loc>https://altteulmarket.github.io/?code=345</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=525</loc>
+    <loc>https://altteulmarket.github.io/?code=525</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=419</loc>
+    <loc>https://altteulmarket.github.io/?code=419</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=175</loc>
+    <loc>https://altteulmarket.github.io/?code=175</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=382</loc>
+    <loc>https://altteulmarket.github.io/?code=382</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=383</loc>
+    <loc>https://altteulmarket.github.io/?code=383</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=384</loc>
+    <loc>https://altteulmarket.github.io/?code=384</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=555</loc>
+    <loc>https://altteulmarket.github.io/?code=555</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=420</loc>
+    <loc>https://altteulmarket.github.io/?code=420</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=282</loc>
+    <loc>https://altteulmarket.github.io/?code=282</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=184</loc>
+    <loc>https://altteulmarket.github.io/?code=184</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=385</loc>
+    <loc>https://altteulmarket.github.io/?code=385</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=421</loc>
+    <loc>https://altteulmarket.github.io/?code=421</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=639</loc>
+    <loc>https://altteulmarket.github.io/?code=639</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=422</loc>
+    <loc>https://altteulmarket.github.io/?code=422</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=423</loc>
+    <loc>https://altteulmarket.github.io/?code=423</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=424</loc>
+    <loc>https://altteulmarket.github.io/?code=424</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=335</loc>
+    <loc>https://altteulmarket.github.io/?code=335</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=193</loc>
+    <loc>https://altteulmarket.github.io/?code=193</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=640</loc>
+    <loc>https://altteulmarket.github.io/?code=640</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=201</loc>
+    <loc>https://altteulmarket.github.io/?code=201</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=196</loc>
+    <loc>https://altteulmarket.github.io/?code=196</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=638</loc>
+    <loc>https://altteulmarket.github.io/?code=638</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=486</loc>
+    <loc>https://altteulmarket.github.io/?code=486</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=186</loc>
+    <loc>https://altteulmarket.github.io/?code=186</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=185</loc>
+    <loc>https://altteulmarket.github.io/?code=185</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=259</loc>
+    <loc>https://altteulmarket.github.io/?code=259</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=641</loc>
+    <loc>https://altteulmarket.github.io/?code=641</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=270</loc>
+    <loc>https://altteulmarket.github.io/?code=270</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=567</loc>
+    <loc>https://altteulmarket.github.io/?code=567</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=396</loc>
+    <loc>https://altteulmarket.github.io/?code=396</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=284</loc>
+    <loc>https://altteulmarket.github.io/?code=284</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=194</loc>
+    <loc>https://altteulmarket.github.io/?code=194</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=859</loc>
+    <loc>https://altteulmarket.github.io/?code=859</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=115</loc>
+    <loc>https://altteulmarket.github.io/?code=115</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=425</loc>
+    <loc>https://altteulmarket.github.io/?code=425</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=565</loc>
+    <loc>https://altteulmarket.github.io/?code=565</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=322</loc>
+    <loc>https://altteulmarket.github.io/?code=322</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=577</loc>
+    <loc>https://altteulmarket.github.io/?code=577</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=642</loc>
+    <loc>https://altteulmarket.github.io/?code=642</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=198</loc>
+    <loc>https://altteulmarket.github.io/?code=198</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=291</loc>
+    <loc>https://altteulmarket.github.io/?code=291</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=238</loc>
+    <loc>https://altteulmarket.github.io/?code=238</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=557</loc>
+    <loc>https://altteulmarket.github.io/?code=557</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=528</loc>
+    <loc>https://altteulmarket.github.io/?code=528</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=725</loc>
+    <loc>https://altteulmarket.github.io/?code=725</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=944</loc>
+    <loc>https://altteulmarket.github.io/?code=944</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=167</loc>
+    <loc>https://altteulmarket.github.io/?code=167</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=387</loc>
+    <loc>https://altteulmarket.github.io/?code=387</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=302</loc>
+    <loc>https://altteulmarket.github.io/?code=302</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=726</loc>
+    <loc>https://altteulmarket.github.io/?code=726</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=727</loc>
+    <loc>https://altteulmarket.github.io/?code=727</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=058</loc>
+    <loc>https://altteulmarket.github.io/?code=058</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=860</loc>
+    <loc>https://altteulmarket.github.io/?code=860</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=260</loc>
+    <loc>https://altteulmarket.github.io/?code=260</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=521</loc>
+    <loc>https://altteulmarket.github.io/?code=521</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=294</loc>
+    <loc>https://altteulmarket.github.io/?code=294</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=386</loc>
+    <loc>https://altteulmarket.github.io/?code=386</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=299</loc>
+    <loc>https://altteulmarket.github.io/?code=299</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=303</loc>
+    <loc>https://altteulmarket.github.io/?code=303</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=728</loc>
+    <loc>https://altteulmarket.github.io/?code=728</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=261</loc>
+    <loc>https://altteulmarket.github.io/?code=261</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=894</loc>
+    <loc>https://altteulmarket.github.io/?code=894</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=346</loc>
+    <loc>https://altteulmarket.github.io/?code=346</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=239</loc>
+    <loc>https://altteulmarket.github.io/?code=239</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=323</loc>
+    <loc>https://altteulmarket.github.io/?code=323</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=730</loc>
+    <loc>https://altteulmarket.github.io/?code=730</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=187</loc>
+    <loc>https://altteulmarket.github.io/?code=187</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=240</loc>
+    <loc>https://altteulmarket.github.io/?code=240</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=526</loc>
+    <loc>https://altteulmarket.github.io/?code=526</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=729</loc>
+    <loc>https://altteulmarket.github.io/?code=729</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=556</loc>
+    <loc>https://altteulmarket.github.io/?code=556</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=539</loc>
+    <loc>https://altteulmarket.github.io/?code=539</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=643</loc>
+    <loc>https://altteulmarket.github.io/?code=643</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=665</loc>
+    <loc>https://altteulmarket.github.io/?code=665</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=087</loc>
+    <loc>https://altteulmarket.github.io/?code=087</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=580</loc>
+    <loc>https://altteulmarket.github.io/?code=580</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://harupick.github.io/?code=644</loc>
+    <loc>https://altteulmarket.github.io/?code=644</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
