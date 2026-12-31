@@ -3768,44 +3768,70 @@ def render_index(html: str, data: dict, root: Path, shelf_cache: dict | None = N
 
 
 # ---------------------------------------------------------------------------
-# sitemap.xml
+# sitemap.xml (v4.0.20 C트랙) — 실제 색인 대상 정적 HTML 전수 + 홈 `/`
+#   · 리다이렉트 전용 stub(meta refresh · robots noindex)은 제외
+#   · lastmod: 상품 페이지는 data.js 실제 확인일(updatedAt), /vs/ 는 두 상품 중 최신 확인일,
+#     guide·hub·홈은 데이터 최신 기준일(updatedAt)
+#   · v4 홈 모드에서도 이 함수로 최신 유지한다(더 이상 스킵하지 않음)
 # ---------------------------------------------------------------------------
+SITEMAP_STUB_RE = re.compile(r'http-equiv=["\']?refresh|name=["\']robots["\'][^>]*noindex|content=["\'][^"\']*noindex', re.I)
+
+
+def _sitemap_is_stub(path: Path) -> bool:
+    try:
+        head = path.read_text(encoding="utf-8", errors="ignore")[:4000]
+    except OSError:
+        return True
+    return bool(SITEMAP_STUB_RE.search(head))
+
+
 def render_sitemap(data: dict, root: Path, p_ids: set[str] | None = None) -> str:
-    lastmod = data.get("updatedAt") or ""
-    ids = p_ids if p_ids is not None else p_page_ids(root)
+    products = data.get("products", []) or []
+    dates = [str(p.get("updatedAt") or "") for p in products if p.get("updatedAt")]
+    latest = str(data.get("updatedAt") or "") or (max(dates) if dates else "")
+    by_id = {str(p.get("id")): p for p in products if p.get("id")}
+
+    def product_date(pid: str) -> str:
+        d = str((by_id.get(pid) or {}).get("updatedAt") or "")
+        return d or latest
+
     entries: list[tuple[str, str, str, str]] = [
-        ("daily", "1.0", f"{SITE}/", ""),
-        ("daily", "0.8", f"{SITE}/en/", ""),
-        ("daily", "0.8", f"{SITE}/zh/", ""),
-        ("daily", "0.8", f"{SITE}/guide/", ""),
-        ("daily", "0.8", f"{SITE}/all/", ""),
-        ("daily", "0.8", f"{SITE}/drops/", ""),   # v26.13: 가격 인하 전용 페이지
-        ("weekly", "0.8", f"{SITE}/vs/", ""),     # v26.13: 오늘의 맞대결 모아보기
+        ("daily", "1.0", f"{SITE}/", latest),
+        ("daily", "0.8", f"{SITE}/en/", latest),
+        ("daily", "0.8", f"{SITE}/zh/", latest),
+        ("daily", "0.8", f"{SITE}/guide/", latest),
+        ("daily", "0.8", f"{SITE}/all/", latest),
+        ("daily", "0.8", f"{SITE}/drops/", latest),
+        ("weekly", "0.8", f"{SITE}/vs/", latest),
+        ("weekly", "0.8", f"{SITE}/p/", latest),
     ]
     for f in sorted((root / "guide").glob("*.html")):
-        if f.name == "index.html":
+        if f.name == "index.html" or _sitemap_is_stub(f):
             continue
-        entries.append(("monthly", "0.7", f"{SITE}/guide/{f.name}", ""))
-    # v26.13: 실제 파일이 있는 /vs/<pair>.html 만 (삭제된 쌍은 파일이 없으니 자동 제외 · 404 0)
+        entries.append(("monthly", "0.7", f"{SITE}/guide/{f.name}", latest))
     for f in sorted((root / "vs").glob("*.html")):
-        if f.name == "index.html":
+        if f.name == "index.html" or _sitemap_is_stub(f):
             continue
-        entries.append(("weekly", "0.7", f"{SITE}/vs/{f.name}", ""))
-    entries.append(("weekly", "0.8", f"{SITE}/p/", ""))
-
-    listed = set()
-    for p in data["products"]:
-        if p.get("detailPage") and p["id"] in ids:
-            entries.append(("monthly", "0.7", f"{SITE}/p/{p['id']}.html", ""))
-            listed.add(f"{p['id']}.html")
+        a, _sep, b = f.stem.partition("--")
+        d = max(product_date(a), product_date(b)) if a and b else latest
+        entries.append(("weekly", "0.7", f"{SITE}/vs/{f.name}", d))
+    ids = p_ids if p_ids is not None else p_page_ids(root)
     for stem in sorted(ids):
-        if f"{stem}.html" in listed:
+        f = root / "p" / f"{stem}.html"
+        if _sitemap_is_stub(f):
             continue
-        # 실제 파일이 있으면(예: detailPage 플래그 누락) sitemap 에는 포함한다. validate 가 매핑 오류를 잡는다.
-        entries.append(("monthly", "0.7", f"{SITE}/p/{stem}.html", ""))
+        entries.append(("monthly", "0.7", f"{SITE}/p/{stem}.html", product_date(stem)))
 
-    lines = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
-    for freq, priority, loc, _ in entries:
+    seen: set[str] = set()
+    lines = [
+        '<?xml version="1.0" encoding="UTF-8"?>',
+        f'<!-- 알뜰마켓 sitemap.xml — scripts/build.py render_sitemap() 자동 생성 · 실제 색인 대상 HTML {len({e[2] for e in entries})} URL (리다이렉트 stub 제외) · 데이터 기준 {latest} (KST) -->',
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
+    ]
+    for freq, priority, loc, lastmod in entries:
+        if loc in seen:
+            continue
+        seen.add(loc)
         lines.append("  <url>")
         lines.append(f"    <loc>{loc}</loc>")
         lines.append(f"    <lastmod>{lastmod}</lastmod>")
@@ -4938,7 +4964,7 @@ def build(root: Path = ROOT, check: bool = False) -> int:
 
     sitemap_path = root / "sitemap.xml"
     sitemap_before = sitemap_path.read_text(encoding="utf-8") if sitemap_path.exists() else ""
-    sitemap_after = sitemap_before if v4 else render_sitemap(data, root)
+    sitemap_after = render_sitemap(data, root)   # v4.0.20: v4 홈 모드에서도 실제 HTML 기준으로 최신 유지
 
     guide_updates = compute_guide_updates(data, root)
     detail_updates = compute_detail_updates(data, root)
@@ -5125,7 +5151,7 @@ def build_incremental(root: Path = ROOT, full: bool = False) -> int:
 
     sitemap_path = root / "sitemap.xml"
     sitemap_before = sitemap_path.read_text(encoding="utf-8") if sitemap_path.exists() else ""
-    sitemap_after = sitemap_before if v4 else render_sitemap(data, root, p_ids=p_ids)
+    sitemap_after = render_sitemap(data, root, p_ids=p_ids)   # v4.0.20: v4 홈 모드에서도 최신 유지
     if sitemap_before != sitemap_after:
         changed.append("sitemap.xml")
         sitemap_path.write_text(sitemap_after, encoding="utf-8")

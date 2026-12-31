@@ -3637,7 +3637,8 @@ window.hpTrack = window.hpTrack || function (name, params) {
   function pcClean(v) { return String(v == null ? '' : v).replace(/\s+/g, ' ').trim(); }
   /* v4.0.15 — 카드·리스트 어디서도 장점·단점 문장을 중간에서 자르지 않고 data.js 원문 그대로 끝까지 보여 준다 */
   function pcListHTML(p, cls) {
-    var fit = pcClean(p && p.fit), con = pcClean(p && p.con);
+    /* v4.0.20 — '진짜 장점' pros(1,040종) 우선, 없으면 기존 fit 폴백 */
+    var fit = pcClean(p && (p.pros || p.fit)), con = pcClean(p && p.con);
     if (!fit && !con) return '';
     var h = '<span class="pc-list' + (cls ? ' ' + cls : '') + '">';
     if (fit) h += '<span class="pc-row pc-pro">' + PC_CHK_SVG + '<b class="pc-lbl">장점</b> <span class="pc-t">' + esc(fit) + '</span></span>';
@@ -5093,7 +5094,7 @@ window.hpTrack = window.hpTrack || function (name, params) {
     rows.push({
       label: '장점',
       cls: 'mx-row-pos',
-      html: items.map(function (p) { return '<p class="mx-p">' + esc(p.fit || '—') + '</p>'; })
+      html: items.map(function (p) { return '<p class="mx-p">' + esc(p.pros || p.fit || '—') + '</p>'; })
     });
     rows.push({
       label: '아쉬운 점',
@@ -5683,7 +5684,7 @@ window.hpTrack = window.hpTrack || function (name, params) {
         '<button type="button" class="d-cmp" data-cmp="' + esc(p.code) + '" data-name="' + esc(p.name) + '" aria-pressed="' + (on ? 'true' : 'false') + '"><span class="cmp-txt">' + (on ? '✓ 비교함에 담김' : '+ 비교함에 담기') + '</span></button>' +
         '<button type="button" class="d-wish' + (wishHas(p.code) ? ' on' : '') + '" data-wish="' + esc(p.code) + '" data-wname="' + esc(p.name) + '" aria-pressed="' + (wishHas(p.code) ? 'true' : 'false') + '" aria-label="' + wishAria(p.name, wishHas(p.code)) + '">' + HEART_SVG + '<span>찜</span></button>' +
       '</div>' +
-      '<div class="d-pro"><span class="d-pro-lbl">' + PC_CHK_SVG + '장점 · 추천 이유</span>' + (p.fit ? '<p>' + esc(p.fit).replace(/\u00b7/g, '\u2060\u00b7\u2060') + '</p>' : '<p>등록된 추천 이유가 없어요.</p>') + '</div>' +
+      '<div class="d-pro"><span class="d-pro-lbl">' + PC_CHK_SVG + '장점 · 추천 이유</span>' + ((p.pros || p.fit) ? '<p>' + esc(p.pros || p.fit).replace(/\u00b7/g, '\u2060\u00b7\u2060') + '</p>' : '<p>등록된 추천 이유가 없어요.</p>') + '</div>' +
       '<div class="d-con"><span class="d-con-lbl">' + PC_TRI_SVG + '단점 · 구매 전 참고</span>' + (p.con ? '<p>' + esc(p.con) + '</p>' : '') + (p.pass ? '<p class="d-con-pass"><b>이런 분께는 비추천</b> ' + esc(p.pass) + '</p>' : '') + '</div>' +
       '<div class="d-summary">' +
         (p.meta ? '<div class="d-block"><span class="d-lbl plain">제품 정보</span><p class="d-meta-p">' + esc(p.meta) + '</p></div>' : '') +
