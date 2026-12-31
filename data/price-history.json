@@ -4,7 +4,7 @@
   "currency": "KRW",
   "site": "https://altteulmarket.github.io",
   "source": "index.html",
-  "updatedAt": "2026-12-31T13:54:11+09:00",
+  "updatedAt": "2026-12-31T14:50:00+09:00",
   "dates": [
     "2026-12-23",
     "2026-12-24",
@@ -5288,26 +5288,6 @@
         "price": 29900,
         "reviews": 4073
       },
-      "doorrack-novalliving-3tier": {
-        "price": 46650,
-        "reviews": 11259
-      },
-      "foodbin-locknlock-brown-2": {
-        "price": 12900,
-        "reviews": 34086
-      },
-      "hanger-solve-living-20": {
-        "price": 8690,
-        "reviews": 3235
-      },
-      "slimdrawer-bonohouse-3tier-2": {
-        "price": 20200,
-        "reviews": 2509
-      },
-      "towel-cottoncloud-200g-5": {
-        "price": 21900,
-        "reviews": 52824
-      },
       "shelf-monsterrack-4tier": {
         "price": 92160,
         "reviews": 1166
@@ -5331,30 +5311,6 @@
       "bedpad-amante-fleece": {
         "price": 34230,
         "reviews": 4210
-      },
-      "mopcloth-cakecleanup-30x10": {
-        "price": 15900,
-        "reviews": 31098
-      },
-      "mop-comet-set-2": {
-        "price": 9990,
-        "reviews": 6587
-      },
-      "softener-pigeon-pinkrose-refill": {
-        "price": 8580,
-        "reviews": 150350
-      },
-      "handsoap-kekkisy-4": {
-        "price": 20810,
-        "reviews": 125686
-      },
-      "rice-ottogi-white-210x36": {
-        "price": 21810,
-        "reviews": 900896
-      },
-      "tea-tizen-kombucha-lemon-30x6": {
-        "price": 26900,
-        "reviews": 115406
       },
       "kimchi-jongga-sliced-750": {
         "price": 14500,
@@ -5380,18 +5336,6 @@
         "price": 42810,
         "reviews": 8276
       },
-      "filter-hanil-c143-3": {
-        "price": 14400,
-        "reviews": 12195
-      },
-      "towel-terryfarmer-200g-white-20": {
-        "price": 30580,
-        "reviews": 18402
-      },
-      "towel-cottoncloud-220g-deepgray-5": {
-        "price": 24450,
-        "reviews": 4564
-      },
       "hygrometer-novalliving-ml0758": {
         "price": 16580,
         "reviews": 5469
@@ -5403,30 +5347,6 @@
       "bathmat-compoliving-90x150-sky": {
         "price": 23570,
         "reviews": 1260
-      },
-      "facetowel-vape-popup-6": {
-        "price": 19400,
-        "reviews": 13409
-      },
-      "diffuser-cocodor-refill-woodie-6": {
-        "price": 18900,
-        "reviews": 85070
-      },
-      "diffuser-kundal-hinoki-4": {
-        "price": 17900,
-        "reviews": 84281
-      },
-      "diffuser-veca-aqua-2": {
-        "price": 10570,
-        "reviews": 47058
-      },
-      "diffuser-cocodor-refill-soap-200-5": {
-        "price": 10350,
-        "reviews": 24766
-      },
-      "diffuser-cocodor-blackcherry-3": {
-        "price": 45900,
-        "reviews": 21422
       },
       "bedpad-bordrae-quilted-snow": {
         "price": 20570,
@@ -5454,29 +5374,9 @@
         "price": 16550,
         "reviews": 14972
       },
-      "woolshampoo-refill-4": {
-        "price": 8650,
-        "reviews": 49731
-      },
       "moldremover-baekhwa-brush-300": {
         "price": 19900,
         "reviews": 7363
-      },
-      "gloves-livinglab-latex-m-6": {
-        "price": 12660,
-        "reviews": 40421
-      },
-      "wipes-kleenex-jumbo-70-4": {
-        "price": 15710,
-        "reviews": 19867
-      },
-      "freshener-febreze-refresh-refill-6": {
-        "price": 12870,
-        "reviews": 48894
-      },
-      "snack-ace-73x4": {
-        "price": 6840,
-        "reviews": 127090
       },
       "fuel-bullsone-shot-extreme-500": {
         "price": 26000,
@@ -5486,18 +5386,6 @@
         "price": 54840,
         "reviews": 16143
       },
-      "dishsoap-pril-greenherb-6": {
-        "price": 27400,
-        "reviews": 15011
-      },
-      "shampoo-headshoulders-cool-menthol-3": {
-        "price": 23070,
-        "reviews": 116093
-      },
-      "dehumidifier-pigeon-smgzero-18": {
-        "price": 8270,
-        "reviews": 23507
-      },
       "keyboard-cox-ck420-mech": {
         "price": 31900,
         "reviews": 18159
@@ -5505,22 +5393,6 @@
       "keyboard-logitech-k120": {
         "price": 12900,
         "reviews": 16861
-      },
-      "tea-woongjin-nurungji-500x20": {
-        "price": 14270,
-        "reviews": 39784
-      },
-      "softener-downy-white-tea-lily-1l-6": {
-        "price": 14190,
-        "reviews": 206736
-      },
-      "handsoap-ikekkitae-lemon-18l-3": {
-        "price": 25320,
-        "reviews": 47412
-      },
-      "tissue-monariza-300-12": {
-        "price": 10920,
-        "reviews": 49147
       },
       "keyboardset-qsen-mk210": {
         "price": 16050,
@@ -5554,25 +5426,9 @@
         "price": 11700,
         "reviews": 2765
       },
-      "trashbag-comet-large-100x5": {
-        "price": 10990,
-        "reviews": 40389
-      },
       "cuttingboard-doble-antibac": {
         "price": 29900,
         "reviews": 29782
-      },
-      "coffeefilter-komac-2y-100x4": {
-        "price": 8260,
-        "reviews": 22888
-      },
-      "hanger-sj-rotating-nonslip-20": {
-        "price": 6290,
-        "reviews": 2327
-      },
-      "batteries-energizer-aa-16x4": {
-        "price": 21510,
-        "reviews": 49362
       },
       "hotpack-happydays-pocket-100": {
         "price": 36150,
@@ -5582,10 +5438,6 @@
         "price": 11900,
         "reviews": 43598
       },
-      "drainstrainer-bluetrade-500": {
-        "price": 5800,
-        "reviews": 27398
-      },
       "tumbler-oslo-outback-350": {
         "price": 17500,
         "reviews": 14983
@@ -5594,49 +5446,13 @@
         "price": 21800,
         "reviews": 14105
       },
-      "hairwax-dashu-volume-curl-2": {
-        "price": 11340,
-        "reviews": 23819
-      },
-      "shavinggel-gillette-fusion-195x3": {
-        "price": 16480,
-        "reviews": 21716
-      },
-      "puppypad-tamsa-50x2": {
-        "price": 23200,
-        "reviews": 199173
-      },
-      "catsnack-temptations-mixup-75x5": {
-        "price": 12370,
-        "reviews": 86217
-      },
       "doggum-superchew-1kg": {
         "price": 22690,
         "reviews": 31906
       },
-      "marker-monami-board-red-30": {
-        "price": 6280,
-        "reviews": 10572
-      },
-      "pencilcase-campus-zip-2": {
-        "price": 15800,
-        "reviews": 8657
-      },
-      "notebook-popofancy-campus-15": {
-        "price": 9800,
-        "reviews": 8336
-      },
-      "planner-motemote-tenminit-2": {
-        "price": 6400,
-        "reviews": 6721
-      },
       "facemask-9fx-cool": {
         "price": 14310,
         "reviews": 8264
-      },
-      "band-igozin-latex-2": {
-        "price": 5700,
-        "reviews": 8087
       },
       "gloves-adidas-velcro": {
         "price": 13320,
@@ -5646,10 +5462,6 @@
         "price": 16440,
         "reviews": 6892
       },
-      "golfball-volvik-v12-12": {
-        "price": 29980,
-        "reviews": 6765
-      },
       "dumbbell-arif-octagon-18": {
         "price": 20840,
         "reviews": 5080
@@ -5657,14 +5469,6 @@
       "rollbag-cleanlab-xs-500-2": {
         "price": 9200,
         "reviews": 71931
-      },
-      "tumbler-locknlock-metro-mint-475-2": {
-        "price": 20200,
-        "reviews": 30066
-      },
-      "cable-homeplanet-usbc-2m-5": {
-        "price": 6990,
-        "reviews": 117636
       },
       "hub-iptime-h8005": {
         "price": 12900,
@@ -5674,45 +5478,13 @@
         "price": 69000,
         "reviews": 1606
       },
-      "notebook-popofancy-campus-4": {
-        "price": 11800,
-        "reviews": 7217
-      },
-      "album-madstamp-kitsch-30": {
-        "price": 12010,
-        "reviews": 4559
-      },
       "paintbynumber-playerbout-retro": {
         "price": 14400,
         "reviews": 4409
       },
-      "soysauce-haetsal-jin-500-2": {
-        "price": 7280,
-        "reviews": 158859
-      },
-      "bulgogi-gomgom-1kg-2": {
-        "price": 18980,
-        "reviews": 139627
-      },
-      "oystersauce-leekumkee-2kg-2": {
-        "price": 21650,
-        "reviews": 113463
-      },
-      "mealkit-mychef-millefeuille-2": {
-        "price": 17010,
-        "reviews": 75473
-      },
-      "doenjang-chungjungwon-1kg-2": {
-        "price": 11300,
-        "reviews": 72270
-      },
       "kimchi-jongga-chonggak-5kg": {
         "price": 24750,
         "reviews": 73078
-      },
-      "mask-mima-kf94-adult-5": {
-        "price": 21090,
-        "reviews": 25465
       },
       "protein-flymil-choco-630": {
         "price": 25530,
@@ -5741,10 +5513,6 @@
       "waterproofpouch-sinji-ipx8-black": {
         "price": 15900,
         "reviews": 3110
-      },
-      "wristguard-zamst-wraplab-2": {
-        "price": 22350,
-        "reviews": 6030
       },
       "socks-roji-color-mid-10": {
         "price": 8200,
@@ -5794,41 +5562,9 @@
         "price": 9800,
         "reviews": 22651
       },
-      "cream-medifill-melanon-3": {
-        "price": 18180,
-        "reviews": 41510
-      },
-      "cleansingoil-tiss-deepoff-4": {
-        "price": 15540,
-        "reviews": 64829
-      },
-      "suncream-roundlab-dokdo-2": {
-        "price": 13990,
-        "reviews": 6767
-      },
-      "bodywash-dermab-peach-3": {
-        "price": 24900,
-        "reviews": 7773
-      },
-      "dogsnack-goodday-300x3": {
-        "price": 15720,
-        "reviews": 30462
-      },
-      "dogsnack-chamjoeun-pouch-20": {
-        "price": 12950,
-        "reviews": 17635
-      },
       "dogfood-now-adult-2kg": {
         "price": 29550,
         "reviews": 26608
-      },
-      "dogfood-naturallab-joint-5": {
-        "price": 48300,
-        "reviews": 19904
-      },
-      "dogpad-nomargin-50x3": {
-        "price": 32360,
-        "reviews": 126423
       },
       "whistle-everlast-electronic": {
         "price": 20340,
@@ -5850,10 +5586,6 @@
         "price": 28250,
         "reviews": 2206
       },
-      "powerstrip-aidgeong-4000w-7m": {
-        "price": 48240,
-        "reviews": 1890
-      },
       "earbuds-britz-tws7": {
         "price": 32900,
         "reviews": 4730
@@ -5866,10 +5598,6 @@
         "price": 19900,
         "reviews": 5305
       },
-      "tumbler-locknlock-pop-2": {
-        "price": 14900,
-        "reviews": 14245
-      },
       "mug-stanley-togo-354": {
         "price": 31490,
         "reviews": 7565
@@ -5878,21 +5606,9 @@
         "price": 57960,
         "reviews": 3727
       },
-      "rice-yangban-brown-30": {
-        "price": 19490,
-        "reviews": 83169
-      },
-      "milk-yonsei-white-900x3": {
-        "price": 4440,
-        "reviews": 48858
-      },
       "vacuum-chaison-platinum9": {
         "price": 163000,
         "reviews": 1512
-      },
-      "scrubber-comet-bubble-24": {
-        "price": 9560,
-        "reviews": 2337
       },
       "carbonmat-caboni-largeking": {
         "price": 227920,
@@ -5905,14 +5621,6 @@
       "toothbrushsterilizer-oa-purepro": {
         "price": 23800,
         "reviews": 1483
-      },
-      "catcan-sajo-loveit-160x24": {
-        "price": 19260,
-        "reviews": 46158
-      },
-      "soda-narangd-zero-245x60": {
-        "price": 16200,
-        "reviews": 251973
       },
       "joycon-hssw506-orange-lime": {
         "price": 24900,
