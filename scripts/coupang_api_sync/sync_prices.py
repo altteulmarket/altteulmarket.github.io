@@ -317,6 +317,35 @@ def record_price_history(
     return result
 
 
+def stage_worktree_changes(repo_root: Path, *, timeout_sec: float = 120.0) -> dict[str, Any]:
+    """CI(in-place) 실행이 만든 모든 변경을 git 인덱스에 올린다(워크플로 커밋 단계 보완).
+
+    2026-12-31 cron 52917979807 실패: 워크플로 커밋 단계가 `git add` 하는 경로(data.js·reports·
+    price-history·drops) 밖의 파일(data/products.json·/p/·/guide/·/vs/·catalog 등)이 build.py에서
+    바뀌면 `git pull --rebase`가 "unstaged changes"로 실패해 갱신이 푸시되지 않는다.
+    워크플로 파일은 수정할 수 없어(권한 403) 스크립트가 마지막에 `git add -A`로 남은 변경까지
+    인덱스에 올려 이 실패를 막는다. git 저장소가 아니면 조용히 건너뛴다(단위 테스트·임시 폴더).
+    """
+    root = Path(repo_root)
+    if not (root / ".git").exists():
+        return {"staged": False, "reason": "not_a_git_repo"}
+    try:
+        proc = subprocess.run(
+            ["git", "add", "-A"],
+            cwd=str(root),
+            capture_output=True,
+            text=True,
+            timeout=timeout_sec,
+        )
+    except (OSError, subprocess.SubprocessError) as exc:
+        return {"staged": False, "reason": f"git_error: {type(exc).__name__}: {exc}"}
+    return {
+        "staged": proc.returncode == 0,
+        "returncode": proc.returncode,
+        "stderr": (proc.stderr or "")[-200:],
+    }
+
+
 def run_site_build(repo_root: Path, *, timeout_sec: float = 600.0) -> dict[str, Any]:
     """price-history 변경 후 build.py를 실행해 /drops/ 등 정적 페이지를 재생성한다.
 
@@ -2833,6 +2862,14 @@ def main(
     )
     _write_reports(report_dir, report)
     _print_final_summary(report)
+    # CI(in-place): build.py·미러링이 만든 경로 밖 파일까지 스테이징해 워크플로의 git pull --rebase 실패를 막는다.
+    if cfg.in_place:
+        stage_res = stage_worktree_changes(data_path.parent)
+        if not stage_res.get("staged") and stage_res.get("reason") != "not_a_git_repo":
+            print(
+                f"[coupang-sync] 경고: 변경 스테이징 실패 — {stage_res.get('reason')} "
+                f"{stage_res.get('stderr', '')}".rstrip()
+            )
     return 0
 
 

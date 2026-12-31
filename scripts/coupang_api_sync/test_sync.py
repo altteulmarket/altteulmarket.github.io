@@ -21,6 +21,7 @@ import json
 import logging
 import os
 import re
+import subprocess
 import sys
 import tempfile
 import unittest
@@ -2617,6 +2618,39 @@ class TestDocsAndWorkflow(unittest.TestCase):
         self.assertIn("****1234", out)
         self.assertNotIn(ACCESS_KEY, out)
         self.assertNotIn(SECRET_KEY, out)
+
+
+class TestStageWorktreeChanges(unittest.TestCase):
+    """2026-12-31 cron 52917979807: 커밋 단계의 unstaged changes 실패 방지용 스테이징."""
+
+    def test_non_git_dir_is_skipped_quietly(self):
+        with tempfile.TemporaryDirectory() as td:
+            res = sp.stage_worktree_changes(Path(td))
+            self.assertFalse(res["staged"])
+            self.assertEqual(res["reason"], "not_a_git_repo")
+
+    def test_git_repo_stages_all_changes(self):
+        with tempfile.TemporaryDirectory() as td:
+            root = Path(td)
+            subprocess.run(["git", "init", "-q"], cwd=td, check=True)
+            subprocess.run(["git", "config", "user.email", "t@example.com"], cwd=td, check=True)
+            subprocess.run(["git", "config", "user.name", "t"], cwd=td, check=True)
+            (root / "tracked.txt").write_text("a", encoding="utf-8")
+            subprocess.run(["git", "add", "tracked.txt"], cwd=td, check=True)
+            subprocess.run(["git", "commit", "-q", "-m", "init"], cwd=td, check=True)
+            # 워크플로 git add 경로 밖에서 생기는 변경(미러링·build 산출물)을 흉내낸다
+            (root / "tracked.txt").write_text("b", encoding="utf-8")
+            (root / "data").mkdir()
+            (root / "data" / "products.json").write_text("{}", encoding="utf-8")
+            res = sp.stage_worktree_changes(root)
+            self.assertTrue(res["staged"])
+            status = subprocess.run(
+                ["git", "status", "--porcelain"], cwd=td, capture_output=True, text=True, check=True
+            ).stdout
+            self.assertNotIn(" M ", status)  # unstaged 없음
+            self.assertNotIn("?? ", status)  # untracked 없음
+            self.assertIn("M  tracked.txt", status)
+            self.assertIn("A  data/products.json", status)
 
 
 if __name__ == "__main__":
