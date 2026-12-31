@@ -1,10 +1,10 @@
 {
   "version": 1,
   "updatedAt": "2026-12-31",
-  "count": 142,
+  "count": 257,
   "readyCount": 0,
-  "heldCount": 46,
-  "appliedCount": 96,
+  "heldCount": 83,
+  "appliedCount": 174,
   "proposals": [
     {
       "code": "147",
@@ -5684,6 +5684,4606 @@
       "reason_code": null,
       "applied": true,
       "applied_at": "2026-12-31T10:22:19+09:00",
+      "applied_date": "2026-12-31"
+    },
+    {
+      "code": "334",
+      "id": "hairdye-miseenscene-hellobubble-4",
+      "name": "미쟝센 헬로 버블 염색제, 8MB매트브라운, 4개",
+      "status": "held_review_required",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "8194799546",
+      "match_method": "product_id",
+      "current": {
+        "price": 29460,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 200705
+      },
+      "proposed": {
+        "price": 9800,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 200705
+      },
+      "observation": {
+        "price": 9800,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "8194799546",
+        "productName": "미쟝센 헬로 버블 염색제"
+      },
+      "price_diff": -19660,
+      "reason": "가격 급변 가드: 29,460원 → 9,800원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "reason_code": "price_jump",
+      "applied": false,
+      "applied_at": null,
+      "applied_date": null
+    },
+    {
+      "code": "335",
+      "id": "shampoo-kerasys-perfume-980x15",
+      "name": "케라시스 퍼퓸 샴푸 러블리 앤 로맨틱향, 980ml, 15개",
+      "status": "held_review_required",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "7151994731",
+      "match_method": "product_id",
+      "current": {
+        "price": 78600,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 138617
+      },
+      "proposed": {
+        "price": 17850,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 138617
+      },
+      "observation": {
+        "price": 17850,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "7151994731",
+        "productName": "케라시스 퍼퓸 샴푸 러블리 앤 로맨틱향"
+      },
+      "price_diff": -60750,
+      "reason": "가격 급변 가드: 78,600원 → 17,850원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "reason_code": "price_jump",
+      "applied": false,
+      "applied_at": null,
+      "applied_date": null
+    },
+    {
+      "code": "338",
+      "id": "hairwax-dashu-volume-curl-2",
+      "name": "다슈 데일리 볼륨 업 컬크림, 150ml, 2개",
+      "status": "applied",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "6802099036",
+      "match_method": "product_id",
+      "current": {
+        "price": 18500,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 23819
+      },
+      "proposed": {
+        "price": 11340,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 23819
+      },
+      "observation": {
+        "price": 11340,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "6802099036",
+        "productName": "다슈 데일리 볼륨 업 컬크림"
+      },
+      "price_diff": -7160,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T11:49:03+09:00",
+      "applied_date": "2026-12-31"
+    },
+    {
+      "code": "339",
+      "id": "pact-abouttone-blurpowder-6",
+      "name": "어바웃톤 블러 파우더 팩트 9g, 1.5 쿨페어, 6개",
+      "status": "held_review_required",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "6144566515",
+      "match_method": "product_id",
+      "current": {
+        "price": 48310,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 26398
+      },
+      "proposed": {
+        "price": 14900,
+        "date": "2026-12-31",
+        "rocket": 0,
+        "soldout": 0,
+        "reviews": 26398
+      },
+      "observation": {
+        "price": 14900,
+        "rocket": false,
+        "soldout": null,
+        "reviews": null,
+        "productId": "6144566515",
+        "productName": "어바웃톤 블러 파우더 팩트 9g"
+      },
+      "price_diff": -33410,
+      "reason": "가격 급변 가드: 48,310원 → 14,900원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "reason_code": "price_jump",
+      "applied": false,
+      "applied_at": null,
+      "applied_date": null
+    },
+    {
+      "code": "340",
+      "id": "bodylotion-milkbaobab-500x3",
+      "name": "밀크바오밥 바디로션 화이트머스크향, 500ml, 3개",
+      "status": "held_review_required",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "6169097183",
+      "match_method": "product_id",
+      "current": {
+        "price": 29400,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 24171
+      },
+      "proposed": {
+        "price": 9800,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 24171
+      },
+      "observation": {
+        "price": 9800,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "6169097183",
+        "productName": "밀크바오밥 바디로션 화이트 머스크향"
+      },
+      "price_diff": -19600,
+      "reason": "가격 급변 가드: 29,400원 → 9,800원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "reason_code": "price_jump",
+      "applied": false,
+      "applied_at": null,
+      "applied_date": null
+    },
+    {
+      "code": "342",
+      "id": "shavinggel-gillette-fusion-195x3",
+      "name": "질레트 퓨젼 하이드라 센서티브 스킨 쉐이빙 젤, 195g, 3개",
+      "status": "applied",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "8830570034",
+      "match_method": "product_id",
+      "current": {
+        "price": 16060,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 21716
+      },
+      "proposed": {
+        "price": 16480,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 21716
+      },
+      "observation": {
+        "price": 16480,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "8830570034",
+        "productName": "질레트 퓨젼 하이드라 센서티브 스킨 쉐이빙 젤"
+      },
+      "price_diff": 420,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T11:49:03+09:00",
+      "applied_date": "2026-12-31"
+    },
+    {
+      "code": "345",
+      "id": "puppypad-tamsa-50x2",
+      "name": "탐사 실속형 배변패드, 50개입, 2개",
+      "status": "applied",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "7299719601",
+      "match_method": "product_id",
+      "current": {
+        "price": 17440,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 199173
+      },
+      "proposed": {
+        "price": 23200,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 199173
+      },
+      "observation": {
+        "price": 23200,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "7299719601",
+        "productName": "탐사 실속형 배변패드"
+      },
+      "price_diff": 5760,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T11:49:03+09:00",
+      "applied_date": "2026-12-31"
+    },
+    {
+      "code": "346",
+      "id": "catsnack-temptations-mixup-75x5",
+      "name": "템테이션 고양이 믹스업 스낵, 혼합맛(닭고기/연어/체다치즈), 75g, 5개",
+      "status": "applied",
+      "change_type": "unchanged",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "6810269534",
+      "match_method": "product_id",
+      "current": {
+        "price": 12370,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 86217
+      },
+      "proposed": {
+        "price": 12370,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 86217
+      },
+      "observation": {
+        "price": 12370,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "6810269534",
+        "productName": "템테이션 고양이 믹스업 스낵"
+      },
+      "price_diff": 0,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T11:49:03+09:00",
+      "applied_date": "2026-12-31"
+    },
+    {
+      "code": "351",
+      "id": "dogtreat-sujee-beefslice-70x15",
+      "name": "더주스 수제의여왕 반려견을 위한 바른레시피 간식, 소고기슬라이스, 70g, 15개",
+      "status": "held_review_required",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "8595572766",
+      "match_method": "product_id",
+      "current": {
+        "price": 22000,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 42198
+      },
+      "proposed": {
+        "price": 9000,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 42198
+      },
+      "observation": {
+        "price": 9000,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "8595572766",
+        "productName": "더주스 수제의여왕 반려견을 위한 바른레시피 간식"
+      },
+      "price_diff": -13000,
+      "reason": "가격 급변 가드: 22,000원 → 9,000원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "reason_code": "price_jump",
+      "applied": false,
+      "applied_at": null,
+      "applied_date": null
+    },
+    {
+      "code": "355",
+      "id": "doggum-superchew-1kg",
+      "name": "슈퍼츄 강아지 일킬로그램 가득담은 껌, 혼합맛(오리/우유), 1kg, 1개",
+      "status": "applied",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "8135359063",
+      "match_method": "product_id",
+      "current": {
+        "price": 18210,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 31906
+      },
+      "proposed": {
+        "price": 22690,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 31906
+      },
+      "observation": {
+        "price": 22690,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "8135359063",
+        "productName": "슈퍼츄 강아지 일킬로그램 가득담은 껌"
+      },
+      "price_diff": 4480,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T11:49:03+09:00",
+      "applied_date": "2026-12-31"
+    },
+    {
+      "code": "360",
+      "id": "marker-monami-board-red-30",
+      "name": "모나미 보드마카, 적색, 30개",
+      "status": "applied",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "1740133590",
+      "match_method": "product_id",
+      "current": {
+        "price": 11460,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 10572
+      },
+      "proposed": {
+        "price": 6280,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 10572
+      },
+      "observation": {
+        "price": 6280,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "1740133590",
+        "productName": "모나미 보드마카-B"
+      },
+      "price_diff": -5180,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T11:49:03+09:00",
+      "applied_date": "2026-12-31"
+    },
+    {
+      "code": "361",
+      "id": "pencilcase-campus-zip-2",
+      "name": "캠퍼스 왕지퍼 펜파우치, 네이비, 2개",
+      "status": "applied",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "95881081",
+      "match_method": "product_id",
+      "current": {
+        "price": 14910,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 8657
+      },
+      "proposed": {
+        "price": 15800,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 8657
+      },
+      "observation": {
+        "price": 15800,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "95881081",
+        "productName": "캠퍼스 왕지퍼 펜파우치"
+      },
+      "price_diff": 890,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T11:49:03+09:00",
+      "applied_date": "2026-12-31"
+    },
+    {
+      "code": "362",
+      "id": "notebook-popofancy-campus-15",
+      "name": "포포팬시 캠퍼스 노트 3, 블랙, 15개",
+      "status": "applied",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "7225193399",
+      "match_method": "product_id",
+      "current": {
+        "price": 12150,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 8336
+      },
+      "proposed": {
+        "price": 9800,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 8336
+      },
+      "observation": {
+        "price": 9800,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "7225193399",
+        "productName": "포포팬시 캠퍼스 노트 3"
+      },
+      "price_diff": -2350,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T11:49:03+09:00",
+      "applied_date": "2026-12-31"
+    },
+    {
+      "code": "365",
+      "id": "planner-motemote-tenminit-2",
+      "name": "모트모트 텐미닛 플래너 100DAYS, 샤인피치, 2개",
+      "status": "applied",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "1431728237",
+      "match_method": "product_id",
+      "current": {
+        "price": 12340,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 6721
+      },
+      "proposed": {
+        "price": 6400,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 6721
+      },
+      "observation": {
+        "price": 6400,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "1431728237",
+        "productName": "모트모트 텐미닛 플래너 100days 노트"
+      },
+      "price_diff": -5940,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T11:49:03+09:00",
+      "applied_date": "2026-12-31"
+    },
+    {
+      "code": "366",
+      "id": "facemask-blackyak-cool-3",
+      "name": "블랙야크워크웨어 안면 햇빛가리개 쿨 흡한속건 스포츠 마스크, 블랙, 3개",
+      "status": "held_review_required",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "7507760932",
+      "match_method": "product_id",
+      "current": {
+        "price": 16870,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 10022
+      },
+      "proposed": {
+        "price": 6420,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 10022
+      },
+      "observation": {
+        "price": 6420,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "7507760932",
+        "productName": "블랙야크워크웨어 안면 햇빛가리개 쿨 흡한속건 스포츠 마스크"
+      },
+      "price_diff": -10450,
+      "reason": "가격 급변 가드: 16,870원 → 6,420원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "reason_code": "price_jump",
+      "applied": false,
+      "applied_at": null,
+      "applied_date": null
+    },
+    {
+      "code": "367",
+      "id": "socks-puma-cushion-10sets",
+      "name": "푸마 남성용 이중쿠션 단목 양말 5족 세트, 그레이, 10세트",
+      "status": "held_review_required",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "1395650506",
+      "match_method": "product_id",
+      "current": {
+        "price": 88760,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 9134
+      },
+      "proposed": {
+        "price": 19450,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 9134
+      },
+      "observation": {
+        "price": 19450,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "1395650506",
+        "productName": "푸마 남성용 이중쿠션 단목 양말 5족 세트"
+      },
+      "price_diff": -69310,
+      "reason": "가격 급변 가드: 88,760원 → 19,450원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "reason_code": "price_jump",
+      "applied": false,
+      "applied_at": null,
+      "applied_date": null
+    },
+    {
+      "code": "368",
+      "id": "capguard-cleanhat-10x2",
+      "name": "클린햇 땀 흡수 오염 방지 캡가드 10p, 화이트, 2세트",
+      "status": "held_review_required",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "8371726378",
+      "match_method": "product_id",
+      "current": {
+        "price": 9740,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 8335
+      },
+      "proposed": {
+        "price": 25380,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 8335
+      },
+      "observation": {
+        "price": 25380,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "8371726378",
+        "productName": "클린햇 땀 흡수 오염 방지 캡가드 10p"
+      },
+      "price_diff": 15640,
+      "reason": "가격 급변 가드: 9,740원 → 25,380원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "reason_code": "price_jump",
+      "applied": false,
+      "applied_at": null,
+      "applied_date": null
+    },
+    {
+      "code": "369",
+      "id": "facemask-9fx-cool",
+      "name": "나인에프엑스 스포츠 쿨마스크 썸머 페이스가드, 트로피칼 레드, 1개",
+      "status": "applied",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "227558249",
+      "match_method": "product_id",
+      "current": {
+        "price": 14300,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 8264
+      },
+      "proposed": {
+        "price": 14310,
+        "date": "2026-12-31",
+        "rocket": 0,
+        "soldout": 0,
+        "reviews": 8264
+      },
+      "observation": {
+        "price": 14310,
+        "rocket": false,
+        "soldout": null,
+        "reviews": null,
+        "productId": "227558249",
+        "productName": "나인에프엑스 스포츠 쿨마스크 썸머 페이스가드"
+      },
+      "price_diff": 10,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T11:49:03+09:00",
+      "applied_date": "2026-12-31"
+    },
+    {
+      "code": "370",
+      "id": "band-igozin-latex-2",
+      "name": "이고진 더쎈 라텍스밴드, 핑크, 2개",
+      "status": "applied",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "8508121103",
+      "match_method": "product_id",
+      "current": {
+        "price": 5300,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 8087
+      },
+      "proposed": {
+        "price": 5700,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 8087
+      },
+      "observation": {
+        "price": 5700,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "8508121103",
+        "productName": "이고진 더쎈 라텍스밴드"
+      },
+      "price_diff": 400,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T11:49:03+09:00",
+      "applied_date": "2026-12-31"
+    },
+    {
+      "code": "371",
+      "id": "gloves-adidas-velcro",
+      "name": "아디다스피트니스 에센셜 벨크로 헬스장갑, 화이트, 1개",
+      "status": "applied",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "8508622987",
+      "match_method": "product_id",
+      "current": {
+        "price": 11980,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 7429
+      },
+      "proposed": {
+        "price": 13320,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 7429
+      },
+      "observation": {
+        "price": 13320,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "8508622987",
+        "productName": "아디다스피트니스 에센셜 벨크로 헬스 장갑"
+      },
+      "price_diff": 1340,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T11:49:03+09:00",
+      "applied_date": "2026-12-31"
+    },
+    {
+      "code": "372",
+      "id": "yogamat-arif-nbr",
+      "name": "아리프 NBR 요가매트, 오션틸, 1개",
+      "status": "applied",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "275970916",
+      "match_method": "product_id",
+      "current": {
+        "price": 13540,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 6892
+      },
+      "proposed": {
+        "price": 16440,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 6892
+      },
+      "observation": {
+        "price": 16440,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "275970916",
+        "productName": "아리프 NBR 요가매트"
+      },
+      "price_diff": 2900,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T11:49:03+09:00",
+      "applied_date": "2026-12-31"
+    },
+    {
+      "code": "373",
+      "id": "golfball-volvik-v12-12",
+      "name": "볼빅 골프공 하이퍼 소닉 V12 소프트 트랙 360도 고반발 3피스, 옐로우(레드라인), 12개입, 1개",
+      "status": "applied",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "8886103970",
+      "match_method": "product_id",
+      "current": {
+        "price": 29080,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 6765
+      },
+      "proposed": {
+        "price": 29980,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 6765
+      },
+      "observation": {
+        "price": 29980,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "8886103970",
+        "productName": "볼빅 골프공 하이퍼 소닉 V12 소프트 트랙 360도 고반발 3피스"
+      },
+      "price_diff": 900,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T11:49:03+09:00",
+      "applied_date": "2026-12-31"
+    },
+    {
+      "code": "375",
+      "id": "yogablock-daehan-eva-8",
+      "name": "대한 아이부터 함께쓰는 EVA 요가블럭 필라테스 스트레칭 폼블럭, 퍼플, 8개",
+      "status": "held_review_required",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "8128780805",
+      "match_method": "product_id",
+      "current": {
+        "price": 24100,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 6368
+      },
+      "proposed": {
+        "price": 5000,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 6368
+      },
+      "observation": {
+        "price": 5000,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "8128780805",
+        "productName": "대한 아이부터 성인까지 함께쓰는 EVA 요가 필라테스 스트레칭 폼블럭"
+      },
+      "price_diff": -19100,
+      "reason": "가격 급변 가드: 24,100원 → 5,000원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "reason_code": "price_jump",
+      "applied": false,
+      "applied_at": null,
+      "applied_date": null
+    },
+    {
+      "code": "376",
+      "id": "dumbbell-arif-octagon-18",
+      "name": "아리프 다이나믹 옥타곤 아령, 18kg, 1개",
+      "status": "applied",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "177200988",
+      "match_method": "product_id",
+      "current": {
+        "price": 28640,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 5080
+      },
+      "proposed": {
+        "price": 20840,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 5080
+      },
+      "observation": {
+        "price": 20840,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "177200988",
+        "productName": "아리프 다이나믹 옥타곤 아령"
+      },
+      "price_diff": -7800,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T11:49:03+09:00",
+      "applied_date": "2026-12-31"
+    },
+    {
+      "code": "378",
+      "id": "banana-sumifru-12x3",
+      "name": "스미후루 감숙왕 바나나, 1.2kg 내외, 3개",
+      "status": "held_review_required",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "119171021",
+      "match_method": "product_id",
+      "current": {
+        "price": 12660,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 291830
+      },
+      "proposed": {
+        "price": 4760,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 291830
+      },
+      "observation": {
+        "price": 4760,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "119171021",
+        "productName": "스미후루 감숙왕 바나나"
+      },
+      "price_diff": -7900,
+      "reason": "가격 급변 가드: 12,660원 → 4,760원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "reason_code": "price_jump",
+      "applied": false,
+      "applied_at": null,
+      "applied_date": null
+    },
+    {
+      "code": "382",
+      "id": "almond-blue-diamond-unsweet-40",
+      "name": "아몬드브리즈 언스위트, 950ml, 40개",
+      "status": "held_review_required",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "329389373",
+      "match_method": "product_id",
+      "current": {
+        "price": 105800,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 182955
+      },
+      "proposed": {
+        "price": 28510,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 182955
+      },
+      "observation": {
+        "price": 28510,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "329389373",
+        "productName": "아몬드브리즈 언스위트"
+      },
+      "price_diff": -77290,
+      "reason": "가격 급변 가드: 105,800원 → 28,510원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "reason_code": "price_jump",
+      "applied": false,
+      "applied_at": null,
+      "applied_date": null
+    },
+    {
+      "code": "385",
+      "id": "noodle-ottogi-somyeon-3x3",
+      "name": "오뚜기옛날 국수 소면, 3kg, 3개",
+      "status": "held_review_required",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "1258985",
+      "match_method": "product_id",
+      "current": {
+        "price": 24600,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 149077
+      },
+      "proposed": {
+        "price": 8600,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 149077
+      },
+      "observation": {
+        "price": 8600,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "1258985",
+        "productName": "오뚜기옛날 국수 소면"
+      },
+      "price_diff": -16000,
+      "reason": "가격 급변 가드: 24,600원 → 8,600원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "reason_code": "price_jump",
+      "applied": false,
+      "applied_at": null,
+      "applied_date": null
+    },
+    {
+      "code": "389",
+      "id": "rollbag-cleanlab-xs-500-2",
+      "name": "크린랩 롤백 17cm x 25cm, 미니(XS), 500개입, 2개",
+      "status": "applied",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "7825654282",
+      "match_method": "product_id",
+      "current": {
+        "price": 9360,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 71931
+      },
+      "proposed": {
+        "price": 9200,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 71931
+      },
+      "observation": {
+        "price": 9200,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "7825654282",
+        "productName": "크린랩 롤백 17cm x 25cm, 미니(XS), 500개입, 2개"
+      },
+      "price_diff": -160,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T11:49:03+09:00",
+      "applied_date": "2026-12-31"
+    },
+    {
+      "code": "390",
+      "id": "wrap-glad-pressseal-21-6",
+      "name": "글래드 프레스앤씰 매직랩, 21.6m, 6개",
+      "status": "held_review_required",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "9445273260",
+      "match_method": "product_id",
+      "current": {
+        "price": 42010,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 55357
+      },
+      "proposed": {
+        "price": 9150,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 55357
+      },
+      "observation": {
+        "price": 9150,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "9445273260",
+        "productName": "글래드 프레스앤씰 매직랩 일반형"
+      },
+      "price_diff": -32860,
+      "reason": "가격 급변 가드: 42,010원 → 9,150원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "reason_code": "price_jump",
+      "applied": false,
+      "applied_at": null,
+      "applied_date": null
+    },
+    {
+      "code": "391",
+      "id": "tumbler-locknlock-metro-mint-475-2",
+      "name": "락앤락 메트로 밀폐 머그 텀블러 LHC4263, 민트, 475ml, 2개",
+      "status": "applied",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "8338838849",
+      "match_method": "product_id",
+      "current": {
+        "price": 33800,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 30066
+      },
+      "proposed": {
+        "price": 20200,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 30066
+      },
+      "observation": {
+        "price": 20200,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "8338838849",
+        "productName": "락앤락 메트로 밀폐 머그 텀블러 LHC4263"
+      },
+      "price_diff": -13600,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T11:49:03+09:00",
+      "applied_date": "2026-12-31"
+    },
+    {
+      "code": "393",
+      "id": "zipperbag-program-xl-10",
+      "name": "프로그 더블 지퍼백, 특대(XL), 8개입, 10개",
+      "status": "held_review_required",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "2041243750",
+      "match_method": "product_id",
+      "current": {
+        "price": 24000,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 11515
+      },
+      "proposed": {
+        "price": 2800,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 11515
+      },
+      "observation": {
+        "price": 2800,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "2041243750",
+        "productName": "프로그 더블 지퍼백"
+      },
+      "price_diff": -21200,
+      "reason": "가격 급변 가드: 24,000원 → 2,800원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "reason_code": "price_jump",
+      "applied": false,
+      "applied_at": null,
+      "applied_date": null
+    },
+    {
+      "code": "396",
+      "id": "cable-homeplanet-usbc-2m-5",
+      "name": "홈플래닛 패브릭 고속충전케이블 C타입, 2m, 혼합색상, 5개",
+      "status": "applied",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "1628632801",
+      "match_method": "product_id",
+      "current": {
+        "price": 7990,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 117636
+      },
+      "proposed": {
+        "price": 6990,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 117636
+      },
+      "observation": {
+        "price": 6990,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "1628632801",
+        "productName": "홈플래닛 패브릭 고속충전케이블 C타입"
+      },
+      "price_diff": -1000,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T11:49:03+09:00",
+      "applied_date": "2026-12-31"
+    },
+    {
+      "code": "401",
+      "id": "hub-iptime-h8005",
+      "name": "ipTIME 5포트 스위칭 허브, H8005, 1개",
+      "status": "applied",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "8527100141",
+      "match_method": "product_id",
+      "current": {
+        "price": 12560,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 3521
+      },
+      "proposed": {
+        "price": 12900,
+        "date": "2026-12-31",
+        "rocket": 0,
+        "soldout": 0,
+        "reviews": 3521
+      },
+      "observation": {
+        "price": 12900,
+        "rocket": false,
+        "soldout": null,
+        "reviews": null,
+        "productId": "8527100141",
+        "productName": "ipTIME 5포트 스위칭 허브"
+      },
+      "price_diff": 340,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T11:49:03+09:00",
+      "applied_date": "2026-12-31"
+    },
+    {
+      "code": "403",
+      "id": "speaker-ashton-at1000k",
+      "name": "애쉬톤 북쉘프 앰프내장형 스피커, AT-1000K, Black",
+      "status": "applied",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "6441624878",
+      "match_method": "product_id",
+      "current": {
+        "price": 65500,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 1606
+      },
+      "proposed": {
+        "price": 69000,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 1606
+      },
+      "observation": {
+        "price": 69000,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "6441624878",
+        "productName": "애쉬톤 북쉘프 앰프내장형 스피커"
+      },
+      "price_diff": 3500,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T11:49:03+09:00",
+      "applied_date": "2026-12-31"
+    },
+    {
+      "code": "404",
+      "id": "laminatingfilm-loadmail-a4-400",
+      "name": "로드메일코리아 고급형 코팅필름 코팅지 100mic, A4, 400개",
+      "status": "held_review_required",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "346720292",
+      "match_method": "product_id",
+      "current": {
+        "price": 30240,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 19853
+      },
+      "proposed": {
+        "price": 7980,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 19853
+      },
+      "observation": {
+        "price": 7980,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "346720292",
+        "productName": "로드메일코리아 고급형 코팅필름 코팅지 100mic"
+      },
+      "price_diff": -22260,
+      "reason": "가격 급변 가드: 30,240원 → 7,980원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "reason_code": "price_jump",
+      "applied": false,
+      "applied_at": null,
+      "applied_date": null
+    },
+    {
+      "code": "406",
+      "id": "marker-monami-round-black-72",
+      "name": "모나미 둥근닙 유성매직, 흑색, 72개입",
+      "status": "held_review_required",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "1270666605",
+      "match_method": "product_id",
+      "current": {
+        "price": 38940,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 8583
+      },
+      "proposed": {
+        "price": 7240,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 8583
+      },
+      "observation": {
+        "price": 7240,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "1270666605",
+        "productName": "모나미 둥근 닙 유성매직"
+      },
+      "price_diff": -31700,
+      "reason": "가격 급변 가드: 38,940원 → 7,240원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "reason_code": "price_jump",
+      "applied": false,
+      "applied_at": null,
+      "applied_date": null
+    },
+    {
+      "code": "407",
+      "id": "notebook-popofancy-campus-4",
+      "name": "포포팬시 3000 캠퍼스 스프링 노트, 네이비, 4개",
+      "status": "applied",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "6690356169",
+      "match_method": "product_id",
+      "current": {
+        "price": 10550,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 7217
+      },
+      "proposed": {
+        "price": 11800,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 7217
+      },
+      "observation": {
+        "price": 11800,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "6690356169",
+        "productName": "포포팬시 3000 캠퍼스 스프링 노트"
+      },
+      "price_diff": 1250,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T11:49:03+09:00",
+      "applied_date": "2026-12-31"
+    },
+    {
+      "code": "408",
+      "id": "stationeryset-sanrio-mymelody-4",
+      "name": "산리오 케이스 문구세트, 마이멜로디, 4개",
+      "status": "held_review_required",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "7567982798",
+      "match_method": "product_id",
+      "current": {
+        "price": 9600,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 7086
+      },
+      "proposed": {
+        "price": 3500,
+        "date": "2026-12-31",
+        "rocket": 0,
+        "soldout": 0,
+        "reviews": 7086
+      },
+      "observation": {
+        "price": 3500,
+        "rocket": false,
+        "soldout": null,
+        "reviews": null,
+        "productId": "7567982798",
+        "productName": "산리오 케이스 문구세트"
+      },
+      "price_diff": -6100,
+      "reason": "가격 급변 가드: 9,600원 → 3,500원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "reason_code": "price_jump",
+      "applied": false,
+      "applied_at": null,
+      "applied_date": null
+    },
+    {
+      "code": "409",
+      "id": "pencil-tukobi-triangle-b-144",
+      "name": "투코비 코마 삼각 그립 교정연필 B 세트 TC-P02, 혼합색상, 144개",
+      "status": "held_review_required",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "8880483319",
+      "match_method": "product_id",
+      "current": {
+        "price": 35560,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 6647
+      },
+      "proposed": {
+        "price": 5000,
+        "date": "2026-12-31",
+        "rocket": 0,
+        "soldout": 0,
+        "reviews": 6647
+      },
+      "observation": {
+        "price": 5000,
+        "rocket": false,
+        "soldout": null,
+        "reviews": null,
+        "productId": "8880483319",
+        "productName": "투코비 코마 삼각 그립 교정연필 B 세트 TC-P02"
+      },
+      "price_diff": -30560,
+      "reason": "가격 급변 가드: 35,560원 → 5,000원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "reason_code": "price_jump",
+      "applied": false,
+      "applied_at": null,
+      "applied_date": null
+    },
+    {
+      "code": "411",
+      "id": "album-madstamp-kitsch-30",
+      "name": "매드스탬프 키치 포토앨범 프로, 화이트, 30매",
+      "status": "applied",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "6676290126",
+      "match_method": "product_id",
+      "current": {
+        "price": 11380,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 4559
+      },
+      "proposed": {
+        "price": 12010,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 4559
+      },
+      "observation": {
+        "price": 12010,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "6676290126",
+        "productName": "매드스탬프 키치 포토앨범 프로"
+      },
+      "price_diff": 630,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T11:49:03+09:00",
+      "applied_date": "2026-12-31"
+    },
+    {
+      "code": "413",
+      "id": "paintbynumber-playerbout-retro",
+      "name": "플레이어바웃 DIY 명화 그리기 세트 40 x 50 cm, 레트로 모먼트, 1개",
+      "status": "applied",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "8405273773",
+      "match_method": "product_id",
+      "current": {
+        "price": 11510,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 4409
+      },
+      "proposed": {
+        "price": 14400,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 4409
+      },
+      "observation": {
+        "price": 14400,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "8405273773",
+        "productName": "플레이어바웃 DIY 명화 그리기 세트 40 x 50 cm"
+      },
+      "price_diff": 2890,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T11:49:03+09:00",
+      "applied_date": "2026-12-31"
+    },
+    {
+      "code": "414",
+      "id": "pencil-staedtler-925-15-3",
+      "name": "스테들러 제도 샤프 블랙 925-15, 0.7mm, 3개",
+      "status": "held_review_required",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "1268157972",
+      "match_method": "product_id",
+      "current": {
+        "price": 8920,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 3391
+      },
+      "proposed": {
+        "price": 27460,
+        "date": "2026-12-31",
+        "rocket": 0,
+        "soldout": 0,
+        "reviews": 3391
+      },
+      "observation": {
+        "price": 27460,
+        "rocket": false,
+        "soldout": null,
+        "reviews": null,
+        "productId": "1268157972",
+        "productName": "스테들러 제도 샤프 블랙 925-15"
+      },
+      "price_diff": 18540,
+      "reason": "가격 급변 가드: 8,920원 → 27,460원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "reason_code": "price_jump",
+      "applied": false,
+      "applied_at": null,
+      "applied_date": null
+    },
+    {
+      "code": "418",
+      "id": "cabbage-albae-gi-5",
+      "name": "국내산 알배기, 1개입, 5개",
+      "status": "held_review_required",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "2233944989",
+      "match_method": "product_id",
+      "current": {
+        "price": 9410,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 405273
+      },
+      "proposed": {
+        "price": 1960,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 405273
+      },
+      "observation": {
+        "price": 1960,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "2233944989",
+        "productName": "국내산 알배기"
+      },
+      "price_diff": -7450,
+      "reason": "가격 급변 가드: 9,410원 → 1,960원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "reason_code": "price_jump",
+      "applied": false,
+      "applied_at": null,
+      "applied_date": null
+    },
+    {
+      "code": "420",
+      "id": "soysauce-haetsal-jin-500-2",
+      "name": "햇살담은 두번 달여 더 진한 진간장, 500ml, 2개",
+      "status": "applied",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "6988712167",
+      "match_method": "product_id",
+      "current": {
+        "price": 5010,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 158859
+      },
+      "proposed": {
+        "price": 7280,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 158859
+      },
+      "observation": {
+        "price": 7280,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "6988712167",
+        "productName": "햇살담은 두번달여 더 진한 진간장"
+      },
+      "price_diff": 2270,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T11:49:03+09:00",
+      "applied_date": "2026-12-31"
+    },
+    {
+      "code": "421",
+      "id": "sikhye-neurin-1l-12",
+      "name": "느린부엌 식혜, 1L, 12개",
+      "status": "held_review_required",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "159350344",
+      "match_method": "product_id",
+      "current": {
+        "price": 34210,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 147778
+      },
+      "proposed": {
+        "price": 9900,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 147778
+      },
+      "observation": {
+        "price": 9900,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "159350344",
+        "productName": "느린부엌 식혜"
+      },
+      "price_diff": -24310,
+      "reason": "가격 급변 가드: 34,210원 → 9,900원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "reason_code": "price_jump",
+      "applied": false,
+      "applied_at": null,
+      "applied_date": null
+    },
+    {
+      "code": "422",
+      "id": "tuna-dongwon-chili-250-36",
+      "name": "동원 고추 참치, 250g, 36개",
+      "status": "held_review_required",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "1145100301",
+      "match_method": "product_id",
+      "current": {
+        "price": 117860,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 145451
+      },
+      "proposed": {
+        "price": 5130,
+        "date": "2026-12-31",
+        "rocket": 0,
+        "soldout": 0,
+        "reviews": 145451
+      },
+      "observation": {
+        "price": 5130,
+        "rocket": false,
+        "soldout": null,
+        "reviews": null,
+        "productId": "1145100301",
+        "productName": "동원 고추 참치"
+      },
+      "price_diff": -112730,
+      "reason": "가격 급변 가드: 117,860원 → 5,130원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "reason_code": "price_jump",
+      "applied": false,
+      "applied_at": null,
+      "applied_date": null
+    },
+    {
+      "code": "423",
+      "id": "apple-gosan-15kg-4",
+      "name": "고산지 재배 당도선별 사과, 1.5kg(중과), 4봉",
+      "status": "held_review_required",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "1298620713",
+      "match_method": "product_id",
+      "current": {
+        "price": 51200,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 142344
+      },
+      "proposed": {
+        "price": 12890,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 142344
+      },
+      "observation": {
+        "price": 12890,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "1298620713",
+        "productName": "고산지 재배 당도선별 사과"
+      },
+      "price_diff": -38310,
+      "reason": "가격 급변 가드: 51,200원 → 12,890원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "reason_code": "price_jump",
+      "applied": false,
+      "applied_at": null,
+      "applied_date": null
+    },
+    {
+      "code": "424",
+      "id": "bulgogi-gomgom-1kg-2",
+      "name": "곰곰 양념 소불고기 (냉장), 1kg, 2개",
+      "status": "applied",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "1104348748",
+      "match_method": "product_id",
+      "current": {
+        "price": 28900,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 139627
+      },
+      "proposed": {
+        "price": 18980,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 139627
+      },
+      "observation": {
+        "price": 18980,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "1104348748",
+        "productName": "곰곰 양념 소불고기 (냉장)"
+      },
+      "price_diff": -9920,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T11:49:03+09:00",
+      "applied_date": "2026-12-31"
+    },
+    {
+      "code": "425",
+      "id": "oystersauce-leekumkee-2kg-2",
+      "name": "이금기 팬더 굴소스 파우치, 2kg, 2개",
+      "status": "applied",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "8202544905",
+      "match_method": "product_id",
+      "current": {
+        "price": 19800,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 113463
+      },
+      "proposed": {
+        "price": 21650,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 113463
+      },
+      "observation": {
+        "price": 21650,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "8202544905",
+        "productName": "이금기 팬더 굴소스 파우치"
+      },
+      "price_diff": 1850,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T11:49:03+09:00",
+      "applied_date": "2026-12-31"
+    },
+    {
+      "code": "426",
+      "id": "mealkit-mychef-millefeuille-2",
+      "name": "MYCHEF 밀푀유나베 & 칼국수 밀키트 2~3인분, 1.05kg, 2개",
+      "status": "applied",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "293421715",
+      "match_method": "product_id",
+      "current": {
+        "price": 33520,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 75473
+      },
+      "proposed": {
+        "price": 17010,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 75473
+      },
+      "observation": {
+        "price": 17010,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "293421715",
+        "productName": "MYCHEF 밀푀유나베 & 칼국수 밀키트 2~3인분"
+      },
+      "price_diff": -16510,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T11:49:03+09:00",
+      "applied_date": "2026-12-31"
+    },
+    {
+      "code": "427",
+      "id": "doenjang-chungjungwon-1kg-2",
+      "name": "청정원순창 재래식 생된장, 1kg, 2개",
+      "status": "applied",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "8254864471",
+      "match_method": "product_id",
+      "current": {
+        "price": 9660,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 72270
+      },
+      "proposed": {
+        "price": 11300,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 72270
+      },
+      "observation": {
+        "price": 11300,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "8254864471",
+        "productName": "청정원순창 재래식 생된장"
+      },
+      "price_diff": 1640,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T11:49:03+09:00",
+      "applied_date": "2026-12-31"
+    },
+    {
+      "code": "429",
+      "id": "kimchi-jongga-chonggak-5kg",
+      "name": "종가 총각김치, 5kg, 1개",
+      "status": "applied",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "5140279812",
+      "match_method": "product_id",
+      "current": {
+        "price": 42670,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 73078
+      },
+      "proposed": {
+        "price": 24750,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 73078
+      },
+      "observation": {
+        "price": 24750,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "5140279812",
+        "productName": "[로켓프레시] 종가 총각김치"
+      },
+      "price_diff": -17920,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T11:49:03+09:00",
+      "applied_date": "2026-12-31"
+    },
+    {
+      "code": "430",
+      "id": "mask-mima-kf94-adult-5",
+      "name": "미마 보건용 마스크 성인용 KF94, 10개입, 5개, 흰색",
+      "status": "applied",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "6579070527",
+      "match_method": "product_id",
+      "current": {
+        "price": 31450,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 25465
+      },
+      "proposed": {
+        "price": 21090,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 25465
+      },
+      "observation": {
+        "price": 21090,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "6579070527",
+        "productName": "미마 보건용 마스크 성인용 KF94, 10개입, 3개, 흰색"
+      },
+      "price_diff": -10360,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T11:49:03+09:00",
+      "applied_date": "2026-12-31"
+    },
+    {
+      "code": "432",
+      "id": "protein-flymil-choco-630",
+      "name": "플라이밀 초코 고단백 쉐이크, 630g, 1개",
+      "status": "applied",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "7473190074",
+      "match_method": "product_id",
+      "current": {
+        "price": 25780,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 5038
+      },
+      "proposed": {
+        "price": 25530,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 5038
+      },
+      "observation": {
+        "price": 25530,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "7473190074",
+        "productName": "플라이밀 초코 고단백 쉐이크"
+      },
+      "price_diff": -250,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T11:49:03+09:00",
+      "applied_date": "2026-12-31"
+    },
+    {
+      "code": "433",
+      "id": "toothbrushsterilizer-homeplanet-uvc",
+      "name": "홈플래닛 UVC-LED 충전식 휴대용 칫솔살균기 (자석 탈착 벽걸이 거치대 포함), MR-UVC01",
+      "status": "applied",
+      "change_type": "unchanged",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "2249810933",
+      "match_method": "product_id",
+      "current": {
+        "price": 13200,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 3760
+      },
+      "proposed": {
+        "price": 13200,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 3760
+      },
+      "observation": {
+        "price": 13200,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "2249810933",
+        "productName": "홈플래닛 UVC-LED 충전식 휴대용 칫솔살균기 (자석 탈착 벽걸이 거치대 포함)"
+      },
+      "price_diff": 0,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T11:49:03+09:00",
+      "applied_date": "2026-12-31"
+    },
+    {
+      "code": "435",
+      "id": "carheadrest-mayton-brown-4",
+      "name": "메이튼 차량용 프리미엄 목쿠션, 브라운, 4개",
+      "status": "held_review_required",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "1292198221",
+      "match_method": "product_id",
+      "current": {
+        "price": 22500,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 12033
+      },
+      "proposed": {
+        "price": 10240,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 12033
+      },
+      "observation": {
+        "price": 10240,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "1292198221",
+        "productName": "메이튼 차량용 프리미엄 목쿠션"
+      },
+      "price_diff": -12260,
+      "reason": "가격 급변 가드: 22,500원 → 10,240원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "reason_code": "price_jump",
+      "applied": false,
+      "applied_at": null,
+      "applied_date": null
+    },
+    {
+      "code": "438",
+      "id": "waterwax-bullsone-hybrid-600",
+      "name": "불스원 하이브리드 물왁스, 600ml, 1개",
+      "status": "applied",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "209472308",
+      "match_method": "product_id",
+      "current": {
+        "price": 4830,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 9976
+      },
+      "proposed": {
+        "price": 4250,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 9976
+      },
+      "observation": {
+        "price": 4250,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "209472308",
+        "productName": "불스원 하이브리드 물왁스"
+      },
+      "price_diff": -580,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T11:49:03+09:00",
+      "applied_date": "2026-12-31"
+    },
+    {
+      "code": "441",
+      "id": "steeringcover-todd-silicon-black",
+      "name": "토드 실리콘 파워핸들, 블랙",
+      "status": "applied",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "6523619421",
+      "match_method": "product_id",
+      "current": {
+        "price": 8020,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 6855
+      },
+      "proposed": {
+        "price": 12000,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 6855
+      },
+      "observation": {
+        "price": 12000,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "6523619421",
+        "productName": "토드 실리콘 파워핸들"
+      },
+      "price_diff": 3980,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T11:49:03+09:00",
+      "applied_date": "2026-12-31"
+    },
+    {
+      "code": "442",
+      "id": "kickboard-mikou-kids-led",
+      "name": "미코우 아동용 접이식 발광 킥보드, 쿨스토리, 1개",
+      "status": "applied",
+      "change_type": "unchanged",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "24092628",
+      "match_method": "product_id",
+      "current": {
+        "price": 31900,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 5595
+      },
+      "proposed": {
+        "price": 31900,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 5595
+      },
+      "observation": {
+        "price": 31900,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "24092628",
+        "productName": "미코우 아동용 접이식 발광 킥보드"
+      },
+      "price_diff": 0,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T11:49:03+09:00",
+      "applied_date": "2026-12-31"
+    },
+    {
+      "code": "443",
+      "id": "backpack-nike-brasilia-mini",
+      "name": "나이키 브라질리아 JDL 미니 백팩 DR6091-017",
+      "status": "applied",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "7048515849",
+      "match_method": "product_id",
+      "current": {
+        "price": 38220,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 3339
+      },
+      "proposed": {
+        "price": 20500,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 3339
+      },
+      "observation": {
+        "price": 20500,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "7048515849",
+        "productName": "나이키 브라질리아 JDL 미니 백팩 DR6091-017"
+      },
+      "price_diff": -17720,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T11:49:03+09:00",
+      "applied_date": "2026-12-31"
+    },
+    {
+      "code": "444",
+      "id": "waterproofpouch-sinji-ipx8-black",
+      "name": "신지모루 IPX8 다용도 수납 에어쿠션 스마트폰 방수팩, 블랙, 1개",
+      "status": "applied",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "7330566805",
+      "match_method": "product_id",
+      "current": {
+        "price": 11900,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 3110
+      },
+      "proposed": {
+        "price": 15900,
+        "date": "2026-12-31",
+        "rocket": 0,
+        "soldout": 0,
+        "reviews": 3110
+      },
+      "observation": {
+        "price": 15900,
+        "rocket": false,
+        "soldout": null,
+        "reviews": null,
+        "productId": "7330566805",
+        "productName": "신지모루 IPX8 다용도 수납 에어쿠션 스마트폰 방수팩"
+      },
+      "price_diff": 4000,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T11:49:03+09:00",
+      "applied_date": "2026-12-31"
+    },
+    {
+      "code": "447",
+      "id": "wristguard-zamst-wraplab-2",
+      "name": "잠스트 리스트 랩 손목 보호대, 2개, 블랙",
+      "status": "applied",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "8582585099",
+      "match_method": "product_id",
+      "current": {
+        "price": 39920,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 6030
+      },
+      "proposed": {
+        "price": 22350,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 6030
+      },
+      "observation": {
+        "price": 22350,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "8582585099",
+        "productName": "잠스트 리스트 랩 손목보호대"
+      },
+      "price_diff": -17570,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T11:49:03+09:00",
+      "applied_date": "2026-12-31"
+    },
+    {
+      "code": "451",
+      "id": "socks-roji-color-mid-10",
+      "name": "ROJI 여성용 컬러 중목 양말 10종 세트",
+      "status": "applied",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "6036627254",
+      "match_method": "product_id",
+      "current": {
+        "price": 9460,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 11147
+      },
+      "proposed": {
+        "price": 8200,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 11147
+      },
+      "observation": {
+        "price": 8200,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "6036627254",
+        "productName": "ROJI 여성용 컬러 중목 양말 10종 세트"
+      },
+      "price_diff": -1260,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T11:49:03+09:00",
+      "applied_date": "2026-12-31"
+    },
+    {
+      "code": "456",
+      "id": "hairtie-cheonsasonyeo-elastic",
+      "name": "천사소녀 여성용 엘라스틱 무지 머리끈",
+      "status": "applied",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "7973255737",
+      "match_method": "product_id",
+      "current": {
+        "price": 4500,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 6854
+      },
+      "proposed": {
+        "price": 4410,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 6854
+      },
+      "observation": {
+        "price": 4410,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "7973255737",
+        "productName": "천사소녀 여성용 엘라스틱 무지 머리끈"
+      },
+      "price_diff": -90,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T11:49:03+09:00",
+      "applied_date": "2026-12-31"
+    },
+    {
+      "code": "459",
+      "id": "socks-dubalro-golji-mid-10",
+      "name": "두발로 여성용 감성 골지 중목 양말 10켤레",
+      "status": "applied",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "205024924",
+      "match_method": "product_id",
+      "current": {
+        "price": 9300,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 6579
+      },
+      "proposed": {
+        "price": 10900,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 6579
+      },
+      "observation": {
+        "price": 10900,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "205024924",
+        "productName": "두발로 여성용 감성 골지 중목 양말 10켤레"
+      },
+      "price_diff": 1600,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T11:49:03+09:00",
+      "applied_date": "2026-12-31"
+    },
+    {
+      "code": "460",
+      "id": "neckwarmer-tightend-hoodie",
+      "name": "타이트엔드 후디 기모 넥워머, 블랙",
+      "status": "applied",
+      "change_type": "unchanged",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "153709569",
+      "match_method": "product_id",
+      "current": {
+        "price": 9900,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 6221
+      },
+      "proposed": {
+        "price": 9900,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 6221
+      },
+      "observation": {
+        "price": 9900,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "153709569",
+        "productName": "타이트엔드 후디 기모 넥워머"
+      },
+      "price_diff": 0,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T11:49:03+09:00",
+      "applied_date": "2026-12-31"
+    },
+    {
+      "code": "461",
+      "id": "lintremover-deluce-sflt303",
+      "name": "델루체 보풀제거기, 화이트, SF-LT303",
+      "status": "applied",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "6398027106",
+      "match_method": "product_id",
+      "current": {
+        "price": 10900,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 12349
+      },
+      "proposed": {
+        "price": 11400,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 12349
+      },
+      "observation": {
+        "price": 11400,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "6398027106",
+        "productName": "델루체 보풀제거기, 화이트, SF-LT303"
+      },
+      "price_diff": 500,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T11:49:03+09:00",
+      "applied_date": "2026-12-31"
+    },
+    {
+      "code": "462",
+      "id": "lintremover-blauwpungt-blplr101",
+      "name": "블라우풍트 무선 충전식 6중날 대용량 보풀제거기, BLP-LR101, 혼합색상",
+      "status": "applied",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "7699345653",
+      "match_method": "product_id",
+      "current": {
+        "price": 15900,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 1873
+      },
+      "proposed": {
+        "price": 18500,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 1873
+      },
+      "observation": {
+        "price": 18500,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "7699345653",
+        "productName": "블라우풍트 무선 충전식 6중날 대용량 보풀제거기"
+      },
+      "price_diff": 2600,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T11:49:03+09:00",
+      "applied_date": "2026-12-31"
+    },
+    {
+      "code": "463",
+      "id": "iron-tefal-fv2839k0",
+      "name": "테팔 익스프레스 스팀다리미, FV2839K0, 화이트 + 블루",
+      "status": "applied",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "6100213284",
+      "match_method": "product_id",
+      "current": {
+        "price": 37560,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 1554
+      },
+      "proposed": {
+        "price": 38900,
+        "date": "2026-12-31",
+        "rocket": 0,
+        "soldout": 0,
+        "reviews": 1554
+      },
+      "observation": {
+        "price": 38900,
+        "rocket": false,
+        "soldout": null,
+        "reviews": null,
+        "productId": "6100213284",
+        "productName": "테팔 익스프레스 스팀다리미"
+      },
+      "price_diff": 1340,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T11:49:03+09:00",
+      "applied_date": "2026-12-31"
+    },
+    {
+      "code": "464",
+      "id": "ricecooker-calobowl-cream",
+      "name": "칼로볼 전자레인지 저당밥솥 자취생 저칼로리 밥솥, 크림, 1개",
+      "status": "applied",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "7503367956",
+      "match_method": "product_id",
+      "current": {
+        "price": 43300,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 2630
+      },
+      "proposed": {
+        "price": 45500,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 2630
+      },
+      "observation": {
+        "price": 45500,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "7503367956",
+        "productName": "칼로볼 네이처그린라이프 전자레인지 저당밥솥 국산 다이어트 찜기 BOWL-0001, 버터옐로우, 1개"
+      },
+      "price_diff": 2200,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T11:49:03+09:00",
+      "applied_date": "2026-12-31"
+    },
+    {
+      "code": "466",
+      "id": "hairstyler-yesbeauty-yb3000",
+      "name": "예스뷰티 가정용 매직기 긴머리용, YB-3000",
+      "status": "applied",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "257669005",
+      "match_method": "product_id",
+      "current": {
+        "price": 31210,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 1253
+      },
+      "proposed": {
+        "price": 34000,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 1253
+      },
+      "observation": {
+        "price": 34000,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "257669005",
+        "productName": "예스뷰티 가정용 매직기 긴머리용"
+      },
+      "price_diff": 2790,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T11:49:03+09:00",
+      "applied_date": "2026-12-31"
+    },
+    {
+      "code": "467",
+      "id": "shaverhead-philips-sh50",
+      "name": "필립스 면도기 시리즈 5000 쉐이빙 헤드 교체용 면도기날, SH50, 혼합 색상, 1개",
+      "status": "applied",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "1291560738",
+      "match_method": "product_id",
+      "current": {
+        "price": 32000,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 3339
+      },
+      "proposed": {
+        "price": 30610,
+        "date": "2026-12-31",
+        "rocket": 0,
+        "soldout": 0,
+        "reviews": 3339
+      },
+      "observation": {
+        "price": 30610,
+        "rocket": false,
+        "soldout": null,
+        "reviews": null,
+        "productId": "1291560738",
+        "productName": "필립스 면도기 시리즈 5000 쉐이빙 헤드 교체용 면도기날"
+      },
+      "price_diff": -1390,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T11:49:03+09:00",
+      "applied_date": "2026-12-31"
+    },
+    {
+      "code": "468",
+      "id": "shampoo-kerasys-elegance-4",
+      "name": "케라시스 퍼퓸 샴푸 엘레강스 앤 센슈얼, 980ml, 4개",
+      "status": "held_review_required",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "2220387",
+      "match_method": "product_id",
+      "current": {
+        "price": 22200,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 36400
+      },
+      "proposed": {
+        "price": 6700,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 36400
+      },
+      "observation": {
+        "price": 6700,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "2220387",
+        "productName": "케라시스 퍼퓸 샴푸 엘레강스 앤 센슈얼"
+      },
+      "price_diff": -15500,
+      "reason": "가격 급변 가드: 22,200원 → 6,700원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "reason_code": "price_jump",
+      "applied": false,
+      "applied_at": null,
+      "applied_date": null
+    },
+    {
+      "code": "469",
+      "id": "conditioner-kerasys-damage-4",
+      "name": "케라시스 데미지 클리닉 단백질 컨디셔너, 980ml, 4개",
+      "status": "held_review_required",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "6523610496",
+      "match_method": "product_id",
+      "current": {
+        "price": 19480,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 37203
+      },
+      "proposed": {
+        "price": 6150,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 37203
+      },
+      "observation": {
+        "price": 6150,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "6523610496",
+        "productName": "케라시스 데미지 클리닉 단백질 컨디셔너"
+      },
+      "price_diff": -13330,
+      "reason": "가격 급변 가드: 19,480원 → 6,150원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "reason_code": "price_jump",
+      "applied": false,
+      "applied_at": null,
+      "applied_date": null
+    },
+    {
+      "code": "471",
+      "id": "lipbalm-vaseline-grapefruit",
+      "name": "바세린 립 테라피 컬러 케어 립밤, 고져스 그레이프프룻, 4.2g, 1개",
+      "status": "applied",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "6330577378",
+      "match_method": "product_id",
+      "current": {
+        "price": 5100,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 35797
+      },
+      "proposed": {
+        "price": 6200,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 35797
+      },
+      "observation": {
+        "price": 6200,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "6330577378",
+        "productName": "바세린 립 테라피 컬러 케어 립밤"
+      },
+      "price_diff": 1100,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T11:49:03+09:00",
+      "applied_date": "2026-12-31"
+    },
+    {
+      "code": "472",
+      "id": "cushion-agetwenty-21-3",
+      "name": "에이지투웨니스 시그니처 에센스 커버 팩트 인텐스 케이스 1p + 리필 14g 2p, 21호, 3개",
+      "status": "held_review_required",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "9165805224",
+      "match_method": "product_id",
+      "current": {
+        "price": 71570,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 57955
+      },
+      "proposed": {
+        "price": 24910,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 57955
+      },
+      "observation": {
+        "price": 24910,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "9165805224",
+        "productName": "에이지투웨니스 시그니처 에센스 커버 팩트 인텐스 케이스 1p + 리필 14g 2p"
+      },
+      "price_diff": -46660,
+      "reason": "가격 급변 가드: 71,570원 → 24,910원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "reason_code": "price_jump",
+      "applied": false,
+      "applied_at": null,
+      "applied_date": null
+    },
+    {
+      "code": "474",
+      "id": "gelpolish-jellojello-jc09",
+      "name": "젤로젤로 프리미엄 젤 폴리쉬, JC-09 트루레드, 10ml, 1개",
+      "status": "applied",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "8213767478",
+      "match_method": "product_id",
+      "current": {
+        "price": 8380,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 22651
+      },
+      "proposed": {
+        "price": 9800,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 22651
+      },
+      "observation": {
+        "price": 9800,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "8213767478",
+        "productName": "젤로젤로 프리미엄 젤 폴리쉬"
+      },
+      "price_diff": 1420,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T11:49:03+09:00",
+      "applied_date": "2026-12-31"
+    },
+    {
+      "code": "475",
+      "id": "cream-medifill-melanon-3",
+      "name": "메디필 멜라논 엑스 크림, 30ml, 3개",
+      "status": "applied",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "7694655931",
+      "match_method": "product_id",
+      "current": {
+        "price": 24700,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 41510
+      },
+      "proposed": {
+        "price": 18180,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 41510
+      },
+      "observation": {
+        "price": 18180,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "7694655931",
+        "productName": "메디필 멜라논 엑스 크림"
+      },
+      "price_diff": -6520,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T11:49:03+09:00",
+      "applied_date": "2026-12-31"
+    },
+    {
+      "code": "476",
+      "id": "cleansingoil-tiss-deepoff-4",
+      "name": "티스 딥 오프 클렌징 오일, 280ml, 4개",
+      "status": "applied",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "8209850103",
+      "match_method": "product_id",
+      "current": {
+        "price": 29840,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 64829
+      },
+      "proposed": {
+        "price": 15540,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 64829
+      },
+      "observation": {
+        "price": 15540,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "8209850103",
+        "productName": "티스 딥 오프 클렌징 오일"
+      },
+      "price_diff": -14300,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T11:49:03+09:00",
+      "applied_date": "2026-12-31"
+    },
+    {
+      "code": "477",
+      "id": "suncream-roundlab-dokdo-2",
+      "name": "라운드랩 1025 독도 선크림 SPF 50+ PA++++, 50ml, 2개",
+      "status": "applied",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "6598003859",
+      "match_method": "product_id",
+      "current": {
+        "price": 25520,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 6767
+      },
+      "proposed": {
+        "price": 13990,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 6767
+      },
+      "observation": {
+        "price": 13990,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "6598003859",
+        "productName": "라운드랩 1025 독도 선크림 SPF 50+ PA++++"
+      },
+      "price_diff": -11530,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T11:49:03+09:00",
+      "applied_date": "2026-12-31"
+    },
+    {
+      "code": "479",
+      "id": "bodywash-dermab-peach-3",
+      "name": "더마비 데일리 모이스처 바디워시 프레쉬 피치향, 1L, 3개",
+      "status": "applied",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "6348132855",
+      "match_method": "product_id",
+      "current": {
+        "price": 34800,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 7773
+      },
+      "proposed": {
+        "price": 24900,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 7773
+      },
+      "observation": {
+        "price": 24900,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "6348132855",
+        "productName": "더마비 데일리 모이스처 바디워시 프레쉬 피치향"
+      },
+      "price_diff": -9900,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T11:49:03+09:00",
+      "applied_date": "2026-12-31"
+    },
+    {
+      "code": "480",
+      "id": "dogsnack-goodday-300x3",
+      "name": "굿데이 강아지 반려견을 위한 건강레시피 간식, 혼합맛(비프/야채), 300g, 3개",
+      "status": "applied",
+      "change_type": "unchanged",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "193972205",
+      "match_method": "product_id",
+      "current": {
+        "price": 15720,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 30462
+      },
+      "proposed": {
+        "price": 15720,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 30462
+      },
+      "observation": {
+        "price": 15720,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "193972205",
+        "productName": "굿데이 강아지 반려견을 위한 건강레시피 간식"
+      },
+      "price_diff": 0,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T11:49:03+09:00",
+      "applied_date": "2026-12-31"
+    },
+    {
+      "code": "481",
+      "id": "dogsnack-chamjoeun-pouch-20",
+      "name": "참좋은간식 애견보양식 파우치, 혼합맛(삼계/북어), 80g, 20개",
+      "status": "applied",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "5191514983",
+      "match_method": "product_id",
+      "current": {
+        "price": 13260,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 17635
+      },
+      "proposed": {
+        "price": 12950,
+        "date": "2026-12-31",
+        "rocket": 0,
+        "soldout": 0,
+        "reviews": 17635
+      },
+      "observation": {
+        "price": 12950,
+        "rocket": false,
+        "soldout": null,
+        "reviews": null,
+        "productId": "5191514983",
+        "productName": "참좋은간식 애견보양식 파우치"
+      },
+      "price_diff": -310,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T11:49:03+09:00",
+      "applied_date": "2026-12-31"
+    },
+    {
+      "code": "483",
+      "id": "dogfood-ramudali-2x6",
+      "name": "라무달리 전연령 강아지 금동 건식사료, 가수분해연어, 2kg, 6개",
+      "status": "held_review_required",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "1550850914",
+      "match_method": "product_id",
+      "current": {
+        "price": 77300,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 39046
+      },
+      "proposed": {
+        "price": 28400,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 39046
+      },
+      "observation": {
+        "price": 28400,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "1550850914",
+        "productName": "라무달리 전연령 강아지 금동 건식사료"
+      },
+      "price_diff": -48900,
+      "reason": "가격 급변 가드: 77,300원 → 28,400원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "reason_code": "price_jump",
+      "applied": false,
+      "applied_at": null,
+      "applied_date": null
+    },
+    {
+      "code": "484",
+      "id": "dogfood-now-adult-2kg",
+      "name": "now 어덜트 강아지 그레인프리 스몰브리드 건식사료, 칠면조, 2kg, 1개",
+      "status": "applied",
+      "change_type": "unchanged",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "8596108828",
+      "match_method": "product_id",
+      "current": {
+        "price": 29550,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 26608
+      },
+      "proposed": {
+        "price": 29550,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 26608
+      },
+      "observation": {
+        "price": 29550,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "8596108828",
+        "productName": "now 어덜트 강아지 그레인프리 스몰브리드 건식사료"
+      },
+      "price_diff": 0,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T11:49:03+09:00",
+      "applied_date": "2026-12-31"
+    },
+    {
+      "code": "485",
+      "id": "dogfood-naturallab-joint-5",
+      "name": "네츄럴랩 강아지 케어 유기농 기능성 사료, 관절+눈건강, 2.5kg, 2개",
+      "status": "applied",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "5696057697",
+      "match_method": "product_id",
+      "current": {
+        "price": 45360,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 19904
+      },
+      "proposed": {
+        "price": 48300,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 19904
+      },
+      "observation": {
+        "price": 48300,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "5696057697",
+        "productName": "네츄럴랩 강아지 케어 유기농 기능성 사료"
+      },
+      "price_diff": 2940,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T11:49:03+09:00",
+      "applied_date": "2026-12-31"
+    },
+    {
+      "code": "486",
+      "id": "dogpad-nomargin-50x3",
+      "name": "노마진 반려견 배변패드, 50개입, 3개",
+      "status": "applied",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "206038267",
+      "match_method": "product_id",
+      "current": {
+        "price": 39850,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 126423
+      },
+      "proposed": {
+        "price": 32360,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 126423
+      },
+      "observation": {
+        "price": 32360,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "206038267",
+        "productName": "노마진 반려견 배변패드"
+      },
+      "price_diff": -7490,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T11:49:03+09:00",
+      "applied_date": "2026-12-31"
+    },
+    {
+      "code": "489",
+      "id": "catsnack-dongwon-moist-60",
+      "name": "동원뉴트리플랜 고양이 모이스트루 습식 간식, 혼합맛(참치/닭고기), 80g, 60개",
+      "status": "held_review_required",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "187620492",
+      "match_method": "product_id",
+      "current": {
+        "price": 33000,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 29918
+      },
+      "proposed": {
+        "price": 8900,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 29918
+      },
+      "observation": {
+        "price": 8900,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "187620492",
+        "productName": "동원뉴트리플랜 고양이 모이스트루 습식 간식"
+      },
+      "price_diff": -24100,
+      "reason": "가격 급변 가드: 33,000원 → 8,900원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "reason_code": "price_jump",
+      "applied": false,
+      "applied_at": null,
+      "applied_date": null
+    },
+    {
+      "code": "490",
+      "id": "catfood-harim-diet-85",
+      "name": "하림펫푸드밥이보약 고양이 기능성 사료, 다이어트, 8.5kg, 1개",
+      "status": "held_review_required",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "7912980214",
+      "match_method": "product_id",
+      "current": {
+        "price": 71190,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 59931
+      },
+      "proposed": {
+        "price": 31410,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 59931
+      },
+      "observation": {
+        "price": 31410,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "7912980214",
+        "productName": "하림펫푸드밥이보약 고양이 기능성 사료"
+      },
+      "price_diff": -39780,
+      "reason": "가격 급변 가드: 71,190원 → 31,410원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "reason_code": "price_jump",
+      "applied": false,
+      "applied_at": null,
+      "applied_date": null
+    },
+    {
+      "code": "495",
+      "id": "pencilsharpener-pokemon-6",
+      "name": "포켓몬스터 아동 자동 연필깎이, 랜덤 발송, 6개",
+      "status": "held_review_required",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "57642705",
+      "match_method": "product_id",
+      "current": {
+        "price": 35580,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 1500
+      },
+      "proposed": {
+        "price": 7000,
+        "date": "2026-12-31",
+        "rocket": 0,
+        "soldout": 0,
+        "reviews": 1500
+      },
+      "observation": {
+        "price": 7000,
+        "rocket": false,
+        "soldout": null,
+        "reviews": null,
+        "productId": "57642705",
+        "productName": "포켓몬스터 아동 자동 연필깎이"
+      },
+      "price_diff": -28580,
+      "reason": "가격 급변 가드: 35,580원 → 7,000원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "reason_code": "price_jump",
+      "applied": false,
+      "applied_at": null,
+      "applied_date": null
+    },
+    {
+      "code": "497",
+      "id": "grip-spottler-dual-6",
+      "name": "스포틀러 실리콘 듀얼 악력기, 그레이, 6개",
+      "status": "held_review_required",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "7351139897",
+      "match_method": "product_id",
+      "current": {
+        "price": 23620,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 1408
+      },
+      "proposed": {
+        "price": 5900,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 1408
+      },
+      "observation": {
+        "price": 5900,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "7351139897",
+        "productName": "스포틀러 실리콘 듀얼 악력기"
+      },
+      "price_diff": -17720,
+      "reason": "가격 급변 가드: 23,620원 → 5,900원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "reason_code": "price_jump",
+      "applied": false,
+      "applied_at": null,
+      "applied_date": null
+    },
+    {
+      "code": "498",
+      "id": "whistle-everlast-electronic",
+      "name": "에버라스트 전자 휘슬, 오렌지, 1개",
+      "status": "applied",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "8520334132",
+      "match_method": "product_id",
+      "current": {
+        "price": 19090,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 2582
+      },
+      "proposed": {
+        "price": 20340,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 2582
+      },
+      "observation": {
+        "price": 20340,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "8520334132",
+        "productName": "에버라스트 전자 휘슬"
+      },
+      "price_diff": 1250,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T11:49:03+09:00",
+      "applied_date": "2026-12-31"
+    },
+    {
+      "code": "499",
+      "id": "tennisball-head-champ-12",
+      "name": "헤드 테니스 챔피언쉽 볼 2종, 옐로우, 12개",
+      "status": "applied",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "8522074640",
+      "match_method": "product_id",
+      "current": {
+        "price": 42000,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 2391
+      },
+      "proposed": {
+        "price": 49300,
+        "date": "2026-12-31",
+        "rocket": 0,
+        "soldout": 0,
+        "reviews": 2391
+      },
+      "observation": {
+        "price": 49300,
+        "rocket": false,
+        "soldout": null,
+        "reviews": null,
+        "productId": "8522074640",
+        "productName": "헤드 테니스 챔피언쉽 볼 2종, 옐로우, 12개"
+      },
+      "price_diff": 7300,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T11:49:03+09:00",
+      "applied_date": "2026-12-31"
+    },
+    {
+      "code": "502",
+      "id": "helmet-tourap-urban",
+      "name": "투랩 어반 헬멧 자전거 전동킥보드 인라인 운동 보호 안전장비 경량헬멧, 블랙, 1개",
+      "status": "applied",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "9809128817",
+      "match_method": "product_id",
+      "current": {
+        "price": 39890,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 3234
+      },
+      "proposed": {
+        "price": 35910,
+        "date": "2026-12-31",
+        "rocket": 0,
+        "soldout": 0,
+        "reviews": 3234
+      },
+      "observation": {
+        "price": 35910,
+        "rocket": false,
+        "soldout": null,
+        "reviews": null,
+        "productId": "9809128817",
+        "productName": "투랩 어반 헬멧 자전거 전동킥보드 인라인 운동 보호 안전장비 경량헬멧, 블랙, 1개"
+      },
+      "price_diff": -3980,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T11:49:03+09:00",
+      "applied_date": "2026-12-31"
+    },
+    {
+      "code": "503",
+      "id": "kickboard-21st-kids-blue",
+      "name": "21st 뉴 컬러 페인팅 탈부착식 아동용 킥보드, 스카이블루, 1개",
+      "status": "held_review_required",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "4326521790",
+      "match_method": "product_id",
+      "current": {
+        "price": 33500,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 2090
+      },
+      "proposed": {
+        "price": 75500,
+        "date": "2026-12-31",
+        "rocket": 0,
+        "soldout": 0,
+        "reviews": 2090
+      },
+      "observation": {
+        "price": 75500,
+        "rocket": false,
+        "soldout": null,
+        "reviews": null,
+        "productId": "4326521790",
+        "productName": "21st 뉴 컬러 페인팅 탈부착식 아동용 킥보드"
+      },
+      "price_diff": 42000,
+      "reason": "가격 급변 가드: 33,500원 → 75,500원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "reason_code": "price_jump",
+      "applied": false,
+      "applied_at": null,
+      "applied_date": null
+    },
+    {
+      "code": "504",
+      "id": "kickboard-sdspeed-adult",
+      "name": "에스디스피드 성인 청소년 공용 킥보드, 화이트, 1개",
+      "status": "applied",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "153506426",
+      "match_method": "product_id",
+      "current": {
+        "price": 80700,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 1627
+      },
+      "proposed": {
+        "price": 69700,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 1627
+      },
+      "observation": {
+        "price": 69700,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "153506426",
+        "productName": "에스디스피드 성인 청소년 공용 킥보드"
+      },
+      "price_diff": -11000,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T11:49:03+09:00",
+      "applied_date": "2026-12-31"
+    },
+    {
+      "code": "508",
+      "id": "keyboard-logitech-k270",
+      "name": "로지텍 무선 일반형 키보드 K270, 제조사축",
+      "status": "applied",
+      "change_type": "unchanged",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "56643675",
+      "match_method": "product_id",
+      "current": {
+        "price": 28250,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 2206
+      },
+      "proposed": {
+        "price": 28250,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 2206
+      },
+      "observation": {
+        "price": 28250,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "56643675",
+        "productName": "로지텍 무선 일반형 키보드 K270"
+      },
+      "price_diff": 0,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T11:49:03+09:00",
+      "applied_date": "2026-12-31"
+    },
+    {
+      "code": "509",
+      "id": "powerstrip-aidgeong-4000w-7m",
+      "name": "아이정 4000W 고용량 멀티탭 누전차단 3구 과부하포함, 7m, 그레이, 1개",
+      "status": "applied",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "6226178943",
+      "match_method": "product_id",
+      "current": {
+        "price": 57320,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 1890
+      },
+      "proposed": {
+        "price": 48240,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 1890
+      },
+      "observation": {
+        "price": 48240,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "6226178943",
+        "productName": "아이정 4000W 고용량 멀티탭 누전차단 3구 과부하포함, 5m, 그레이, 1개"
+      },
+      "price_diff": -9080,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T11:49:03+09:00",
+      "applied_date": "2026-12-31"
+    },
+    {
+      "code": "510",
+      "id": "earbuds-britz-tws7",
+      "name": "브리츠 Storm TWS7 5.1 블루투스 이어폰 581013(이어폰) YJ701435(배터리 케이스) 블랙 6시간 방수가능, 581013(이어폰), YJ701435(배터리 케이스)",
+      "status": "applied",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "6226749716",
+      "match_method": "product_id",
+      "current": {
+        "price": 27900,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 4730
+      },
+      "proposed": {
+        "price": 32900,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 4730
+      },
+      "observation": {
+        "price": 32900,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "6226749716",
+        "productName": "브리츠 Storm TWS7 5.1 블루투스 이어폰, 581013(이어폰), YJ701435(배터리 케이스), 블랙, 6시간, 방수가능"
+      },
+      "price_diff": 5000,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T11:49:03+09:00",
+      "applied_date": "2026-12-31"
+    },
+    {
+      "code": "511",
+      "id": "watchfilm-sinji-fullcover-5",
+      "name": "신지모루 풀커버 전면 강화유리 액정보호필름 3p 세트, 5개",
+      "status": "held_review_required",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "6267840940",
+      "match_method": "product_id",
+      "current": {
+        "price": 33300,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 36485
+      },
+      "proposed": {
+        "price": 7730,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 36485
+      },
+      "observation": {
+        "price": 7730,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "6267840940",
+        "productName": "신지모루 풀커버 전면 강화유리 액정보호필름 3p 세트"
+      },
+      "price_diff": -25570,
+      "reason": "가격 급변 가드: 33,300원 → 7,730원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "reason_code": "price_jump",
+      "applied": false,
+      "applied_at": null,
+      "applied_date": null
+    },
+    {
+      "code": "514",
+      "id": "pan-altenbach-hexa-30",
+      "name": "알텐바흐 인덕션 헥사 통5중 스텐 프라이팬, 30cm, 1개",
+      "status": "applied",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "5391887777",
+      "match_method": "product_id",
+      "current": {
+        "price": 47000,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 9366
+      },
+      "proposed": {
+        "price": 38000,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 9366
+      },
+      "observation": {
+        "price": 38000,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "5391887777",
+        "productName": "알텐바흐 인덕션 헥사 통5중 스텐 프라이팬"
+      },
+      "price_diff": -9000,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T11:49:03+09:00",
+      "applied_date": "2026-12-31"
+    },
+    {
+      "code": "515",
+      "id": "pot-cookin-greenwood-24",
+      "name": "쿠킨 인덕션 그린우드 양수냄비, 24cm, 블루, 1개",
+      "status": "applied",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "345081678",
+      "match_method": "product_id",
+      "current": {
+        "price": 22410,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 5305
+      },
+      "proposed": {
+        "price": 19900,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 5305
+      },
+      "observation": {
+        "price": 19900,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "345081678",
+        "productName": "쿠킨 인덕션 그린우드 양수냄비"
+      },
+      "price_diff": -2510,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T11:49:03+09:00",
+      "applied_date": "2026-12-31"
+    },
+    {
+      "code": "517",
+      "id": "tumbler-locknlock-pop-2",
+      "name": "락앤락 데일리 팝 원터치 텀블러, 멜론민트, 350ml, 2개",
+      "status": "applied",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "5003050906",
+      "match_method": "product_id",
+      "current": {
+        "price": 28310,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 14245
+      },
+      "proposed": {
+        "price": 14900,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 14245
+      },
+      "observation": {
+        "price": 14900,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "5003050906",
+        "productName": "락앤락 데일리 팝 원터치 텀블러"
+      },
+      "price_diff": -13410,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T11:49:03+09:00",
+      "applied_date": "2026-12-31"
+    },
+    {
+      "code": "518",
+      "id": "mug-stanley-togo-354",
+      "name": "스탠리 카페 투고 트래블 머그, 샴페인, 354ml, 1개",
+      "status": "applied",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "8541263151",
+      "match_method": "product_id",
+      "current": {
+        "price": 30000,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 7565
+      },
+      "proposed": {
+        "price": 31490,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 7565
+      },
+      "observation": {
+        "price": 31490,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "8541263151",
+        "productName": "스탠리 카페 투고 트래블 머그"
+      },
+      "price_diff": 1490,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T11:49:03+09:00",
+      "applied_date": "2026-12-31"
+    },
+    {
+      "code": "520",
+      "id": "lunchbox-thermos-tklf1200",
+      "name": "써모스 보온도시락 TKLF-1200F, 피치핑크, 1개",
+      "status": "applied",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "314033590",
+      "match_method": "product_id",
+      "current": {
+        "price": 51520,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 3727
+      },
+      "proposed": {
+        "price": 57960,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 3727
+      },
+      "observation": {
+        "price": 57960,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "314033590",
+        "productName": "써모스 보온도시락 TKLF-1200F"
+      },
+      "price_diff": 6440,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T11:49:03+09:00",
+      "applied_date": "2026-12-31"
+    },
+    {
+      "code": "521",
+      "id": "banana-delmonte-800x6",
+      "name": "델몬트 베트남산 바나나, 6개, 800g",
+      "status": "held_review_required",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "8201836815",
+      "match_method": "product_id",
+      "current": {
+        "price": 10800,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 93240
+      },
+      "proposed": {
+        "price": 2500,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 93240
+      },
+      "observation": {
+        "price": 2500,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "8201836815",
+        "productName": "[로켓프레시] 델몬트 베트남산 바나나"
+      },
+      "price_diff": -8300,
+      "reason": "가격 급변 가드: 10,800원 → 2,500원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "reason_code": "price_jump",
+      "applied": false,
+      "applied_at": null,
+      "applied_date": null
+    },
+    {
+      "code": "522",
+      "id": "tomato-gomgom-cherry-750x6",
+      "name": "곰곰 방울토마토, 750g, 6개",
+      "status": "held_review_required",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "1113910792",
+      "match_method": "product_id",
+      "current": {
+        "price": 34860,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 52072
+      },
+      "proposed": {
+        "price": 4290,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 52072
+      },
+      "observation": {
+        "price": 4290,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "1113910792",
+        "productName": "[로켓프레시] 곰곰 방울토마토"
+      },
+      "price_diff": -30570,
+      "reason": "가격 급변 가드: 34,860원 → 4,290원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "reason_code": "price_jump",
+      "applied": false,
+      "applied_at": null,
+      "applied_date": null
+    },
+    {
+      "code": "526",
+      "id": "rice-yangban-brown-30",
+      "name": "양반 100밥 현미밥, 130g, 30개",
+      "status": "applied",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "5829376555",
+      "match_method": "product_id",
+      "current": {
+        "price": 21930,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 83169
+      },
+      "proposed": {
+        "price": 19490,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 83169
+      },
+      "observation": {
+        "price": 19490,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "5829376555",
+        "productName": "양반 100밥 현미밥"
+      },
+      "price_diff": -2440,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T11:49:03+09:00",
+      "applied_date": "2026-12-31"
+    },
+    {
+      "code": "528",
+      "id": "soda-pepsi-zero-lime-72",
+      "name": "펩시 제로슈거 라임향, 355ml, 72개",
+      "status": "held_review_required",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "8323333308",
+      "match_method": "product_id",
+      "current": {
+        "price": 45200,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 100846
+      },
+      "proposed": {
+        "price": 16750,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 100846
+      },
+      "observation": {
+        "price": 16750,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "8323333308",
+        "productName": "펩시 콜라 제로슈가 라임향"
+      },
+      "price_diff": -28450,
+      "reason": "가격 급변 가드: 45,200원 → 16,750원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "reason_code": "price_jump",
+      "applied": false,
+      "applied_at": null,
+      "applied_date": null
+    },
+    {
+      "code": "529",
+      "id": "milk-yonsei-white-900x3",
+      "name": "연세우유 전용목장 흰우유, 900ml, 3개",
+      "status": "applied",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "222511802",
+      "match_method": "product_id",
+      "current": {
+        "price": 3340,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 48858
+      },
+      "proposed": {
+        "price": 4440,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 48858
+      },
+      "observation": {
+        "price": 4440,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "222511802",
+        "productName": "[로켓프레시] 연세우유 전용목장 흰우유"
+      },
+      "price_diff": 1100,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T11:49:03+09:00",
+      "applied_date": "2026-12-31"
+    },
+    {
+      "code": "531",
+      "id": "vacuum-chaison-platinum9",
+      "name": "차이슨 무선청소기 플래티넘 S9 아이룸 BLDC 청소기 최신형, 플래티넘S9, 혼합색상",
+      "status": "applied",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "7959752386",
+      "match_method": "product_id",
+      "current": {
+        "price": 143000,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 1512
+      },
+      "proposed": {
+        "price": 163000,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 1512
+      },
+      "observation": {
+        "price": 163000,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "7959752386",
+        "productName": "차이슨 무선청소기 플래티넘 S9 아이룸 BLDC 청소기 최신형, 플래티넘S9, 혼합색상"
+      },
+      "price_diff": 20000,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T11:49:03+09:00",
+      "applied_date": "2026-12-31"
+    },
+    {
+      "code": "532",
+      "id": "scrubber-comet-bubble-24",
+      "name": "코멧 매일쓰는 무지개 버블 수세미, 24개, 1개입",
+      "status": "applied",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "8391342393",
+      "match_method": "product_id",
+      "current": {
+        "price": 14050,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 2337
+      },
+      "proposed": {
+        "price": 9560,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 2337
+      },
+      "observation": {
+        "price": 9560,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "8391342393",
+        "productName": "코멧 매일쓰는 무지개 버블 수세미"
+      },
+      "price_diff": -4490,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T11:49:03+09:00",
+      "applied_date": "2026-12-31"
+    },
+    {
+      "code": "534",
+      "id": "carbonmat-caboni-largeking",
+      "name": "본사 공식 카보니 IOT 탄소매트 카본 전기매트, 라지킹 기본형, 극세사그레이",
+      "status": "applied",
+      "change_type": "unchanged",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "8280048108",
+      "match_method": "product_id",
+      "current": {
+        "price": 227920,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 1053
+      },
+      "proposed": {
+        "price": 227920,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 1053
+      },
+      "observation": {
+        "price": 227920,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "8280048108",
+        "productName": "본사 공식 카보니 IOT 탄소매트 카본 전기매트"
+      },
+      "price_diff": 0,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T11:49:03+09:00",
+      "applied_date": "2026-12-31"
+    },
+    {
+      "code": "535",
+      "id": "toothbrush-bitvae-d2",
+      "name": "비트베이 D2 음파 전동칫솔 진동칫솔 칫솔모8개 스탠드와 휴대용 케이스 포함 Bitvae Amazon베스트, 블랙+화이트, 1개",
+      "status": "applied",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "8524420896",
+      "match_method": "product_id",
+      "current": {
+        "price": 57600,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 1364
+      },
+      "proposed": {
+        "price": 38900,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 1364
+      },
+      "observation": {
+        "price": 38900,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "8524420896",
+        "productName": "비트베이 D2 음파 전동칫솔 진동칫솔 칫솔모8개 스탠드와 휴대용 케이스 포함 Bitvae Amazon베스트, 블랙, 1개, D2"
+      },
+      "price_diff": -18700,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T11:49:03+09:00",
+      "applied_date": "2026-12-31"
+    },
+    {
+      "code": "536",
+      "id": "toothbrushsterilizer-oa-purepro",
+      "name": "오아 클린이퓨어 PRO 휴대용 UV 칫솔 소독 살균기, 클라우디블루, OTS-004CB",
+      "status": "applied",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "9320197885",
+      "match_method": "product_id",
+      "current": {
+        "price": 21240,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 1483
+      },
+      "proposed": {
+        "price": 23800,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 1483
+      },
+      "observation": {
+        "price": 23800,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "9320197885",
+        "productName": "오아 클린이퓨어 PRO 휴대용 UV 칫솔 소독 살균기"
+      },
+      "price_diff": 2560,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T11:49:03+09:00",
       "applied_date": "2026-12-31"
     }
   ]
