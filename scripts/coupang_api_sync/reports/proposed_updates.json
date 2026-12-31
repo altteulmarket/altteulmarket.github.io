@@ -1,10 +1,10 @@
 {
   "version": 1,
   "updatedAt": "2026-12-31",
-  "count": 270,
+  "count": 271,
   "readyCount": 0,
   "heldCount": 91,
-  "appliedCount": 179,
+  "appliedCount": 180,
   "proposals": [
     {
       "code": "147",
@@ -9545,22 +9545,22 @@
         "reviews": 59931
       },
       "proposed": {
-        "price": 31410,
+        "price": 29380,
         "date": "2026-12-31",
         "rocket": 1,
         "soldout": 0,
         "reviews": 59931
       },
       "observation": {
-        "price": 31410,
+        "price": 29380,
         "rocket": true,
         "soldout": null,
         "reviews": null,
         "productId": "7912980214",
         "productName": "하림펫푸드밥이보약 고양이 기능성 사료"
       },
-      "price_diff": -39780,
-      "reason": "가격 급변 가드: 71,190원 → 31,410원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "price_diff": -41810,
+      "reason": "가격 급변 가드: 71,190원 → 29,380원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
       "reason_code": "price_jump",
       "applied": false,
       "applied_at": null,
@@ -9724,6 +9724,46 @@
       "reason_code": null,
       "applied": true,
       "applied_at": "2026-12-31T11:49:03+09:00",
+      "applied_date": "2026-12-31"
+    },
+    {
+      "code": "500",
+      "id": "overgrip-spony-n1000-100",
+      "name": "스포니 소프트핏 배드민턴 오버그립 N-1000, 옐로우, 100개",
+      "status": "applied",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "18040108",
+      "match_method": "product_id",
+      "current": {
+        "price": 56500,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 1249
+      },
+      "proposed": {
+        "price": 59400,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 1249
+      },
+      "observation": {
+        "price": 59400,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "18040108",
+        "productName": "스포니 소프트핏 배드민턴 오버그립 N-1000, 옐로우, 100개"
+      },
+      "price_diff": 2900,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T17:59:43+09:00",
       "applied_date": "2026-12-31"
     },
     {

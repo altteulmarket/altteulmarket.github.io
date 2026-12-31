@@ -4,7 +4,7 @@
   "currency": "KRW",
   "site": "https://altteulmarket.github.io",
   "source": "index.html",
-  "updatedAt": "2026-12-31T14:50:00+09:00",
+  "updatedAt": "2026-12-31T17:59:43+09:00",
   "dates": [
     "2026-12-23",
     "2026-12-24",
@@ -5633,6 +5633,10 @@
       "keyboard-abko-k560-red": {
         "price": 30900,
         "reviews": 9943
+      },
+      "overgrip-spony-n1000-100": {
+        "price": 59400,
+        "reviews": 1249
       }
     }
   },
