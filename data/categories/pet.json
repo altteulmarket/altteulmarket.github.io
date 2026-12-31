@@ -2,7 +2,7 @@
   "schema": "harupick.category",
   "version": 1,
   "site": "https://altteulmarket.github.io",
-  "updatedAt": "2026-12-31",
+  "updatedAt": "2027-01-01",
   "category": {
     "id": "pet",
     "label": "반려동물",
@@ -2174,9 +2174,9 @@
       "kind": "ad",
       "name": "내추럴발란스 고양이 오리지날 울트라 레시피 기능성 사료, 닭+연어, 6.8kg, 1개",
       "brand": "내추럴발란스",
-      "price": 83930,
-      "priceText": "83,930원",
-      "unitPrice": "6.8kg · 1개 · 100g당 1,234원",
+      "price": 94700,
+      "priceText": "94,700원",
+      "unitPrice": "6.8kg · 1개 · 100g당 약 1,393원",
       "reviews": 14066,
       "fit": "닭·연어 단백질 채운 울트라 레시피 6.8kg",
       "pros": "닭·연어 단백질을 채운 울트라 레시피 6.8kg, 1만 후기로 검증됐어요",
@@ -2184,7 +2184,7 @@
       "link": "https://link.coupang.com/a/jLf7Cc7YzI",
       "img": "img/catfood-naturalbalance-ultra-68.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/catfood-naturalbalance-ultra-68.jpg",
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2027-01-01",
       "tags": [
         "빠른배송",
         "고양이사료",
@@ -2193,7 +2193,7 @@
       ],
       "band": "high",
       "search": "내추럴발란스 고양이 오리지날 울트라 레시피 6.8kg",
-      "meta": "리뷰 14,066개 · 6.8kg · 1개 · 100g당 1,234원 · 빠른배송 · 12/25 기준",
+      "meta": "리뷰 14,066개 · 6.8kg · 1개 · 100g당 약 1,393원 · 빠른배송 · 1/1 기준",
       "imgAlt": "내추럴발란스 고양이 오리지날 울트라 6.8kg",
       "badges": [
         {

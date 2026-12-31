@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31",
-  "count": 288,
+  "updatedAt": "2027-01-01",
+  "count": 302,
   "readyCount": 0,
-  "heldCount": 92,
-  "appliedCount": 196,
+  "heldCount": 93,
+  "appliedCount": 209,
   "proposals": [
     {
       "code": "147",
@@ -7574,7 +7574,7 @@
       "change_type": "price_up",
       "verified": 2,
       "first_observed_date": "2026-12-31",
-      "confirmed_date": "2026-12-31",
+      "confirmed_date": "2027-01-01",
       "product_id": "8486036852",
       "match_method": "product_id",
       "current": {
@@ -7586,7 +7586,7 @@
       },
       "proposed": {
         "price": 48570,
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 4433
@@ -11525,6 +11525,566 @@
       "applied": false,
       "applied_at": null,
       "applied_date": null
+    },
+    {
+      "code": "625",
+      "id": "skateboard-perak-manchester",
+      "name": "페락 스케이트보드, 멘체스터, 1개",
+      "status": "applied",
+      "change_type": "unchanged",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2027-01-01",
+      "product_id": "30303356",
+      "match_method": "product_id",
+      "current": {
+        "price": 39000,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 1902
+      },
+      "proposed": {
+        "price": 39000,
+        "date": "2027-01-01",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 1902
+      },
+      "observation": {
+        "price": 39000,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "30303356",
+        "productName": "페락 스케이트보드"
+      },
+      "price_diff": 0,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2027-01-01T01:55:19+09:00",
+      "applied_date": "2027-01-01"
+    },
+    {
+      "code": "631",
+      "id": "beautydevice-clo-medisonic",
+      "name": "CLO 메디소닉 갈바닉 마사지기 얼굴 고주파 피부관리기 뷰티디바이스 가정용, ZHX-CM01, 화이트",
+      "status": "applied",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2027-01-01",
+      "product_id": "7881275663",
+      "match_method": "product_id",
+      "current": {
+        "price": 61920,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 1537
+      },
+      "proposed": {
+        "price": 69500,
+        "date": "2027-01-01",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 1537
+      },
+      "observation": {
+        "price": 69500,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "7881275663",
+        "productName": "CLO 메디소닉 갈바닉 마사지기 얼굴 고주파 피부관리기 뷰티디바이스 가정용"
+      },
+      "price_diff": 7580,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2027-01-01T01:55:19+09:00",
+      "applied_date": "2027-01-01"
+    },
+    {
+      "code": "634",
+      "id": "balloon-lifegraphy-stick-200",
+      "name": "라이프그래피 막대풍선, 랜덤 발송, 200개",
+      "status": "applied",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2027-01-01",
+      "product_id": "7440305311",
+      "match_method": "product_id",
+      "current": {
+        "price": 10300,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 2553
+      },
+      "proposed": {
+        "price": 10900,
+        "date": "2027-01-01",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 2553
+      },
+      "observation": {
+        "price": 10900,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "7440305311",
+        "productName": "라이프그래피 막대풍선, 랜덤 발송, 200개"
+      },
+      "price_diff": 600,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2027-01-01T01:55:19+09:00",
+      "applied_date": "2027-01-01"
+    },
+    {
+      "code": "671",
+      "id": "cuttingboard-komex-color-green",
+      "name": "코멕스 업소용 컬러 위생도마, 녹색, 1개",
+      "status": "applied",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2027-01-01",
+      "product_id": "8816496194",
+      "match_method": "product_id",
+      "current": {
+        "price": 22260,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 8789
+      },
+      "proposed": {
+        "price": 12440,
+        "date": "2027-01-01",
+        "rocket": 0,
+        "soldout": 0,
+        "reviews": 8789
+      },
+      "observation": {
+        "price": 12440,
+        "rocket": false,
+        "soldout": null,
+        "reviews": null,
+        "productId": "8816496194",
+        "productName": "코멕스 업소용 컬러 위생도마"
+      },
+      "price_diff": -9820,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2027-01-01T01:55:19+09:00",
+      "applied_date": "2027-01-01"
+    },
+    {
+      "code": "673",
+      "id": "banchan-praca-3section",
+      "name": "프라카 폴란드풍 원형 3절 나눔 찬통, 피오니아, 1개",
+      "status": "applied",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2027-01-01",
+      "product_id": "8610712850",
+      "match_method": "product_id",
+      "current": {
+        "price": 8720,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 4179
+      },
+      "proposed": {
+        "price": 15760,
+        "date": "2027-01-01",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 4179
+      },
+      "observation": {
+        "price": 15760,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "8610712850",
+        "productName": "프라카 폴란드풍 원형 3절 나눔 찬통"
+      },
+      "price_diff": 7040,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2027-01-01T01:55:19+09:00",
+      "applied_date": "2027-01-01"
+    },
+    {
+      "code": "674",
+      "id": "cutlery-tealhouse-stainless-blue",
+      "name": "틸하우스 무소음 스테인리스304 수저 세트, 블루, 숟가락 + 젓가락 + 수저케이스, 1세트",
+      "status": "held_review_required",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2027-01-01",
+      "product_id": "8941344512",
+      "match_method": "product_id",
+      "current": {
+        "price": 4140,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 3304
+      },
+      "proposed": {
+        "price": 10600,
+        "date": "2027-01-01",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 3304
+      },
+      "observation": {
+        "price": 10600,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "8941344512",
+        "productName": "틸하우스 무소음 스테인리스304 수저 세트"
+      },
+      "price_diff": 6460,
+      "reason": "가격 급변 가드: 4,140원 → 10,600원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "reason_code": "price_jump",
+      "applied": false,
+      "applied_at": null,
+      "applied_date": null
+    },
+    {
+      "code": "676",
+      "id": "pot-cookin-wood-ceramic-20",
+      "name": "쿠킨 인덕션 우드 세라믹 편수 냄비, 20cm, 그린, 1개",
+      "status": "applied",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2027-01-01",
+      "product_id": "6847585107",
+      "match_method": "product_id",
+      "current": {
+        "price": 17370,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 1996
+      },
+      "proposed": {
+        "price": 17900,
+        "date": "2027-01-01",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 1996
+      },
+      "observation": {
+        "price": 17900,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "6847585107",
+        "productName": "쿠킨 인덕션 우드 세라믹 편수 냄비"
+      },
+      "price_diff": 530,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2027-01-01T01:55:19+09:00",
+      "applied_date": "2027-01-01"
+    },
+    {
+      "code": "680",
+      "id": "catfood-naturalbalance-ultra-68",
+      "name": "내추럴발란스 고양이 오리지날 울트라 레시피 기능성 사료, 닭+연어, 6.8kg, 1개",
+      "status": "applied",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2027-01-01",
+      "product_id": "9395265929",
+      "match_method": "product_id",
+      "current": {
+        "price": 83930,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 14066
+      },
+      "proposed": {
+        "price": 94700,
+        "date": "2027-01-01",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 14066
+      },
+      "observation": {
+        "price": 94700,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "9395265929",
+        "productName": "내추럴발란스 고양이 오리지날 울트라 그레인프리 레시피 기능성 사료"
+      },
+      "price_diff": 10770,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2027-01-01T01:55:19+09:00",
+      "applied_date": "2027-01-01"
+    },
+    {
+      "code": "699",
+      "id": "hdd-seagate-expansion-1tb",
+      "name": "씨게이트 외장하드 Expansion 1TB STKM1000400+데이터복구+파우치, 블랙",
+      "status": "applied",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2027-01-01",
+      "product_id": "6120297837",
+      "match_method": "product_id",
+      "current": {
+        "price": 147870,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 9999
+      },
+      "proposed": {
+        "price": 149000,
+        "date": "2027-01-01",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 9999
+      },
+      "observation": {
+        "price": 149000,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "6120297837",
+        "productName": "씨게이트 외장하드 Expansion 1TB STKM1000400+데이터복구+파우치"
+      },
+      "price_diff": 1130,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2027-01-01T01:55:19+09:00",
+      "applied_date": "2027-01-01"
+    },
+    {
+      "code": "702",
+      "id": "watchstrap-kantam-classic-metal",
+      "name": "칸탐 갤럭시워치 클래식 메탈 스트랩, 티타늄, 1개",
+      "status": "applied",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2027-01-01",
+      "product_id": "8847585334",
+      "match_method": "product_id",
+      "current": {
+        "price": 17010,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 4156
+      },
+      "proposed": {
+        "price": 20800,
+        "date": "2027-01-01",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 4156
+      },
+      "observation": {
+        "price": 20800,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "8847585334",
+        "productName": "칸탐 갤럭시워치 클래식 메탈 스트랩"
+      },
+      "price_diff": 3790,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2027-01-01T01:55:19+09:00",
+      "applied_date": "2027-01-01"
+    },
+    {
+      "code": "708",
+      "id": "yogamat-evafit-tpe-6mm",
+      "name": "에바핏 TPE 파스텔 6mm 매트, 퍼플, 1개",
+      "status": "applied",
+      "change_type": "unchanged",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2027-01-01",
+      "product_id": "4848459479",
+      "match_method": "product_id",
+      "current": {
+        "price": 13320,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 2213
+      },
+      "proposed": {
+        "price": 13320,
+        "date": "2027-01-01",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 2213
+      },
+      "observation": {
+        "price": 13320,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "4848459479",
+        "productName": "에바핏 TPE 파스텔 6mm 매트"
+      },
+      "price_diff": 0,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2027-01-01T01:55:19+09:00",
+      "applied_date": "2027-01-01"
+    },
+    {
+      "code": "714",
+      "id": "headband-fila-white",
+      "name": "휠라 헤어밴드, 화이트, 1개",
+      "status": "applied",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2027-01-01",
+      "product_id": "8099572824",
+      "match_method": "product_id",
+      "current": {
+        "price": 8460,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 2773
+      },
+      "proposed": {
+        "price": 8900,
+        "date": "2027-01-01",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 2773
+      },
+      "observation": {
+        "price": 8900,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "8099572824",
+        "productName": "휠라 헤어밴드"
+      },
+      "price_diff": 440,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2027-01-01T01:55:19+09:00",
+      "applied_date": "2027-01-01"
+    },
+    {
+      "code": "715",
+      "id": "kickboard-21st-newpainting-black",
+      "name": "21st 뉴 페인팅 접이식 아동용 킥보드, 블랙, 1개",
+      "status": "applied",
+      "change_type": "unchanged",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2027-01-01",
+      "product_id": "181204088",
+      "match_method": "product_id",
+      "current": {
+        "price": 46150,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 1760
+      },
+      "proposed": {
+        "price": 46150,
+        "date": "2027-01-01",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 1760
+      },
+      "observation": {
+        "price": 46150,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "181204088",
+        "productName": "21st 뉴 페인팅 접이식 아동용 킥보드"
+      },
+      "price_diff": 0,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2027-01-01T01:55:19+09:00",
+      "applied_date": "2027-01-01"
+    },
+    {
+      "code": "717",
+      "id": "fan-nunuhana-usb-mini",
+      "name": "NUNUHANA USB충전팬 휴대용 탁상용 목걸이 핸디 선풍기, 블루",
+      "status": "applied",
+      "change_type": "unchanged",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2027-01-01",
+      "product_id": "7415491590",
+      "match_method": "product_id",
+      "current": {
+        "price": 8540,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 2407
+      },
+      "proposed": {
+        "price": 8540,
+        "date": "2027-01-01",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 2407
+      },
+      "observation": {
+        "price": 8540,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "7415491590",
+        "productName": "NUNUHANA USB충전팬 휴대용 탁상용 목걸이 핸디 선풍기"
+      },
+      "price_diff": 0,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2027-01-01T01:55:19+09:00",
+      "applied_date": "2027-01-01"
     }
   ]
 }

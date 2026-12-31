@@ -2,7 +2,7 @@
   "schema": "harupick.category",
   "version": 1,
   "site": "https://altteulmarket.github.io",
-  "updatedAt": "2026-12-31",
+  "updatedAt": "2027-01-01",
   "category": {
     "id": "kitchen",
     "label": "주방·조리·식기",
@@ -5221,8 +5221,8 @@
       "kind": "ad",
       "name": "코멕스 업소용 컬러 위생도마, 녹색, 1개",
       "brand": "코멕스",
-      "price": 22260,
-      "priceText": "22,260원",
+      "price": 12440,
+      "priceText": "12,440원",
       "unitPrice": "녹색 · 1개",
       "reviews": 8789,
       "fit": "야채와 고기 도마를 색으로 나눠 쓰는 위생도마",
@@ -5231,7 +5231,7 @@
       "link": "https://link.coupang.com/a/jLfZHYyWGa",
       "img": "img/cuttingboard-komex-color-green.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/cuttingboard-komex-color-green.jpg",
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2027-01-01",
       "tags": [
         "빠른배송",
         "도마",
@@ -5240,7 +5240,7 @@
       ],
       "band": "mid",
       "search": "코멕스 업소용 컬러 위생도마 녹색",
-      "meta": "리뷰 8,789개 · 녹색 · 1개 · 빠른배송 · 12/25 기준",
+      "meta": "리뷰 8,789개 · 녹색 · 1개 · 1/1 기준",
       "imgAlt": "코멕스 업소용 컬러 위생도마 녹색",
       "badges": [
         {
@@ -5343,8 +5343,8 @@
       "kind": "ad",
       "name": "프라카 폴란드풍 원형 3절 나눔 찬통, 피오니아, 1개",
       "brand": "프라카",
-      "price": 8720,
-      "priceText": "8,720원",
+      "price": 15760,
+      "priceText": "15,760원",
       "unitPrice": "피오니아 · 1개",
       "reviews": 4179,
       "fit": "반찬 세 가지를 한 그릇에 나눠 담는 3절 찬통",
@@ -5353,7 +5353,7 @@
       "link": "https://link.coupang.com/a/jLf1ANUXSu",
       "img": "img/banchan-praca-3section.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/banchan-praca-3section.jpg",
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2027-01-01",
       "tags": [
         "빠른배송",
         "찬통",
@@ -5362,7 +5362,7 @@
       ],
       "band": "low",
       "search": "프라카 폴란드풍 원형 3절 나눔 찬통 피오니아",
-      "meta": "리뷰 4,179개 · 피오니아 · 1개 · 빠른배송 · 12/25 기준",
+      "meta": "리뷰 4,179개 · 피오니아 · 1개 · 빠른배송 · 1/1 기준",
       "imgAlt": "프라카 3절 나눔 찬통 피오니아",
       "badges": [
         {
@@ -5526,8 +5526,8 @@
       "kind": "ad",
       "name": "쿠킨 인덕션 우드 세라믹 편수 냄비, 20cm, 그린, 1개",
       "brand": "쿠킨",
-      "price": 17370,
-      "priceText": "17,370원",
+      "price": 17900,
+      "priceText": "17,900원",
       "unitPrice": "20cm · 그린 · 1개",
       "reviews": 1996,
       "fit": "라면·두부찌개 끓이기 좋은 20cm 편수 냄비",
@@ -5536,7 +5536,7 @@
       "link": "https://link.coupang.com/a/jLf4gAYj12",
       "img": "img/pot-cookin-wood-ceramic-20.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/pot-cookin-wood-ceramic-20.jpg",
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2027-01-01",
       "tags": [
         "빠른배송",
         "편수냄비",
@@ -5545,7 +5545,7 @@
       ],
       "band": "low",
       "search": "쿠킨 인덕션 우드 세라믹 편수 냄비 20cm 그린",
-      "meta": "리뷰 1,996개 · 20cm · 그린 · 1개 · 빠른배송 · 12/25 기준",
+      "meta": "리뷰 1,996개 · 20cm · 그린 · 1개 · 빠른배송 · 1/1 기준",
       "imgAlt": "쿠킨 인덕션 우드 세라믹 편수 냄비 20cm",
       "badges": [
         {

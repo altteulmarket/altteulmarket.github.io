@@ -2,7 +2,7 @@
   "schema": "harupick.category",
   "version": 1,
   "site": "https://altteulmarket.github.io",
-  "updatedAt": "2026-12-31",
+  "updatedAt": "2027-01-01",
   "category": {
     "id": "living_interior",
     "label": "욕실·수납·인테리어",
@@ -4780,9 +4780,9 @@
       "kind": "ad",
       "name": "라이프그래피 막대풍선, 랜덤 발송, 200개",
       "brand": "라이프그래피",
-      "price": 10300,
-      "priceText": "10,300원",
-      "unitPrice": "200개 · 1개당 52원",
+      "price": 10900,
+      "priceText": "10,900원",
+      "unitPrice": "200개 · 1개당 약 55원",
       "reviews": 2553,
       "fit": "생일·행사 장식을 채우는 막대풍선 200개",
       "pros": "개당 52원으로 200개나 들어 생일·행사 장식을 한 번에 채워요",
@@ -4790,7 +4790,7 @@
       "link": "https://link.coupang.com/a/jLfoqo2QzA",
       "img": "img/balloon-lifegraphy-stick-200.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/balloon-lifegraphy-stick-200.jpg",
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2027-01-01",
       "tags": [
         "빠른배송",
         "막대풍선",
@@ -4799,7 +4799,7 @@
       ],
       "band": "low",
       "search": "라이프그래피 막대풍선 200개",
-      "meta": "리뷰 2,553개 · 200개 · 1개당 52원 · 빠른배송 · 12/25 기준",
+      "meta": "리뷰 2,553개 · 200개 · 1개당 약 55원 · 빠른배송 · 1/1 기준",
       "imgAlt": "라이프그래피 막대풍선",
       "badges": [
         {

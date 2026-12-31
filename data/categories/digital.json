@@ -2,7 +2,7 @@
   "schema": "harupick.category",
   "version": 1,
   "site": "https://altteulmarket.github.io",
-  "updatedAt": "2026-12-31",
+  "updatedAt": "2027-01-01",
   "category": {
     "id": "digital",
     "label": "디지털·PC·주변기기",
@@ -3143,8 +3143,8 @@
       "kind": "ad",
       "name": "씨게이트 외장하드 Expansion 1TB STKM1000400+데이터복구+파우치, 블랙",
       "brand": "씨게이트",
-      "price": 147870,
-      "priceText": "147,870원",
+      "price": 149000,
+      "priceText": "149,000원",
       "unitPrice": "1TB · 블랙 · 파우치 포함",
       "reviews": 9999,
       "fit": "사진·문서를 1TB로 담아 두는 외장하드",
@@ -3153,7 +3153,7 @@
       "link": "https://link.coupang.com/a/jLgqQbKYFg",
       "img": "img/hdd-seagate-expansion-1tb.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/hdd-seagate-expansion-1tb.jpg",
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2027-01-01",
       "tags": [
         "빠른배송",
         "외장하드",
@@ -3162,7 +3162,7 @@
       ],
       "band": "high",
       "search": "씨게이트 외장하드 Expansion 1TB STKM1000400",
-      "meta": "리뷰 9,999개 · 1TB · 블랙 · 파우치 포함 · 빠른배송 · 12/25 기준",
+      "meta": "리뷰 9,999개 · 1TB · 블랙 · 파우치 포함 · 빠른배송 · 1/1 기준",
       "imgAlt": "씨게이트 Expansion 1TB 외장하드",
       "badges": [
         {
@@ -3326,8 +3326,8 @@
       "kind": "ad",
       "name": "칸탐 갤럭시워치 클래식 메탈 스트랩, 티타늄, 1개",
       "brand": "칸탐",
-      "price": 17010,
-      "priceText": "17,010원",
+      "price": 20800,
+      "priceText": "20,800원",
       "unitPrice": "티타늄 · 1개",
       "reviews": 4156,
       "fit": "갤럭시워치 클래식을 메탈 느낌으로 바꿔요",
@@ -3336,7 +3336,7 @@
       "link": "https://link.coupang.com/a/jLgthOxnzx",
       "img": "img/watchstrap-kantam-classic-metal.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/watchstrap-kantam-classic-metal.jpg",
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2027-01-01",
       "tags": [
         "빠른배송",
         "워치스트랩",
@@ -3345,7 +3345,7 @@
       ],
       "band": "low",
       "search": "칸탐 갤럭시워치 클래식 메탈 스트랩 티타늄",
-      "meta": "리뷰 4,156개 · 티타늄 · 1개 · 빠른배송 · 12/25 기준",
+      "meta": "리뷰 4,156개 · 티타늄 · 1개 · 빠른배송 · 1/1 기준",
       "imgAlt": "칸탐 갤럭시워치 클래식 메탈 스트랩",
       "badges": [
         {

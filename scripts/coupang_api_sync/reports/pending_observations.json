@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31",
-  "count": 296,
+  "updatedAt": "2027-01-01",
+  "count": 287,
   "observations": {
     "001": {
       "price": 4290,
@@ -1839,18 +1839,6 @@
       "count": 1,
       "matchMethod": "product_id"
     },
-    "412": {
-      "price": 48570,
-      "rocket": true,
-      "soldout": null,
-      "reviews": null,
-      "productId": "8486036852",
-      "productName": "알라딘상사 포켓몬스터 자동 비밀금고",
-      "observedAt": "2026-12-31",
-      "firstSeenAt": "2026-12-31",
-      "count": 1,
-      "matchMethod": "product_id"
-    },
     "413": {
       "price": 14400,
       "rocket": true,
@@ -2127,6 +2115,18 @@
       "count": 1,
       "matchMethod": "product_id"
     },
+    "490": {
+      "price": 33900,
+      "rocket": true,
+      "soldout": null,
+      "reviews": null,
+      "productId": "7912980214",
+      "productName": "하림펫푸드밥이보약 고양이 기능성 사료",
+      "observedAt": "2027-01-01",
+      "firstSeenAt": "2027-01-01",
+      "count": 1,
+      "matchMethod": "product_id"
+    },
     "498": {
       "price": 20310,
       "rocket": true,
@@ -2151,6 +2151,18 @@
       "count": 1,
       "matchMethod": "product_id"
     },
+    "500": {
+      "price": 59400,
+      "rocket": true,
+      "soldout": null,
+      "reviews": null,
+      "productId": "18040108",
+      "productName": "스포니 소프트핏 배드민턴 오버그립 N-1000, 옐로우, 100개",
+      "observedAt": "2027-01-01",
+      "firstSeenAt": "2027-01-01",
+      "count": 1,
+      "matchMethod": "product_id"
+    },
     "502": {
       "price": 35910,
       "rocket": false,
@@ -2160,6 +2172,18 @@
       "productName": "투랩 어반 헬멧 자전거 전동킥보드 인라인 운동 보호 안전장비 경량헬멧, 블랙, 1개",
       "observedAt": "2026-12-31",
       "firstSeenAt": "2026-12-31",
+      "count": 1,
+      "matchMethod": "product_id"
+    },
+    "503": {
+      "price": 75500,
+      "rocket": false,
+      "soldout": null,
+      "reviews": null,
+      "productId": "4326521790",
+      "productName": "21st 뉴 컬러 페인팅 탈부착식 아동용 킥보드",
+      "observedAt": "2027-01-01",
+      "firstSeenAt": "2027-01-01",
       "count": 1,
       "matchMethod": "product_id"
     },
@@ -2259,6 +2283,18 @@
       "count": 1,
       "matchMethod": "product_id"
     },
+    "523": {
+      "price": 4860,
+      "rocket": true,
+      "soldout": null,
+      "reviews": null,
+      "productId": "746646",
+      "productName": "츄파춥스 미니 막대사탕",
+      "observedAt": "2027-01-01",
+      "firstSeenAt": "2027-01-01",
+      "count": 1,
+      "matchMethod": "product_id"
+    },
     "531": {
       "price": 163000,
       "rocket": true,
@@ -2295,255 +2331,111 @@
       "count": 1,
       "matchMethod": "product_id"
     },
-    "596": {
-      "price": 78540,
+    "595": {
+      "price": 16950,
       "rocket": false,
       "soldout": null,
       "reviews": null,
-      "productId": "7243355702",
-      "productName": "월로펫 시니어 강아지 뉴트리탑 소프트사료",
-      "observedAt": "2026-12-31",
-      "firstSeenAt": "2026-12-31",
-      "count": 1,
-      "matchMethod": "product_id"
-    },
-    "625": {
-      "price": 39000,
-      "rocket": true,
-      "soldout": null,
-      "reviews": null,
-      "productId": "30303356",
-      "productName": "페락 스케이트보드",
-      "observedAt": "2026-12-31",
-      "firstSeenAt": "2026-12-31",
+      "productId": "8256524005",
+      "productName": "목우촌펫 강아지 펫9단 기능성 사료",
+      "observedAt": "2027-01-01",
+      "firstSeenAt": "2027-01-01",
       "count": 1,
       "matchMethod": "name_fuzzy"
     },
     "630": {
-      "price": 47100,
+      "price": 44800,
       "rocket": true,
       "soldout": null,
       "reviews": null,
       "productId": "42151113",
       "productName": "에버넷 보조키형 도어락 번호전용",
-      "observedAt": "2026-12-31",
-      "firstSeenAt": "2026-12-31",
+      "observedAt": "2027-01-01",
+      "firstSeenAt": "2027-01-01",
       "count": 1,
-      "matchMethod": "name_fuzzy"
-    },
-    "631": {
-      "price": 69500,
-      "rocket": true,
-      "soldout": null,
-      "reviews": null,
-      "productId": "7881275663",
-      "productName": "CLO 메디소닉 갈바닉 마사지기 얼굴 고주파 피부관리기 뷰티디바이스 가정용",
-      "observedAt": "2026-12-31",
-      "firstSeenAt": "2026-12-31",
-      "count": 1,
-      "matchMethod": "name_fuzzy"
-    },
-    "634": {
-      "price": 10900,
-      "rocket": true,
-      "soldout": null,
-      "reviews": null,
-      "productId": "7440305311",
-      "productName": "라이프그래피 막대풍선, 랜덤 발송, 200개",
-      "observedAt": "2026-12-31",
-      "firstSeenAt": "2026-12-31",
-      "count": 1,
-      "matchMethod": "name_fuzzy"
+      "matchMethod": "product_id"
     },
     "648": {
-      "price": 9400,
+      "price": 24980,
       "rocket": true,
       "soldout": null,
       "reviews": null,
       "productId": "1656825434",
-      "productName": "[로켓프레시] 동원 훈제연어 슬라이스 (냉동)",
-      "observedAt": "2026-12-31",
-      "firstSeenAt": "2026-12-31",
+      "productName": "동원 연어훈제 슬라이스 (냉동)",
+      "observedAt": "2027-01-01",
+      "firstSeenAt": "2027-01-01",
       "count": 1,
-      "matchMethod": "name_fuzzy"
+      "matchMethod": "product_id"
     },
-    "671": {
-      "price": 12440,
-      "rocket": false,
-      "soldout": null,
-      "reviews": null,
-      "productId": "8816496194",
-      "productName": "코멕스 업소용 컬러 위생도마",
-      "observedAt": "2026-12-31",
-      "firstSeenAt": "2026-12-31",
-      "count": 1,
-      "matchMethod": "name_fuzzy"
-    },
-    "673": {
-      "price": 15760,
+    "663": {
+      "price": 49000,
       "rocket": true,
       "soldout": null,
       "reviews": null,
-      "productId": "8610712850",
-      "productName": "프라카 폴란드풍 원형 3절 나눔 찬통",
-      "observedAt": "2026-12-31",
-      "firstSeenAt": "2026-12-31",
-      "count": 1,
-      "matchMethod": "name_fuzzy"
-    },
-    "674": {
-      "price": 10600,
-      "rocket": true,
-      "soldout": null,
-      "reviews": null,
-      "productId": "8941344512",
-      "productName": "틸하우스 무소음 스테인리스304 수저 세트",
-      "observedAt": "2026-12-31",
-      "firstSeenAt": "2026-12-31",
-      "count": 1,
-      "matchMethod": "name_fuzzy"
-    },
-    "676": {
-      "price": 17900,
-      "rocket": true,
-      "soldout": null,
-      "reviews": null,
-      "productId": "6847585107",
-      "productName": "쿠킨 인덕션 우드 세라믹 편수 냄비",
-      "observedAt": "2026-12-31",
-      "firstSeenAt": "2026-12-31",
-      "count": 1,
-      "matchMethod": "name_fuzzy"
-    },
-    "680": {
-      "price": 94700,
-      "rocket": true,
-      "soldout": null,
-      "reviews": null,
-      "productId": "9395265929",
-      "productName": "내추럴발란스 고양이 오리지날 울트라 그레인프리 레시피 기능성 사료",
-      "observedAt": "2026-12-31",
-      "firstSeenAt": "2026-12-31",
+      "productId": "8300028291",
+      "productName": "오프온 킴 캄 앤드 모이스처 바디로션 플로럴 머스크향, 500ml, 2개",
+      "observedAt": "2027-01-01",
+      "firstSeenAt": "2027-01-01",
       "count": 1,
       "matchMethod": "name_fuzzy"
     },
     "684": {
-      "price": 61930,
+      "price": 79900,
       "rocket": false,
       "soldout": null,
       "reviews": null,
       "productId": "7689821776",
       "productName": "네츄럴코어 전연령 강아지 에코2 하이포알러제닉 작은입자",
-      "observedAt": "2026-12-31",
-      "firstSeenAt": "2026-12-31",
+      "observedAt": "2027-01-01",
+      "firstSeenAt": "2027-01-01",
       "count": 1,
-      "matchMethod": "name_fuzzy"
+      "matchMethod": "product_id"
     },
-    "699": {
-      "price": 149000,
-      "rocket": true,
+    "686": {
+      "price": 11800,
+      "rocket": false,
       "soldout": null,
       "reviews": null,
-      "productId": "6120297837",
-      "productName": "씨게이트 외장하드 Expansion 1TB STKM1000400+데이터복구+파우치",
-      "observedAt": "2026-12-31",
-      "firstSeenAt": "2026-12-31",
-      "count": 1,
-      "matchMethod": "name_fuzzy"
-    },
-    "702": {
-      "price": 20800,
-      "rocket": true,
-      "soldout": null,
-      "reviews": null,
-      "productId": "8847585334",
-      "productName": "칸탐 갤럭시워치 클래식 메탈 스트랩",
-      "observedAt": "2026-12-31",
-      "firstSeenAt": "2026-12-31",
+      "productId": "8595862720",
+      "productName": "에스카도로시 강아지 수제간식, 황태순살, 45g, 2개",
+      "observedAt": "2027-01-01",
+      "firstSeenAt": "2027-01-01",
       "count": 1,
       "matchMethod": "name_fuzzy"
     },
     "703": {
-      "price": 19650,
+      "price": 19250,
       "rocket": true,
       "soldout": null,
       "reviews": null,
       "productId": "6713579162",
       "productName": "큐센 무선 키보드 + 마우스 + 키스킨 세트",
-      "observedAt": "2026-12-31",
-      "firstSeenAt": "2026-12-31",
+      "observedAt": "2027-01-01",
+      "firstSeenAt": "2027-01-01",
       "count": 1,
-      "matchMethod": "name_fuzzy"
+      "matchMethod": "product_id"
     },
     "704": {
-      "price": 27900,
+      "price": 27620,
       "rocket": true,
       "soldout": null,
       "reviews": null,
       "productId": "5065431750",
       "productName": "COX CK01 교체축 사이드 RGB 게이밍 기계식 유선 일반형 키보드",
-      "observedAt": "2026-12-31",
-      "firstSeenAt": "2026-12-31",
+      "observedAt": "2027-01-01",
+      "firstSeenAt": "2027-01-01",
       "count": 1,
-      "matchMethod": "name_fuzzy"
+      "matchMethod": "product_id"
     },
-    "705": {
-      "price": 15150,
+    "709": {
+      "price": 17200,
       "rocket": true,
       "soldout": null,
       "reviews": null,
-      "productId": "1316144485",
-      "productName": "ipTIME 노트북용 유선랜카드",
-      "observedAt": "2026-12-31",
-      "firstSeenAt": "2026-12-31",
-      "count": 1,
-      "matchMethod": "name_fuzzy"
-    },
-    "708": {
-      "price": 13320,
-      "rocket": true,
-      "soldout": null,
-      "reviews": null,
-      "productId": "4848459479",
-      "productName": "에바핏 TPE 파스텔 6mm 매트",
-      "observedAt": "2026-12-31",
-      "firstSeenAt": "2026-12-31",
-      "count": 1,
-      "matchMethod": "name_fuzzy"
-    },
-    "714": {
-      "price": 8900,
-      "rocket": true,
-      "soldout": null,
-      "reviews": null,
-      "productId": "8099572824",
-      "productName": "휠라 헤어밴드",
-      "observedAt": "2026-12-31",
-      "firstSeenAt": "2026-12-31",
-      "count": 1,
-      "matchMethod": "name_fuzzy"
-    },
-    "715": {
-      "price": 46150,
-      "rocket": true,
-      "soldout": null,
-      "reviews": null,
-      "productId": "181204088",
-      "productName": "21st 뉴 페인팅 접이식 아동용 킥보드",
-      "observedAt": "2026-12-31",
-      "firstSeenAt": "2026-12-31",
-      "count": 1,
-      "matchMethod": "name_fuzzy"
-    },
-    "717": {
-      "price": 8540,
-      "rocket": true,
-      "soldout": null,
-      "reviews": null,
-      "productId": "7415491590",
-      "productName": "NUNUHANA USB충전팬 휴대용 탁상용 목걸이 핸디 선풍기",
-      "observedAt": "2026-12-31",
-      "firstSeenAt": "2026-12-31",
+      "productId": "191119804",
+      "productName": "코마 아이언홀더 KM01",
+      "observedAt": "2027-01-01",
+      "firstSeenAt": "2027-01-01",
       "count": 1,
       "matchMethod": "name_fuzzy"
     },

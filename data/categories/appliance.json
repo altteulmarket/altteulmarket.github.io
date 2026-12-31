@@ -2,7 +2,7 @@
   "schema": "harupick.category",
   "version": 1,
   "site": "https://altteulmarket.github.io",
-  "updatedAt": "2026-12-31",
+  "updatedAt": "2027-01-01",
   "category": {
     "id": "appliance",
     "label": "생활·계절가전",
@@ -2614,8 +2614,8 @@
       "kind": "ad",
       "name": "CLO 메디소닉 갈바닉 마사지기 얼굴 고주파 피부관리기 뷰티디바이스 가정용, ZHX-CM01, 화이트",
       "brand": "CLO",
-      "price": 61920,
-      "priceText": "61,920원",
+      "price": 69500,
+      "priceText": "69,500원",
       "unitPrice": "1개 · ZHX-CM01",
       "reviews": 1537,
       "fit": "집에서 얼굴 고주파 관리를 하는 마사지기",
@@ -2624,7 +2624,7 @@
       "link": "https://link.coupang.com/a/jLfmkb8hki",
       "img": "img/beautydevice-clo-medisonic.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/beautydevice-clo-medisonic.jpg",
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2027-01-01",
       "tags": [
         "빠른배송",
         "갈바닉마사지기",
@@ -2633,7 +2633,7 @@
       ],
       "band": "mid",
       "search": "CLO 메디소닉 갈바닉 마사지기 고주파 피부관리기",
-      "meta": "리뷰 1,537개 · 1개 · ZHX-CM01 · 빠른배송 · 12/25 기준",
+      "meta": "리뷰 1,537개 · 1개 · ZHX-CM01 · 빠른배송 · 1/1 기준",
       "imgAlt": "CLO 메디소닉 갈바닉 마사지기",
       "badges": [
         {
@@ -2804,7 +2804,7 @@
       "link": "https://link.coupang.com/a/jLgKW9a8YK",
       "img": "img/fan-nunuhana-usb-mini.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/fan-nunuhana-usb-mini.jpg",
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2027-01-01",
       "tags": [
         "빠른배송",
         "휴대용선풍기",
@@ -2813,7 +2813,7 @@
       ],
       "band": "low",
       "search": "NUNUHANA USB충전팬 목걸이 핸디 선풍기 블루",
-      "meta": "리뷰 2,407개 · 블루 · USB 충전 · 1개 · 빠른배송 · 12/25 기준",
+      "meta": "리뷰 2,407개 · 블루 · USB 충전 · 1개 · 빠른배송 · 1/1 기준",
       "imgAlt": "NUNUHANA USB 충전 미니 선풍기",
       "badges": [
         {

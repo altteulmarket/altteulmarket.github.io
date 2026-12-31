@@ -2,7 +2,7 @@
   "schema": "harupick.category",
   "version": 1,
   "site": "https://altteulmarket.github.io",
-  "updatedAt": "2026-12-31",
+  "updatedAt": "2027-01-01",
   "category": {
     "id": "outdoor",
     "label": "차량·캠핑·아웃도어",
@@ -2343,8 +2343,8 @@
       "kind": "ad",
       "name": "휠라 헤어밴드, 화이트, 1개",
       "brand": "휠라",
-      "price": 8460,
-      "priceText": "8,460원",
+      "price": 8900,
+      "priceText": "8,900원",
       "unitPrice": "화이트 · 1개",
       "reviews": 2773,
       "fit": "러닝·자전거에서 땀과 앞머리 잡아 주는 밴드",
@@ -2353,7 +2353,7 @@
       "link": "https://link.coupang.com/a/jLgIMDYtJ6",
       "img": "img/headband-fila-white.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/headband-fila-white.jpg",
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2027-01-01",
       "tags": [
         "빠른배송",
         "헤어밴드",
@@ -2362,7 +2362,7 @@
       ],
       "band": "low",
       "search": "휠라 헤어밴드 화이트",
-      "meta": "리뷰 2,773개 · 화이트 · 1개 · 빠른배송 · 12/25 기준",
+      "meta": "리뷰 2,773개 · 화이트 · 1개 · 빠른배송 · 1/1 기준",
       "imgAlt": "휠라 헤어밴드 화이트",
       "badges": [
         {
@@ -2414,7 +2414,7 @@
       "link": "https://link.coupang.com/a/jLgJtptAyq",
       "img": "img/kickboard-21st-newpainting-black.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/kickboard-21st-newpainting-black.jpg",
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2027-01-01",
       "tags": [
         "빠른배송",
         "킥보드",
@@ -2423,7 +2423,7 @@
       ],
       "band": "mid",
       "search": "21st 뉴 페인팅 접이식 아동용 킥보드 블랙",
-      "meta": "리뷰 1,760개 · 블랙 · 1개 · 빠른배송 · 12/25 기준",
+      "meta": "리뷰 1,760개 · 블랙 · 1개 · 빠른배송 · 1/1 기준",
       "imgAlt": "21st 접이식 아동용 킥보드 블랙",
       "badges": [
         {
