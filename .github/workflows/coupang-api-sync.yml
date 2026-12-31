@@ -98,10 +98,10 @@ jobs:
           COUPANG_ACCESS_KEY: ${{ secrets.COUPANG_ACCESS_KEY }}
           COUPANG_SECRET_KEY: ${{ secrets.COUPANG_SECRET_KEY }}
           COUPANG_PARTNER_ID: ${{ secrets.COUPANG_PARTNER_ID }}
-          LIMIT: ${{ inputs.limit || '100' }}
+          LIMIT: ${{ inputs.limit || '300' }}
           CODES: ${{ inputs.codes || '' }}
           DRY_RUN: ${{ inputs.dry_run || 'false' }}
-          MIN_INTERVAL: ${{ inputs.min_interval || '1.5' }}
+          MIN_INTERVAL: ${{ inputs.min_interval || '2.0' }}
         run: |
           ARGS=(--data "$DATA_JS_PATH" --in-place --report-dir "$REPORT_DIR" --limit "$LIMIT" --min-interval "$MIN_INTERVAL")
           if [ -n "$CODES" ]; then ARGS+=(--codes "$CODES"); fi
