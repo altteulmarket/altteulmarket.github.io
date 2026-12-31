@@ -37,6 +37,48 @@
 <meta name="twitter:image" content="https://altteulmarket.github.io/og_cover.png?v=4">
 <meta name="twitter:image:alt" content="알뜰마켓 — 실사진 1,000종 이상 가격·단위가격 비교">
 <link rel="canonical" href="https://altteulmarket.github.io/">
+<link rel="alternate" hreflang="ko" href="https://altteulmarket.github.io/">
+<link rel="alternate" hreflang="en" href="https://altteulmarket.github.io/en/">
+<link rel="alternate" hreflang="zh-Hans" href="https://altteulmarket.github.io/zh/">
+<link rel="alternate" hreflang="x-default" href="https://altteulmarket.github.io/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://altteulmarket.github.io/#website",
+      "url": "https://altteulmarket.github.io/",
+      "name": "알뜰마켓",
+      "alternateName": "Altteul Market",
+      "description": "생수·화장지·가전 등 생활용품 1,000종 이상의 가격·리뷰·단위가격·장단점을 비교하는 알뜰마켓",
+      "inLanguage": "ko-KR",
+      "publisher": { "@id": "https://altteulmarket.github.io/#organization" },
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://altteulmarket.github.io/?q={search_term_string}"
+        },
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://altteulmarket.github.io/#organization",
+      "name": "알뜰마켓",
+      "alternateName": "Altteul Market",
+      "url": "https://altteulmarket.github.io/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://altteulmarket.github.io/icons/icon-512.png",
+        "width": 512,
+        "height": 512
+      }
+    }
+  ]
+}
+</script>
 <link rel="icon" type="image/png" sizes="32x32" href="favicon.png">
 <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
@@ -2544,11 +2586,19 @@ html[data-font="lg"] .ft-sublinks .ft-link { font-size: 14.5px; }
         </div>
         <p class="ft-disc">이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
       </div>
-      <nav class="ft-links" aria-label="알뜰마켓 전체 상품·비교 가이드·해외 버전·채널과 보기 모드">
-        <div class="ft-sublinks" role="group" aria-label="전체 상품·비교 가이드">
+      <nav class="ft-links" aria-label="알뜰마켓 전체 상품·추천 비교·제품 상세·비교 가이드·채널과 보기 모드">
+        <div class="ft-sublinks" role="group" aria-label="전체 상품·추천 비교·제품 상세·비교 가이드">
           <a class="ft-link" href="/all/">
             <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="6.5" height="6.5" rx="1.6"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.6"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.6"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.6"/></svg>
             <span>전체 상품</span>
+          </a>
+          <a class="ft-link" href="/vs/">
+            <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h15l-3.2-3.2"/><path d="M20 16H5l3.2 3.2"/></svg>
+            <span>추천 비교</span>
+          </a>
+          <a class="ft-link" href="/p/">
+            <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h4"/></svg>
+            <span>제품 상세</span>
           </a>
           <a class="ft-link" href="/guide/">
             <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15.5H6.5A2.5 2.5 0 0 0 4 21z"/><path d="M4 18.5A2.5 2.5 0 0 1 6.5 16H20"/></svg>
@@ -2947,10 +2997,10 @@ html[data-font="lg"] .ft-sublinks .ft-link { font-size: 14.5px; }
 </div>
 
 <script src="data.js"></script>
-<!-- GA4 (G-Y08EGM8ENF) — 유입·클릭 분석용. 기본 꺼짐(ENABLE_GA4=false)이라 로컬 QA·승인 전 외부 요청이 0건입니다.
-     실서비스 배포 시 ENABLE_GA4 를 true 로 바꾸면 gtag 로더가 실행됩니다(또는 rename_and_prepare_v36.py --enable-ga4). -->
+<!-- GA4 (G-Y08EGM8ENF) — 유입·클릭 분석용. 2026-12-31 v4.0.19 실서비스 활성화(ENABLE_GA4=true).
+     로컬 QA·승인 전 외부 요청 0건이 필요하면 ENABLE_GA4 를 false 로 바꾸면 gtag 로더가 실행되지 않습니다. -->
 <script>
-window.ENABLE_GA4 = false;
+window.ENABLE_GA4 = true;
 window.SAENGPILPUM_GA4_ID = 'G-Y08EGM8ENF';
 (function () {
   if (!window.ENABLE_GA4) return;
@@ -2963,6 +3013,10 @@ window.SAENGPILPUM_GA4_ID = 'G-Y08EGM8ENF';
   gtag('js', new Date());
   gtag('config', window.SAENGPILPUM_GA4_ID);
 })();
+/* v4.0.19 — 홈 GA4 이벤트 브리지: app.js hpTrk() 가 호출하는 window.hpTrack (타 페이지와 동일 스키마·PII 없음) */
+window.hpTrack = window.hpTrack || function (name, params) {
+  try { if (typeof window.gtag === 'function') window.gtag('event', name, params || {}); } catch (e) {}
+};
 </script>
 
 <script>
@@ -6757,6 +6811,22 @@ window.SAENGPILPUM_GA4_ID = 'G-Y08EGM8ENF';
     if (guideParam) { state.guide = guideParam; setTab('guides'); }
     var codeParam = params.get('code');
     if (codeParam) openDetail(codeParam);
+    /* v4.0.19 — ?q= 검색 딥링크(JSON-LD SearchAction 대응): 검색어로 상품 결과 바로 표시 */
+    var qParam = params.get('q');
+    if (qParam && qParam.trim()) {
+      var qv = qParam.trim().slice(0, 60);
+      qInput.value = qv;
+      state.query = qv;
+      state.quickApply = false;
+      state.category = 'all';
+      state.catSet = null;
+      state.catSetName = '';
+      state.limit = PAGE_SIZE;
+      qClear.hidden = false;
+      syncChips();
+      renderProducts();
+      setTimeout(function () { scrollToTopSection(true); }, 80);
+    }
     /* v4.0.16 — manifest 단축아이콘 딥링크: ?search=1 · ?top=1 · ?wish=1 */
     if (params.get('search') === '1') openSearchSheet();
     if (params.get('top') === '1') {
@@ -6817,5 +6887,43 @@ if ('serviceWorker' in navigator) {
   });
 }
 </script>
+<!-- BUILD:AFF_TRACK_START · v4.0.19 홈 GA4 affiliate_click — 타 페이지와 동일 스키마(store·product_id·location) · PII 없음 -->
+<script>
+(function(){try{
+  var LINKS=null,CODES=null;
+  function maps(){
+    if(LINKS)return;
+    LINKS={};CODES={};
+    var ps=((window.SAENGPILPUM_DATA||{}).products)||[];
+    for(var i=0;i<ps.length;i++){
+      var p=ps[i];if(!p)continue;
+      if(p.code)CODES[p.code]=p.id||p.code||"";
+      if(p.link)LINKS[p.link]=p.id||p.code||"";
+      if(p.toss&&p.toss.url)LINKS[p.toss.url]=p.id||p.code||"";
+    }
+  }
+  document.addEventListener("click",function(e){
+    var t=e.target;if(!t||!t.closest)return;
+    var a=t.closest("a[href]");if(!a)return;
+    var href=a.getAttribute("href")||"";
+    var ds=a.getAttribute("data-store")||"";
+    var store="";
+    if(ds==="coupang"||href.indexOf("link.coupang.com")>=0)store="coupang";
+    else if(ds==="toss"||href.indexOf("toss.shopping")>=0)store="toss";
+    if(!store)return;
+    maps();
+    var pid=LINKS[href]||LINKS[a.href]||"";
+    if(!pid){
+      var code=a.getAttribute("data-code")||"";
+      if(!code){var h=a.closest("[data-code]");if(h)code=h.getAttribute("data-code")||"";}
+      if(!code){var card=a.closest("article,.card,tr");if(card){var dc=card.querySelector("[data-code]");if(dc)code=dc.getAttribute("data-code")||"";}}
+      if(code)pid=CODES[code]||"";
+    }
+    var loc=a.closest("#modal")?"detail_modal":a.closest(".t-card")?"top10":a.closest(".card")?"card":"home";
+    if(typeof window.hpTrack==="function")window.hpTrack("affiliate_click",{store:store,product_id:pid||"",location:loc});
+  },true);
+}catch(err){}})();
+</script>
+<!-- BUILD:AFF_TRACK_END -->
 </body>
 </html>
