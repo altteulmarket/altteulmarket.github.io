@@ -608,7 +608,7 @@ class TestMatching(unittest.TestCase):
     def test_pinned_product_id_wins(self):
         cands = [
             cand(999, "전혀 다른 상품", 1000, rocket=False),
-            cand(111, "다른 이름이지만 같은 productId", 4990, rocket=True),
+            cand(111, "다른 이름이지만 같은 productId, 1.2L × 2개", 4990, rocket=True),
         ]
         m = sp.match_product(self.P, cands, pinned_product_id="111")
         self.assertEqual(m.method, "product_id")
@@ -640,7 +640,7 @@ class TestMatching(unittest.TestCase):
         self.assertEqual(m.reason, "ambiguous_match")
 
     def test_low_similarity_does_not_match(self):
-        cands = [cand(111, "퐁퐁 주방세제", 2000, rocket=False)]
+        cands = [cand(111, "퐁퐁 주방세제 1.2L × 2개", 2000, rocket=False)]
         m = sp.match_product(self.P, cands)
         self.assertIsNone(m.candidate)
         self.assertEqual(m.reason, "no_confident_match")
@@ -685,8 +685,14 @@ class TestMatching(unittest.TestCase):
 # ===========================================================================
 class TestMatchingV2(unittest.TestCase):
     def test_option_suffix_in_store_name_still_matches(self):
+        # 2026-12-31 P0: 후보 API 상품명에 '2개' 수량 토큰이 없으면 단품 가격 오염을 막기 위해 차단한다.
         p = make_product(code="160", name="락앤락 음식물 쓰레기통, 브라운, 2개", brand="락앤락")
-        cands = [cand(111, "락앤락 음식물 쓰레기통", 8900, rocket=True)]
+        blocked = [cand(111, "락앤락 음식물 쓰레기통", 8900, rocket=True)]
+        mb = sp.match_product(p, blocked)
+        self.assertIsNone(mb.candidate)
+        self.assertEqual(mb.reason, "spec_conflict")
+        # 수량이 일치하는 후보는 색상 옵션이 빠져도 정상 매칭
+        cands = [cand(111, "락앤락 음식물 쓰레기통, 2개", 17800, rocket=True)]
         m = sp.match_product(p, cands)
         self.assertEqual(m.method, "name_fuzzy")
         self.assertEqual(str(m.candidate["productId"]), "111")
@@ -697,7 +703,7 @@ class TestMatchingV2(unittest.TestCase):
         p = make_product(code="175", name="코코도르 디퓨저, 프렌치라벤더, 200ml, 5개", brand="코코도르")
         cands = [
             cand(1, "코코도르 디퓨저 리필 우디호텔 500ml", 9900, rocket=True),
-            cand(2, "코코도르 디퓨저 프렌치라벤더 200ml", 19900, rocket=True),
+            cand(2, "코코도르 디퓨저 프렌치라벤더 200ml, 5개", 19900, rocket=True),
             cand(3, "코코도르 디퓨저 리필액 너의 비누향 200ml", 7700, rocket=True),
         ]
         m = sp.match_product(p, cands)
@@ -706,7 +712,7 @@ class TestMatchingV2(unittest.TestCase):
 
     def test_word_order_and_spacing_variation_passes(self):
         p = make_product(code="223", name="송월타월 호텔 수건 200g 40수 코마사, 화이트, 10개", brand="송월타월")
-        cands = [cand(111, "송월타월 호텔수건 40수 코마사 200g 화이트", 32000, rocket=True)]
+        cands = [cand(111, "송월타월 호텔수건 40수 코마사 200g 화이트, 10개", 32000, rocket=True)]
         m = sp.match_product(p, cands)
         self.assertEqual(m.method, "name_fuzzy")
         self.assertIsNone(m.reason)
@@ -718,7 +724,7 @@ class TestMatchingV2(unittest.TestCase):
             name="송월타월 클린무지 세면타월 150g 30수 면사, 화이트, 10개",
             brand="송월타월",
         )
-        cands = [cand(111, "송월타월 클린무지 세면타올 150g 30수 면사", 32000, rocket=True)]
+        cands = [cand(111, "송월타월 클린무지 세면타올 150g 30수 면사, 10개", 32000, rocket=True)]
         m = sp.match_product(p, cands)
         self.assertEqual(m.method, "name_fuzzy")
         self.assertIsNone(m.reason)
@@ -778,8 +784,46 @@ class TestMatchingV2(unittest.TestCase):
         self.assertEqual(m.reason, "spec_conflict")
 
     def test_missing_option_on_candidate_is_not_a_conflict(self):
-        self.assertEqual(sp.spec_conflicts("락앤락 음식물 쓰레기통, 브라운, 2개", "락앤락 음식물 쓰레기통"), [])
-        self.assertEqual(sp.spec_conflicts("코코도르 디퓨저, 프렌치라벤더, 200ml, 5개", "코코도르 디퓨저 프렌치라벤더 200ml"), [])
+        # 2026-12-31 P0: >1 다팩 수량 토큰이 후보에 없으면 '개수 누락'으로 차단한다.
+        self.assertIn("cnt", sp.spec_conflicts("락앤락 음식물 쓰레기통, 브라운, 2개", "락앤락 음식물 쓰레기통"))
+        self.assertIn("cnt", sp.spec_conflicts("코코도르 디퓨저, 프렌치라벤더, 200ml, 5개", "코코도르 디퓨저 프렌치라벤더 200ml"))
+        # 단품(1개) 표기는 후보에 없어도 충돌이 아니다(단품/최저 옵션 가격과 같을 수 있음).
+        self.assertEqual(sp.spec_conflicts("락앤락 음식물 쓰레기통, 브라운, 1개", "락앤락 음식물 쓰레기통"), [])
+
+    def test_multipack_missing_quantity_on_candidate_is_blocked(self):
+        # 회귀: #338 다슈 컬크림 2개 18,500→11,340 (단품 가격으로 덮어쓰기 차단)
+        p = make_product(code="338", name="다슈 데일리 볼륨 업 컬크림, 150ml, 2개", brand="다슈", price=18500)
+        cands = [cand(111, "다슈 데일리 볼륨 업 컬크림", 11340, rocket=True)]
+        self.assertIn("cnt", sp.spec_conflicts(p["name"], cands[0]["productName"]))
+        m = sp.match_product(p, cands)
+        self.assertIsNone(m.candidate)
+        self.assertEqual(m.reason, "spec_conflict")
+        # 고정 productId가 있어도 수량 누락 후보는 차단
+        mp = sp.match_product(p, cands, pinned_product_id="111")
+        self.assertIsNone(mp.candidate)
+        self.assertEqual(mp.reason, "spec_conflict")
+
+    def test_partial_quantity_overlap_is_still_a_conflict(self):
+        # 회귀: #430 '10개입, 5개' vs '10개입, 3개' — 10개입이 겹쳐도 개수 집합이 다르면 충돌
+        a = "미마 보건용 마스크 성인용 KF94, 10개입, 5개, 흰색"
+        b = "미마 보건용 마스크 성인용 KF94, 10개입, 3개, 흰색"
+        self.assertIn("cnt", sp.spec_conflicts(a, b))
+        self.assertEqual(sp.spec_conflicts(a, a), [])
+        p = make_product(code="430", name=a, brand="미마", price=31450)
+        m = sp.match_product(p, [cand(111, b, 21090, rocket=True)])
+        self.assertIsNone(m.candidate)
+        self.assertEqual(m.reason, "spec_conflict")
+
+    def test_length_meter_conflict_blocks(self):
+        # 회귀: #509 멀티탭 7m→5m (길이 단위 'm' 누락 버그)
+        a = "아이정 4000W 고용량 멀티탭 누전차단 3구 과부하포함, 7m, 그레이, 1개"
+        b = "아이정 4000W 고용량 멀티탭 누전차단 3구 과부하포함, 5m, 그레이, 1개"
+        self.assertEqual(sp.extract_spec_attributes("멀티탭 7m")["len"], {7000})
+        self.assertIn("len", sp.spec_conflicts(a, b))
+        p = make_product(code="509", name=a, brand="아이정", price=57320)
+        m = sp.match_product(p, [cand(111, b, 48240, rocket=True)])
+        self.assertIsNone(m.candidate)
+        self.assertEqual(m.reason, "spec_conflict")
 
     def test_extract_spec_attributes_normalizes_units(self):
         a = sp.extract_spec_attributes("퐁퐁 주방세제, 1.2L × 2개")

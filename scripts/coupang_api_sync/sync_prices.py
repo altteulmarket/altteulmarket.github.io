@@ -715,7 +715,8 @@ _ATTR_DIM_RE = re.compile(
     r"(\d+(?:\.\d+)?)\s*(mm|cm|m)?\s*[x×*]\s*(\d+(?:\.\d+)?)\s*(mm|cm|m)?"
     r"(?:\s*[x×*]\s*(\d+(?:\.\d+)?)\s*(mm|cm|m)?)?"
 )
-_ATTR_LEN_RE = re.compile(r"(\d+(?:\.\d+)?)\s*(mm|cm)(?![0-9a-z])")
+# 2026-12-31 P0: 길이 단위 'm' 누락으로 7m→5m(#509)를 놓치던 버그 수정
+_ATTR_LEN_RE = re.compile(r"(\d+(?:\.\d+)?)\s*(mm|cm|m)(?![0-9a-z])")
 _ATTR_VOL_RE = re.compile(r"(\d+(?:\.\d+)?)\s*(ml|l)(?![0-9a-z])")
 _ATTR_WT_RE = re.compile(r"(\d+(?:\.\d+)?)\s*(kg|mg|g)(?![0-9a-z])")
 _ATTR_CNT_RE = re.compile(r"(\d+)\s*(개입|개|입|세트|팩|박스|묶음|매입|매|정|캔|봉|롤|장|p)(?![0-9a-z])")
@@ -796,17 +797,30 @@ SPEC_ATTR_LABELS = {
 
 
 def spec_conflicts(a: Any, b: Any) -> list[str]:
-    """두 이름의 스펙 토큰이 서로 충돌하는 항목 목록(양쪽에 다 있을 때만 비교).
+    """두 이름의 스펙 토큰이 서로 충돌하는 항목 목록.
 
-    예: 25개 vs 6개 → ['cnt'], 200ml vs 500ml → ['vol'], 90 x 150 cm vs 120 x 150 cm → ['dims'].
-    한쪽에 아예 없는 항목은 충돌이 아니다(쿠팡 상품명에 옵션이 빠진 경우가 흔함).
+    예: 25개 vs 6개 → ['cnt'], 200ml vs 500ml → ['vol'], 90 x 150 cm vs 120 x 150 cm → ['dims'],
+        7m vs 5m → ['len'].
+    개수(cnt)는 2026-12-31 P0 패치로 두 규칙을 모두 적용한다:
+      1) 양쪽에 개수 토큰이 있으면 집합이 완전히 같아야 한다 —
+         '10개입, 5개'({10,5}) vs '10개입, 3개'({10,3})처럼 일부만 겹쳐도 다른 규격이면 충돌.
+      2) 사이트 상품명에 >1 인 다팩/세트 수량 토큰이 있는데 후보 API 상품명에 그 수량 토큰이
+         없으면(단품/최저 옵션 가격일 가능성) 개수 누락으로 보고 충돌 처리한다.
+         (예: '… 2개' vs '…' → 단품 가격으로 다팩 가격을 덮어쓰는 것을 차단)
+    개수가 아닌 나머지 항목(용량·중량·규격 등)은 양쪽에 다 있을 때만 비교한다.
     """
     A = extract_spec_attributes(a)
     B = extract_spec_attributes(b)
     conflicts: list[str] = []
-    for key in ("dims", "len", "vol", "wt", "cnt", "tier"):
+    for key in ("dims", "len", "vol", "wt", "tier"):
         if A[key] and B[key] and A[key].isdisjoint(B[key]):
             conflicts.append(key)
+    cnt_a, cnt_b = set(A["cnt"]), set(B["cnt"])
+    if cnt_a and cnt_b:
+        if cnt_a != cnt_b:
+            conflicts.append("cnt")
+    elif cnt_a and any(c > 1 for c in cnt_a):
+        conflicts.append("cnt")
     codes_a = {c.lower() for c in extract_model_codes(a)}
     codes_b = {c.lower() for c in extract_model_codes(b)}
     if codes_a and codes_b and codes_a.isdisjoint(codes_b):
