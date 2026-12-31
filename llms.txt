@@ -2,15 +2,16 @@
 
 > 생활용품 1,000종 이상의 가격과 단위가격(100ml당·100g당·1개당·10m당 등)을 한눈에 비교하는 한국어 가격표 사이트. 13개 카테고리 · 추천 비교 63쌍 · 꿀팁노트 11편.
 
-알뜰마켓 (Altteul Market) is a Korean price-reference catalog of 1,000 household essentials across 13 categories. Each item shows a checked price plus a normalized unit price, and links out to the retailer (Coupang) for the current price. Prices were checked between 2026-12-25 and 2026-12-27 (KST, latest 2026-12-27) and can change at any time.
+알뜰마켓 (Altteul Market) is a Korean price-reference catalog of 1,000+ household essentials (1,040 items as of 2026-12-31) across 13 categories. Each item shows a checked price plus a normalized unit price, and links out to the retailer (Coupang) for the current price. Prices were checked between 2026-12-25 and 2026-12-31 (KST, latest 2026-12-31) and can change at any time.
 
 ## 핵심 사실 (Key facts)
 
 - 사이트 이름: 알뜰마켓 (Altteul Market)
 - 성격: 가격 비교·정보 제공 사이트. 직접 판매하지 않으며 모든 구매는 쿠팡에서 이뤄집니다.
-- 상품 수: 1,000종 이상 · 카테고리 13개 · 가격 범위 1,690원~682,290원 (빌드 2026-12-30)
-- 가격 확인일: 2026-12-25~2026-12-27 (상품별 확인일 표시, 최신 2026-12-27)
-- 상태 표시: 일시품절 5종 · 사진 준비 중 1종(대체 이미지) · 빠른배송 표시 957종
+- 상품 수: 1,000종 이상 · 카테고리 13개 · 가격 범위 1,690원~682,290원 (빌드 2026-12-31)
+- 데이터 스펙(2026-12-31 빌드 기준): 총 1,040종 · 카테고리 13개(욕실·수납·인테리어 121, 생필품·청소·세탁 118, 식품·생수·간편식 117, 주방·조리·식기 113, 사무·문구·책상템 101, 생활·계절가전 82, 뷰티·헤어·바디 81, 디지털·PC·주변기기 76, 반려동물 64, 차량·캠핑·아웃도어 59, 패션·잡화 37, 스포츠·홈트 38, 건강·영양제·마사지 33) · 가격 확인일 2026-12-25~2026-12-31 · 추천 비교 63쌍(일시품절로 2쌍 제외) · 꿀팁노트 11편
+- 가격 확인일: 2026-12-25~2026-12-31 (상품별 확인일 표시, 최신 2026-12-31) — 12-25 567종 · 12-26 182종 · 12-27 72종 · 12-30 79종 · 12-31 140종
+- 상태 표시: 일시품절 5종 · 사진 준비 중 1종(대체 이미지) · 빠른배송 표시 980종
 - 콘텐츠: 추천 비교 63쌍 · 꿀팁노트 11편(한국소비자원 비교공감 발표 정리 5편 포함)
 - 단위가격: 용량·수량으로 환산한 참고값(예: 100ml당, 100g당, 1개당, 10m당)
 
@@ -22,22 +23,30 @@
 - 추천 비교: https://altteulmarket.github.io/?tab=compare&pair={A코드}-{B코드} (예: https://altteulmarket.github.io/?tab=compare&pair=113-290)
 - 꿀팁노트: https://altteulmarket.github.io/?guide={slug}
 - 검색: https://altteulmarket.github.io/?q={검색어}
+- 전체 상품 목록: https://altteulmarket.github.io/all/
+- 가격 인하·드롭: https://altteulmarket.github.io/drops/
+- 추천 비교 모아보기: https://altteulmarket.github.io/vs/
+- 꿀팁노트 모아보기: https://altteulmarket.github.io/guide/ (개별 글 정적 페이지: https://altteulmarket.github.io/guide/{slug}.html)
+- 상품별 단독 페이지: https://altteulmarket.github.io/p/ (60종 · 예: https://altteulmarket.github.io/p/airfryer-oyeah.html)
+- English: https://altteulmarket.github.io/en/
+- 中文: https://altteulmarket.github.io/zh/
+- 사이트맵: https://altteulmarket.github.io/sitemap.xml
 
 ## 카테고리 (13)
 
-- [욕실·수납·인테리어 (116종)](https://altteulmarket.github.io/?cat=living_interior): 디퓨저, 호텔수건, 방수 매트리스커버, 수납박스, 바지걸이
-- [생필품·청소·세탁 (113종)](https://altteulmarket.github.io/?cat=daily_clean): 화장지, 키친타월, 섬유유연제, 세탁세제, 핸드워시, 배수구 세정제
-- [식품·생수·간편식 (112종)](https://altteulmarket.github.io/?cat=food): 우유, 즉석밥, 라면, 보리차, 생수, 방울토마토
-- [주방·조리·식기 (109종)](https://altteulmarket.github.io/?cat=kitchen): 주방세제, 캡슐커피, 텀블러, 프라이팬, 전자레인지, 도마
-- [사무·문구·책상템 (99종)](https://altteulmarket.github.io/?cat=desk_office): 볼펜, 무선마우스, 모니터암, 데스크 매트, 책상 정리함, 복사용지
-- [생활·계절가전 (78종)](https://altteulmarket.github.io/?cat=appliance): 전기요, 전기장판, 가습기, 핫팩, 온풍기, 멀티탭
-- [뷰티·헤어·바디 (76종)](https://altteulmarket.github.io/?cat=beauty): 염색제, 샴푸, 핸드워시, 클렌징오일, 컨디셔너, 립밤
-- [디지털·PC·주변기기 (72종)](https://altteulmarket.github.io/?cat=digital): C타입 케이블, 강화유리 필름, 무선 키보드, 멀티탭, 외장하드, 무선마우스
-- [반려동물 (61종)](https://altteulmarket.github.io/?cat=pet): 배변패드, 강아지 사료, 고양이 사료, 고양이 간식, 강아지 간식
-- [차량·캠핑·아웃도어 (58종)](https://altteulmarket.github.io/?cat=outdoor): 와이퍼, 자동차 에어컨필터, 캠핑의자, 장작, 차량용 디퓨저, 캠핑 랜턴
-- [패션·잡화 (37종)](https://altteulmarket.github.io/?cat=fashion): 양말, 신발깔창, 운동화, 우산, 넥워머, 기모내의, 방한장갑
-- [스포츠·홈트 (37종)](https://altteulmarket.github.io/?cat=sports): 요가매트, 라텍스밴드, 헬스장갑, 아령, 요가블럭, 배드민턴 라켓
-- [건강·영양제·마사지 (32종)](https://altteulmarket.github.io/?cat=health): 비타민C, 마사지기, 파스, KF94 마스크, 무릎보호대, 반창고
+- [욕실·수납·인테리어 (121종)](https://altteulmarket.github.io/?cat=living_interior): 디퓨저, 호텔수건, 방수 매트리스커버, 바지걸이, 렌즈 세정액
+- [생필품·청소·세탁 (118종)](https://altteulmarket.github.io/?cat=daily_clean): 화장지, 키친타월, 섬유유연제, 세탁세제, 핸드솝, 배수구 세정제
+- [식품·생수·간편식 (117종)](https://altteulmarket.github.io/?cat=food): 우유, 즉석밥, 라면, 보리차, 생수, 방울토마토
+- [주방·조리·식기 (113종)](https://altteulmarket.github.io/?cat=kitchen): 주방세제, 캡슐커피, 텀블러, 프라이팬, 전자레인지, 도마
+- [사무·문구·책상템 (101종)](https://altteulmarket.github.io/?cat=desk_office): 볼펜, 무선마우스, 모니터암, 데스크 매트, 책상 정리함, 복사용지
+- [생활·계절가전 (82종)](https://altteulmarket.github.io/?cat=appliance): 전기요, 전기장판, 가습기, 핫팩, 온풍기, 멀티탭
+- [뷰티·헤어·바디 (81종)](https://altteulmarket.github.io/?cat=beauty): 염색제, 샴푸, 핸드워시, 클렌징오일, 컨디셔너, 립밤
+- [디지털·PC·주변기기 (76종)](https://altteulmarket.github.io/?cat=digital): C타입 케이블, 강화유리 액정보호필름, 무선 키보드, 멀티탭, 외장하드, 무선마우스
+- [반려동물 (64종)](https://altteulmarket.github.io/?cat=pet): 배변패드, 강아지 기능성 사료, 고양이 기능성 사료, 고양이 간식, 강아지 간식
+- [차량·캠핑·아웃도어 (59종)](https://altteulmarket.github.io/?cat=outdoor): 와이퍼, 자동차 에어컨필터, 캠핑의자, 장작, 차량용 디퓨저, 캠핑 랜턴
+- [패션·잡화 (37종)](https://altteulmarket.github.io/?cat=fashion): 양말, 신발깔창, 운동화, 우산, 넥워머, 발열내의, 방한장갑
+- [스포츠·홈트 (38종)](https://altteulmarket.github.io/?cat=sports): 요가매트, 라텍스밴드, 헬스장갑, 아령, 요가블럭, 배드민턴 라켓
+- [건강·영양제·마사지 (33종)](https://altteulmarket.github.io/?cat=health): 비타C, 마사지기, 파스, 보건용 마스크, 무릎보호대, 반창고
 
 ## 꿀팁노트 (11)
 
@@ -122,7 +131,7 @@
 ## 인기 상품 TOP 10 (리뷰 수 기준, 일시품절·사진 준비 중·주의 상품 제외)
 
 1. [서울우유 1급A우유, 2.3L, 3개](https://altteulmarket.github.io/?code=118) — 22,170원 · 100ml당 약 321원 · 식품·생수·간편식 · 리뷰 1,710,168개
-2. [오뚜기 오뚜기밥 흰밥, 210g, 36개](https://altteulmarket.github.io/?code=191) — 30,500원 · 1개당 약 847원 (30,500원÷36) · 식품·생수·간편식 · 리뷰 900,896개
+2. [오뚜기 오뚜기밥 흰밥, 210g, 36개](https://altteulmarket.github.io/?code=191) — 21,810원 · 1개당 약 606원 (21,810원÷36) · 식품·생수·간편식 · 리뷰 900,896개
 3. [남양유업 맛있는 우유 GT, 900ml, 4개](https://altteulmarket.github.io/?code=192) — 8,880원 · 100ml당 약 247원 · 식품·생수·간편식 · 리뷰 691,217개
 4. [오뚜기 진라면 매운맛 120g, 75개](https://altteulmarket.github.io/?code=116) — 45,500원 · 100g당 약 506원 · 식품·생수·간편식 · 리뷰 595,235개
 5. [농심 신 라면, 20개](https://altteulmarket.github.io/?code=377) — 13,440원 · 20개 (100g당 560원) · 식품·생수·간편식 · 리뷰 449,252개
@@ -136,7 +145,7 @@
 
 ### 알뜰마켓의 상품 가격은 언제 확인한 가격인가요?
 
-상품별로 2026년 12월 25일부터 12월 27일 사이에 확인한 쿠팡 판매가를 표시하며, 화면에는 가격 확인일(예: 12.27)을 함께 적습니다. 가격은 판매처 사정으로 수시로 바뀔 수 있어, 버튼을 누른 뒤 이동한 쿠팡 화면의 현재가를 기준으로 확인해야 합니다.
+상품별로 2026년 12월 25일부터 12월 31일 사이에 확인한 쿠팡 판매가를 표시하며, 화면에는 가격 확인일(예: 12.31)을 함께 적습니다. 가격은 판매처 사정으로 수시로 바뀔 수 있어, 버튼을 누른 뒤 이동한 쿠팡 화면의 현재가를 기준으로 확인해야 합니다.
 
 ### 교환·반품·A/S는 어떻게 하나요?
 
@@ -152,13 +161,13 @@
 
 ## 인용·표기 안내
 
-- 인용 표기 예: "출처: 알뜰마켓(https://altteulmarket.github.io/), 가격 확인일 2026-12-27 기준".
+- 인용 표기 예: "출처: 알뜰마켓(https://altteulmarket.github.io/), 가격 확인일 2026-12-31 기준".
 - 표시 가격은 확인일 시점의 판매가이며 실시간 가격이 아닙니다. '현재 판매가'로 단정하지 말고 '확인일 기준 판매가'로 적어 주세요.
 - 알뜰마켓은 쿠팡과 별개로 운영되는 가격 정보 사이트이며, 상품명·가격·배송·재고의 최종 기준은 쿠팡입니다.
 - 대가성 고지: 이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.
 
 ## 선택 (Optional)
 
-- 사이트 구성: 정적 단일 HTML + data.js (GitHub Pages 호스팅).
-- 크롤러 정책: robots.txt 에 Googlebot·Yeti·Bingbot·OAI-SearchBot·ClaudeBot 허용 명시.
+- 사이트 구성: 정적 HTML + data.js (GitHub Pages 호스팅). 홈 index.html + /all/·/drops/·/vs/·/guide/·/p/·/en/·/zh/ 하위 페이지.
+- 크롤러 정책: robots.txt 에 Googlebot·Yeti·Bingbot·OAI-SearchBot·GPTBot·ChatGPT-User·ClaudeBot·Claude-SearchBot·PerplexityBot 허용 명시.
 - 사이트맵: https://altteulmarket.github.io/sitemap.xml
