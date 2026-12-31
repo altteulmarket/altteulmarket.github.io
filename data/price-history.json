@@ -4,7 +4,7 @@
   "currency": "KRW",
   "site": "https://altteulmarket.github.io",
   "source": "index.html",
-  "updatedAt": "2027-01-01T03:44:47+09:00",
+  "updatedAt": "2027-01-01T05:43:30+09:00",
   "dates": [
     "2026-12-23",
     "2026-12-24",
@@ -6004,6 +6004,174 @@
       "sneakers-lecaf-torino-le4r001": {
         "price": 40900,
         "reviews": 1975
+      },
+      "laptopstand-jabatap": {
+        "price": 13800,
+        "reviews": 733
+      },
+      "monitorarm-nb-f80": {
+        "price": 29000,
+        "reviews": 8315
+      },
+      "bathmat-natureliving": {
+        "price": 8720,
+        "reviews": 1988
+      },
+      "blanket-geumkkaebi": {
+        "price": 8250,
+        "reviews": 1589
+      },
+      "campchair-comet": {
+        "price": 27990,
+        "reviews": 13591
+      },
+      "vest-topboy": {
+        "price": 28700,
+        "reviews": 10257
+      },
+      "muffler-withers": {
+        "price": 4990,
+        "reviews": 746
+      },
+      "neckwarmer-incon": {
+        "price": 9900,
+        "reviews": 2441
+      },
+      "gloves-zeco-zmg1605": {
+        "price": 5590,
+        "reviews": 1397
+      },
+      "ricecooker-cuckoo-6in-cr0685gwm": {
+        "price": 76000,
+        "reviews": 3241
+      },
+      "eggcooker-bear-7gu-2tier": {
+        "price": 28600,
+        "reviews": 10843
+      },
+      "cuttingboard-angelcook-double": {
+        "price": 19900,
+        "reviews": 8736
+      },
+      "tumbler-cleana-onetouch-500": {
+        "price": 9900,
+        "reviews": 28192
+      },
+      "microwave-magicchef-memgw20u": {
+        "price": 108400,
+        "reviews": 1399
+      },
+      "airfryer-zilec-oven-18l": {
+        "price": 62900,
+        "reviews": 3316
+      },
+      "mat-gompyohanil-msc100gy-single": {
+        "price": 52900,
+        "reviews": 14762
+      },
+      "heater-homeplanet-ptc-tower-dq2133r": {
+        "price": 34990,
+        "reviews": 7328
+      },
+      "dehumidifier-winix-19l-dxje193": {
+        "price": 401630,
+        "reviews": 1011
+      },
+      "mat-hanilplus-hip3000-large": {
+        "price": 29800,
+        "reviews": 1833
+      },
+      "mouse-homeplanet-hp01": {
+        "price": 7290,
+        "reviews": 26642
+      },
+      "hdd-wd-elements-2tb": {
+        "price": 175000,
+        "reviews": 10590
+      },
+      "webcam-homeplanet-hcam01q": {
+        "price": 20300,
+        "reviews": 11234
+      },
+      "headset-qcy-h2-pro": {
+        "price": 25900,
+        "reviews": 5942
+      },
+      "laptopstand-reto-lcs-s01": {
+        "price": 9800,
+        "reviews": 14694
+      },
+      "coloredpencil-dongapms-72": {
+        "price": 17300,
+        "reviews": 2275
+      },
+      "footrest-duoback-easyfoot-2step": {
+        "price": 47000,
+        "reviews": 1247
+      },
+      "booklight-iriver-clip-icl100": {
+        "price": 9520,
+        "reviews": 1094
+      },
+      "calculator-casio-mx120b": {
+        "price": 10100,
+        "reviews": 1567
+      },
+      "pencil-staedtler-925-25-07": {
+        "price": 11130,
+        "reviews": 2394
+      },
+      "heatseat-dinus-star-2p-navy": {
+        "price": 25900,
+        "reviews": 9535
+      },
+      "pillowcover-aftersix-band-pigment": {
+        "price": 16620,
+        "reviews": 6522
+      },
+      "duvetinsert-amante-seasonal-white": {
+        "price": 29550,
+        "reviews": 2165
+      },
+      "jerrycan-toolid-khaki-20l": {
+        "price": 22900,
+        "reviews": 1635
+      },
+      "sunvisor-gmg-motors-stonic": {
+        "price": 10510,
+        "reviews": 2576
+      },
+      "carmat-maetun-coil-sportage-nq5": {
+        "price": 14900,
+        "reviews": 1738
+      },
+      "dogtreat-daengdaengstar-dental-300x2": {
+        "price": 12800,
+        "reviews": 8971
+      },
+      "speaker-creative-pebble2-mf1680": {
+        "price": 18900,
+        "reviews": 5742
+      },
+      "usbhub-boco-4port-qg220": {
+        "price": 23900,
+        "reviews": 1257
+      },
+      "clog-crocs-bayaband-navy-205089": {
+        "price": 52150,
+        "reviews": 17540
+      },
+      "yogashirt-nokjok-amber-short": {
+        "price": 9900,
+        "reviews": 1531
+      },
+      "cleaner-homestar-bleach-floralpine-750x6": {
+        "price": 18030,
+        "reviews": 69813
+      },
+      "cleaner-homestar-bleach-herbalcitrus-750x4": {
+        "price": 11810,
+        "reviews": 15708
       }
     }
   },
