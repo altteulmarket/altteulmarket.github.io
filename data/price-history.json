@@ -4,7 +4,7 @@
   "currency": "KRW",
   "site": "https://altteulmarket.github.io",
   "source": "index.html",
-  "updatedAt": "2026-12-31T19:55:55+09:00",
+  "updatedAt": "2026-12-31T23:54:42+09:00",
   "dates": [
     "2026-12-23",
     "2026-12-24",
@@ -5689,6 +5689,18 @@
       "charger-boltik-50w-cc": {
         "price": 13400,
         "reviews": 1109
+      },
+      "kneebrace-zamst-jkband-2": {
+        "price": 34320,
+        "reviews": 18322
+      },
+      "diffuser-ascent-greenairy-8": {
+        "price": 36880,
+        "reviews": 26413
+      },
+      "dogfood-nutrena-health-12": {
+        "price": 15960,
+        "reviews": 43142
       }
     }
   },

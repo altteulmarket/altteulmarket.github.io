@@ -1,10 +1,10 @@
 {
   "version": 1,
   "updatedAt": "2026-12-31",
-  "count": 285,
+  "count": 288,
   "readyCount": 0,
   "heldCount": 92,
-  "appliedCount": 193,
+  "appliedCount": 196,
   "proposals": [
     {
       "code": "147",
@@ -1847,6 +1847,46 @@
       "applied_date": null
     },
     {
+      "code": "203",
+      "id": "kneebrace-zamst-jkband-2",
+      "name": "잠스트 JK-BAND 무릎보호대, 2개, 핑크",
+      "status": "applied",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "24406364",
+      "match_method": "product_id",
+      "current": {
+        "price": 29400,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 18322
+      },
+      "proposed": {
+        "price": 34320,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 18322
+      },
+      "observation": {
+        "price": 34320,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "24406364",
+        "productName": "잠스트 JK-BAND 무릎보호대, 2개, 블랙"
+      },
+      "price_diff": 4920,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T23:54:42+09:00",
+      "applied_date": "2026-12-31"
+    },
+    {
       "code": "204",
       "id": "handmassager-medinis-mvp7780",
       "name": "메디니스 휴먼터치 핸드케어 손마사지기, MVP-7780, 와인",
@@ -3045,6 +3085,46 @@
       "applied": true,
       "applied_at": "2026-12-30T17:45:10+09:00",
       "applied_date": "2026-12-30"
+    },
+    {
+      "code": "244",
+      "id": "diffuser-ascent-greenairy-8",
+      "name": "에이센트 퍼퓸드 디퓨저, 그린에어리, 200ml, 8개",
+      "status": "applied",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "8989816517",
+      "match_method": "product_id",
+      "current": {
+        "price": 34760,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 26413
+      },
+      "proposed": {
+        "price": 36880,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 26413
+      },
+      "observation": {
+        "price": 36880,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "8989816517",
+        "productName": "에이센트 퍼퓸드 디퓨저, 시그니처솝, 200ml, 8개"
+      },
+      "price_diff": 2120,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T23:54:42+09:00",
+      "applied_date": "2026-12-31"
     },
     {
       "code": "246",
@@ -6044,6 +6124,46 @@
       "reason_code": null,
       "applied": true,
       "applied_at": "2026-12-31T13:54:11+09:00",
+      "applied_date": "2026-12-31"
+    },
+    {
+      "code": "350",
+      "id": "dogfood-nutrena-health-12",
+      "name": "뉴트리나건강백서 강아지 기능성 사료, 뼈/관절강화, 1.2kg, 1개",
+      "status": "applied",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "1380963",
+      "match_method": "product_id",
+      "current": {
+        "price": 9400,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 43142
+      },
+      "proposed": {
+        "price": 15960,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 43142
+      },
+      "observation": {
+        "price": 15960,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "1380963",
+        "productName": "뉴트리나건강백서 강아지 기능성 사료"
+      },
+      "price_diff": 6560,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T23:54:42+09:00",
       "applied_date": "2026-12-31"
     },
     {
