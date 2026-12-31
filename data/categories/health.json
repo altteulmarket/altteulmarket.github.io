@@ -2,7 +2,7 @@
   "schema": "harupick.category",
   "version": 1,
   "site": "https://altteulmarket.github.io",
-  "updatedAt": "2026-12-31",
+  "updatedAt": "2027-01-01",
   "category": {
     "id": "health",
     "label": "건강·영양제·마사지",
@@ -60,8 +60,8 @@
       "kind": "ad",
       "name": "제스파 플러스 목어깨 등 허리 마사지기, ZP187",
       "brand": "제스파",
-      "price": 42600,
-      "priceText": "42,600원",
+      "price": 39900,
+      "priceText": "39,900원",
       "unitPrice": null,
       "reviews": 18491,
       "fit": "부모님 선물·재택 피로 풀기용 스테디셀러",
@@ -70,7 +70,7 @@
       "link": "https://link.coupang.com/a/jGw3ncP6Ye",
       "img": "img/massager-zepa.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/massager-zepa.jpg",
-      "updatedAt": "2026-12-26",
+      "updatedAt": "2027-01-01",
       "tags": [
         "빠른배송",
         "목·어깨·허리",
@@ -78,7 +78,7 @@
       ],
       "band": "mid",
       "search": "제스파 플러스 목어깨 등 허리 마사지기 ZP187 안마기 효도선물",
-      "meta": "리뷰 18,491개 · 옵션 3종 · 빠른배송 · 가격 변동 가능 · 12/26 기준",
+      "meta": "리뷰 18,491개 · 옵션 3종 · 빠른배송 · 가격 변동 가능 · 1/1 기준",
       "imgAlt": "제스파 플러스 목어깨 등 허리 마사지기",
       "badges": [
         {
@@ -239,8 +239,8 @@
       "kind": "ad",
       "name": "르젠 충전식 온수 찜질기, LZHB-100, GRAY",
       "brand": "르젠",
-      "price": 25370,
-      "priceText": "25,370원",
+      "price": 19800,
+      "priceText": "19,800원",
       "unitPrice": "450W 충전식 · 10분 충전 · 약 2시간 사용",
       "reviews": 5265,
       "fit": "전기 없이 충전해 허리·배·어깨에 붙이는 찜질기",
@@ -249,7 +249,7 @@
       "link": "https://link.coupang.com/a/jH1Xlbqgmq",
       "img": "img/heater-lzen-lzhb100.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/heater-lzen-lzhb100.jpg",
-      "updatedAt": "2026-12-26",
+      "updatedAt": "2027-01-01",
       "tags": [
         "빠른배송",
         "충전식 온수팩",
@@ -257,7 +257,7 @@
       ],
       "band": "mid",
       "search": "르젠 충전식 온수 찜질기 LZHB-100 GRAY 온수팩 찜질기 어깨 허리 복부",
-      "meta": "리뷰 5,265개 · 450W 충전식 · 10분 충전·2시간 사용 · 빠른배송 · 12/26 기준",
+      "meta": "리뷰 5,265개 · 450W 충전식 · 10분 충전·2시간 사용 · 빠른배송 · 1/1 기준",
       "imgAlt": "르젠 충전식 온수 찜질기 LZHB-100",
       "badges": [
         {
@@ -537,9 +537,9 @@
       "kind": "ad",
       "name": "크리넥스 입체형 라이트핏 마스크 대형 KF80, 1개입, 40개, 블랙",
       "brand": "크리넥스",
-      "price": 18100,
-      "priceText": "18,100원",
-      "unitPrice": "1개당 약 453원",
+      "price": 19090,
+      "priceText": "19,090원",
+      "unitPrice": "1개당 약 477원",
       "reviews": 18033,
       "fit": "겨울 외출·출퇴근용 KF80 마스크 40개",
       "pros": "1개당 453원으로 겨울 외출·출퇴근용 입체형 KF80 마스크 40개예요",
@@ -547,7 +547,7 @@
       "link": "https://link.coupang.com/a/jJECP6I5FQ",
       "img": "img/mask-kleenex-kf80.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/mask-kleenex-kf80.jpg",
-      "updatedAt": "2026-12-26",
+      "updatedAt": "2027-01-01",
       "tags": [
         "빠른배송",
         "KF80",
@@ -555,7 +555,7 @@
       ],
       "band": "low",
       "search": "크리넥스 입체형 라이트핏 마스크 대형 KF80 블랙 40개",
-      "meta": "리뷰 18,033개 · 1개당 약 453원 · 빠른배송 · 12/26 기준",
+      "meta": "리뷰 18,033개 · 1개당 약 477원 · 1/1 기준",
       "imgAlt": "크리넥스 라이트핏 마스크 대형 KF80",
       "badges": [
         {

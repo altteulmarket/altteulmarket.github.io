@@ -2,7 +2,7 @@
   "schema": "harupick.category",
   "version": 1,
   "site": "https://altteulmarket.github.io",
-  "updatedAt": "2026-12-31",
+  "updatedAt": "2027-01-01",
   "category": {
     "id": "beauty",
     "label": "뷰티·헤어·바디",
@@ -4348,7 +4348,7 @@
       "link": "https://link.coupang.com/a/jLhDxcNI4G",
       "img": "img/sunstick-kimjm-aloe-uv-20.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/sunstick-kimjm-aloe-uv-20.jpg",
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2027-01-01",
       "tags": [
         "빠른배송",
         "선스틱",
@@ -4357,7 +4357,7 @@
       ],
       "band": "low",
       "search": "김정문알로에 큐어 에어라이트 UV 쉴드 선스틱 20g",
-      "meta": "리뷰 4,910개 · 20g · 10g당 5,075원 · 빠른배송 · 12/25 기준",
+      "meta": "리뷰 4,910개 · 20g · 10g당 5,075원 · 빠른배송 · 1/1 기준",
       "imgAlt": "김정문알로에 선스틱",
       "badges": [
         {
@@ -4399,9 +4399,9 @@
       "kind": "ad",
       "name": "닥터지 레드 블레미쉬 쿨 수딩 마스크, 10개입, 2개",
       "brand": "닥터지",
-      "price": 17640,
-      "priceText": "17,640원",
-      "unitPrice": "10개입 × 2개 · 1개당 882원",
+      "price": 23000,
+      "priceText": "23,000원",
+      "unitPrice": "10개입 × 2개 · 1개당 1,150원",
       "reviews": 5435,
       "fit": "열감·붉은기 진정시키는 쿨 수딩 마스크 2팩",
       "pros": "열감·붉은기를 진정시키는 쿨 수딩 마스크 20매, 1매당 882원이에요",
@@ -4409,7 +4409,7 @@
       "link": "https://link.coupang.com/a/jLhEmNjCdU",
       "img": "img/mask-drg-red-blemish-10-2.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/mask-drg-red-blemish-10-2.jpg",
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2027-01-01",
       "tags": [
         "빠른배송",
         "마스크팩",
@@ -4419,7 +4419,7 @@
       ],
       "band": "low",
       "search": "닥터지 레드 블레미쉬 쿨 수딩 마스크 10개입 2개",
-      "meta": "리뷰 5,435개 · 10개입 × 2개 · 1개당 882원 · 빠른배송 · 12/25 기준",
+      "meta": "리뷰 5,435개 · 10개입 × 2개 · 1개당 1,150원 · 빠른배송 · 1/1 기준",
       "imgAlt": "닥터지 쿨 수딩 마스크",
       "badges": [
         {
