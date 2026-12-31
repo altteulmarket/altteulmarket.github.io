@@ -1,10 +1,10 @@
 {
   "version": 1,
   "updatedAt": "2026-12-31",
-  "count": 257,
+  "count": 270,
   "readyCount": 0,
-  "heldCount": 83,
-  "appliedCount": 174,
+  "heldCount": 91,
+  "appliedCount": 179,
   "proposals": [
     {
       "code": "147",
@@ -1905,22 +1905,22 @@
         "reviews": 1100
       },
       "proposed": {
-        "price": 11900,
+        "price": 9000,
         "date": "2026-12-31",
         "rocket": 1,
         "soldout": 0,
         "reviews": 1100
       },
       "observation": {
-        "price": 11900,
+        "price": 9000,
         "rocket": true,
         "soldout": null,
         "reviews": null,
         "productId": "7525717109",
         "productName": "휠라 방한 귀마개"
       },
-      "price_diff": -34350,
-      "reason": "가격 급변 가드: 46,250원 → 11,900원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "price_diff": -37250,
+      "reason": "가격 급변 가드: 46,250원 → 9,000원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
       "reason_code": "price_jump",
       "applied": false,
       "applied_at": null,
@@ -2665,22 +2665,22 @@
         "reviews": 14626
       },
       "proposed": {
-        "price": 6700,
+        "price": 9800,
         "date": "2026-12-31",
-        "rocket": 1,
+        "rocket": 0,
         "soldout": 0,
         "reviews": 14626
       },
       "observation": {
-        "price": 6700,
-        "rocket": true,
+        "price": 9800,
+        "rocket": false,
         "soldout": null,
         "reviews": null,
         "productId": "706237",
-        "productName": "가쯔 집게 바지걸이"
+        "productName": "위셀 집게바지걸이"
       },
-      "price_diff": -24980,
-      "reason": "가격 급변 가드: 31,680원 → 6,700원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "price_diff": -21880,
+      "reason": "가격 급변 가드: 31,680원 → 9,800원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
       "reason_code": "price_jump",
       "applied": false,
       "applied_at": null,
@@ -6007,6 +6007,46 @@
       "applied_date": "2026-12-31"
     },
     {
+      "code": "348",
+      "id": "catcan-sajo-loveit-160x24",
+      "name": "사조러브잇 고양이 레드라벨 간식캔, 혼합맛(흰살참치/맛살), 160g, 24개",
+      "status": "applied",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "35330985",
+      "match_method": "product_id",
+      "current": {
+        "price": 19800,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 46158
+      },
+      "proposed": {
+        "price": 19260,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 46158
+      },
+      "observation": {
+        "price": 19260,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "35330985",
+        "productName": "사조러브잇 고양이 레드라벨 간식캔"
+      },
+      "price_diff": -540,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T13:54:11+09:00",
+      "applied_date": "2026-12-31"
+    },
+    {
       "code": "351",
       "id": "dogtreat-sujee-beefslice-70x15",
       "name": "더주스 수제의여왕 반려견을 위한 바른레시피 간식, 소고기슬라이스, 70g, 15개",
@@ -6205,6 +6245,46 @@
       "applied": true,
       "applied_at": "2026-12-31T11:49:03+09:00",
       "applied_date": "2026-12-31"
+    },
+    {
+      "code": "363",
+      "id": "file-hopeoffice-recle-40x8",
+      "name": "희망사무포인트 리클 클리어 파일 40매, 하늘, 8개",
+      "status": "held_review_required",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "8084916236",
+      "match_method": "product_id",
+      "current": {
+        "price": 14000,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 7998
+      },
+      "proposed": {
+        "price": 6400,
+        "date": "2026-12-31",
+        "rocket": 0,
+        "soldout": 0,
+        "reviews": 7998
+      },
+      "observation": {
+        "price": 6400,
+        "rocket": false,
+        "soldout": null,
+        "reviews": null,
+        "productId": "8084916236",
+        "productName": "희망화일 클리어 파일 40매 보급형, 파랑, 2개"
+      },
+      "price_diff": -7600,
+      "reason": "가격 급변 가드: 14,000원 → 6,400원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "reason_code": "price_jump",
+      "applied": false,
+      "applied_at": null,
+      "applied_date": null
     },
     {
       "code": "365",
@@ -6687,6 +6767,46 @@
       "applied_date": null
     },
     {
+      "code": "379",
+      "id": "soda-narangd-zero-245x60",
+      "name": "나랑드사이다 제로, 245ml, 60개",
+      "status": "applied",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "8180059688",
+      "match_method": "product_id",
+      "current": {
+        "price": 21000,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 251973
+      },
+      "proposed": {
+        "price": 16200,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 251973
+      },
+      "observation": {
+        "price": 16200,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "8180059688",
+        "productName": "나랑드사이다 제로"
+      },
+      "price_diff": -4800,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T13:54:11+09:00",
+      "applied_date": "2026-12-31"
+    },
+    {
       "code": "382",
       "id": "almond-blue-diamond-unsweet-40",
       "name": "아몬드브리즈 언스위트, 950ml, 40개",
@@ -6964,6 +7084,46 @@
       "reason_code": null,
       "applied": true,
       "applied_at": "2026-12-31T11:49:03+09:00",
+      "applied_date": "2026-12-31"
+    },
+    {
+      "code": "400",
+      "id": "joycon-hssw506-orange-lime",
+      "name": "닌텐도스위치 및 OLED 호환 조이콘, 오렌지+라임, 1세트, HS-SW506",
+      "status": "applied",
+      "change_type": "unchanged",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "8879949207",
+      "match_method": "product_id",
+      "current": {
+        "price": 24900,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 4898
+      },
+      "proposed": {
+        "price": 24900,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 4898
+      },
+      "observation": {
+        "price": 24900,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "8879949207",
+        "productName": "닌텐도스위치 및 OLED 호환 조이콘"
+      },
+      "price_diff": 0,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T13:54:11+09:00",
       "applied_date": "2026-12-31"
     },
     {
@@ -7287,6 +7447,46 @@
       "applied_date": "2026-12-31"
     },
     {
+      "code": "412",
+      "id": "safe-pokemon-auto-red",
+      "name": "알라딘상사 포켓몬스터 자동 비밀금고, 레드, 1개",
+      "status": "held_review_required",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "8486036852",
+      "match_method": "product_id",
+      "current": {
+        "price": 15780,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 4433
+      },
+      "proposed": {
+        "price": 48570,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 4433
+      },
+      "observation": {
+        "price": 48570,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "8486036852",
+        "productName": "알라딘상사 포켓몬스터 자동 비밀금고"
+      },
+      "price_diff": 32790,
+      "reason": "가격 급변 가드: 15,780원 → 48,570원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "reason_code": "price_jump",
+      "applied": false,
+      "applied_at": null,
+      "applied_date": null
+    },
+    {
       "code": "413",
       "id": "paintbynumber-playerbout-retro",
       "name": "플레이어바웃 DIY 명화 그리기 세트 40 x 50 cm, 레트로 모먼트, 1개",
@@ -7401,6 +7601,46 @@
       },
       "price_diff": -7450,
       "reason": "가격 급변 가드: 9,410원 → 1,960원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "reason_code": "price_jump",
+      "applied": false,
+      "applied_at": null,
+      "applied_date": null
+    },
+    {
+      "code": "419",
+      "id": "milk-lacfree-mini-125-144",
+      "name": "소화가잘되는우유 오리지널 미니, 125ml, 144개",
+      "status": "held_review_required",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "4866946618",
+      "match_method": "product_id",
+      "current": {
+        "price": 92880,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 191920
+      },
+      "proposed": {
+        "price": 8570,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 191920
+      },
+      "observation": {
+        "price": 8570,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "4866946618",
+        "productName": "매일유업 소화가잘되는우유 오리지널"
+      },
+      "price_diff": -84310,
+      "reason": "가격 급변 가드: 92,880원 → 8,570원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
       "reason_code": "price_jump",
       "applied": false,
       "applied_at": null,
@@ -8207,6 +8447,46 @@
       "applied_date": "2026-12-31"
     },
     {
+      "code": "453",
+      "id": "umbrella-simplebasic-auto-long",
+      "name": "남녀공용 심플베이직 자동 장우산",
+      "status": "applied",
+      "change_type": "unchanged",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "1379447438",
+      "match_method": "product_id",
+      "current": {
+        "price": 9900,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 15095
+      },
+      "proposed": {
+        "price": 9900,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 15095
+      },
+      "observation": {
+        "price": 9900,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "1379447438",
+        "productName": "남녀공용 심플베이직 자동 장우산"
+      },
+      "price_diff": 0,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T13:54:11+09:00",
+      "applied_date": "2026-12-31"
+    },
+    {
       "code": "456",
       "id": "hairtie-cheonsasonyeo-elastic",
       "name": "천사소녀 여성용 엘라스틱 무지 머리끈",
@@ -8641,6 +8921,46 @@
       },
       "price_diff": -13330,
       "reason": "가격 급변 가드: 19,480원 → 6,150원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "reason_code": "price_jump",
+      "applied": false,
+      "applied_at": null,
+      "applied_date": null
+    },
+    {
+      "code": "470",
+      "id": "haircolor-elastin-shampoo-10",
+      "name": "엘라스틴 샴푸하듯 간편 염색제 세트 60g, 짙은갈색, 10개",
+      "status": "held_review_required",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "7925773368",
+      "match_method": "product_id",
+      "current": {
+        "price": 49300,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 19387
+      },
+      "proposed": {
+        "price": 8120,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 19387
+      },
+      "observation": {
+        "price": 8120,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "7925773368",
+        "productName": "엘라스틴 샴푸하듯 간편 염색제 세트 60g"
+      },
+      "price_diff": -41180,
+      "reason": "가격 급변 가드: 49,300원 → 8,120원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
       "reason_code": "price_jump",
       "applied": false,
       "applied_at": null,
@@ -9527,6 +9847,46 @@
       "applied_date": "2026-12-31"
     },
     {
+      "code": "507",
+      "id": "keyboard-abko-k560-red",
+      "name": "앱코 축교환 레인보우 무빙 LED 기계식 유선 일반형 키보드, 블랙, K560, 적축",
+      "status": "applied",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "5065639056",
+      "match_method": "product_id",
+      "current": {
+        "price": 25600,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 9943
+      },
+      "proposed": {
+        "price": 30900,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 9943
+      },
+      "observation": {
+        "price": 30900,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "5065639056",
+        "productName": "앱코 축교환 레인보우 무빙 LED 기계식 유선 일반형 키보드"
+      },
+      "price_diff": 5300,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T13:54:11+09:00",
+      "applied_date": "2026-12-31"
+    },
+    {
       "code": "508",
       "id": "keyboard-logitech-k270",
       "name": "로지텍 무선 일반형 키보드 K270, 제조사축",
@@ -9681,6 +10041,46 @@
       },
       "price_diff": -25570,
       "reason": "가격 급변 가드: 33,300원 → 7,730원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "reason_code": "price_jump",
+      "applied": false,
+      "applied_at": null,
+      "applied_date": null
+    },
+    {
+      "code": "512",
+      "id": "capsule-dolcegusto-americano-2",
+      "name": "돌체구스토 아메리카노 캡슐커피, 8.3g, 12개입, 2개",
+      "status": "held_review_required",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "5541809729",
+      "match_method": "product_id",
+      "current": {
+        "price": 14380,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 67367
+      },
+      "proposed": {
+        "price": 31840,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 67367
+      },
+      "observation": {
+        "price": 31840,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "5541809729",
+        "productName": "돌체구스토 아메리카노 캡슐커피"
+      },
+      "price_diff": 17460,
+      "reason": "가격 급변 가드: 14,380원 → 31,840원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
       "reason_code": "price_jump",
       "applied": false,
       "applied_at": null,
@@ -10285,6 +10685,126 @@
       "applied": true,
       "applied_at": "2026-12-31T11:49:03+09:00",
       "applied_date": "2026-12-31"
+    },
+    {
+      "code": "539",
+      "id": "vinylbag-cleanlab-400x18",
+      "name": "크린랩 크린백 25cm x 35cm, 중(M), 400개입, 18개",
+      "status": "held_review_required",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "8582731394",
+      "match_method": "product_id",
+      "current": {
+        "price": 152050,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 78523
+      },
+      "proposed": {
+        "price": 36000,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 78523
+      },
+      "observation": {
+        "price": 36000,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "8582731394",
+        "productName": "크린랩 크린백 25cm x 35cm, 중(M), 400개입, 4개"
+      },
+      "price_diff": -116050,
+      "reason": "가격 급변 가드: 152,050원 → 36,000원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "reason_code": "price_jump",
+      "applied": false,
+      "applied_at": null,
+      "applied_date": null
+    },
+    {
+      "code": "540",
+      "id": "zipperbag-ezn-mini-5",
+      "name": "EZn이지엔 베이직 싱글지퍼백, 미니(XS), 240개입, 5개",
+      "status": "held_review_required",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "8561117490",
+      "match_method": "product_id",
+      "current": {
+        "price": 39100,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 3247
+      },
+      "proposed": {
+        "price": 11240,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 3247
+      },
+      "observation": {
+        "price": 11240,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "8561117490",
+        "productName": "EZn이지엔 베이직 싱글지퍼백"
+      },
+      "price_diff": -27860,
+      "reason": "가격 급변 가드: 39,100원 → 11,240원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "reason_code": "price_jump",
+      "applied": false,
+      "applied_at": null,
+      "applied_date": null
+    },
+    {
+      "code": "541",
+      "id": "laminatingfilm-hyundai-a4-250",
+      "name": "현대오피스페이퍼프랜드 코팅필름, A4, 250개",
+      "status": "held_review_required",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "5197262815",
+      "match_method": "product_id",
+      "current": {
+        "price": 19900,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 6209
+      },
+      "proposed": {
+        "price": 8500,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 6209
+      },
+      "observation": {
+        "price": 8500,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "5197262815",
+        "productName": "현대오피스페이퍼프랜드  코팅필름"
+      },
+      "price_diff": -11400,
+      "reason": "가격 급변 가드: 19,900원 → 8,500원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "reason_code": "price_jump",
+      "applied": false,
+      "applied_at": null,
+      "applied_date": null
     }
   ]
 }

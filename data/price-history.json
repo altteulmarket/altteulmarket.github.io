@@ -4,7 +4,7 @@
   "currency": "KRW",
   "site": "https://altteulmarket.github.io",
   "source": "index.html",
-  "updatedAt": "2026-12-31T11:49:03+09:00",
+  "updatedAt": "2026-12-31T13:54:11+09:00",
   "dates": [
     "2026-12-23",
     "2026-12-24",
@@ -5905,6 +5905,26 @@
       "toothbrushsterilizer-oa-purepro": {
         "price": 23800,
         "reviews": 1483
+      },
+      "catcan-sajo-loveit-160x24": {
+        "price": 19260,
+        "reviews": 46158
+      },
+      "soda-narangd-zero-245x60": {
+        "price": 16200,
+        "reviews": 251973
+      },
+      "joycon-hssw506-orange-lime": {
+        "price": 24900,
+        "reviews": 4898
+      },
+      "umbrella-simplebasic-auto-long": {
+        "price": 9900,
+        "reviews": 15095
+      },
+      "keyboard-abko-k560-red": {
+        "price": 30900,
+        "reviews": 9943
       }
     }
   },
