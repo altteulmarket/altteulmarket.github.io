@@ -1,10 +1,10 @@
 {
   "version": 1,
   "updatedAt": "2026-12-31",
-  "count": 129,
+  "count": 133,
   "readyCount": 0,
   "heldCount": 44,
-  "appliedCount": 85,
+  "appliedCount": 89,
   "proposals": [
     {
       "code": "147",
@@ -453,7 +453,7 @@
       "status": "held_review_required",
       "change_type": "price_down",
       "verified": 2,
-      "first_observed_date": "2026-12-30",
+      "first_observed_date": "2026-12-31",
       "confirmed_date": "2026-12-31",
       "product_id": "8530697670",
       "match_method": "product_id",
@@ -4927,6 +4927,46 @@
       "applied_date": "2026-12-31"
     },
     {
+      "code": "309",
+      "id": "powerstrip-swethome-4out-1m",
+      "name": "스윗홈 국내생산 고용량 과부하차단 컬러 슬림 납작멀티탭 콘센트 4구+안전커버, 1m, 옐로우(멀티탭), 1개",
+      "status": "applied",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "6566404868",
+      "match_method": "product_id",
+      "current": {
+        "price": 9450,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 2765
+      },
+      "proposed": {
+        "price": 11700,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 2765
+      },
+      "observation": {
+        "price": 11700,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "6566404868",
+        "productName": "스윗홈 국내생산 고용량 과부하차단 컬러 슬림 납작멀티탭 콘센트 4구+안전커버"
+      },
+      "price_diff": 2250,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T09:29:46+09:00",
+      "applied_date": "2026-12-31"
+    },
+    {
       "code": "312",
       "id": "vacuum-catchwell-thc1000",
       "name": "캐치웰 텀블러 핸디형 무선 청소기, 아이언그레이, THC1000",
@@ -5164,6 +5204,126 @@
       "reason_code": null,
       "applied": true,
       "applied_at": "2026-12-31T07:30:35+09:00",
+      "applied_date": "2026-12-31"
+    },
+    {
+      "code": "324",
+      "id": "trashbag-comet-large-100x5",
+      "name": "코멧 위생백, 대(L), 100개입, 5개",
+      "status": "applied",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "170016350",
+      "match_method": "product_id",
+      "current": {
+        "price": 11400,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 40389
+      },
+      "proposed": {
+        "price": 10990,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 40389
+      },
+      "observation": {
+        "price": 10990,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "170016350",
+        "productName": "코멧 위생백"
+      },
+      "price_diff": -410,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T09:29:46+09:00",
+      "applied_date": "2026-12-31"
+    },
+    {
+      "code": "325",
+      "id": "cuttingboard-doble-antibac",
+      "name": "도블레 칼집나지 않는 항균 도마, 세이지그린, 1개",
+      "status": "applied",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "9642165645",
+      "match_method": "product_id",
+      "current": {
+        "price": 17010,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 29782
+      },
+      "proposed": {
+        "price": 29900,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 29782
+      },
+      "observation": {
+        "price": 29900,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "9642165645",
+        "productName": "도블레 칼집나지 않는 항균도마, 1세트, 살몬 소 1개 + 말린장미 중 1개"
+      },
+      "price_diff": 12890,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T09:29:46+09:00",
+      "applied_date": "2026-12-31"
+    },
+    {
+      "code": "328",
+      "id": "coffeefilter-komac-2y-100x4",
+      "name": "코맥 커피여과지 2Y, 100개입, 4개",
+      "status": "applied",
+      "change_type": "unchanged",
+      "verified": 2,
+      "first_observed_date": "2026-12-31",
+      "confirmed_date": "2026-12-31",
+      "product_id": "7077808046",
+      "match_method": "product_id",
+      "current": {
+        "price": 8260,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 22888
+      },
+      "proposed": {
+        "price": 8260,
+        "date": "2026-12-31",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 22888
+      },
+      "observation": {
+        "price": 8260,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "7077808046",
+        "productName": "코맥 커피여과지 2Y"
+      },
+      "price_diff": 0,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2026-12-31T09:29:46+09:00",
       "applied_date": "2026-12-31"
     }
   ]

@@ -4,7 +4,7 @@
   "currency": "KRW",
   "site": "https://altteulmarket.github.io",
   "source": "index.html",
-  "updatedAt": "2026-12-31T07:30:35+09:00",
+  "updatedAt": "2026-12-31T09:29:46+09:00",
   "dates": [
     "2026-12-23",
     "2026-12-24",
@@ -5549,6 +5549,22 @@
       "iron-shinil-sei-gy58a": {
         "price": 39800,
         "reviews": 1660
+      },
+      "powerstrip-swethome-4out-1m": {
+        "price": 11700,
+        "reviews": 2765
+      },
+      "trashbag-comet-large-100x5": {
+        "price": 10990,
+        "reviews": 40389
+      },
+      "cuttingboard-doble-antibac": {
+        "price": 29900,
+        "reviews": 29782
+      },
+      "coffeefilter-komac-2y-100x4": {
+        "price": 8260,
+        "reviews": 22888
       }
     }
   },

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "updatedAt": "2026-12-31",
-  "productCount": 146,
+  "productCount": 154,
   "products": {
     "147": {
       "productId": "8190240952",
@@ -365,7 +365,7 @@
     },
     "233": {
       "productId": "9312280048",
-      "productName": "에스제이 회전형 논슬립 어깨뿔방지 옷걸이",
+      "productName": "목짧은 회전형 논슬립 옷걸이",
       "matchedAt": "2026-12-31"
     },
     "235": {
@@ -603,9 +603,14 @@
       "productName": "생활공작소 라텍스 고무장갑 일반형",
       "matchedAt": "2026-12-31"
     },
+    "288": {
+      "productId": "8116174190",
+      "productName": "스위스어드밴스 알카라인 카드형 AAA건전지",
+      "matchedAt": "2026-12-31"
+    },
     "289": {
       "productId": "7012059398",
-      "productName": "에너자이저 알카라인 건전지 AA",
+      "productName": "에너자이저 알카라인 종이팩 AA건전지",
       "matchedAt": "2026-12-31"
     },
     "291": {
@@ -635,7 +640,7 @@
     },
     "296": {
       "productId": "6098208824",
-      "productName": "더블유드레스룸 퍼퓸 탈취제 97번 에이프릴코튼 본품",
+      "productName": "더블유드레스룸 퍼퓸 탈취제 97번 에이프릴코튼 본품 3p",
       "matchedAt": "2026-12-31"
     },
     "297": {
@@ -678,6 +683,11 @@
       "productName": "스윗홈 국내생산 고용량 과부하차단 컬러 슬림 납작멀티탭 콘센트 4구+안전커버",
       "matchedAt": "2026-12-31"
     },
+    "310": {
+      "productId": "4947594003",
+      "productName": "필립스 보풀제거기",
+      "matchedAt": "2026-12-31"
+    },
     "312": {
       "productId": "2123858216",
       "productName": "캐치웰 텀블러 핸디형 무선 청소기",
@@ -713,6 +723,11 @@
       "productName": "신일 유무선 스팀다리미",
       "matchedAt": "2026-12-31"
     },
+    "322": {
+      "productId": "8291072955",
+      "productName": "크리넥스 안심 천연펄프 키친타월",
+      "matchedAt": "2026-12-31"
+    },
     "324": {
       "productId": "170016350",
       "productName": "코멧 위생백",
@@ -728,9 +743,34 @@
       "productName": "모스트픽 끈질긴 니트릴 고무장갑, 화이트, 소(S), 3개",
       "matchedAt": "2026-12-31"
     },
+    "327": {
+      "productId": "7123631494",
+      "productName": "블루무역 배수구 거름망",
+      "matchedAt": "2026-12-31"
+    },
     "328": {
       "productId": "7077808046",
       "productName": "코맥 커피여과지 2Y",
+      "matchedAt": "2026-12-31"
+    },
+    "329": {
+      "productId": "2749443",
+      "productName": "락앤락 쌀통",
+      "matchedAt": "2026-12-31"
+    },
+    "330": {
+      "productId": "35799091",
+      "productName": "프로그 레인보우 극세사 행주",
+      "matchedAt": "2026-12-31"
+    },
+    "331": {
+      "productId": "6796099330",
+      "productName": "오슬로 아웃백 트래블 텀블러",
+      "matchedAt": "2026-12-31"
+    },
+    "332": {
+      "productId": "8202504703",
+      "productName": "락앤락 인덕션 로즈골드 프라이팬",
       "matchedAt": "2026-12-31"
     }
   }
