@@ -81,6 +81,8 @@ REPORT_MD_NAME = "price_changes_summary.md"
 MAP_NAME = "coupang_product_map.json"
 PENDING_NAME = "pending_observations.json"
 PROPOSED_NAME = "proposed_updates.json"
+ROTATION_NAME = "sync_rotation.json"     # code → 마지막 시도 시각(순환 선택용)
+PRODUCTS_JSON_REL = Path("data") / "products.json"  # data.js 미러링 대상(사이트 단일 데이터)
 
 DEFAULT_MATCH_THRESHOLD = 0.85
 DEFAULT_MIN_MARGIN = 0.05
@@ -344,6 +346,169 @@ def run_site_build(repo_root: Path, *, timeout_sec: float = 600.0) -> dict[str, 
     if proc.returncode != 0:
         out["stderr"] = (proc.stderr or "")[-500:]
     return out
+
+
+# ---------------------------------------------------------------------------
+# v4.x(P0-3): data.js → data/products.json 미러링 (데이터 단일화)
+#   · data.js가 사이트 홈 카드의 원본이고 쿠팡 Open API 동기화가 여기를 갱신한다.
+#   · data/products.json(/all/이 직접 fetch하고 build.py가 /p/·/drops/·catalog의 원본으로 쓰는 파일)에는
+#     같은 값이 반영되지 않아 가격·기준일이 어긋났다.
+#   · 그래서 data.js를 기록할 때 가격·priceText·리뷰·확인일·단위가격·meta·con·fit을 그대로 미러링한다.
+#     링크·이미지·버튼·배지 등 나머지 필드는 절대 건드리지 않는다.
+# ---------------------------------------------------------------------------
+def products_json_path_for(data_path: Path) -> Path:
+    """data.js 옆의 data/products.json (레포 레이아웃: <root>/data.js + <root>/data/products.json)."""
+    return Path(data_path).resolve().parent / PRODUCTS_JSON_REL
+
+
+def products_meta_date_token(meta: Any) -> str:
+    """data.js 표기('12월 31일 기준')를 products.json 표기('12/31 기준')로 맞춘다."""
+    return re.sub(
+        r"(\d{1,2})월 (\d{1,2})일 기준",
+        lambda m: f"{int(m.group(1))}/{int(m.group(2))} 기준",
+        str(meta or ""),
+    )
+
+
+def products_con_text(con: Any, pas: Any) -> str:
+    """products.json con 형식: '단점: ... · 패스: ...' (data.js는 con/pass 분리)."""
+    con_s = str(con or "").strip()
+    pass_s = str(pas or "").strip()
+    out = f"단점: {con_s}" if con_s else ""
+    if pass_s:
+        out = f"{out} · 패스: {pass_s}" if out else f"패스: {pass_s}"
+    return out
+
+
+def mirror_data_to_products_json(work_data: Mapping[str, Any], products_path: Path) -> dict[str, Any]:
+    """data.js 확정값을 data/products.json에 미러링한다(멱등·링크 무수정).
+
+    미러링 필드: price · priceText · reviews · updatedAt(확인일) · unitPrice(=unit) · meta · con · fit
+    반환: {"path", "found", "written", "changed_codes", "field_counts"}
+    """
+    path = Path(products_path)
+    result: dict[str, Any] = {
+        "path": str(path),
+        "found": path.is_file(),
+        "written": False,
+        "changed_codes": [],
+        "field_counts": {},
+    }
+    if not path.is_file():
+        return result
+    try:
+        obj = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return result
+    items = obj.get("products") if isinstance(obj, dict) else None
+    if not isinstance(items, list):
+        return result
+    by_code: dict[str, dict[str, Any]] = {}
+    for q in items:
+        if isinstance(q, dict) and q.get("code") is not None:
+            by_code.setdefault(str(q.get("code")), q)
+
+    field_counts: dict[str, int] = {}
+    changed_codes: list[str] = []
+    for dp in work_data.get("products", []) or []:
+        if not isinstance(dp, Mapping):
+            continue
+        code = str(dp.get("code"))
+        q = by_code.get(code)
+        if q is None:
+            continue
+        touched: list[str] = []
+        price = dp.get("price")
+        if isinstance(price, int) and not isinstance(price, bool) and price > 0:
+            if q.get("price") != price:
+                q["price"] = price
+                touched.append("price")
+            price_text = f"{price:,}원"
+            if q.get("priceText") != price_text:
+                q["priceText"] = price_text
+                touched.append("priceText")
+        reviews = dp.get("reviews")
+        if (
+            isinstance(reviews, int)
+            and not isinstance(reviews, bool)
+            and reviews >= 0
+            and q.get("reviews") != reviews
+        ):
+            q["reviews"] = reviews
+            touched.append("reviews")
+        date = str(dp.get("date") or "").strip()
+        if date and q.get("updatedAt") != date:
+            q["updatedAt"] = date
+            touched.append("updatedAt")
+        unit = str(dp.get("unit") or "").strip()
+        new_unit = unit or None
+        if (q.get("unitPrice") or None) != new_unit:
+            q["unitPrice"] = new_unit
+            touched.append("unitPrice")
+        meta = products_meta_date_token(dp.get("meta"))
+        if meta and q.get("meta") != meta:
+            q["meta"] = meta
+            touched.append("meta")
+        con = products_con_text(dp.get("con"), dp.get("pass"))
+        if con and q.get("con") != con:
+            q["con"] = con
+            touched.append("con")
+        fit = str(dp.get("fit") or "").strip()
+        if fit and q.get("fit") != fit:
+            q["fit"] = fit
+            touched.append("fit")
+        if touched:
+            changed_codes.append(code)
+            for name in touched:
+                field_counts[name] = field_counts.get(name, 0) + 1
+
+    result["changed_codes"] = sorted(changed_codes)
+    result["field_counts"] = field_counts
+    if changed_codes:
+        write_text_atomic(path, json.dumps(obj, ensure_ascii=False, indent=2) + "\n")
+        result["written"] = True
+    return result
+
+
+def count_data_products_mismatches(work_data: Mapping[str, Any], products_path: Path) -> dict[str, int]:
+    """data.js ↔ data/products.json 미러링 필드 불일치 건수(검증용 · 파일 무수정)."""
+    counts = {f: 0 for f in ("price", "reviews", "updatedAt", "unitPrice", "meta", "con", "fit")}
+    path = Path(products_path)
+    if not path.is_file():
+        return counts
+    try:
+        obj = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return counts
+    items = obj.get("products") if isinstance(obj, dict) else None
+    if not isinstance(items, list):
+        return counts
+    by_code = {str(q.get("code")): q for q in items if isinstance(q, dict) and q.get("code") is not None}
+    for dp in work_data.get("products", []) or []:
+        if not isinstance(dp, Mapping):
+            continue
+        q = by_code.get(str(dp.get("code")))
+        if q is None:
+            continue
+        price = dp.get("price")
+        if isinstance(price, int) and not isinstance(price, bool) and price > 0:
+            if q.get("price") != price or q.get("priceText") != f"{price:,}원":
+                counts["price"] += 1
+        if isinstance(dp.get("reviews"), int) and q.get("reviews") != dp.get("reviews"):
+            counts["reviews"] += 1
+        if str(dp.get("date") or "").strip() and q.get("updatedAt") != dp.get("date"):
+            counts["updatedAt"] += 1
+        if (q.get("unitPrice") or None) != (str(dp.get("unit") or "").strip() or None):
+            counts["unitPrice"] += 1
+        if products_meta_date_token(dp.get("meta")) and q.get("meta") != products_meta_date_token(dp.get("meta")):
+            counts["meta"] += 1
+        con = products_con_text(dp.get("con"), dp.get("pass"))
+        if con and q.get("con") != con:
+            counts["con"] += 1
+        fit = str(dp.get("fit") or "").strip()
+        if fit and q.get("fit") != fit:
+            counts["fit"] += 1
+    return counts
 
 
 # ---------------------------------------------------------------------------
@@ -1112,21 +1277,57 @@ def select_targets(
     products: Sequence[Mapping[str, Any]],
     limit: Optional[int] = None,
     codes: Optional[Sequence[str]] = None,
+    last_attempted: Optional[Mapping[str, str]] = None,
 ) -> list[dict[str, Any]]:
-    """--codes면 그 순서대로, 아니면 기준일이 오래된 순(같으면 코드순)으로 정렬해 앞에서 limit개."""
+    """--codes면 그 순서대로, 아니면 '순환 우선순위'로 정렬해 앞에서 limit개.
+
+    순환 우선순위(2026-12-31 P1-1):
+      ① 아직 한 번도 시도 기록이 없는 종목 먼저 (기준일 오래된 순 → 코드순)
+      ② 그다음 가장 오래 전에 시도한 종목 (마지막 시도 시각 오름차순 → 기준일 오래된 순 → 코드순)
+    기준일(date)만으로 줄 세우면 실패·보류로 날짜가 안 바뀐 종목이 맨 앞을 영구히 막아
+    나머지 종목이 검사되지 않는다. last_attempted(코드→마지막 시도 ISO 시각)를 우선 키로 써서
+    대상 300종 × 2시간마다 실행이면 1,040종 전체가 하루 안에 여러 번 순환한다.
+    기록이 없으면(첫 실행) 예전과 동일하게 기준일 오래된 순 → 코드순이다.
+    """
     if codes:
         by_code = {str(p.get("code")): dict(p) for p in products}
         pool = [by_code[c] for c in codes if c in by_code]
         if limit is not None and limit > 0:
             pool = pool[:limit]
         return pool
-    ordered = sorted(
-        (dict(p) for p in products),
-        key=lambda p: (str(p.get("date") or ""), str(p.get("code") or "")),
-    )
+    attempts = last_attempted or {}
+
+    def _key(p: Mapping[str, Any]) -> tuple[int, str, str, str]:
+        code = str(p.get("code") or "")
+        tried_at = str(attempts.get(code) or "")
+        return (0 if not tried_at else 1, tried_at, str(p.get("date") or ""), code)
+
+    ordered = sorted((dict(p) for p in products), key=_key)
     if limit is not None and limit > 0:
         ordered = ordered[:limit]
     return ordered
+
+
+def load_rotation_state(path: Path) -> dict[str, str]:
+    """code → 마지막 시도 시각(ISO). 파일이 없거나 깨졌으면 빈 사전."""
+    source = _load_json_dict(path).get("attempts")
+    if not isinstance(source, dict):
+        return {}
+    out: dict[str, str] = {}
+    for code, ts in source.items():
+        if isinstance(ts, str) and ts.strip():
+            out[str(code)] = ts.strip()
+    return out
+
+
+def save_rotation_state(path: Path, attempts: Mapping[str, str], today: str) -> None:
+    obj = {
+        "version": 1,
+        "updatedAt": today,
+        "count": len(attempts),
+        "attempts": {code: attempts[code] for code in sorted(attempts)},
+    }
+    write_text_atomic(Path(path), json.dumps(obj, ensure_ascii=False, indent=2) + "\n")
 
 
 def _load_json_dict(path: Path) -> dict[str, Any]:
@@ -1916,6 +2117,7 @@ def run_live_sync(
     api_calls_start = client.call_count
     records: list[dict[str, Any]] = []
     skipped_codes: list[str] = []
+    attempted_codes: list[str] = []
     stop_reason: Optional[str] = None
     total = len(targets)
     alt_queries = 0
@@ -1925,6 +2127,9 @@ def run_live_sync(
         if stop_reason:
             skipped_codes.append(code)
             continue
+        # 이번 회차에 실제로 손댄 종목 — 결과(반영·보류·실패·미매칭)와 무관하게 '시도함'으로 기록해
+        # 다음 회차 순환에서 뒤로 밀어 준다(기준일이 안 바뀐 종목이 앞을 막지 않게).
+        attempted_codes.append(code)
         product = by_code.get(code)
         if product is None:
             records.append(preserved_record(orig, "unmatched", "data.js에서 상품을 찾지 못했습니다"))
@@ -2212,6 +2417,7 @@ def run_live_sync(
         "summary": summary,
         "stop_reason": stop_reason,
         "skipped_codes": skipped_codes,
+        "attempted_codes": attempted_codes,
         "applied_codes": applied_codes,
         "pending_codes": sorted(pending),
         "stale_price_warnings": stale_price_warnings,
@@ -2265,7 +2471,12 @@ def parse_args(argv: Optional[Sequence[str]] = None) -> argparse.Namespace:
     ap.add_argument("--proposed", default=None, help="검증 통과 제안 파일 (기본: <report-dir>/proposed_updates.json)")
     ap.add_argument("--dry-run", action="store_true", help="네트워크 0회 · 파일 쓰기 없이 대상만 출력")
     ap.add_argument("--apply", action="store_true", help="proposed_updates.json의 ready 제안을 data.js에 반영 (없으면 관측·제안만)")
-    ap.add_argument("--limit", type=int, default=None, help="기준일이 오래된 순으로 N종만 처리 (0 = 전체)")
+    ap.add_argument("--limit", type=int, default=None, help="순환 우선순위(미시도 → 가장 오래 전 시도) 상위 N종만 처리 (0 = 전체)")
+    ap.add_argument(
+        "--mirror-products",
+        action="store_true",
+        help="API 호출 없이 data.js → data/products.json 미러링만 수행하고 종료(단일화 점검·복구용)",
+    )
     ap.add_argument("--codes", default=None, help="특정 상품 코드만 처리 (쉼표 구분, 예: 087,089)")
     ap.add_argument(
         "--min-interval",
@@ -2402,7 +2613,33 @@ def main(
             )
             return 2
 
-    targets = select_targets(products, args.limit, codes)
+    if args.mirror_products:
+        # API 0회 · data.js 확정값을 data/products.json에 미러링하고 바뀌면 build.py로 정적 페이지 갱신.
+        mpath = products_json_path_for(data_path)
+        before = count_data_products_mismatches(data, mpath)
+        res = mirror_data_to_products_json(data, mpath)
+        print(
+            f"[coupang-sync] 미러링 data.js → {mpath} · 갱신 {len(res['changed_codes'])}종 · "
+            f"필드 {res['field_counts'] or {}} · 기록={res['written']}"
+        )
+        print(f"[coupang-sync] 미러링 전 불일치: {before} · 합계 {sum(before.values())}건")
+        if not res["found"]:
+            print(f"[coupang-sync] 경고: {mpath} 가 없습니다", file=sys.stderr)
+        after = count_data_products_mismatches(data, mpath)
+        print(f"[coupang-sync] 미러링 후 불일치: {after} · 합계 {sum(after.values())}건")
+        if res["written"] and not args.no_build:
+            build_res = run_site_build(data_path.parent)
+            print(
+                f"[coupang-sync] build.py 실행 "
+                f"({'ok' if build_res.get('returncode') == 0 else '실패'}) · 갱신 {len(build_res.get('changed') or [])}개 파일"
+                if build_res.get("ran") else f"[coupang-sync] build.py 건너뜀 — {build_res.get('reason')}"
+            )
+        return 0 if sum(after.values()) == 0 else 1
+
+    rotation_path = report_dir / ROTATION_NAME
+    rotation = load_rotation_state(rotation_path)
+
+    targets = select_targets(products, args.limit, codes, rotation)
 
     if args.dry_run:
         _print_dry_run(targets, len(products), today, data_path)
@@ -2507,8 +2744,16 @@ def main(
         write_text_atomic(out_path, out_text)
         report["data_written"] = True
         report["output_sha256"] = sha256_text(out_text)
-        # v4.x: 레포 레이아웃(--in-place)에서만 price-history.json 오늘 스냅샷에 누적 → build.py로 /drops/ 재생성
-        if cfg.in_place:
+    else:
+        report["data_written"] = False
+
+    # v4.x: 레포 레이아웃(--in-place)에서는 data.js 기록 여부와 무관하게
+    #   ① price-history 오늘 스냅샷 누적(반영된 상품이 있을 때만)
+    #   ② data/products.json 미러링(data.js 확정값 → 단일화)
+    #   ③ 변경이 있었으면 build.py로 /p/·/drops/·/vs/·/guide/ 정적 페이지 재생성
+    if cfg.in_place and cfg.apply:
+        hist_updated = False
+        if report["data_written"]:
             hist_path = price_history_path_for(data_path)
             hist_res = record_price_history(
                 hist_path,
@@ -2518,30 +2763,62 @@ def main(
                 updated_at=report.get("generated_at"),
             )
             report["price_history"] = hist_res
-            if hist_res.get("updated"):
+            hist_updated = bool(hist_res.get("updated"))
+            if hist_updated:
                 print(
                     f"[coupang-sync] price-history {today} 스냅샷 "
                     f"{'신규 생성' if hist_res.get('created_date') else '병합'}: "
                     f"{len(hist_res['codes'])}종 → {hist_path}"
                 )
-                if args.no_build:
-                    report["site_build"] = {"ran": False, "reason": "no_build_flag"}
-                else:
-                    build_res = run_site_build(data_path.parent)
-                    report["site_build"] = build_res
-                    if build_res.get("ran"):
-                        print(
-                            f"[coupang-sync] build.py 재생성 완료 (exit {build_res['returncode']}) — "
-                            f"갱신 {len(build_res.get('changed') or [])}개 파일"
-                        )
-                        if build_res["returncode"] != 0:
-                            print("[coupang-sync] 경고: build.py 실패 — data.js·price-history는 이미 기록되었습니다")
-                    elif build_res.get("reason") not in ("build_script_missing",):
-                        print(f"[coupang-sync] 경고: build.py 실행 건너뜀 — {build_res.get('reason')}")
             else:
                 print(f"[coupang-sync] price-history 미기록: {hist_res.get('reason')}")
+
+        mpath = products_json_path_for(data_path)
+        mirror_res = mirror_data_to_products_json(work_data, mpath)
+        report["products_mirror"] = mirror_res
+        mirror_written = bool(mirror_res.get("written"))
+        if mirror_written:
+            print(
+                f"[coupang-sync] data/products.json 미러링: {len(mirror_res['changed_codes'])}종 · "
+                f"필드 {mirror_res['field_counts']} → {mpath}"
+            )
+        elif mirror_res.get("found"):
+            print("[coupang-sync] data/products.json 미러링: 변경 없음(이미 일치)")
+
+        if hist_updated or mirror_written:
+            if args.no_build:
+                report["site_build"] = {"ran": False, "reason": "no_build_flag"}
+            else:
+                build_res = run_site_build(data_path.parent)
+                report["site_build"] = build_res
+                if build_res.get("ran"):
+                    print(
+                        f"[coupang-sync] build.py 재생성 완료 (exit {build_res['returncode']}) — "
+                        f"갱신 {len(build_res.get('changed') or [])}개 파일"
+                    )
+                    if build_res["returncode"] != 0:
+                        print("[coupang-sync] 경고: build.py 실패 — data.js·price-history는 이미 기록되었습니다")
+                elif build_res.get("reason") not in ("build_script_missing",):
+                    print(f"[coupang-sync] 경고: build.py 실행 건너뜀 — {build_res.get('reason')}")
+
+    # 순환 선택 상태: 이번 회차에 시도한 종목의 마지막 시도 시각을 기록한다(미리보기 포함).
+    if utcnow is not None:
+        try:
+            attempt_ts = utcnow().astimezone(KST).isoformat(timespec="seconds")
+        except Exception:  # noqa: BLE001 — 테스트용 utcnow가 순진한 datetime을 돌려줄 때
+            attempt_ts = datetime.now(KST).isoformat(timespec="seconds")
     else:
-        report["data_written"] = False
+        attempt_ts = datetime.now(KST).isoformat(timespec="seconds")
+    attempted = [str(c) for c in (report.get("attempted_codes") or [])]
+    for c in attempted:
+        rotation[c] = attempt_ts
+    save_rotation_state(rotation_path, rotation, today)
+    report["rotation"] = {
+        "state_path": str(rotation_path),
+        "attempted": len(attempted),
+        "tracked": len(rotation),
+        "attempted_at": attempt_ts,
+    }
 
     # 관측 대기·제안·매핑은 관측이 이뤄진 모든 실행에서 저장한다 (미리보기 포함).
     save_product_map(map_path, product_map, today)

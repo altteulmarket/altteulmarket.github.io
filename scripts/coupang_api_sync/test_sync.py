@@ -2230,6 +2230,309 @@ class TestPriceHistoryAutoRecord(unittest.TestCase):
 
 
 # ===========================================================================
+# 10c. 순환 선택(P1-1) — last_attempted_at 기반 select_targets
+# ===========================================================================
+class TestRotationSelection(unittest.TestCase):
+    @staticmethod
+    def _pool(n: int = 6, date: str = "2026-12-25") -> list[dict]:
+        return [make_product(code=f"{i:03d}", pid=f"prod-{i}", date=date) for i in range(1, n + 1)]
+
+    def test_no_state_keeps_oldest_date_then_code_order(self):
+        products = [
+            make_product(code="003", pid="c", date="2026-12-25"),
+            make_product(code="001", pid="a", date="2026-12-31"),
+            make_product(code="002", pid="b", date="2026-12-25"),
+        ]
+        got = sp.select_targets(products, 3)
+        self.assertEqual([p["code"] for p in got], ["002", "003", "001"])
+
+    def test_never_attempted_beats_older_date_items_that_failed(self):
+        # 001·002는 시도됐지만 실패로 기준일이 12-25 그대로. 003~006은 미시도(기준일이 더 최신이어도 먼저).
+        products = [
+            make_product(code="001", pid="a", date="2026-12-25"),
+            make_product(code="002", pid="b", date="2026-12-25"),
+            make_product(code="003", pid="c", date="2026-12-26"),
+            make_product(code="004", pid="d", date="2026-12-27"),
+            make_product(code="005", pid="e", date="2026-12-30"),
+            make_product(code="006", pid="f", date="2026-12-31"),
+        ]
+        attempts = {
+            "001": "2026-12-31T10:00:00+09:00",
+            "002": "2026-12-31T10:00:00+09:00",
+        }
+        got = sp.select_targets(products, 4, None, attempts)
+        self.assertEqual([p["code"] for p in got], ["003", "004", "005", "006"])
+
+    def test_least_recently_attempted_comes_first(self):
+        products = self._pool(6)
+        attempts = {
+            "001": "2026-12-31T03:00:00+09:00",
+            "002": "2026-12-31T01:00:00+09:00",
+            "003": "2026-12-31T05:00:00+09:00",
+            "004": "2026-12-31T00:00:00+09:00",
+            "005": "2026-12-31T02:00:00+09:00",
+            "006": "2026-12-31T04:00:00+09:00",
+        }
+        got = sp.select_targets(products, 3, None, attempts)
+        self.assertEqual([p["code"] for p in got], ["004", "002", "005"])
+
+    def test_codes_filter_ignores_rotation_state(self):
+        products = self._pool(6)
+        attempts = {p["code"]: "2026-12-31T10:00:00+09:00" for p in products}
+        got = sp.select_targets(products, None, ["005", "001"], attempts)
+        self.assertEqual([p["code"] for p in got], ["005", "001"])
+
+    def test_four_runs_cover_all_1040_and_a_day_gives_everyone_three_laps(self):
+        # 실제 날짜 분포(12-25 648 · 12-26 182 · 12-27 72 · 12-30 51 · 12-31 87)를 흉내 낸 1,040종
+        products: list[dict] = []
+        for i in range(1, 1041):
+            if i <= 648:
+                date = "2026-12-25"
+            elif i <= 830:
+                date = "2026-12-26"
+            elif i <= 902:
+                date = "2026-12-27"
+            elif i <= 953:
+                date = "2026-12-30"
+            else:
+                date = "2026-12-31"
+            products.append(make_product(code=f"{i:04d}", pid=f"prod-{i}", date=date))
+
+        # 실패·보류로 date가 절대 안 바뀐다고 가정해도(=products의 date 고정) 순환은 모든 종목을 돈다.
+        attempts: dict[str, str] = {}
+        seen: dict[str, int] = {}
+        for run in range(4):
+            targets = sp.select_targets(products, 300, None, attempts)
+            self.assertEqual(len(targets), 300)  # 같은 종목 중복 없음
+            self.assertEqual(len({t["code"] for t in targets}), 300)
+            ts = f"2026-12-31T{run * 2:02d}:00:00+09:00"
+            for t in targets:
+                attempts[t["code"]] = ts
+                seen[t["code"]] = seen.get(t["code"], 0) + 1
+        self.assertEqual(len(seen), 1040)  # 4회(8시간)면 1,040종 전체를 한 바퀴 이상
+
+        for run in range(4, 12):
+            targets = sp.select_targets(products, 300, None, attempts)
+            ts = f"2026-12-31T{run * 2:02d}:00:00+09:00"
+            for t in targets:
+                attempts[t["code"]] = ts
+                seen[t["code"]] = seen.get(t["code"], 0) + 1
+        self.assertEqual(len(seen), 1040)
+        self.assertGreaterEqual(min(seen.values()), 3)  # 하루 12회 × 300 = 3,600회 → 모두 3바퀴 이상
+
+    def test_rotation_state_roundtrip_and_defaults(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "sync_rotation.json"
+            self.assertEqual(sp.load_rotation_state(path), {})
+            sp.save_rotation_state(
+                path,
+                {"002": "2026-12-31T01:00:00+09:00", "001": "2026-12-31T00:00:00+09:00"},
+                "2026-12-31",
+            )
+            self.assertEqual(
+                sp.load_rotation_state(path),
+                {"001": "2026-12-31T00:00:00+09:00", "002": "2026-12-31T01:00:00+09:00"},
+            )
+            obj = json.loads(path.read_text(encoding="utf-8"))
+            self.assertEqual(obj["version"], 1)
+            self.assertEqual(obj["count"], 2)
+            self.assertEqual(list(obj["attempts"].keys()), ["001", "002"])
+            # 깨진 파일은 빈 사전
+            path.write_text("{not json", encoding="utf-8")
+            self.assertEqual(sp.load_rotation_state(path), {})
+
+    def test_main_records_attempts_and_next_run_picks_unattempted(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            tmpdir = Path(tmp)
+            products = [
+                make_product(code="001", pid="prod-1", name="상품 하나 미니 1kg"),
+                make_product(code="002", pid="prod-2", name="상품 둘 미니 2kg"),
+                make_product(code="003", pid="prod-3", name="상품 셋 미니 3kg"),
+            ]
+            data_path = write_data(tmpdir, products)
+            report_dir = tmpdir / "reports"
+            # productId를 고정해 두면 보조 검색어 없이 1종당 1콜이다(빈 결과 → unmatched).
+            sp.save_product_map(
+                report_dir / sp.MAP_NAME,
+                {p["code"]: {"productId": f"pin-{p['code']}", "productName": p["name"], "matchedAt": "2026-12-30"} for p in products},
+                "2026-12-30",
+            )
+            base = ["--data", str(data_path), "--report-dir", str(report_dir), "--min-interval", "0", "--limit", "2"]
+            code1, _out1, _c1 = run_main(base + ["--today", "2026-12-31"], FakeTransport([json_resp(search_ok([])), json_resp(search_ok([]))]))
+            self.assertEqual(code1, 0)
+            rep1 = json.loads((report_dir / sp.REPORT_JSON_NAME).read_text(encoding="utf-8"))
+            self.assertEqual(rep1["attempted_codes"], ["001", "002"])
+            self.assertEqual(rep1["rotation"]["attempted"], 2)
+            state_path = report_dir / sp.ROTATION_NAME
+            self.assertTrue(state_path.is_file())
+            state = json.loads(state_path.read_text(encoding="utf-8"))
+            self.assertEqual(sorted(state["attempts"]), ["001", "002"])
+
+            code2, _out2, _c2 = run_main(base + ["--today", "2026-12-31"], FakeTransport([json_resp(search_ok([])), json_resp(search_ok([]))]))
+            self.assertEqual(code2, 0)
+            rep2 = json.loads((report_dir / sp.REPORT_JSON_NAME).read_text(encoding="utf-8"))
+            self.assertEqual(rep2["attempted_codes"], ["003", "001"])  # 미시도 003 → 가장 오래 전 001
+            state2 = json.loads(state_path.read_text(encoding="utf-8"))
+            self.assertEqual(sorted(state2["attempts"]), ["001", "002", "003"])
+
+
+# ===========================================================================
+# 10d. data.js → data/products.json 미러링(P0-3)
+# ===========================================================================
+class TestProductsJsonMirror(unittest.TestCase):
+    @staticmethod
+    def _pjson_item(dj: dict, **over) -> dict:
+        q = {
+            "id": dj["id"],
+            "cat": dj["cat"],
+            "catLabel": "주방·조리·식기",
+            "kind": "ad",
+            "name": dj["name"],
+            "brand": dj["brand"],
+            "price": 11111,
+            "priceText": "11,111원",
+            "unitPrice": "옛 단위",
+            "reviews": 1,
+            "fit": "옛 장점 문장",
+            "con": "단점: 옛 단점 · 패스: 옛 패스",
+            "link": dj["link"],
+            "img": dj["img"],
+            "updatedAt": "2026-12-25",
+            "tags": ["빠른배송", "태그"],
+            "meta": "리뷰 1개 · 옛스펙 · 12/25 기준",
+            "buttons": [{"class": "btn primary", "text": "쿠팡에서 현재가 확인", "url": dj["link"]}],
+            "badges": [{"class": "ad-tag", "text": "광고"}],
+            "code": dj["code"],
+        }
+        q.update(over)
+        return q
+
+    def _write_pjson(self, dirpath: Path, items: list[dict]) -> Path:
+        p = dirpath / "data" / "products.json"
+        p.parent.mkdir(parents=True, exist_ok=True)
+        p.write_text(
+            json.dumps({"schema": "harupick.products", "version": 2, "products": items}, ensure_ascii=False, indent=2) + "\n",
+            encoding="utf-8",
+        )
+        return p
+
+    def test_mirror_syncs_price_unit_meta_con_fit_and_keeps_link(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            tmpdir = Path(tmp)
+            dj = make_product(code="087", pid="dishsoap-pongpong", price=4990, reviews=76200, date="2026-12-31", meta="리뷰 76,200개 · 빠른배송 · 12월 31일 기준")
+            dj["unit"] = "100ml당 약 208원"
+            dj["fit"] = "기름기 적은 설거지용"
+            dj["con"] = "리필형(용기 별도)"
+            dj["pass"] = "무향 세제 원할 시"
+            pj = self._write_pjson(tmpdir, [self._pjson_item(dj)])
+            before = json.loads(pj.read_text(encoding="utf-8"))["products"][0]
+
+            res = sp.mirror_data_to_products_json(make_data([dj]), pj)
+            self.assertTrue(res["written"])
+            self.assertEqual(res["changed_codes"], ["087"])
+            for f in ("price", "priceText", "reviews", "updatedAt", "unitPrice", "meta", "con", "fit"):
+                self.assertIn(f, res["field_counts"])
+            after = json.loads(pj.read_text(encoding="utf-8"))["products"][0]
+            self.assertEqual(after["price"], 4990)
+            self.assertEqual(after["priceText"], "4,990원")
+            self.assertEqual(after["reviews"], 76200)
+            self.assertEqual(after["updatedAt"], "2026-12-31")
+            self.assertEqual(after["unitPrice"], "100ml당 약 208원")
+            self.assertEqual(after["meta"], "리뷰 76,200개 · 빠른배송 · 12/31 기준")  # data.js 표기 → products 표기
+            self.assertEqual(after["con"], "단점: 리필형(용기 별도) · 패스: 무향 세제 원할 시")
+            self.assertEqual(after["fit"], "기름기 적은 설거지용")
+            # 링크·이미지·버튼·배지·태그는 그대로
+            self.assertEqual(after["link"], before["link"])
+            self.assertEqual(after["buttons"], before["buttons"])
+            self.assertEqual(after["badges"], before["badges"])
+            self.assertEqual(after["tags"], before["tags"])
+            self.assertEqual(after["img"], before["img"])
+
+            # 두 번째 호출은 멱등(변경 0 · 파일 미기록)
+            res2 = sp.mirror_data_to_products_json(make_data([dj]), pj)
+            self.assertFalse(res2["written"])
+            self.assertEqual(res2["changed_codes"], [])
+            self.assertEqual(sp.count_data_products_mismatches(make_data([dj]), pj), {f: 0 for f in ("price", "reviews", "updatedAt", "unitPrice", "meta", "con", "fit")})
+
+    def test_count_mismatches_before_and_after(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            tmpdir = Path(tmp)
+            dj = make_product(code="149", pid="monitorarm-camel-ca1", price=29000, reviews=4855, date="2026-12-30")
+            dj["unit"] = "CA1 · 1세트"
+            pj = self._write_pjson(tmpdir, [self._pjson_item(dj, price=28710, priceText="28,710원", updatedAt="2026-12-25")])
+            before = sp.count_data_products_mismatches(make_data([dj]), pj)
+            self.assertGreater(before["price"], 0)
+            self.assertGreater(before["updatedAt"], 0)
+            sp.mirror_data_to_products_json(make_data([dj]), pj)
+            after = sp.count_data_products_mismatches(make_data([dj]), pj)
+            self.assertEqual(sum(after.values()), 0)
+
+    def test_empty_unit_mirrors_to_none(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            tmpdir = Path(tmp)
+            dj = make_product(code="017", pid="airfryer-oyeah")
+            dj["unit"] = ""
+            pj = self._write_pjson(tmpdir, [self._pjson_item(dj, unitPrice="옛 단위")])
+            sp.mirror_data_to_products_json(make_data([dj]), pj)
+            after = json.loads(pj.read_text(encoding="utf-8"))["products"][0]
+            self.assertIsNone(after["unitPrice"])
+
+    def test_mirror_products_cli_flag_no_network_and_no_report(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            tmpdir = Path(tmp)
+            dj = make_product(code="087", price=4990, date="2026-12-31")
+            data_path = write_data(tmpdir, [dj])
+            pj = self._write_pjson(tmpdir, [self._pjson_item(dj)])
+            report_dir = tmpdir / "reports"
+            transport = FakeTransport([])  # 호출되면 AssertionError
+            code, out, _clock = run_main(
+                ["--data", str(data_path), "--report-dir", str(report_dir), "--mirror-products"],
+                transport,
+                env={},
+            )
+            self.assertEqual(code, 0)
+            self.assertEqual(transport.calls, [])
+            self.assertFalse(report_dir.exists())
+            self.assertIn("미러링", out)
+            after = json.loads(pj.read_text(encoding="utf-8"))["products"][0]
+            self.assertEqual(after["price"], 4990)
+            self.assertEqual(after["updatedAt"], "2026-12-31")
+            self.assertTrue(sp.parse_args(["--mirror-products"]).mirror_products)
+
+    def test_in_place_apply_mirrors_into_products_json(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            tmpdir = Path(tmp)
+            good_name = "퐁퐁 베이킹소다 주방세제 깔끔한 민트향 리필형 1.2L x 2개"
+            dj = make_product(code="087", pid="dishsoap-pongpong", name=good_name, price=5490, reviews=76127)
+            data_path = write_data(tmpdir, [dj])
+            pj = self._write_pjson(tmpdir, [self._pjson_item(dj)])
+            report_dir = tmpdir / "reports"
+            # price-history 파일(레포 레이아웃)도 준비 — 2회차 반영 시 함께 기록된다
+            (tmpdir / "data" / "price-history.json").write_text(
+                json.dumps({"schema": "harupick.price-history", "version": 1, "dates": [], "history": {}}, ensure_ascii=False, indent=2) + "\n",
+                encoding="utf-8",
+            )
+            for today in ("2026-12-30", "2026-12-31"):
+                code, out, _c = run_main(
+                    ["--data", str(data_path), "--report-dir", str(report_dir), "--min-interval", "0", "--today", today, "--apply", "--in-place", "--codes", "087"],
+                    FakeTransport([json_resp(search_ok([cand(111, good_name, 4990, rocket=True)]))]),
+                )
+                self.assertEqual(code, 0)
+            self.assertIn("data/products.json 미러링", out)
+            after = json.loads(pj.read_text(encoding="utf-8"))["products"][0]
+            self.assertEqual(after["price"], 4990)
+            self.assertEqual(after["priceText"], "4,990원")
+            self.assertEqual(after["updatedAt"], "2026-12-31")
+            self.assertIn("12/31 기준", after["meta"])
+            self.assertEqual(after["reviews"], 76127)
+            self.assertEqual(after["link"], dj["link"])
+            report = json.loads((report_dir / sp.REPORT_JSON_NAME).read_text(encoding="utf-8"))
+            self.assertTrue(report["products_mirror"]["written"])
+            self.assertEqual(report["products_mirror"]["changed_codes"], ["087"])
+            self.assertEqual(report["site_build"]["reason"], "build_script_missing")
+
+
+# ===========================================================================
 # 11. 부속 문서 · 워크플로 파일 점검
 # ===========================================================================
 class TestDocsAndWorkflow(unittest.TestCase):

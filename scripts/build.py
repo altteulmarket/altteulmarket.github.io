@@ -3337,6 +3337,297 @@ def compute_vs_index_updates(data: dict, root: Path) -> dict[Path, str]:
     return {f: new} if new != src else {}
 
 
+# ---------------------------------------------------------------------------
+# v27.1 (2026-12-31 B트랙): /vs/ 65쌍·/guide/ JSON-LD 가격 동기화 (멱등)
+#   · /p/ 60장은 v27.0 패스가 products.json으로 맞추지만 /vs/ 쌍 페이지와 /guide/ JSON-LD
+#     Offer는 최초 생성 시점의 가격·확인일·단위가격이 HTML에 굳어 구 가격이 남아 있었다.
+#   · 데이터에서 나온 값만 다시 계산한다: 카드 가격·단위가격·meta, 비교표 가격·단위가격·리뷰 행과
+#     win 배지, 가성비 퀴즈 정답(총액·단위가격·무승부), description 4곳, JSON-LD Offer.price.
+#     손글씨 문장(verdict·lead·핵심 강점)은 건드리지 않는다.
+# ---------------------------------------------------------------------------
+VS_CARD_RE = re.compile(r'<article class="card" id="([ab])".*?</article>', re.S)
+VS_UNIT_TOKEN_RE = re.compile(r"([^\s·()]+당)\s*(약\s*)?([\d,]+)\s*원")
+VS_UNIT_QTY_RE = re.compile(r"^(\d+(?:\.\d+)?)?\s*(.+?)당$")
+VS_BASE_UNITS = {
+    "ml": ("vol", 1.0), "l": ("vol", 1000.0),
+    "g": ("wt", 1.0), "kg": ("wt", 1000.0),
+    "m": ("len", 1.0), "cm": ("len", 0.01), "mm": ("len", 0.001),
+}
+VS_PRICE_ROW_RE = re.compile(r'<tr><th scope="row">가격 \(총액\)</th>.*?</tr>', re.S)
+VS_REVIEW_ROW_RE = re.compile(r'<tr><th scope="row">리뷰</th>.*?</tr>', re.S)
+VS_UNIT_ROW_RE = re.compile(r'<tr><th scope="row">단위가격</th><td>.*?</td><td>.*?</td></tr>', re.S)
+VS_QUIZ_RE = re.compile(r'(<section id="quiz".*?<p class="lead">)(.*?)(</p>\n<div class="answer">)(.*?)(</div>)', re.S)
+VS_DESC_RE = re.compile(r"([\d,]+원·리뷰 [\d,]+개 vs [\d,]+원·리뷰 [\d,]+개)")
+
+
+def _vs_unit_token(text) -> tuple[str, int] | None:
+    """'100ml당 약 229원 (…)' → ('100ml당', 229). '…당 N원' 토큰이 없으면 None."""
+    m = VS_UNIT_TOKEN_RE.search(str(text or ""))
+    if not m:
+        return None
+    return m.group(1), int(m.group(3).replace(",", ""))
+
+
+def _vs_unit_norm(label: str):
+    """'100ml당' → (차원, 라벨 1회당 양을 기본단위로 환산한 수). 비교 불가면 None."""
+    m = VS_UNIT_QTY_RE.match(str(label or ""))
+    if not m:
+        return None
+    qty = float(m.group(1) or 1)
+    unit = m.group(2).strip().lower()
+    if qty <= 0:
+        return None
+    if unit in VS_BASE_UNITS:
+        dim, factor = VS_BASE_UNITS[unit]
+        return dim, qty * factor
+    return f"count:{unit}", qty  # 개·매·켤레·롤… 같은 개수 단위는 종류까지 같아야 비교
+
+
+def _vs_quiz_texts(pa: dict, pb: dict, name_a: str, name_b: str) -> tuple[str, str, str | None]:
+    """가성비 퀴즈 (질문 lead, 정답 ap, 각주 note)를 products.json 값으로 계산한다.
+
+    · 양쪽 단위가격이 같은 차원으로 비교되면 단위가격 기준, 아니면 총액 기준.
+    · 단위가격 기준인데 총액은 반대쪽이 싸면 각주로 알려 준다(기존 페이지 문법 그대로).
+    · 총액이 같으면 무승부 — 리뷰가 더 많은 쪽을 각주로 안내.
+    """
+    price_a, price_b = int(pa.get("price") or 0), int(pb.get("price") or 0)
+    rev_a, rev_b = int(pa.get("reviews") or 0), int(pb.get("reviews") or 0)
+    ua = _vs_unit_token(pa.get("unitPrice"))
+    ub = _vs_unit_token(pb.get("unitPrice"))
+    if ua and ub:
+        na, nb = _vs_unit_norm(ua[0]), _vs_unit_norm(ub[0])
+        if na and nb and na[0] == nb[0] and na[1] > 0 and nb[1] > 0:
+            per_a, per_b = ua[1] / na[1], ub[1] / nb[1]
+            if per_a != per_b:
+                winner = "A" if per_a < per_b else "B"
+                label, base = (ua[0], na[1]) if winner == "A" else (ub[0], nb[1])
+                diff = abs(per_a - per_b) * base
+                name = name_a if winner == "A" else name_b
+                lead = "이 둘 중 단위당 실제로 더 싼 쪽은?"
+                ap = f"{winner} · {name} — {label} {round(diff):,}원 더 저렴해요"
+                note = None
+                if price_a != price_b:
+                    total_winner = "A" if price_a < price_b else "B"
+                    if total_winner != winner:
+                        note = (
+                            f"총액만 보면 {total_winner} 쪽이 낮아 보여도, "
+                            f"단위가격으로 따지면 {winner} 쪽이 더 저렴해요."
+                        )
+                return lead, ap, note
+    lead = "이 둘 중 총액이 더 싼 쪽은?"
+    if price_a == price_b:
+        note = None
+        if rev_a != rev_b:
+            rev_winner = "A" if rev_a > rev_b else "B"
+            rev_max = max(rev_a, rev_b)
+            note = f"가격이 같아서 리뷰가 더 많은 {rev_winner} 쪽({rev_max:,}개)이 참고가 될 수 있어요."
+        return lead, f"무승부 — 두 상품 모두 {price_a:,}원으로 같아요", note
+    winner = "A" if price_a < price_b else "B"
+    name = name_a if winner == "A" else name_b
+    diff = abs(price_a - price_b)
+    return lead, f"{winner} · {name} — 총액이 {diff:,}원 더 저렴해요", None
+
+
+def apply_vs_price_sync(src: str, pa: dict, pb: dict) -> str:
+    "/vs/{a}--{b}.html 1장을 products.json의 pa·pb(순서대로 A·B)로 가격 동기화(멱등)."""
+    cards: dict[str, str] = {}
+    olds: dict[str, dict[str, str]] = {}
+    for which in ("a", "b"):
+        m = re.search(r'<article class="card" id="%s".*?</article>' % which, src, re.S)
+        if not m:
+            return src
+        card = m.group(0)
+        mp = re.search(r'<p class="price">([^<]+)</p>', card)
+        mm = re.search(r'<p class="meta">리뷰 ([\d,]+)개 · 가격·리뷰 (\d+/\d+) 기준</p>', card)
+        mu = re.search(r'<p class="unit">(.*?)</p>', card)
+        if not (mp and mm):
+            return src  # 알 수 없는 /vs/ 문서는 건드리지 않는다
+        cards[which] = card
+        olds[which] = {
+            "price": mp.group(1),
+            "reviews": mm.group(1),
+            "md": mm.group(2),
+            "unit": mu.group(1) if mu else "",
+        }
+
+    new: dict[str, dict[str, str]] = {}
+    for which, p in (("a", pa), ("b", pb)):
+        price = int(p.get("price") or 0)
+        new[which] = {
+            "price": (p.get("priceText") or f"{price:,}원").strip(),
+            "md": md_of(p.get("updatedAt") or "") or olds[which]["md"],
+            "reviews": f"{int(p.get('reviews') or 0):,}",
+            "unit": (p.get("unitPrice") or "").strip(),
+        }
+
+    out = src
+    # 1) 카드 A·B — 가격·단위가격·meta(리뷰·확인일), con 안의 옛 가격 문자열
+    def _card_sub(m: re.Match) -> str:
+        which = m.group(1)
+        o, n = olds[which], new[which]
+        card = m.group(0)
+        card = card.replace(f'<p class="price">{o["price"]}</p>', f'<p class="price">{esc_text(n["price"])}</p>', 1)
+        card = card.replace(
+            f'<p class="meta">리뷰 {o["reviews"]}개 · 가격·리뷰 {o["md"]} 기준</p>',
+            f'<p class="meta">리뷰 {n["reviews"]}개 · 가격·리뷰 {n["md"]} 기준</p>',
+            1,
+        )
+        if n["unit"] and n["unit"] != o["unit"]:
+            card = card.replace(f'<p class="unit">{o["unit"]}</p>', f'<p class="unit">{esc_text(n["unit"])}</p>', 1)
+        if o["price"] != n["price"]:
+            card = card.replace(o["price"], n["price"])
+        return card
+
+    if any(olds[w] != new[w] for w in ("a", "b")):
+        out = VS_CARD_RE.sub(_card_sub, out)
+
+    # 2) 비교표 — 가격(총액)·리뷰 win 배지 재계산, 단위가격 행 갱신
+    price_a, price_b = int(pa.get("price") or 0), int(pb.get("price") or 0)
+    rev_a, rev_b = int(pa.get("reviews") or 0), int(pb.get("reviews") or 0)
+
+    def _price_row(_m: re.Match) -> str:
+        a_txt = f'<strong>{esc_text(new["a"]["price"])}</strong>'
+        b_txt = f'<strong>{esc_text(new["b"]["price"])}</strong>'
+        if price_a < price_b:
+            a_txt += ' <span class="pill win">총액 낮음</span>'
+        elif price_b < price_a:
+            b_txt += ' <span class="pill win">총액 낮음</span>'
+        return f'<tr><th scope="row">가격 (총액)</th><td>{a_txt}</td><td>{b_txt}</td></tr>'
+
+    def _review_row(_m: re.Match) -> str:
+        a_txt = f'<strong>{rev_a:,}개</strong>'
+        b_txt = f'<strong>{rev_b:,}개</strong>'
+        if rev_a > rev_b:
+            a_txt += ' <span class="pill win">리뷰 많음</span>'
+        elif rev_b > rev_a:
+            b_txt += ' <span class="pill win">리뷰 많음</span>'
+        return f'<tr><th scope="row">리뷰</th><td>{a_txt}</td><td>{b_txt}</td></tr>'
+
+    def _unit_cell(unit_text: str) -> str:
+        tok = _vs_unit_token(unit_text)
+        if tok:
+            return f"{tok[0]} {tok[1]:,}원"
+        return unit_text.strip() or "—"
+
+    def _unit_row(_m: re.Match) -> str:
+        a_cell = esc_text(_unit_cell(new["a"]["unit"]))
+        b_cell = esc_text(_unit_cell(new["b"]["unit"]))
+        return f'<tr><th scope="row">단위가격</th><td>{a_cell}</td><td>{b_cell}</td></tr>'
+
+    out = VS_PRICE_ROW_RE.sub(_price_row, out, count=1)
+    out = VS_REVIEW_ROW_RE.sub(_review_row, out, count=1)
+    out = VS_UNIT_ROW_RE.sub(_unit_row, out, count=1)
+
+    # 3) 가성비 퀴즈 — 질문·정답·각주 재계산 (h1의 A·B 이름 사용)
+    h1 = re.search(r'<h1>(.*?)</h1>', out, re.S)
+    if h1:
+        parts = re.split(r'<span class="vs">vs</span>', h1.group(1))
+        if len(parts) == 2:
+            name_a = re.sub(r'<[^>]+>', '', parts[0]).strip()
+            name_b = re.sub(r'<[^>]+>', '', parts[1]).strip()
+            lead, ap, note = _vs_quiz_texts(pa, pb, name_a, name_b)
+            answer = f'<p class="meta">정답</p><p class="ap">{esc_text(ap)}</p>'
+            if note:
+                answer += f'<p class="note">{esc_text(note)}</p>'
+
+            def _quiz_sub(m: re.Match) -> str:
+                return m.group(1) + esc_text(lead) + m.group(3) + answer + m.group(5)
+
+            out = VS_QUIZ_RE.sub(_quiz_sub, out, count=1)
+
+    # 4) description 4곳(meta·og·twitter·JSON-LD WebPage) + JSON-LD Product Offer.price
+    desc_new = (
+        f'{new["a"]["price"]}·리뷰 {new["a"]["reviews"]}개 vs '
+        f'{new["b"]["price"]}·리뷰 {new["b"]["reviews"]}개'
+    )
+    out = VS_DESC_RE.sub(lambda _m: desc_new, out)
+    for suffix, p in (("product-a", pa), ("product-b", pb)):
+        price_int = int(p.get("price") or 0)
+        out = re.sub(
+            r'("@id":"[^"]*#' + suffix + r'".*?"offers":\{"@type":"Offer","price":")\d+(")',
+            lambda m, pr=price_int: m.group(1) + str(pr) + m.group(2),
+            out,
+            count=1,
+            flags=re.S,
+        )
+    return out
+
+
+def compute_vs_price_updates(data: dict, root: Path) -> dict[Path, str]:
+    "/vs/{a}--{b}.html 65장 — products.json 값으로 가격 동기화(바뀐 파일만)."""
+    updates: dict[Path, str] = {}
+    by_id = {p["id"]: p for p in data["products"]}
+    vdir = root / "vs"
+    if not vdir.is_dir():
+        return updates
+    for f in sorted(vdir.glob("*.html")):
+        if f.name == "index.html" or "--" not in f.name:
+            continue
+        left, right = f.stem.split("--", 1)
+        pa, pb = by_id.get(left), by_id.get(right)
+        if not pa or not pb:
+            continue
+        src = f.read_text(encoding="utf-8")
+        new = apply_vs_price_sync(src, pa, pb)
+        if new != src:
+            updates[f] = new
+    return updates
+
+
+def compute_guide_offer_updates(data: dict, root: Path) -> dict[Path, str]:
+    "/guide/*.html JSON-LD Article.about[].offers.price를 products.json 가격으로 동기화(멱등)."""
+    updates: dict[Path, str] = {}
+    link_price = {
+        p["link"]: int(p["price"])
+        for p in data["products"]
+        if isinstance(p.get("link"), str) and isinstance(p.get("price"), int) and not isinstance(p.get("price"), bool)
+    }
+    gdir = root / "guide"
+    if not gdir.is_dir():
+        return updates
+    for f in sorted(gdir.glob("*.html")):
+        if f.name == "index.html":
+            continue
+        src = f.read_text(encoding="utf-8")
+        if '"offers"' not in src:
+            continue
+        new = src
+        for m in list(re.finditer(r'<script type="application/ld\+json">(.*?)</script>', new, re.S)):
+            try:
+                obj = json.loads(m.group(1))
+            except (ValueError, TypeError):
+                continue
+            about = obj.get("about") if isinstance(obj, dict) else None
+            if not isinstance(about, list):
+                continue
+            changed_any = False
+            for item in about:
+                if not isinstance(item, dict):
+                    continue
+                offers = item.get("offers")
+                if not isinstance(offers, dict):
+                    continue
+                link = item.get("url")
+                price = link_price.get(link)
+                if price is None:
+                    continue
+                if str(offers.get("price")) != str(price):
+                    # offers 블록 안의 숫자 price만 정확히 교체(다른 서식·키 순서 보존)
+                    pat = re.compile(
+                        r'("url":\s*"' + re.escape(str(link)) + r'",\s*"offers":\s*\{[^{}]*?"price":\s*")\d+(")',
+                        re.S,
+                    )
+                    new2, n = pat.subn(lambda mm, pr=price: mm.group(1) + str(pr) + mm.group(2), new)
+                    if n:
+                        new = new2
+                        changed_any = True
+            if changed_any:
+                break
+        if new != src:
+            updates[f] = new
+    return updates
+
+
 
 def compute_aff_track_updates(root: Path) -> dict[Path, str]:
     """v26.13: /p/ 60 · /vs/ 65 · /guide/ 11 · en · zh = 138장에 affiliate_click 위임 스니펫 주입(멱등)."""
@@ -4703,6 +4994,12 @@ def build(root: Path = ROOT, check: bool = False) -> int:
         if not check:
             f.write_text(new, encoding="utf-8")
 
+    # v27.1 (2026-12-31 B트랙): /vs/ 65쌍 · /guide/ JSON-LD Offer 가격을 products.json 최신 값으로 동기화(멱등)
+    for f, new in list(compute_vs_price_updates(data, root).items()) + list(compute_guide_offer_updates(data, root).items()):
+        changed.append(str(f.relative_to(root)))
+        if not check:
+            f.write_text(new, encoding="utf-8")
+
     # v26.15: /drops/ 오늘 내린 상품 + /vs/ 오늘의 맞대결 카드 — price-history·hero_pool 최신값으로 동기화(멱등)
     for f, new in list(compute_drops_page_updates(data, root).items()) + list(compute_vs_index_updates(data, root).items()):
         changed.append(str(f.relative_to(root)))
@@ -4878,6 +5175,11 @@ def build_incremental(root: Path = ROOT, full: bool = False) -> int:
 
     # v27.0: /p/ 60종 상세 + /p/index.html — data/products.json 최신 값으로 전수 동기화(멱등)
     for f, new in compute_p_data_sync_updates(data, root).items():
+        changed.append(str(f.relative_to(root)))
+        f.write_text(new, encoding="utf-8")
+
+    # v27.1 (2026-12-31 B트랙): /vs/ 65쌍 · /guide/ JSON-LD Offer 가격 동기화(멱등)
+    for f, new in list(compute_vs_price_updates(data, root).items()) + list(compute_guide_offer_updates(data, root).items()):
         changed.append(str(f.relative_to(root)))
         f.write_text(new, encoding="utf-8")
 

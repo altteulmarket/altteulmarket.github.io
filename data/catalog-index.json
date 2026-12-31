@@ -257,7 +257,7 @@
         "studio",
         "parents"
       ],
-      "con": "단점: 150W·1인용(M) 사이즈 기준 · 패스: 2인 침대 전체 난방 시",
+      "con": "단점: 150W(전기 사용량)·1인용(M) 사이즈 기준 · 패스: 2인 침대 전체 난방 시",
       "coupangUrl": "https://link.coupang.com/a/jBC0DIlj4K",
       "tossUrl": "https://toss.shopping/_m/LGoreYYi",
       "thumb": "https://altteulmarket.github.io/img/mat.jpg",
@@ -663,7 +663,7 @@
       "id": "earphone-xiaomi-clip",
       "title": "샤오미 클립 이어폰 M2529E1",
       "price": 167800,
-      "reviews": null,
+      "reviews": 0,
       "cat": "digital",
       "catLabel": "디지털·PC·주변기기",
       "kind": "ad",
@@ -732,7 +732,7 @@
       "catLabel": "디지털·PC·주변기기",
       "kind": "ad",
       "sit": [],
-      "con": "단점: 현재 일시품절(12/27 확인) · 전원 필요한 기기를 여러 개 꽂으면 불안정할 수 있음 · 패스: 포트 하나로 충분하면 불필요",
+      "con": "단점: 현재 일시품절(12월 27일 확인) · 전원 필요한 기기를 여러 개 꽂으면 불안정할 수 있음 · 패스: 포트 하나로 충분하면 불필요",
       "coupangUrl": "https://link.coupang.com/a/jH9I7TwpuS",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/usbhub-ugreen-cm478.jpg",
@@ -1605,7 +1605,7 @@
         "studio",
         "camping"
       ],
-      "con": "단점: 현재 일시품절(12/27 확인) · 즉석밥 특유 단단한 식감 호불호 · 패스: 갓 지은 흰쌀밥만 선호 시",
+      "con": "단점: 현재 일시품절(12월 27일 확인) · 즉석밥 특유 단단한 식감 호불호 · 패스: 갓 지은 흰쌀밥만 선호 시",
       "coupangUrl": "https://link.coupang.com/a/jGxa6lSjQG",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/rice-hetbahn.jpg",
@@ -1697,14 +1697,14 @@
       "id": "bpmonitor-rosemax-mj701f",
       "title": "[유준통상] 녹십자 로즈맥스 자동 전자 혈압계 MJ701f",
       "price": 33000,
-      "reviews": null,
+      "reviews": 0,
       "cat": "health",
       "catLabel": "건강·영양제·마사지",
       "kind": "ad",
       "sit": [
         "parents"
       ],
-      "con": "단점: 현재 일시품절(12/27 확인) · 커프(24~36cm) 크기가 맞지 않으면 측정값이 흔들릴 수 있음 · 패스: 이미 병원에서 정기 측정을 하고 있으면 중복일 수 있음",
+      "con": "단점: 현재 일시품절(12월 27일 확인) · 커프(24~36cm) 크기가 맞지 않으면 측정값이 흔들릴 수 있음 · 패스: 이미 병원에서 정기 측정을 하고 있으면 중복일 수 있음",
       "coupangUrl": "https://link.coupang.com/a/jGIJ1ivUUS",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/bpmonitor-rosemax-mj701f.jpg",
@@ -1818,7 +1818,7 @@
         "studio",
         "parents"
       ],
-      "con": "단점: 현재 일시품절(12/27 확인) · 10장 세트라 색상이 진그레이 하나뿐 · 패스: 도톰한 200g 이상 수건을 찾으면",
+      "con": "단점: 현재 일시품절(12월 27일 확인) · 10장 세트라 색상이 진그레이 하나뿐 · 패스: 도톰한 200g 이상 수건을 찾으면",
       "coupangUrl": "https://link.coupang.com/a/jJEuxekhKC",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/towel-softtouch-hotel.jpg",
@@ -2009,7 +2009,7 @@
       "sit": [
         "studio"
       ],
-      "con": "단점: 48롤이라 보관 부피가 큼 · 패스: 소량씩 자주 사는 편이면 패스하세요.",
+      "con": "단점: 48롤이라 보관 부피가 큼 · 패스: 소량씩 자주 사는 편이면 비추천해요.",
       "coupangUrl": "https://link.coupang.com/a/jJEFa7LmJo",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/kitchentowel-comet-150.jpg",
@@ -2079,7 +2079,7 @@
       "sit": [
         "parents"
       ],
-      "con": "단점: 신선식품이라 냉장 보관·유통기한 확인이 필요해요 · 패스: 자주 소량 구매하는 편이면 패스하세요.",
+      "con": "단점: 신선식품이라 냉장 보관·유통기한 확인이 필요해요 · 패스: 자주 소량 구매하는 편이면 비추천해요.",
       "coupangUrl": "https://link.coupang.com/a/jJEI0yvPsO",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/milk-seoul-23l.jpg",
@@ -2334,7 +2334,7 @@
         "studio",
         "desk"
       ],
-      "con": "단점: PTC 온풍기는 팬 소리가 있고 방 전체 난방엔 부족 · 패스: 무소음·무풍 난방을 원하면",
+      "con": "단점: PTC(빠른 난방) 온풍기는 팬 소리가 있고 방 전체 난방엔 부족 · 패스: 무소음·무풍 난방을 원하면",
       "coupangUrl": "https://link.coupang.com/a/jK6ocCEVno",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/heater-homeplanet-ptc-tower-dq2133r.jpg",
@@ -2406,7 +2406,7 @@
         "studio",
         "desk"
       ],
-      "con": "단점: 68,990원으로 기본 미니 온풍기보다 높은 가격대 · 패스: 가격만 보면 빠른배송 기본 온풍기",
+      "con": "단점: 68,980원으로 기본 미니 온풍기보다 높은 가격대 · 패스: 가격만 보면 빠른배송 기본 온풍기",
       "coupangUrl": "https://link.coupang.com/a/jK6r5gCGyq",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/heater-lumena-warmerpot-pro.jpg",
@@ -2459,7 +2459,7 @@
         "desk",
         "studio"
       ],
-      "con": "단점: 현재 일시품절(12/27 확인) · 슬림한 모양이라 손이 큰 사람은 그립감이 아쉬움 · 패스: 손목 받침 있는 인체공학 마우스를 원하면",
+      "con": "단점: 현재 일시품절(12월 27일 확인) · 슬림한 모양이라 손이 큰 사람은 그립감이 아쉬움 · 패스: 손목 받침 있는 인체공학 마우스를 원하면",
       "coupangUrl": "https://link.coupang.com/a/jK6veTJEey",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/mouse-homeplanet-hp01.jpg",
@@ -2583,7 +2583,7 @@
       "coupangUrl": "https://link.coupang.com/a/jK6CG82ndc",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/keyboard-pleigo-kb10.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-30"
     },
     {
       "id": "laptopstand-reto-lcs-s01",
@@ -2605,7 +2605,7 @@
     {
       "id": "monitorarm-camel-ca1",
       "title": "카멜 싱글 모니터암 CA1, 1세트",
-      "price": 28710,
+      "price": 29000,
       "reviews": 4855,
       "cat": "desk_office",
       "catLabel": "사무·문구·책상템",
@@ -2617,7 +2617,7 @@
       "coupangUrl": "https://link.coupang.com/a/jK6EtstcjI",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/monitorarm-camel-ca1.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-30"
     },
     {
       "id": "monitorstand-imhome-simplec",
@@ -2634,7 +2634,7 @@
       "coupangUrl": "https://link.coupang.com/a/jK6Gg37T3I",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/monitorstand-imhome-simplec.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-30"
     },
     {
       "id": "deskmat-kyecheong-glass-60x60",
@@ -2651,7 +2651,7 @@
       "coupangUrl": "https://link.coupang.com/a/jK6Hap2UCa",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/deskmat-kyecheong-glass-60x60.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-30"
     },
     {
       "id": "deskmat-yast-leather-wide",
@@ -2668,7 +2668,7 @@
       "coupangUrl": "https://link.coupang.com/a/jK6IhYUaWq",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/deskmat-yast-leather-wide.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-30"
     },
     {
       "id": "deskorganizer-modernhouse-porta",
@@ -2685,7 +2685,7 @@
       "coupangUrl": "https://link.coupang.com/a/jK6I8K9Yqa",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/deskorganizer-modernhouse-porta.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-30"
     },
     {
       "id": "bookend-sysmax-42300",
@@ -2702,12 +2702,12 @@
       "coupangUrl": "https://link.coupang.com/a/jK6JY3FGJo",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/bookend-sysmax-42300.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-30"
     },
     {
       "id": "calculator-casio-js40b",
       "title": "카시오 일반 계산기 JS-40B, 블랙, 1개",
-      "price": 38620,
+      "price": 42820,
       "reviews": 1457,
       "cat": "desk_office",
       "catLabel": "사무·문구·책상템",
@@ -2719,12 +2719,12 @@
       "coupangUrl": "https://link.coupang.com/a/jK6KKliP7I",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/calculator-casio-js40b.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-31"
     },
     {
       "id": "chair-chairfocus-aladdin-al360",
       "title": "체어포커스 알라딘 메쉬 회전 의자 AL-360, 그레이",
-      "price": 55700,
+      "price": 65900,
       "reviews": 2378,
       "cat": "desk_office",
       "catLabel": "사무·문구·책상템",
@@ -2736,7 +2736,7 @@
       "coupangUrl": "https://link.coupang.com/a/jK6LGAY5Gm",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/chair-chairfocus-aladdin-al360.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-30"
     },
     {
       "id": "lamp-reto-lls01-desk",
@@ -2754,7 +2754,7 @@
       "coupangUrl": "https://link.coupang.com/a/jK6MuhY2YS",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/lamp-reto-lls01-desk.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-30"
     },
     {
       "id": "doorrack-novalliving-3tier",
@@ -2818,7 +2818,7 @@
       "sit": [
         "studio"
       ],
-      "con": "단점: 3장 묶음이라 옷이 적으면 남고 긴 코트 길이에 따라 안 맞을 수 있음 · 패스: 옷장에 그냥 걸어 두는 편이면 패스하세요.",
+      "con": "단점: 3장 묶음이라 옷이 적으면 남고 긴 코트 길이에 따라 안 맞을 수 있음 · 패스: 옷장에 그냥 걸어 두는 편이면 비추천해요.",
       "coupangUrl": "https://link.coupang.com/a/jK5r01of00",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/closetcover-katz-window-3.jpg",
@@ -2879,7 +2879,7 @@
     {
       "id": "bathmat-diatom-shiba",
       "title": "일상나눔 빨아쓰는 깨지지 않는 규조토 발매트, 시바견, 1개",
-      "price": 10630,
+      "price": 16550,
       "reviews": 14972,
       "cat": "living_interior",
       "catLabel": "욕실·수납·인테리어",
@@ -2891,12 +2891,12 @@
       "coupangUrl": "https://link.coupang.com/a/jK4SM3nSuW",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/bathmat-diatom-shiba.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-31"
     },
     {
       "id": "shelf-monsterrack-4tier",
       "title": "몬스터랙 플러스 철제 선반, 4단, 아이보리",
-      "price": 87500,
+      "price": 92160,
       "reviews": 1166,
       "cat": "living_interior",
       "catLabel": "욕실·수납·인테리어",
@@ -2909,7 +2909,7 @@
       "coupangUrl": "https://link.coupang.com/a/jK4VpdiYwu",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/shelf-monsterrack-4tier.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-30"
     },
     {
       "id": "mattresscover-comet-waterproof",
@@ -2931,7 +2931,7 @@
     {
       "id": "bedpad-dejari-quilted",
       "title": "더자리 데일리 프레쉬 누빔 침대패드 고정밴드형, 루나아이보리",
-      "price": 14780,
+      "price": 13900,
       "reviews": 32679,
       "cat": "living_interior",
       "catLabel": "욕실·수납·인테리어",
@@ -2943,12 +2943,12 @@
       "coupangUrl": "https://link.coupang.com/a/jK4XKxZm2K",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/bedpad-dejari-quilted.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-30"
     },
     {
       "id": "pillowcover-purey-zipper",
       "title": "퓨어리 지퍼형 순면 양면 베개커버",
-      "price": 8550,
+      "price": 9770,
       "reviews": 22847,
       "cat": "living_interior",
       "catLabel": "욕실·수납·인테리어",
@@ -2960,12 +2960,12 @@
       "coupangUrl": "https://link.coupang.com/a/jK4YJMaS9k",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/pillowcover-purey-zipper.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-30"
     },
     {
       "id": "topper-theriks-9zone-12cm",
       "title": "더릭스홈 9존 토퍼 매트리스, 라벤더, 12cm",
-      "price": 98010,
+      "price": 125100,
       "reviews": 16528,
       "cat": "living_interior",
       "catLabel": "욕실·수납·인테리어",
@@ -2977,7 +2977,7 @@
       "coupangUrl": "https://link.coupang.com/a/jK4Z9iJtUi",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/topper-theriks-9zone-12cm.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-30"
     },
     {
       "id": "lamp-osram-20w-25",
@@ -3013,7 +3013,7 @@
       "coupangUrl": "https://link.coupang.com/a/jK415R8qlM",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/bookshelf-comet-3tier.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-30"
     },
     {
       "id": "drawer-shabas-400-3",
@@ -3070,7 +3070,7 @@
     {
       "id": "bedpad-amante-fleece",
       "title": "아망떼 소울메이트 장모 극세사 침대패드, 소프트핑크",
-      "price": 18620,
+      "price": 34230,
       "reviews": 4210,
       "cat": "living_interior",
       "catLabel": "욕실·수납·인테리어",
@@ -3082,7 +3082,7 @@
       "coupangUrl": "https://link.coupang.com/a/jK47UIQkqO",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/bedpad-amante-fleece.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-30"
     },
     {
       "id": "mopcloth-cakecleanup-30x10",
@@ -3095,7 +3095,7 @@
       "sit": [
         "studio"
       ],
-      "con": "단점: 내 밀대 규격·사이즈에 맞는지 확인이 필요함 · 패스: 걸레를 빨아 재사용하는 편이면 패스하세요.",
+      "con": "단점: 내 밀대 규격·사이즈에 맞는지 확인이 필요함 · 패스: 걸레를 빨아 재사용하는 편이면 비추천해요.",
       "coupangUrl": "https://link.coupang.com/a/jK48Pm0Yjm",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/mopcloth-cakecleanup-30x10.jpg",
@@ -3129,7 +3129,7 @@
       "sit": [
         "studio"
       ],
-      "con": "단점: 알코올 성분이라 코팅·가죽 표면에는 사용 전 확인이 필요함 · 패스: 순한 물티슈로 닦는 편이면 패스하세요.",
+      "con": "단점: 알코올 성분이라 코팅·가죽 표면에는 사용 전 확인이 필요함 · 패스: 순한 물티슈로 닦는 편이면 비추천해요.",
       "coupangUrl": "https://link.coupang.com/a/jK5bp0gZ2W",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/alcohol-tissue-labsin-4.jpg",
@@ -3198,7 +3198,7 @@
         "studio",
         "parents"
       ],
-      "con": "단점: 20팩이라 보관 공간이 필요하고 얼룩이 심한 유리에는 여러 장 써야 함 · 패스: 소량씩 자주 사는 편이면 패스하세요.",
+      "con": "단점: 20팩이라 보관 공간이 필요하고 얼룩이 심한 유리에는 여러 장 써야 함 · 패스: 소량씩 자주 사는 편이면 비추천해요.",
       "coupangUrl": "https://link.coupang.com/a/jK5fzef13I",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/glasstissue-scart-30x20.jpg",
@@ -3456,7 +3456,7 @@
     {
       "id": "kimchi-jongga-sliced-750",
       "title": "종가 아삭아삭 맛있게 썰어담은 맛김치, 750g, 1개",
-      "price": 12060,
+      "price": 14500,
       "reviews": 106138,
       "cat": "food",
       "catLabel": "식품·생수·간편식",
@@ -3468,7 +3468,7 @@
       "coupangUrl": "https://link.coupang.com/a/jK5Dpbkk2K",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/kimchi-jongga-sliced-750.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-30"
     },
     {
       "id": "soy-vegemil-blackbean-190x80",
@@ -3563,7 +3563,7 @@
     {
       "id": "handmassager-medinis-mvp7780",
       "title": "메디니스 휴먼터치 핸드케어 손마사지기, MVP-7780, 와인",
-      "price": 83900,
+      "price": 89000,
       "reviews": 7674,
       "cat": "health",
       "catLabel": "건강·영양제·마사지",
@@ -3572,11 +3572,11 @@
         "parents",
         "desk"
       ],
-      "con": "단점: 83,900원으로 가격이 높음 · 패스: 저렴한 손 마사지를 찾으면",
+      "con": "단점: 89,000원으로 가격이 높음 · 패스: 저렴한 손 마사지를 찾으면",
       "coupangUrl": "https://link.coupang.com/a/jK5Qgzcf6G",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/handmassager-medinis-mvp7780.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-30"
     },
     {
       "id": "earmuffs-fila-5",
@@ -3663,7 +3663,7 @@
       "coupangUrl": "https://link.coupang.com/a/jK5YIVOtUG",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/crossbag-bubblelady-sb020.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-30"
     },
     {
       "id": "yogamat-comet-nbr-10-3",
@@ -3685,7 +3685,7 @@
     {
       "id": "torch-kovea-master-kgt2211",
       "title": "코베아 마스터 가스 토치 KGT-2211, 혼합색상, 1개",
-      "price": 7800,
+      "price": 9990,
       "reviews": 1299,
       "cat": "outdoor",
       "catLabel": "차량·캠핑·아웃도어",
@@ -3697,12 +3697,12 @@
       "coupangUrl": "https://link.coupang.com/a/jK512ppsIe",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/torch-kovea-master-kgt2211.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-30"
     },
     {
       "id": "airmat-loticamp-selfinflate",
       "title": "로티캠프 매트리스 침대 캠핑 자충 에어매트, 카키",
-      "price": 77670,
+      "price": 64900,
       "reviews": 1018,
       "cat": "outdoor",
       "catLabel": "차량·캠핑·아웃도어",
@@ -3710,11 +3710,11 @@
       "sit": [
         "camping"
       ],
-      "con": "단점: 77,670원으로 부담이 있고 접었을 때도 부피가 큼 · 패스: 접이식 캠핑매트를 찾으면",
+      "con": "단점: 64,900원으로 부담이 있고 접었을 때도 부피가 큼 · 패스: 접이식 캠핑매트를 찾으면",
       "coupangUrl": "https://link.coupang.com/a/jK523ONS1s",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/airmat-loticamp-selfinflate.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-30"
     },
     {
       "id": "hotpack-inlife-zoo-40x12",
@@ -3737,7 +3737,7 @@
     {
       "id": "hipass-tipass-tl720c",
       "title": "티패스 무선 하이패스 단말기 TL-720C, 화이트, 단품",
-      "price": 40540,
+      "price": 42810,
       "reviews": 8276,
       "cat": "outdoor",
       "catLabel": "차량·캠핑·아웃도어",
@@ -3749,12 +3749,12 @@
       "coupangUrl": "https://link.coupang.com/a/jK56dI0zZI",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/hipass-tipass-tl720c.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-30"
     },
     {
       "id": "fuel-bullsone-shot-extreme-500",
       "title": "불스원 불스원샷 익스트림 연료첨가제 500ml, 1개, 가솔린/휘발유",
-      "price": 17410,
+      "price": 26000,
       "reviews": 9930,
       "cat": "outdoor",
       "catLabel": "차량·캠핑·아웃도어",
@@ -3766,7 +3766,7 @@
       "coupangUrl": "https://link.coupang.com/a/jK57lEcZVI",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/fuel-bullsone-shot-extreme-500.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-31"
     },
     {
       "id": "filter-hanil-c143-3",
@@ -3943,7 +3943,7 @@
     {
       "id": "hygrometer-novalliving-ml0758",
       "title": "노바리빙 디지털 온습도계 ML0758, 블랙, 1개",
-      "price": 15200,
+      "price": 16580,
       "reviews": 5469,
       "cat": "living_interior",
       "catLabel": "욕실·수납·인테리어",
@@ -3956,12 +3956,12 @@
       "coupangUrl": "https://link.coupang.com/a/jK68wX0LxQ",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/hygrometer-novalliving-ml0758.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-30"
     },
     {
       "id": "bathmat-dailylike-otter",
       "title": "데일리라이크 디자인 발매트, 위드 미 01 Otter",
-      "price": 11120,
+      "price": 12160,
       "reviews": 5294,
       "cat": "living_interior",
       "catLabel": "욕실·수납·인테리어",
@@ -3973,7 +3973,7 @@
       "coupangUrl": "https://link.coupang.com/a/jK69kqtnIO",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/bathmat-dailylike-otter.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-30"
     },
     {
       "id": "bathmat-pril-jacquard-beige",
@@ -3995,7 +3995,7 @@
     {
       "id": "bathmat-compoliving-90x150-sky",
       "title": "컴포리빙 욕실 욕조 현관 미끄럼방지매트 일반 90 x 150 cm, 하늘, 1개",
-      "price": 23330,
+      "price": 23570,
       "reviews": 1260,
       "cat": "living_interior",
       "catLabel": "욕실·수납·인테리어",
@@ -4007,7 +4007,7 @@
       "coupangUrl": "https://link.coupang.com/a/jK7aWPJo04",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/bathmat-compoliving-90x150-sky.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-30"
     },
     {
       "id": "toiletcover-mirinae-o-3",
@@ -4357,7 +4357,7 @@
     {
       "id": "bedpad-bordrae-quilted-snow",
       "title": "보드래 순면 누빔패드, 스노우",
-      "price": 19360,
+      "price": 20570,
       "reviews": 5754,
       "cat": "living_interior",
       "catLabel": "욕실·수납·인테리어",
@@ -4369,12 +4369,12 @@
       "coupangUrl": "https://link.coupang.com/a/jK7HPcmQPk",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/bedpad-bordrae-quilted-snow.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-30"
     },
     {
       "id": "bedpad-matila-fixedband-ivory",
       "title": "마틸라 스테이 고정밴드 침대패드, 아이보리",
-      "price": 23920,
+      "price": 39920,
       "reviews": 3930,
       "cat": "living_interior",
       "catLabel": "욕실·수납·인테리어",
@@ -4386,7 +4386,7 @@
       "coupangUrl": "https://link.coupang.com/a/jK7IUHG35g",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/bedpad-matila-fixedband-ivory.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-30"
     },
     {
       "id": "pillow-ruave-zipper-charcoal-12",
@@ -4421,12 +4421,12 @@
       "coupangUrl": "https://link.coupang.com/a/jK7K9sVtYq",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/pillowcover-miloandgaebi-dino.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-30"
     },
     {
       "id": "mattress-sensemom-signature9",
       "title": "센스맘 라돈불검출 뉴 시그니처9 매트리스",
-      "price": 110670,
+      "price": 129000,
       "reviews": 2940,
       "cat": "living_interior",
       "catLabel": "욕실·수납·인테리어",
@@ -4435,11 +4435,11 @@
         "studio",
         "parents"
       ],
-      "con": "단점: 사이즈·두께를 침대에 맞춰 확인해야 하고 11만 원대 결제 부담이 있음 · 패스: 얇은 토퍼만 필요하면",
+      "con": "단점: 사이즈·두께를 침대에 맞춰 확인해야 하고 12만 원대 결제 부담이 있음 · 패스: 얇은 토퍼만 필요하면",
       "coupangUrl": "https://link.coupang.com/a/jK7MfZHcom",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/mattress-sensemom-signature9.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-30"
     },
     {
       "id": "stool-katz-folding-xl-10",
@@ -4462,7 +4462,7 @@
     {
       "id": "shelf-harukkom-open-2tier-white",
       "title": "하루꿈 격자 오픈책장 대용량 다용도 수납 진열장 조립식 DIY 책꽂이 낮은책장 거실 침실 사무실 책장, 2단, 화이트",
-      "price": 55390,
+      "price": 55050,
       "reviews": 1296,
       "cat": "living_interior",
       "catLabel": "욕실·수납·인테리어",
@@ -4475,12 +4475,12 @@
       "coupangUrl": "https://link.coupang.com/a/jK7OrvDYf6",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/shelf-harukkom-open-2tier-white.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-30"
     },
     {
       "id": "paint-noroo-pantone-egret-4l",
       "title": "노루페인트 팬톤 멀티 에그쉘광 페인트, Egret (11-0103), 4L, 1개",
-      "price": 51090,
+      "price": 54840,
       "reviews": 16143,
       "cat": "living_interior",
       "catLabel": "욕실·수납·인테리어",
@@ -4492,12 +4492,12 @@
       "coupangUrl": "https://link.coupang.com/a/jK7PIwgHSK",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/paint-noroo-pantone-egret-4l.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-31"
     },
     {
       "id": "bedpad-dejari-snug-yellow",
       "title": "더자리 스너그 패밀리 누빔 침대패드 고정밴드형, 엘리아옐로우",
-      "price": 27900,
+      "price": 25660,
       "reviews": 2224,
       "cat": "living_interior",
       "catLabel": "욕실·수납·인테리어",
@@ -4510,7 +4510,7 @@
       "coupangUrl": "https://link.coupang.com/a/jK7QL7AWHc",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/bedpad-dejari-snug-yellow.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-30"
     },
     {
       "id": "dishsoap-trio-antibac-10",
@@ -4782,7 +4782,7 @@
       "sit": [
         "studio"
       ],
-      "con": "단점: 내 밀대 규격·사이즈에 맞는지 확인해야 함 · 패스: 걸레를 빨아 재사용하는 편이면 패스하세요.",
+      "con": "단점: 내 밀대 규격·사이즈에 맞는지 확인해야 함 · 패스: 걸레를 빨아 재사용하는 편이면 비추천해요.",
       "coupangUrl": "https://link.coupang.com/a/jK8czx6OZg",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/mopcloth-basic-12.jpg",
@@ -4877,7 +4877,7 @@
     {
       "id": "dryingrack-itemtalk-blanket",
       "title": "아이템톡 하이얀 이불 빨래 건조대, 화이트",
-      "price": 25860,
+      "price": 28440,
       "reviews": 2405,
       "cat": "daily_clean",
       "catLabel": "생필품·청소·세탁",
@@ -4889,12 +4889,12 @@
       "coupangUrl": "https://link.coupang.com/a/jK8jL9nBkG",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/dryingrack-itemtalk-blanket.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-30"
     },
     {
       "id": "moldremover-baekhwa-brush-300",
       "title": "백화상점 클위너 붓으로 바르는 곰팡이제거제, 1개, 300g",
-      "price": 11900,
+      "price": 19900,
       "reviews": 7363,
       "cat": "daily_clean",
       "catLabel": "생필품·청소·세탁",
@@ -4906,7 +4906,7 @@
       "coupangUrl": "https://link.coupang.com/a/jK8lmBgAKG",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/moldremover-baekhwa-brush-300.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-31"
     },
     {
       "id": "tissue-comet-premium-280-36",
@@ -5210,7 +5210,7 @@
     {
       "id": "hotpack-happydays-pocket-100",
       "title": "해피데이 포켓형 핫팩 100g, 100개",
-      "price": 33860,
+      "price": 36150,
       "reviews": 89391,
       "cat": "daily_clean",
       "catLabel": "생필품·청소·세탁",
@@ -5222,7 +5222,7 @@
       "coupangUrl": "https://link.coupang.com/a/jK8ObnqnkW",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/hotpack-happydays-pocket-100.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-31"
     },
     {
       "id": "hotpack-haruon-sticker-18",
@@ -5318,7 +5318,7 @@
     {
       "id": "keyboard-cox-ck420-mech",
       "title": "COX 축교환식 레인보우 LED 기계식 게이밍 유선 일반형 키보드, 블랙, CK420, 청축",
-      "price": 31580,
+      "price": 31900,
       "reviews": 18159,
       "cat": "digital",
       "catLabel": "디지털·PC·주변기기",
@@ -5331,7 +5331,7 @@
       "coupangUrl": "https://link.coupang.com/a/jK862tDOr6",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/keyboard-cox-ck420-mech.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-31"
     },
     {
       "id": "keyboard-logitech-k120",
@@ -5349,7 +5349,7 @@
       "coupangUrl": "https://link.coupang.com/a/jK88dHmnca",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/keyboard-logitech-k120.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-31"
     },
     {
       "id": "lancable-codeway-cat8-3m",
@@ -5372,7 +5372,7 @@
     {
       "id": "keyboardset-qsen-mk210",
       "title": "큐센 무선 키보드 마우스 세트 + 키스킨, MK210, 화이트, 일반형",
-      "price": 15010,
+      "price": 16050,
       "reviews": 4679,
       "cat": "digital",
       "catLabel": "디지털·PC·주변기기",
@@ -5385,12 +5385,12 @@
       "coupangUrl": "https://link.coupang.com/a/jK9dsrBzwq",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/keyboardset-qsen-mk210.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-31"
     },
     {
       "id": "powerstrip-swethome-4out-1m",
       "title": "스윗홈 국내생산 고용량 과부하차단 컬러 슬림 납작멀티탭 콘센트 4구+안전커버, 1m, 옐로우(멀티탭), 1개",
-      "price": 9450,
+      "price": 11700,
       "reviews": 2765,
       "cat": "digital",
       "catLabel": "디지털·PC·주변기기",
@@ -5403,12 +5403,12 @@
       "coupangUrl": "https://link.coupang.com/a/jK9fDFy01k",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/powerstrip-swethome-4out-1m.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-31"
     },
     {
       "id": "lintremover-philips-gc026",
       "title": "필립스 보풀제거기, GC-026, 블루",
-      "price": 12900,
+      "price": 11900,
       "reviews": 43598,
       "cat": "appliance",
       "catLabel": "생활·계절가전",
@@ -5421,7 +5421,7 @@
       "coupangUrl": "https://link.coupang.com/a/jK9gTWAVSm",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/lintremover-philips-gc026.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-31"
     },
     {
       "id": "nosetrimmer-panasonic-ergn30",
@@ -5444,7 +5444,7 @@
     {
       "id": "vacuum-catchwell-thc1000",
       "title": "캐치웰 텀블러 핸디형 무선 청소기, 아이언그레이, THC1000",
-      "price": 29900,
+      "price": 36900,
       "reviews": 14676,
       "cat": "appliance",
       "catLabel": "생활·계절가전",
@@ -5457,12 +5457,12 @@
       "coupangUrl": "https://link.coupang.com/a/jK9jd2oPPE",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/vacuum-catchwell-thc1000.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-31"
     },
     {
       "id": "blender-uniq-unba9100",
       "title": "유닉스 푸드 다용도 믹서기, UNB-A9100",
-      "price": 38900,
+      "price": 39900,
       "reviews": 11329,
       "cat": "appliance",
       "catLabel": "생활·계절가전",
@@ -5475,12 +5475,12 @@
       "coupangUrl": "https://link.coupang.com/a/jK9keA8O6u",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/blender-uniq-unba9100.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-31"
     },
     {
       "id": "blender-philips-hr2602",
       "title": "필립스 미니 블렌더 데일리 컬렉션 시리즈 텀블러 구성 실크 베이지, HR2602/10",
-      "price": 35060,
+      "price": 42000,
       "reviews": 6705,
       "cat": "appliance",
       "catLabel": "생활·계절가전",
@@ -5493,7 +5493,7 @@
       "coupangUrl": "https://link.coupang.com/a/jK9k8roRMa",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/blender-philips-hr2602.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-31"
     },
     {
       "id": "heatingpad-hanil-hly802sj",
@@ -5516,7 +5516,7 @@
     {
       "id": "clipper-joas-jc5000",
       "title": "조아스 전문가용 전기이발기, JC-5000",
-      "price": 30190,
+      "price": 35900,
       "reviews": 4050,
       "cat": "appliance",
       "catLabel": "생활·계절가전",
@@ -5529,7 +5529,7 @@
       "coupangUrl": "https://link.coupang.com/a/jK9oy6aIOO",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/clipper-joas-jc5000.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-31"
     },
     {
       "id": "haircap-parkjun-pgcp001",
@@ -5588,7 +5588,7 @@
     {
       "id": "toothbrushsterilizer-hanssem-hs600",
       "title": "한샘 UV C LED USB 충전형 휴대용 칫솔살균기, HAF-HS600WH, 화이트",
-      "price": 12800,
+      "price": 13800,
       "reviews": 2176,
       "cat": "appliance",
       "catLabel": "생활·계절가전",
@@ -5601,12 +5601,12 @@
       "coupangUrl": "https://link.coupang.com/a/jK9rS2wlqf",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/toothbrushsterilizer-hanssem-hs600.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-31"
     },
     {
       "id": "iron-shinil-sei-gy58a",
       "title": "신일 유무선 스팀다리미, SEI-GY58A, 혼합색상",
-      "price": 37720,
+      "price": 39800,
       "reviews": 1660,
       "cat": "appliance",
       "catLabel": "생활·계절가전",
@@ -5619,7 +5619,7 @@
       "coupangUrl": "https://link.coupang.com/a/jK9sGxooCa",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/iron-shinil-sei-gy58a.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-31"
     },
     {
       "id": "kitchentowel-kleenex-12x2",
@@ -5678,7 +5678,7 @@
     {
       "id": "cuttingboard-doble-antibac",
       "title": "도블레 칼집나지 않는 항균 도마, 세이지그린, 1개",
-      "price": 17010,
+      "price": 29900,
       "reviews": 29782,
       "cat": "kitchen",
       "catLabel": "주방·조리·식기",
@@ -5690,7 +5690,7 @@
       "coupangUrl": "https://link.coupang.com/a/jK9wfqdnA4",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/cuttingboard-doble-antibac.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-31"
     },
     {
       "id": "gloves-mostpick-nitrile-3",
@@ -5785,7 +5785,7 @@
     {
       "id": "tumbler-oslo-outback-350",
       "title": "오슬로 아웃백 트래블 텀블러, 아이보리, 350ml, 1개",
-      "price": 19110,
+      "price": 17500,
       "reviews": 14983,
       "cat": "kitchen",
       "catLabel": "주방·조리·식기",
@@ -5799,7 +5799,7 @@
       "coupangUrl": "https://link.coupang.com/a/jK9BsSdfMq",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/tumbler-oslo-outback-350.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-31"
     },
     {
       "id": "fryingpan-locknlock-rosegold-28",
@@ -5816,7 +5816,7 @@
       "coupangUrl": "https://link.coupang.com/a/jK9ChkWCCi",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/fryingpan-locknlock-rosegold-28.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-31"
     },
     {
       "id": "saucepan-tamsa-ceramic-18",
@@ -6205,7 +6205,7 @@
     {
       "id": "doggum-superchew-1kg",
       "title": "슈퍼츄 강아지 일킬로그램 가득담은 껌, 혼합맛(오리/우유), 1kg, 1개",
-      "price": 18210,
+      "price": 22690,
       "reviews": 31906,
       "cat": "pet",
       "catLabel": "반려동물",
@@ -6218,7 +6218,7 @@
       "coupangUrl": "https://link.coupang.com/a/jK9Y1L2mpU",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/doggum-superchew-1kg.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-31"
     },
     {
       "id": "petdeodor-cocobrown-baking-550x12",
@@ -6457,7 +6457,7 @@
     {
       "id": "facemask-9fx-cool",
       "title": "나인에프엑스 스포츠 쿨마스크 썸머 페이스가드, 트로피칼 레드, 1개",
-      "price": 14300,
+      "price": 14310,
       "reviews": 8264,
       "cat": "sports",
       "catLabel": "스포츠·홈트",
@@ -6470,7 +6470,7 @@
       "coupangUrl": "https://link.coupang.com/a/jLaeeEQht6",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/facemask-9fx-cool.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-31"
     },
     {
       "id": "band-igozin-latex-2",
@@ -6493,7 +6493,7 @@
     {
       "id": "gloves-adidas-velcro",
       "title": "아디다스피트니스 에센셜 벨크로 헬스장갑, 화이트, 1개",
-      "price": 11980,
+      "price": 13320,
       "reviews": 7429,
       "cat": "sports",
       "catLabel": "스포츠·홈트",
@@ -6506,12 +6506,12 @@
       "coupangUrl": "https://link.coupang.com/a/jLafT1n08G",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/gloves-adidas-velcro.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-31"
     },
     {
       "id": "yogamat-arif-nbr",
       "title": "아리프 NBR 요가매트, 오션틸, 1개",
-      "price": 13540,
+      "price": 16440,
       "reviews": 6892,
       "cat": "sports",
       "catLabel": "스포츠·홈트",
@@ -6524,7 +6524,7 @@
       "coupangUrl": "https://link.coupang.com/a/jLagFnnKEL",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/yogamat-arif-nbr.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-31"
     },
     {
       "id": "golfball-volvik-v12-12",
@@ -6583,7 +6583,7 @@
     {
       "id": "dumbbell-arif-octagon-18",
       "title": "아리프 다이나믹 옥타곤 아령, 18kg, 1개",
-      "price": 28640,
+      "price": 20840,
       "reviews": 5080,
       "cat": "sports",
       "catLabel": "스포츠·홈트",
@@ -6595,7 +6595,7 @@
       "coupangUrl": "https://link.coupang.com/a/jLaj1TuqCO",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/dumbbell-arif-octagon-18.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-31"
     },
     {
       "id": "ramen-nongshim-shin-20",
@@ -6816,7 +6816,7 @@
     {
       "id": "rollbag-cleanlab-xs-500-2",
       "title": "크린랩 롤백 17cm x 25cm, 미니(XS), 500개입, 2개",
-      "price": 9360,
+      "price": 9200,
       "reviews": 71931,
       "cat": "kitchen",
       "catLabel": "주방·조리·식기",
@@ -6829,7 +6829,7 @@
       "coupangUrl": "https://link.coupang.com/a/jLav2mM1LM",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/rollbag-cleanlab-xs-500-2.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-31"
     },
     {
       "id": "wrap-glad-pressseal-21-6",
@@ -7024,12 +7024,12 @@
       "coupangUrl": "https://link.coupang.com/a/jLaHuEhfwW",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/joycon-hssw506-orange-lime.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-31"
     },
     {
       "id": "hub-iptime-h8005",
       "title": "ipTIME 5포트 스위칭 허브, H8005, 1개",
-      "price": 12560,
+      "price": 12900,
       "reviews": 3521,
       "cat": "digital",
       "catLabel": "디지털·PC·주변기기",
@@ -7042,7 +7042,7 @@
       "coupangUrl": "https://link.coupang.com/a/jLaIgEfCHA",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/hub-iptime-h8005.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-31"
     },
     {
       "id": "dock-nextu-852dcu3",
@@ -7064,7 +7064,7 @@
     {
       "id": "speaker-ashton-at1000k",
       "title": "애쉬톤 북쉘프 앰프내장형 스피커, AT-1000K, Black",
-      "price": 65500,
+      "price": 69000,
       "reviews": 1606,
       "cat": "digital",
       "catLabel": "디지털·PC·주변기기",
@@ -7077,7 +7077,7 @@
       "coupangUrl": "https://link.coupang.com/a/jLaJOoEAKW",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/speaker-ashton-at1000k.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-31"
     },
     {
       "id": "laminatingfilm-loadmail-a4-400",
@@ -7240,7 +7240,7 @@
     {
       "id": "paintbynumber-playerbout-retro",
       "title": "플레이어바웃 DIY 명화 그리기 세트 40 x 50 cm, 레트로 모먼트, 1개",
-      "price": 11510,
+      "price": 14400,
       "reviews": 4409,
       "cat": "desk_office",
       "catLabel": "사무·문구·책상템",
@@ -7253,7 +7253,7 @@
       "coupangUrl": "https://link.coupang.com/a/jLaU2fTLB6",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/paintbynumber-playerbout-retro.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-31"
     },
     {
       "id": "pencil-staedtler-925-15-3",
@@ -7525,7 +7525,7 @@
     {
       "id": "kimchi-jongga-chonggak-5kg",
       "title": "종가 총각김치, 5kg, 1개",
-      "price": 42670,
+      "price": 24750,
       "reviews": 73078,
       "cat": "food",
       "catLabel": "식품·생수·간편식",
@@ -7538,7 +7538,7 @@
       "coupangUrl": "https://link.coupang.com/a/jLa8vaH5lA",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/kimchi-jongga-chonggak-5kg.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-31"
     },
     {
       "id": "mask-mima-kf94-adult-5",
@@ -7578,7 +7578,7 @@
     {
       "id": "protein-flymil-choco-630",
       "title": "플라이밀 초코 고단백 쉐이크, 630g, 1개",
-      "price": 25780,
+      "price": 25530,
       "reviews": 5038,
       "cat": "health",
       "catLabel": "건강·영양제·마사지",
@@ -7590,7 +7590,7 @@
       "coupangUrl": "https://link.coupang.com/a/jLbjcsAwSW",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/protein-flymil-choco-630.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-31"
     },
     {
       "id": "toothbrushsterilizer-homeplanet-uvc",
@@ -7607,7 +7607,7 @@
       "coupangUrl": "https://link.coupang.com/a/jLbkVVqOhE",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/toothbrushsterilizer-homeplanet-uvc.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-31"
     },
     {
       "id": "massager-omron-hvf022-2",
@@ -7681,7 +7681,7 @@
     {
       "id": "waterwax-bullsone-hybrid-600",
       "title": "불스원 하이브리드 물왁스, 600ml, 1개",
-      "price": 4830,
+      "price": 4250,
       "reviews": 9976,
       "cat": "outdoor",
       "catLabel": "차량·캠핑·아웃도어",
@@ -7693,7 +7693,7 @@
       "coupangUrl": "https://link.coupang.com/a/jLbqGZQ2SG",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/waterwax-bullsone-hybrid-600.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-31"
     },
     {
       "id": "carfilter-hana-pm25-hf15-5",
@@ -7732,7 +7732,7 @@
     {
       "id": "steeringcover-todd-silicon-black",
       "title": "토드 실리콘 파워핸들, 블랙",
-      "price": 8020,
+      "price": 12000,
       "reviews": 6855,
       "cat": "outdoor",
       "catLabel": "차량·캠핑·아웃도어",
@@ -7744,7 +7744,7 @@
       "coupangUrl": "https://link.coupang.com/a/jLbs9S7nFc",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/steeringcover-todd-silicon-black.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-31"
     },
     {
       "id": "kickboard-mikou-kids-led",
@@ -7761,12 +7761,12 @@
       "coupangUrl": "https://link.coupang.com/a/jLbt0SIkfY",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/kickboard-mikou-kids-led.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-31"
     },
     {
       "id": "backpack-nike-brasilia-mini",
       "title": "나이키 브라질리아 JDL 미니 백팩 DR6091-017",
-      "price": 38220,
+      "price": 20500,
       "reviews": 3339,
       "cat": "outdoor",
       "catLabel": "차량·캠핑·아웃도어",
@@ -7778,12 +7778,12 @@
       "coupangUrl": "https://link.coupang.com/a/jLbxluOqui",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/backpack-nike-brasilia-mini.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-31"
     },
     {
       "id": "waterproofpouch-sinji-ipx8-black",
       "title": "신지모루 IPX8 다용도 수납 에어쿠션 스마트폰 방수팩, 블랙, 1개",
-      "price": 11900,
+      "price": 15900,
       "reviews": 3110,
       "cat": "outdoor",
       "catLabel": "차량·캠핑·아웃도어",
@@ -7795,7 +7795,7 @@
       "coupangUrl": "https://link.coupang.com/a/jLbyhGB8vY",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/waterproofpouch-sinji-ipx8-black.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-31"
     },
     {
       "id": "gloves-adidas-running",
@@ -7903,7 +7903,7 @@
     {
       "id": "socks-roji-color-mid-10",
       "title": "ROJI 여성용 컬러 중목 양말 10종 세트",
-      "price": 9460,
+      "price": 8200,
       "reviews": 11147,
       "cat": "fashion",
       "catLabel": "패션·잡화",
@@ -7915,7 +7915,7 @@
       "coupangUrl": "https://link.coupang.com/a/jLbGnqbulU",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/socks-roji-color-mid-10.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-31"
     },
     {
       "id": "socks-basealpha-silicon-ankle-10",
@@ -7949,7 +7949,7 @@
       "coupangUrl": "https://link.coupang.com/a/jLbIYDSLUy",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/umbrella-simplebasic-auto-long.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-31"
     },
     {
       "id": "umbrella-dubalro-uv-3fold",
@@ -7988,7 +7988,7 @@
     {
       "id": "hairtie-cheonsasonyeo-elastic",
       "title": "천사소녀 여성용 엘라스틱 무지 머리끈",
-      "price": 4500,
+      "price": 4410,
       "reviews": 6854,
       "cat": "fashion",
       "catLabel": "패션·잡화",
@@ -8000,7 +8000,7 @@
       "coupangUrl": "https://link.coupang.com/a/jLbNWw9Vgy",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/hairtie-cheonsasonyeo-elastic.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-31"
     },
     {
       "id": "headband-sband",
@@ -8039,7 +8039,7 @@
     {
       "id": "socks-dubalro-golji-mid-10",
       "title": "두발로 여성용 감성 골지 중목 양말 10켤레",
-      "price": 9300,
+      "price": 10900,
       "reviews": 6579,
       "cat": "fashion",
       "catLabel": "패션·잡화",
@@ -8051,7 +8051,7 @@
       "coupangUrl": "https://link.coupang.com/a/jLbQAIjU8P",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/socks-dubalro-golji-mid-10.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-31"
     },
     {
       "id": "neckwarmer-tightend-hoodie",
@@ -8068,12 +8068,12 @@
       "coupangUrl": "https://link.coupang.com/a/jLbRsxE04G",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/neckwarmer-tightend-hoodie.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-31"
     },
     {
       "id": "lintremover-deluce-sflt303",
       "title": "델루체 보풀제거기, 화이트, SF-LT303",
-      "price": 10900,
+      "price": 11400,
       "reviews": 12349,
       "cat": "appliance",
       "catLabel": "생활·계절가전",
@@ -8086,12 +8086,12 @@
       "coupangUrl": "https://link.coupang.com/a/jLb3Os0L4C",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/lintremover-deluce-sflt303.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-31"
     },
     {
       "id": "lintremover-blauwpungt-blplr101",
       "title": "블라우풍트 무선 충전식 6중날 대용량 보풀제거기, BLP-LR101, 혼합색상",
-      "price": 15900,
+      "price": 18500,
       "reviews": 1873,
       "cat": "appliance",
       "catLabel": "생활·계절가전",
@@ -8104,12 +8104,12 @@
       "coupangUrl": "https://link.coupang.com/a/jLb47n22CG",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/lintremover-blauwpungt-blplr101.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-31"
     },
     {
       "id": "iron-tefal-fv2839k0",
       "title": "테팔 익스프레스 스팀다리미, FV2839K0, 화이트 + 블루",
-      "price": 37560,
+      "price": 38900,
       "reviews": 1554,
       "cat": "appliance",
       "catLabel": "생활·계절가전",
@@ -8122,12 +8122,12 @@
       "coupangUrl": "https://link.coupang.com/a/jLb7i6gmzs",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/iron-tefal-fv2839k0.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-31"
     },
     {
       "id": "ricecooker-calobowl-cream",
       "title": "칼로볼 전자레인지 저당밥솥 자취생 저칼로리 밥솥, 크림, 1개",
-      "price": 43300,
+      "price": 45500,
       "reviews": 2630,
       "cat": "appliance",
       "catLabel": "생활·계절가전",
@@ -8140,7 +8140,7 @@
       "coupangUrl": "https://link.coupang.com/a/jLb8CXmrqS",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/ricecooker-calobowl-cream.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-31"
     },
     {
       "id": "chopper-wireless-czh105",
@@ -8163,7 +8163,7 @@
     {
       "id": "hairstyler-yesbeauty-yb3000",
       "title": "예스뷰티 가정용 매직기 긴머리용, YB-3000",
-      "price": 31210,
+      "price": 34000,
       "reviews": 1253,
       "cat": "appliance",
       "catLabel": "생활·계절가전",
@@ -8176,12 +8176,12 @@
       "coupangUrl": "https://link.coupang.com/a/jLcdhQnqJU",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/hairstyler-yesbeauty-yb3000.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-31"
     },
     {
       "id": "shaverhead-philips-sh50",
       "title": "필립스 면도기 시리즈 5000 쉐이빙 헤드 교체용 면도기날, SH50, 혼합 색상, 1개",
-      "price": 32000,
+      "price": 30610,
       "reviews": 3339,
       "cat": "appliance",
       "catLabel": "생활·계절가전",
@@ -8194,7 +8194,7 @@
       "coupangUrl": "https://link.coupang.com/a/jLceszpyKq",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/shaverhead-philips-sh50.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-31"
     },
     {
       "id": "shampoo-kerasys-elegance-4",
@@ -8253,7 +8253,7 @@
     {
       "id": "lipbalm-vaseline-grapefruit",
       "title": "바세린 립 테라피 컬러 케어 립밤, 고져스 그레이프프룻, 4.2g, 1개",
-      "price": 5100,
+      "price": 6200,
       "reviews": 35797,
       "cat": "beauty",
       "catLabel": "뷰티·헤어·바디",
@@ -8266,7 +8266,7 @@
       "coupangUrl": "https://link.coupang.com/a/jLciKkbfhI",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/lipbalm-vaseline-grapefruit.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-31"
     },
     {
       "id": "cushion-agetwenty-21-3",
@@ -8307,7 +8307,7 @@
     {
       "id": "gelpolish-jellojello-jc09",
       "title": "젤로젤로 프리미엄 젤 폴리쉬, JC-09 트루레드, 10ml, 1개",
-      "price": 8380,
+      "price": 9800,
       "reviews": 22651,
       "cat": "beauty",
       "catLabel": "뷰티·헤어·바디",
@@ -8320,7 +8320,7 @@
       "coupangUrl": "https://link.coupang.com/a/jLcltAjomO",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/gelpolish-jellojello-jc09.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-31"
     },
     {
       "id": "cream-medifill-melanon-3",
@@ -8500,7 +8500,7 @@
       "coupangUrl": "https://link.coupang.com/a/jLcvdP3kLQ",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/dogfood-now-adult-2kg.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-31"
     },
     {
       "id": "dogfood-naturallab-joint-5",
@@ -8739,7 +8739,7 @@
     {
       "id": "whistle-everlast-electronic",
       "title": "에버라스트 전자 휘슬, 오렌지, 1개",
-      "price": 19090,
+      "price": 20340,
       "reviews": 2582,
       "cat": "sports",
       "catLabel": "스포츠·홈트",
@@ -8752,12 +8752,12 @@
       "coupangUrl": "https://link.coupang.com/a/jLcPrjI5ZI",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/whistle-everlast-electronic.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-31"
     },
     {
       "id": "tennisball-head-champ-12",
       "title": "헤드 테니스 챔피언쉽 볼 2종, 옐로우, 12개",
-      "price": 42000,
+      "price": 49300,
       "reviews": 2391,
       "cat": "sports",
       "catLabel": "스포츠·홈트",
@@ -8770,7 +8770,7 @@
       "coupangUrl": "https://link.coupang.com/a/jLcQehZDc4",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/tennisball-head-champ-12.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-31"
     },
     {
       "id": "overgrip-spony-n1000-100",
@@ -8811,7 +8811,7 @@
     {
       "id": "helmet-tourap-urban",
       "title": "투랩 어반 헬멧 자전거 전동킥보드 인라인 운동 보호 안전장비 경량헬멧, 블랙, 1개",
-      "price": 39890,
+      "price": 35910,
       "reviews": 3234,
       "cat": "outdoor",
       "catLabel": "차량·캠핑·아웃도어",
@@ -8824,7 +8824,7 @@
       "coupangUrl": "https://link.coupang.com/a/jLcUi5jyua",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/helmet-tourap-urban.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-31"
     },
     {
       "id": "kickboard-21st-kids-blue",
@@ -8847,7 +8847,7 @@
     {
       "id": "kickboard-sdspeed-adult",
       "title": "에스디스피드 성인 청소년 공용 킥보드, 화이트, 1개",
-      "price": 80700,
+      "price": 69700,
       "reviews": 1627,
       "cat": "outdoor",
       "catLabel": "차량·캠핑·아웃도어",
@@ -8860,7 +8860,7 @@
       "coupangUrl": "https://link.coupang.com/a/jLcVWY3HjM",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/kickboard-sdspeed-adult.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-31"
     },
     {
       "id": "fishingline-sunpine-8braid-500",
@@ -8901,7 +8901,7 @@
     {
       "id": "keyboard-abko-k560-red",
       "title": "앱코 축교환 레인보우 무빙 LED 기계식 유선 일반형 키보드, 블랙, K560, 적축",
-      "price": 25600,
+      "price": 30900,
       "reviews": 9943,
       "cat": "digital",
       "catLabel": "디지털·PC·주변기기",
@@ -8914,7 +8914,7 @@
       "coupangUrl": "https://link.coupang.com/a/jLc1JrslwG",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/keyboard-abko-k560-red.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-31"
     },
     {
       "id": "keyboard-logitech-k270",
@@ -8932,7 +8932,7 @@
       "coupangUrl": "https://link.coupang.com/a/jLc2wj9vjw",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/keyboard-logitech-k270.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-31"
     },
     {
       "id": "powerstrip-aidgeong-4000w-7m",
@@ -8955,7 +8955,7 @@
     {
       "id": "earbuds-britz-tws7",
       "title": "브리츠 Storm TWS7 5.1 블루투스 이어폰 581013(이어폰) YJ701435(배터리 케이스) 블랙 6시간 방수가능, 581013(이어폰), YJ701435(배터리 케이스)",
-      "price": 27900,
+      "price": 32900,
       "reviews": 4730,
       "cat": "digital",
       "catLabel": "디지털·PC·주변기기",
@@ -8968,7 +8968,7 @@
       "coupangUrl": "https://link.coupang.com/a/jLc4lZ2u4a",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/earbuds-britz-tws7.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-31"
     },
     {
       "id": "watchfilm-sinji-fullcover-5",
@@ -9027,7 +9027,7 @@
     {
       "id": "pan-altenbach-hexa-30",
       "title": "알텐바흐 인덕션 헥사 통5중 스텐 프라이팬, 30cm, 1개",
-      "price": 47000,
+      "price": 38000,
       "reviews": 9366,
       "cat": "kitchen",
       "catLabel": "주방·조리·식기",
@@ -9040,12 +9040,12 @@
       "coupangUrl": "https://link.coupang.com/a/jLc7TeD8xg",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/pan-altenbach-hexa-30.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-31"
     },
     {
       "id": "pot-cookin-greenwood-24",
       "title": "쿠킨 인덕션 그린우드 양수냄비, 24cm, 블루, 1개",
-      "price": 22410,
+      "price": 19900,
       "reviews": 5305,
       "cat": "kitchen",
       "catLabel": "주방·조리·식기",
@@ -9058,7 +9058,7 @@
       "coupangUrl": "https://link.coupang.com/a/jLc8HcXCLI",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/pot-cookin-greenwood-24.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-31"
     },
     {
       "id": "pressurecooker-pn-mare-4l",
@@ -9099,7 +9099,7 @@
     {
       "id": "mug-stanley-togo-354",
       "title": "스탠리 카페 투고 트래블 머그, 샴페인, 354ml, 1개",
-      "price": 30000,
+      "price": 31490,
       "reviews": 7565,
       "cat": "kitchen",
       "catLabel": "주방·조리·식기",
@@ -9112,7 +9112,7 @@
       "coupangUrl": "https://link.coupang.com/a/jLda72oCJg",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/mug-stanley-togo-354.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-31"
     },
     {
       "id": "foodcontainer-locknlock-stackable-6",
@@ -9135,7 +9135,7 @@
     {
       "id": "lunchbox-thermos-tklf1200",
       "title": "써모스 보온도시락 TKLF-1200F, 피치핑크, 1개",
-      "price": 51520,
+      "price": 57960,
       "reviews": 3727,
       "cat": "kitchen",
       "catLabel": "주방·조리·식기",
@@ -9148,7 +9148,7 @@
       "coupangUrl": "https://link.coupang.com/a/jLdcLcMKeO",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/lunchbox-thermos-tklf1200.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-31"
     },
     {
       "id": "banana-delmonte-800x6",
@@ -9333,7 +9333,7 @@
     {
       "id": "vacuum-chaison-platinum9",
       "title": "차이슨 무선청소기 플래티넘 S9 아이룸 BLDC 청소기 최신형, 플래티넘S9, 혼합색상",
-      "price": 143000,
+      "price": 163000,
       "reviews": 1512,
       "cat": "daily_clean",
       "catLabel": "생필품·청소·세탁",
@@ -9342,11 +9342,11 @@
         "studio",
         "parents"
       ],
-      "con": "단점: 143,000원대라 저가 핸디형보다 부담 · 패스: 3만원대 핸디청소기를 원하면",
+      "con": "단점: 163,000원대라 저가 핸디형보다 부담 · 패스: 3만원대 핸디청소기를 원하면",
       "coupangUrl": "https://link.coupang.com/a/jLdqaIUTYa",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/vacuum-chaison-platinum9.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-31"
     },
     {
       "id": "scrubber-comet-bubble-24",
@@ -9400,12 +9400,12 @@
       "coupangUrl": "https://link.coupang.com/a/jLdsFRTGeG",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/carbonmat-caboni-largeking.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-31"
     },
     {
       "id": "toothbrush-bitvae-d2",
       "title": "비트베이 D2 음파 전동칫솔 진동칫솔 칫솔모8개 스탠드와 휴대용 케이스 포함 Bitvae Amazon베스트, 블랙+화이트, 1개",
-      "price": 57600,
+      "price": 38900,
       "reviews": 1364,
       "cat": "health",
       "catLabel": "건강·영양제·마사지",
@@ -9418,12 +9418,12 @@
       "coupangUrl": "https://link.coupang.com/a/jLdvcpojGC",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/toothbrush-bitvae-d2.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-31"
     },
     {
       "id": "toothbrushsterilizer-oa-purepro",
       "title": "오아 클린이퓨어 PRO 휴대용 UV 칫솔 소독 살균기, 클라우디블루, OTS-004CB",
-      "price": 21240,
+      "price": 23800,
       "reviews": 1483,
       "cat": "health",
       "catLabel": "건강·영양제·마사지",
@@ -9436,7 +9436,7 @@
       "coupangUrl": "https://link.coupang.com/a/jLdv70f70e",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/toothbrushsterilizer-oa-purepro.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2026-12-31"
     },
     {
       "id": "shelf-spiderlock-smart-2",
@@ -17785,7 +17785,7 @@
         "studio",
         "parents"
       ],
-      "con": "단점: 용량 표기가 없어 단위가격을 가늠하기 어려움 · 패스: 일반 세탁기용을 찾으면",
+      "con": "단점: 용량 표기가 없어 단위가격을 가늠하기 어려움 · 패스: 일반 세탁기용 세제를 찾으면",
       "coupangUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=9354349642&itemId=27972548084&vendorItemId=94930448028&traceid=V0-143-1cf30c2492450ec3&pt=0&slot=23",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/persil-deepclean-lavender-gel-max-drum-refill.jpg",
@@ -17803,7 +17803,7 @@
         "studio",
         "parents"
       ],
-      "con": "단점: 중형이라 넓은 얼룩은 여러 개가 필요 · 패스: 대형을 찾으면",
+      "con": "단점: 중형이라 넓은 얼룩은 여러 개가 필요함 · 패스: 대형 매직블럭을 찾으면",
       "coupangUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=2311796549&itemId=3845453054&vendorItemId=71830261583&traceid=V0-113-ef056d7cadc97c23&pt=0&slot=88",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/comet-magic-block-medium-100.jpg",
@@ -17821,7 +17821,7 @@
         "studio",
         "parents"
       ],
-      "con": "단점: 오염이 심한 옷은 따로 빨아야 함 · 패스: 늘 색깔을 분리해 빨면",
+      "con": "단점: 오염이 심한 옷은 따로 빨아야 함 · 패스: 늘 색깔 옷을 분리해 빨면",
       "coupangUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=7755865565&itemId=20903368185&vendorItemId=87970386676&traceid=V0-113-6d3d39f4a5c57593&pt=0&slot=33",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/comet-home-color-catcher-sheet-200.jpg",
@@ -17839,7 +17839,7 @@
         "studio",
         "parents"
       ],
-      "con": "단점: 중량 표기가 없어 1개당 가격을 가늠하기 어려움 · 패스: 군만두용을 찾으면",
+      "con": "단점: 중량 표기가 없어 1개당 가격을 가늠하기 어려움 · 패스: 군만두용 만두를 찾으면",
       "coupangUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=1156685943&itemId=2132529982&vendorItemId=70131050391&traceid=V0-143-3de6c41e0a565db9&pt=0&slot=12",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/ottogi-xo-gyoja-shrimp-redcrab.jpg",
@@ -17911,7 +17911,7 @@
         "studio",
         "parents"
       ],
-      "con": "단점: 길이 표기가 없어 총 사용량을 가늠하기 어려움 · 패스: 절취선 있는 롤형을 찾으면",
+      "con": "단점: 길이 표기가 없어 총 사용량을 가늠하기 어려움 · 패스: 절취선 있는 롤형 호일을 찾으면",
       "coupangUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=8304729560&itemId=23958478288&vendorItemId=90979979724&traceid=V0-113-4fdc122230146cbc&pt=0&slot=8",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/comet-kitchen-paperfoil.jpg",
@@ -17929,7 +17929,7 @@
         "studio",
         "parents"
       ],
-      "con": "단점: 길이 표기가 없어 샤워기 규격·설치 길이를 확인해야 함 · 패스: 메탈 호스를 찾으면",
+      "con": "단점: 길이 표기가 없어 설치 길이를 확인해야 함 · 패스: 메탈 호스를 찾으면",
       "coupangUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=8734178184&itemId=24803258600&vendorItemId=83382482486&traceid=V0-113-a60de5766aa6887c&pt=0&slot=35",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/jeilbas-showerhose-pvc.jpg",
@@ -17946,7 +17946,7 @@
       "sit": [
         "studio"
       ],
-      "con": "단점: 폭·하중 표기가 없어 걸 수 있는 옷 양을 확인해야 함 · 패스: 벽장·서랍이 충분하면",
+      "con": "단점: 폭·하중 표기가 없어 걸 수 있는 양을 확인해야 함 · 패스: 벽장·서랍이 충분하면",
       "coupangUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=1676362802&itemId=2856014459&vendorItemId=85803393820&traceid=V0-113-9f9806294ade7e56&pt=0&slot=78",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/comet-home-basic-stand-hanger.jpg",
@@ -18000,7 +18000,7 @@
         "studio",
         "desk"
       ],
-      "con": "단점: 온도 조절 단계와 열판 크기를 상품 정보에서 확인해야 함 · 패스: 롤형 고데기를 찾으면",
+      "con": "단점: 온도 조절 단계와 열판 크기를 확인해야 함 · 패스: 롤형 고데기를 찾으면",
       "coupangUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=8729115745&itemId=25361584612&vendorItemId=3089081003&traceid=V0-113-c054456fc302c5b1&pt=0&slot=15",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/unix-ceramic-plate-hair-irons.jpg",
@@ -18018,7 +18018,7 @@
         "desk",
         "studio"
       ],
-      "con": "단점: 유선이라 책상 위 선 정리가 필요 · 패스: 무선 마우스를 찾으면",
+      "con": "단점: 유선이라 책상 위 선 정리가 필요함 · 패스: 무선 마우스를 찾으면",
       "coupangUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=6011227725&itemId=19848126302&vendorItemId=70778258892&traceid=V0-113-38d0e1f44bf0cf88&pt=0&slot=5",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/logitech-g102ic-lightsync-mouse.jpg",
@@ -18072,7 +18072,7 @@
         "studio",
         "desk"
       ],
-      "con": "단점: 용량 표기가 없어 100ml당 가격을 알기 어려움 · 패스: 약산성 폼을 찾으면",
+      "con": "단점: 용량 표기가 없어 100ml당 가격을 알기 어려움 · 패스: 약산성 클렌징폼을 찾으면",
       "coupangUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=9304097034&itemId=29101711366&vendorItemId=95084835947&traceid=V0-113-7988ca7b97c17c99&pt=0&slot=2",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/senka-perfect-whip-facial-wash-fa.jpg",
@@ -18108,7 +18108,7 @@
         "studio",
         "parents"
       ],
-      "con": "단점: 용량 표기가 없어 100ml당 가격을 알기 어려움 · 패스: 고양이용을 찾으면",
+      "con": "단점: 용량 표기가 없어 100ml당 가격을 알기 어려움 · 패스: 고양이용 샴푸를 찾으면",
       "coupangUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=7851681717&itemId=21402794915&vendorItemId=70683664182&traceid=V0-113-2ff5a06dbf994c88&pt=0&slot=6",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/drblank-dog-shampoo-baby-powder.jpg",
@@ -18126,7 +18126,7 @@
         "studio",
         "parents"
       ],
-      "con": "단점: 중량 표기가 없어 1kg당 가격을 알기 어려움 · 패스: 굵은 입자를 찾으면",
+      "con": "단점: 중량 표기가 없어 1kg당 가격을 알기 어려움 · 패스: 굵은 입자 모래를 찾으면",
       "coupangUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=7657506775&itemId=20391690814&vendorItemId=87474446471&traceid=V0-113-ad5ffe15d43f8f68&pt=0&slot=33",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/tamsa-cat-tofu-litter-15mm.jpg",
