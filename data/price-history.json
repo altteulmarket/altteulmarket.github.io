@@ -4,7 +4,7 @@
   "currency": "KRW",
   "site": "https://altteulmarket.github.io",
   "source": "index.html",
-  "updatedAt": "2026-12-31T09:29:46+09:00",
+  "updatedAt": "2026-12-31T10:22:19+09:00",
   "dates": [
     "2026-12-23",
     "2026-12-24",
@@ -5565,6 +5565,34 @@
       "coffeefilter-komac-2y-100x4": {
         "price": 8260,
         "reviews": 22888
+      },
+      "hanger-sj-rotating-nonslip-20": {
+        "price": 6290,
+        "reviews": 2327
+      },
+      "batteries-energizer-aa-16x4": {
+        "price": 21510,
+        "reviews": 49362
+      },
+      "hotpack-happydays-pocket-100": {
+        "price": 36150,
+        "reviews": 89391
+      },
+      "lintremover-philips-gc026": {
+        "price": 11900,
+        "reviews": 43598
+      },
+      "drainstrainer-bluetrade-500": {
+        "price": 5800,
+        "reviews": 27398
+      },
+      "tumbler-oslo-outback-350": {
+        "price": 17500,
+        "reviews": 14983
+      },
+      "fryingpan-locknlock-rosegold-28": {
+        "price": 21800,
+        "reviews": 14105
       }
     }
   },
