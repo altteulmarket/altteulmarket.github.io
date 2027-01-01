@@ -4135,7 +4135,7 @@ def check_v2613(rep: Report, data: dict):
     if pair != ("2026-12-25", "2026-12-26"):
         rep.err(f"v2613_136: drop_compare_pair must keep 12/25→12/26 for the sparse 12/27 snapshot (got {pair})")
 
-    # 2) GA4 affiliate_click — /p/ 60 · /vs/ 65 · /guide/ 11 · en · zh = 138장
+    # 2) GA4 affiliate_click — /p/ 60 · /vs/ 65 · /guide/ 16 · en · zh = 143장
     targets = [f for f in sorted((ROOT / "p").glob("*.html")) if f.name != "index.html"]
     targets += [f for f in sorted((ROOT / "vs").glob("*.html")) if f.name != "index.html"]
     targets += [f for f in sorted((ROOT / "guide").glob("*.html")) if f.name != "index.html"]
@@ -4148,8 +4148,8 @@ def check_v2613(rep: Report, data: dict):
             miss.append(str(f.relative_to(ROOT)))
     if miss:
         rep.err(f"v2613_ga4: affiliate_click track block missing/duplicated on {len(miss)} pages: {miss[:5]}")
-    if len(targets) != 138:
-        rep.err(f"v2613_ga4: expected 138 tracked pages (p60·vs65·guide11·en·zh), got {len(targets)}")
+    if len(targets) != 143:
+        rep.err(f"v2613_ga4: expected 143 tracked pages (p60·vs65·guide16·en·zh), got {len(targets)}")
     for need in ('"search_landing"', 'location: "hash_search"', '"hero_suggest"', '"search_suggest"', 'detail_id'):
         if need not in js:
             rep.err(f"v2613_ga4: app.js missing search tracking hook: {need}")
@@ -4189,7 +4189,7 @@ def check_v2613(rep: Report, data: dict):
     except Exception as e:
         rep.err(f"v2613_vs: /vs/ JSON-LD parse error: {e}")
 
-    # 4) sitemap — /vs/ 65 + /vs/ 인덱스 + /drops/ (총 144 · 중복 0)
+    # 4) sitemap — /vs/ 65 + /vs/ 인덱스 + /drops/ (총 149 · 중복 0)
     try:
         sm = ET.parse(ROOT / "sitemap.xml").getroot()
         ns = {"sm": "http://www.sitemaps.org/schemas/sitemap/0.9"}
@@ -4200,16 +4200,16 @@ def check_v2613(rep: Report, data: dict):
         miss_sm = sorted(need_locs - set(sl))
         if miss_sm:
             rep.err(f"v2613_sitemap: missing {miss_sm[:3]}")
-        if len(sl) != 144:
-            rep.err(f"v2613_sitemap: expected 144 urls (77 + /vs/ + /drops/ + 65 /vs/*.html), got {len(sl)}")
+        if len(sl) != 149:
+            rep.err(f"v2613_sitemap: expected 149 urls (77 + /vs/ + /drops/ + 65 /vs/*.html + 5 guide), got {len(sl)}")
     except Exception as e:
         rep.err(f"v2613_sitemap: parse error: {e}")
 
     # 5) Threads 링크 · '유튜브 · 스레드'
     if 'href="https://www.threads.com/@harupick_note"' not in idx:
         rep.err("v2613_threads: Threads link missing in index.html")
-    rep.ok("v26.13: #136 40만원대·12/27 401,630 기록 · GA4 affiliate_click 138장(검색 착지 search_landing·제안 검색 search) · "
-           "/vs/ 404 0·65쌍·'맞대결 N / 65'·JSON-LD 65 · sitemap 144 · Threads 링크·'유튜브 · 스레드'")
+    rep.ok("v26.13: #136 40만원대·12/27 401,630 기록 · GA4 affiliate_click 143장(검색 착지 search_landing·제안 검색 search) · "
+           "/vs/ 404 0·65쌍·'맞대결 N / 65'·JSON-LD 65 · sitemap 149 · Threads 링크·'유튜브 · 스레드'")
 
 
 def check_vs_rollover_pool(rep: Report, data: dict):

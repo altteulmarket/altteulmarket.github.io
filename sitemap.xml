@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- 알뜰마켓 sitemap.xml — scripts/build.py render_sitemap() 자동 생성 · 실제 색인 대상 HTML 144 URL (리다이렉트 stub 제외) · 데이터 기준 2026-12-31 (KST) -->
+<!-- 알뜰마켓 sitemap.xml — scripts/build.py render_sitemap() 자동 생성 · 실제 색인 대상 HTML 149 URL (리다이렉트 stub 제외) · 데이터 기준 2026-12-31 (KST) -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://altteulmarket.github.io/</loc>
@@ -56,6 +56,24 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://altteulmarket.github.io/guide/dish-soap.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://altteulmarket.github.io/guide/fabric-softener.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://altteulmarket.github.io/guide/hotpack.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://altteulmarket.github.io/guide/kca-airpurifier-filter.html</loc>
     <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
@@ -92,6 +110,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://altteulmarket.github.io/guide/kitchen-towel.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://altteulmarket.github.io/guide/seollal-gifts-2027.html</loc>
     <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
@@ -99,6 +123,12 @@
   </url>
   <url>
     <loc>https://altteulmarket.github.io/guide/studio-essentials.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://altteulmarket.github.io/guide/toilet-paper.html</loc>
     <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
