@@ -4,7 +4,7 @@
   "currency": "KRW",
   "site": "https://altteulmarket.github.io",
   "source": "index.html",
-  "updatedAt": "2027-01-01T07:41:09+09:00",
+  "updatedAt": "2027-01-01T09:45:33+09:00",
   "dates": [
     "2026-12-23",
     "2026-12-24",
@@ -6508,6 +6508,74 @@
       "carbonmat-caboni-largeking": {
         "price": 227920,
         "reviews": 1053
+      },
+      "dehumidifier-duplex": {
+        "price": 148000,
+        "reviews": 2212
+      },
+      "heater-ab992ph": {
+        "price": 37740,
+        "reviews": 2322
+      },
+      "overgrip-spony-n1000-100": {
+        "price": 59400,
+        "reviews": 1249
+      },
+      "doorlock-evernet-en250n": {
+        "price": 44800,
+        "reviews": 1186
+      },
+      "keyboard-qsen-mk450-set": {
+        "price": 19250,
+        "reviews": 3084
+      },
+      "keyboard-cox-ck01-red": {
+        "price": 27620,
+        "reviews": 2454
+      },
+      "ironcover-koma-km01": {
+        "price": 17200,
+        "reviews": 2184
+      },
+      "watchstrap-imol-galaxy-airfit-magnetic": {
+        "price": 19800,
+        "reviews": 3442
+      },
+      "earcase-skinplayer-ng-airpodspro3": {
+        "price": 20310,
+        "reviews": 2570
+      },
+      "mouse-redbean-dual-receiver-a37r": {
+        "price": 26400,
+        "reviews": 1700
+      },
+      "oven-mydear-conventional-35l": {
+        "price": 61110,
+        "reviews": 4304
+      },
+      "toothbrush-philips-sonicare-3100-hx4039": {
+        "price": 104940,
+        "reviews": 3480
+      },
+      "bathbag-maisondaya-drain-gray": {
+        "price": 9110,
+        "reviews": 3136
+      },
+      "bedpad-amante-newdays-beige": {
+        "price": 23900,
+        "reviews": 6199
+      },
+      "bodypillow-jouni-momodog-long-blue": {
+        "price": 21740,
+        "reviews": 1672
+      },
+      "box-houdifurniture-color-4tier": {
+        "price": 25120,
+        "reviews": 12171
+      },
+      "insole-northbike-memoryfoam-2pair": {
+        "price": 10090,
+        "reviews": 13368
       }
     }
   },
