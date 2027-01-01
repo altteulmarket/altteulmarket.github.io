@@ -1283,6 +1283,133 @@ class TestUnitPriceSync(unittest.TestCase):
         self.assertEqual(sp.sync_price_texts(p, True, 4990), [])
         self.assertEqual(p, before)
 
+    # ---- 2027-01-01: pros·bc 구 단가/구 가격 잔존 버그 근본 패치 ----
+    def test_pros_and_bc_per_unit_amounts_are_rescaled_issue_101(self):
+        # #101: 8,910원 → 9,900원 (20개). unit·meta는 495원으로 갱신됐지만 pros·bc에 446원이 남았던 사례
+        p = make_product(
+            code="101",
+            name="네이쳐리빙 논슬립 코팅 1단 바지걸이, 그레이, 20개",
+            brand="네이쳐리빙",
+            price=8910,
+            meta="리뷰 53,171개 · 1개당 약 446원 · 빠른배송 · 12월 26일 기준",
+        )
+        p["unit"] = "1개당 약 446원"
+        p["pros"] = "개당 446원으로 집게 없이 바지를 걸어 옷장 공간을 아껴요"
+        p["bc"] = [
+            "1단 바지걸이 20개라 옷장 봉 길이와 옷장 높이를 확인하세요.",
+            "논슬립 코팅이라 두꺼운 패딩·치마는 걸기 어려울 수 있어요.",
+            "집게 없이 거는 방식이라 바지가 벗겨지거나 자국이 남는지 후기와 1개당 약 446원을 확인하세요.",
+        ]
+        rec = sp.apply_candidate(p, cand(111, p["name"], 9900, rocket=True), today="2027-01-01")
+        self.assertEqual(rec["status"], "price_up")
+        self.assertEqual(p["unit"], "1개당 약 495원")
+        self.assertIn("1개당 약 495원", p["meta"])
+        self.assertEqual(p["pros"], "개당 약 495원으로 집게 없이 바지를 걸어 옷장 공간을 아껴요")
+        self.assertEqual(
+            p["bc"][2],
+            "집게 없이 거는 방식이라 바지가 벗겨지거나 자국이 남는지 후기와 1개당 약 495원을 확인하세요.",
+        )
+        self.assertEqual(p["bc"][0], "1단 바지걸이 20개라 옷장 봉 길이와 옷장 높이를 확인하세요.")
+        self.assertEqual(rec["stale_price_warnings"], [])
+
+    def test_pros_per_unit_amount_without_leading_one_is_rescaled_issue_105(self):
+        # #105: 100g당 104원 → 100g당 약 195원 (10,390 → 19,490)
+        p = make_product(price=10390)
+        p["unit"] = "100g당 104원"
+        p["meta"] = "리뷰 25,593개 · 100g당 104원 · 빠른배송 · 12월 26일 기준"
+        p["pros"] = "참나무 장작 10kg, 100g당 104원이라 캠핑·난로용으로 넉넉해요"
+        sp.sync_price_texts(p, 10390, 19490)
+        self.assertEqual(p["unit"], "100g당 약 195원")
+        self.assertEqual(p["pros"], "참나무 장작 10kg, 100g당 약 195원이라 캠핑·난로용으로 넉넉해요")
+
+    def test_pros_per_unit_amount_with_mid_price_history_issue_111(self):
+        # #111: 직전가 18,100원(40개 → 453원)에서 19,090원(477원)으로 오른 뒤 pros에 453원 잔존
+        p = make_product(price=18100)
+        p["unit"] = "1개당 약 453원"
+        p["meta"] = "리뷰 18,033개 · 1개당 약 453원 · 12월 26일 기준"
+        p["pros"] = "1개당 453원으로 40개를 넉넉히 써요"
+        sp.sync_price_texts(p, 18100, 19090)
+        self.assertEqual(p["unit"], "1개당 약 477원")
+        self.assertEqual(p["pros"], "1개당 약 477원으로 40개를 넉넉히 써요")
+
+    def test_pros_exact_old_price_string_is_replaced_issue_016(self):
+        # #016: 7,110원 → 13,800원 — pros의 총가격 문자열
+        p = make_product(price=7110)
+        p["unit"] = ""
+        p["meta"] = "리뷰 2,478개 · 디지털 · 건전지 포함 · 빠른배송 · 12월 26일 기준"
+        p["pros"] = "7,110원에 건전지까지 포함, 숫자로 보고 가습·제습을 맞춰요"
+        rec = sp.apply_candidate(p, cand(111, p["name"], 13800, rocket=True), today="2027-01-01")
+        self.assertEqual(p["pros"], "13,800원에 건전지까지 포함, 숫자로 보고 가습·제습을 맞춰요")
+        self.assertEqual(rec["stale_price_warnings"], [])
+
+    def test_pros_exact_old_price_string_issue_882_per_set_wording(self):
+        # #882: "1세트에 11,330원이에요" → 11,900원
+        p = make_product(price=11330)
+        p["unit"] = "1세트당 11,330원"
+        p["meta"] = "리뷰 100개 · 1세트당 11,330원 · 12월 25일 기준"
+        p["pros"] = "번호대로 색칠해 완성하는 명화, 1세트에 11,330원이에요"
+        sp.sync_price_texts(p, 11330, 11900)
+        self.assertEqual(p["pros"], "번호대로 색칠해 완성하는 명화, 1세트에 11,900원이에요")
+        self.assertEqual(p["unit"], "1세트당 11,900원")
+
+    def test_bc_every_element_is_rescaled_and_non_strings_preserved(self):
+        p = make_product(price=17640)
+        p["unit"] = "1개당 882원"
+        p["meta"] = "리뷰 5,435개 · 1개당 882원 · 빠른배송 · 12월 25일 기준"
+        p["bc"] = [
+            "1매당 882원이라 낱개로 따로 사는 것과 비교해 보세요.",
+            "가격 언급 없음 — 재질과 두께를 확인하세요.",
+            {"note": "비문자열 요소는 그대로"},
+            "20매 한 팩이 17,640원이고 낱개 포장 여부를 확인하세요.",
+        ]
+        bc_before = copy.deepcopy(p["bc"])
+        sp.sync_price_texts(p, 17640, 23000)
+        self.assertEqual(p["bc"][0], "1매당 1,150원이라 낱개로 따로 사는 것과 비교해 보세요.")
+        self.assertEqual(p["bc"][1], bc_before[1])
+        self.assertEqual(p["bc"][2], bc_before[2])
+        self.assertEqual(p["bc"][3], "20매 한 팩이 23,000원이고 낱개 포장 여부를 확인하세요.")
+        self.assertIsInstance(p["bc"], list)
+        self.assertEqual(len(p["bc"]), 4)
+
+    def test_pros_and_bc_approximate_phrase_left_untouched_with_warning(self):
+        p = make_product(price=110670)
+        p["unit"] = "뉴 시그니처9"
+        p["meta"] = "리뷰 2,940개 · 뉴 시그니처9 · 빠른배송 · 12월 25일 기준"
+        p["pros"] = "11만 원대 가격으로 살 수 있는 매트리스"
+        p["bc"] = ["11만 원대 예산이면 배송·설치비까지 확인하세요."]
+        rec = sp.apply_candidate(p, cand(111, p["name"], 129000, rocket=True), today="2027-01-01")
+        self.assertEqual(p["pros"], "11만 원대 가격으로 살 수 있는 매트리스")
+        self.assertEqual(p["bc"], ["11만 원대 예산이면 배송·설치비까지 확인하세요."])
+        self.assertTrue(any("pros" in w and "11만 원대" in w for w in rec["stale_price_warnings"]))
+        self.assertTrue(any("bc[0]" in w and "11만 원대" in w for w in rec["stale_price_warnings"]))
+
+    def test_unchanged_price_leaves_pros_and_bc_untouched(self):
+        p = make_product(price=8910)
+        p["unit"] = "1개당 약 446원"
+        p["pros"] = "개당 446원으로 가벼워요"
+        p["bc"] = ["1개당 약 446원을 확인하세요."]
+        before = copy.deepcopy(p)
+        sp.sync_price_texts(p, 8910, 8910)
+        self.assertEqual(p["pros"], before["pros"])
+        self.assertEqual(p["bc"], before["bc"])
+
+    def test_invalid_old_price_leaves_pros_and_bc_untouched(self):
+        p = make_product(price=8910)
+        p["pros"] = "개당 446원으로 가벼워요"
+        p["bc"] = ["1개당 약 446원을 확인하세요."]
+        before = copy.deepcopy(p)
+        self.assertEqual(sp.sync_price_texts(p, 0, 9900), [])
+        self.assertEqual(p["pros"], before["pros"])
+        self.assertEqual(p["bc"], before["bc"])
+
+    def test_pros_non_price_won_amount_is_not_rewritten(self):
+        # 전기세·단가 기준 같은 가격 외 금액은 바꾸지 않고 경고만 남긴다
+        p = make_product(price=21990)
+        p["unit"] = "월 전기세 약 600원"
+        p["pros"] = "배터리 충전 없이 13,000Pa에 월 전기세 600원 정도예요"
+        sp.sync_price_texts(p, 19990, 21990)
+        self.assertEqual(p["pros"], "배터리 충전 없이 13,000Pa에 월 전기세 600원 정도예요")
+
 
 # ===========================================================================
 # 7. apply_candidate 단위 — 보존 · 급변 가드 · 링크 · 빠른배송
@@ -2395,6 +2522,7 @@ class TestProductsJsonMirror(unittest.TestCase):
             "unitPrice": "옛 단위",
             "reviews": 1,
             "fit": "옛 장점 문장",
+            "pros": "옛 장점 한 줄",
             "con": "단점: 옛 단점 · 패스: 옛 패스",
             "link": dj["link"],
             "img": dj["img"],
@@ -2453,7 +2581,23 @@ class TestProductsJsonMirror(unittest.TestCase):
             res2 = sp.mirror_data_to_products_json(make_data([dj]), pj)
             self.assertFalse(res2["written"])
             self.assertEqual(res2["changed_codes"], [])
-            self.assertEqual(sp.count_data_products_mismatches(make_data([dj]), pj), {f: 0 for f in ("price", "reviews", "updatedAt", "unitPrice", "meta", "con", "fit")})
+            self.assertEqual(sp.count_data_products_mismatches(make_data([dj]), pj), {f: 0 for f in ("price", "reviews", "updatedAt", "unitPrice", "meta", "con", "fit", "pros")})
+
+    def test_mirror_syncs_pros_field(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            tmpdir = Path(tmp)
+            dj = make_product(code="101", pid="pantshanger-natureliving", price=9900, date="2027-01-01")
+            dj["unit"] = "1개당 약 495원"
+            dj["pros"] = "개당 약 495원으로 집게 없이 바지를 걸어 옷장 공간을 아껴요"
+            item = self._pjson_item(dj, pros="개당 446원으로 집게 없이 바지를 걸어 옷장 공간을 아껴요")
+            pj = self._write_pjson(tmpdir, [item])
+            self.assertEqual(sp.count_data_products_mismatches(make_data([dj]), pj)["pros"], 1)
+            res = sp.mirror_data_to_products_json(make_data([dj]), pj)
+            self.assertTrue(res["written"])
+            self.assertIn("pros", res["field_counts"])
+            after = json.loads(pj.read_text(encoding="utf-8"))["products"][0]
+            self.assertEqual(after["pros"], dj["pros"])
+            self.assertEqual(sp.count_data_products_mismatches(make_data([dj]), pj)["pros"], 0)
 
     def test_count_mismatches_before_and_after(self):
         with tempfile.TemporaryDirectory() as tmp:

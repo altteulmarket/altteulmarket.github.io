@@ -9,7 +9,7 @@
   · 제안 가격이 기존 data.js 가격보다 **2배 이상(또는 1/2 이하) 급변**하면 자동 반영 보류
     (status=held_review_required — 사람이 확인).
   · `--apply`일 때만 proposed_updates.json의 ready 제안을 data.js에 반영한다(원자적 쓰기 + 기록 전 검증).
-  · 가격이 실제 반영되면 unit·unitPrice·meta·con·fit의 금액 문구를 새 가격 비율로 자동 환산·동기화한다
+  · 가격이 실제 반영되면 unit·unitPrice·meta·con·fit·pros·bc의 금액 문구를 새 가격 비율로 자동 환산·동기화한다
     (2026-12-30 #211·#212 구 가격 잔존 버그 수정). 자동 치환이 모호한 가격 언급은 stale_price_warnings로 남긴다.
   · --apply --in-place 로 data.js에 실제 반영되면 data/price-history.json의 오늘(KST) 스냅샷에도
     그 상품들만 append/update 한다(2/2 검증을 통과해 반영된 가격만 · 과거 스냅샷 무수정 · 기존 스키마 유지).
@@ -412,7 +412,7 @@ def products_con_text(con: Any, pas: Any) -> str:
 def mirror_data_to_products_json(work_data: Mapping[str, Any], products_path: Path) -> dict[str, Any]:
     """data.js 확정값을 data/products.json에 미러링한다(멱등·링크 무수정).
 
-    미러링 필드: price · priceText · reviews · updatedAt(확인일) · unitPrice(=unit) · meta · con · fit
+    미러링 필드: price · priceText · reviews · updatedAt(확인일) · unitPrice(=unit) · meta · con · fit · pros
     반환: {"path", "found", "written", "changed_codes", "field_counts"}
     """
     path = Path(products_path)
@@ -486,6 +486,10 @@ def mirror_data_to_products_json(work_data: Mapping[str, Any], products_path: Pa
         if fit and q.get("fit") != fit:
             q["fit"] = fit
             touched.append("fit")
+        pros = str(dp.get("pros") or "").strip()
+        if pros and q.get("pros") != pros:
+            q["pros"] = pros
+            touched.append("pros")
         if touched:
             changed_codes.append(code)
             for name in touched:
@@ -501,7 +505,7 @@ def mirror_data_to_products_json(work_data: Mapping[str, Any], products_path: Pa
 
 def count_data_products_mismatches(work_data: Mapping[str, Any], products_path: Path) -> dict[str, int]:
     """data.js ↔ data/products.json 미러링 필드 불일치 건수(검증용 · 파일 무수정)."""
-    counts = {f: 0 for f in ("price", "reviews", "updatedAt", "unitPrice", "meta", "con", "fit")}
+    counts = {f: 0 for f in ("price", "reviews", "updatedAt", "unitPrice", "meta", "con", "fit", "pros")}
     path = Path(products_path)
     if not path.is_file():
         return counts
@@ -537,6 +541,9 @@ def count_data_products_mismatches(work_data: Mapping[str, Any], products_path: 
         fit = str(dp.get("fit") or "").strip()
         if fit and q.get("fit") != fit:
             counts["fit"] += 1
+        pros = str(dp.get("pros") or "").strip()
+        if pros and q.get("pros") != pros:
+            counts["pros"] += 1
     return counts
 
 
@@ -627,7 +634,8 @@ _PER_UNIT_AMOUNT_RE = re.compile(
 _LABEL_QTY_RE = re.compile(r"^\(?(\d[\d,.]*)\s*[가-힣A-Za-z]+")
 _APPROX_WON_RE = re.compile(r"(\d+(?:\.\d+)?)\s*만\s*원\s*(대|아래|미만|이하|이상|내외|넘게)")
 _ANY_WON_RE = re.compile(r"(?<![\d,])([\d,]+)\s*원")
-PRICE_TEXT_FIELDS = ("unit", "unitPrice", "meta", "con", "fit")
+PRICE_TEXT_FIELDS = ("unit", "unitPrice", "unitRaw", "meta", "con", "fit", "pros")
+PRICE_TEXT_LIST_FIELDS = ("bc",)  # 배열 필드 — 모든 문자열 요소를 같은 규칙으로 동기화
 
 
 def _round_half_up(value: Decimal) -> int:
@@ -697,7 +705,11 @@ def rescale_per_unit_amounts(text: Any, old_price: int, new_price: int) -> str:
     def repl(m: re.Match[str]) -> str:
         amount = int(m.group("amount").replace(",", ""))
         label = m.group("label")
-        scaled = scale_unit_amount(amount, old_price, new_price, qty=_label_qty(label))
+        # '개당 446원'처럼 앞 숫자가 생략된 라벨은 1개당으로 본다(총수량 역산 보정 → 9,900÷20=495원).
+        qty = _label_qty(label)
+        if qty is None:
+            qty = Decimal(1)
+        scaled = scale_unit_amount(amount, old_price, new_price, qty=qty)
         if scaled is None or scaled <= 0:
             return m.group(0)
         exact = (Decimal(amount) * Decimal(new_price)) % Decimal(old_price) == 0
@@ -756,9 +768,20 @@ def detect_stale_price_mentions(text: Any, field: str, old_price: int, new_price
     return warns
 
 
-def sync_price_texts(product: dict[str, Any], old_price: int, new_price: int) -> list[str]:
-    """가격이 바뀐 상품의 unit·unitPrice·meta·con·fit 문구를 새 가격 기준으로 동기화한다.
+def _sync_one_price_text(text: str, old_price: int, new_price: int) -> str:
+    """텍스트 1개: '...당 [약] N원' 단위금액 환산 → 정확한 구 총가격 문자열 치환."""
+    out = rescale_per_unit_amounts(text, old_price, new_price)
+    out = replace_exact_price_string(out, old_price, new_price)
+    return out
 
+
+def sync_price_texts(product: dict[str, Any], old_price: int, new_price: int) -> list[str]:
+    """가격이 바뀐 상품의 unit·unitPrice·unitRaw·meta·con·fit·pros·bc 문구를 새 가격 기준으로 동기화한다.
+
+    · 문자열 필드(PRICE_TEXT_FIELDS)와 배열 필드 bc(PRICE_TEXT_LIST_FIELDS)의 모든 문자열 요소에
+      같은 규칙(단위금액 비율 환산 + 구 총가격 문자열 치환)을 적용한다.
+    · 2027-01-01 패치: 이전에는 pros·bc를 건너뛰어 가격이 바뀌어도 "개당 446원" 같은
+      구 단가·구 가격이 장점(pros)과 구매 체크포인트(bc)에 그대로 남았다(#101 등 14건+).
     반환값: 자동 치환하지 못한 가격 언급 경고 목록(stale_price_warnings).
     """
     warnings: list[str] = []
@@ -777,15 +800,36 @@ def sync_price_texts(product: dict[str, Any], old_price: int, new_price: int) ->
         val = product.get(field)
         if not isinstance(val, str) or not val.strip():
             continue
-        new_val = rescale_per_unit_amounts(val, old_price, new_price)
-        new_val = replace_exact_price_string(new_val, old_price, new_price)
+        new_val = _sync_one_price_text(val, old_price, new_price)
         if new_val != val:
             product[field] = new_val
+
+    for field in PRICE_TEXT_LIST_FIELDS:
+        val = product.get(field)
+        if not isinstance(val, list):
+            continue
+        new_list = list(val)
+        changed = False
+        for i, item in enumerate(val):
+            if not isinstance(item, str) or not item.strip():
+                continue
+            new_item = _sync_one_price_text(item, old_price, new_price)
+            if new_item != item:
+                new_list[i] = new_item
+                changed = True
+        if changed:
+            product[field] = new_list
 
     for field in PRICE_TEXT_FIELDS:
         val = product.get(field)
         if isinstance(val, str) and val.strip():
             warnings.extend(detect_stale_price_mentions(val, field, old_price, new_price))
+    for field in PRICE_TEXT_LIST_FIELDS:
+        val = product.get(field)
+        if isinstance(val, list):
+            for i, item in enumerate(val):
+                if isinstance(item, str) and item.strip():
+                    warnings.extend(detect_stale_price_mentions(item, f"{field}[{i}]", old_price, new_price))
     return warnings
 
 
@@ -2090,7 +2134,7 @@ def render_summary_md(report: Mapping[str, Any]) -> str:
     md.append("## 참고")
     md.append("")
     md.append("- 1회 관측값은 data.js에 반영하지 않습니다. **2회 연속 같은 값이 관측**돼야 `proposed_updates.json`에 제안(ready)이 생깁니다.")
-    md.append("- 가격이 바뀌면 unit·unitPrice·meta·con·fit의 금액 문구를 새 가격 비율로 자동 환산하고, 모호한 가격 언급은 stale_price_warnings에 기록합니다.")
+    md.append("- 가격이 바뀌면 unit·unitPrice·meta·con·fit·pros·bc의 금액 문구를 새 가격 비율로 자동 환산하고, 모호한 가격 언급은 stale_price_warnings에 기록합니다.")
     md.append("- 응답이 모호하거나 실패한 상품은 기존 가격·기준일·링크를 그대로 보존했습니다.")
     md.append("- `products/search`에는 재고(품절) 필드가 없어, 품절은 응답에 명시적 필드가 있을 때만 갱신합니다(추정 금지).")
     md.append("- 배송 표기는 `빠른배송`으로 통일해 표시합니다.")
@@ -2458,7 +2502,7 @@ def run_live_sync(
             "배송 표기는 `빠른배송`으로 통일합니다.",
             "기존가 대비 2배 이상(또는 1/2 이하) 급변은 자동 반영 보류(held_review_required)입니다.",
             "핵심 검색어로 일치를 못 찾으면 보조 검색어로 1회 더 찾고, 수량·용량·모델 충돌 후보는 제외(spec_conflict)합니다.",
-            "가격이 바뀌면 unit·unitPrice·meta·con·fit의 금액 문구를 새 가격 비율로 자동 환산하고, 모호한 가격 언급은 stale_price_warnings에 기록합니다.",
+            "가격이 바뀌면 unit·unitPrice·meta·con·fit·pros·bc의 금액 문구를 새 가격 비율로 자동 환산하고, 모호한 가격 언급은 stale_price_warnings에 기록합니다.",
         ],
     }
 
