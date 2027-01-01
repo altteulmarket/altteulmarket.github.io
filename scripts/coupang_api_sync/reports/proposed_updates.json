@@ -1,10 +1,10 @@
 {
   "version": 1,
   "updatedAt": "2027-01-01",
-  "count": 470,
+  "count": 472,
   "readyCount": 0,
   "heldCount": 106,
-  "appliedCount": 364,
+  "appliedCount": 366,
   "proposals": [
     {
       "code": "001",
@@ -53,13 +53,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "310080038",
       "match_method": "product_id",
       "current": {
         "price": 26990,
-        "date": "2026-12-26",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 53884
@@ -83,7 +83,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T03:44:47+09:00",
+      "applied_at": "2027-01-01T19:53:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -133,13 +133,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "9396032989",
       "match_method": "product_id",
       "current": {
         "price": 141550,
-        "date": "2026-12-26",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 180
@@ -163,7 +163,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T03:44:47+09:00",
+      "applied_at": "2027-01-01T19:53:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -171,15 +171,15 @@
       "id": "dryrack-comet",
       "name": "코멧 홈 접이식 대형 빨래건조대",
       "status": "applied",
-      "change_type": "price_up",
+      "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "7180955044",
       "match_method": "product_id",
       "current": {
-        "price": 14380,
-        "date": "2026-12-26",
+        "price": 15210,
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 24040
@@ -199,11 +199,11 @@
         "productId": "7180955044",
         "productName": "코멧 홈 접이식 대형 빨래건조대"
       },
-      "price_diff": 830,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T03:44:47+09:00",
+      "applied_at": "2027-01-01T19:53:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -251,15 +251,15 @@
       "id": "heater-hanil-hef1000ue",
       "name": "한일 PTC 미니 온풍기 HEF-1000UE",
       "status": "applied",
-      "change_type": "price_up",
+      "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "9136657663",
       "match_method": "product_id",
       "current": {
-        "price": 43900,
-        "date": "2026-12-26",
+        "price": 79900,
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 488
@@ -279,11 +279,11 @@
         "productId": "9136657663",
         "productName": "한일 PTC 미니 온풍기, 화이트, HEF-1000UE"
       },
-      "price_diff": 36000,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T03:44:47+09:00",
+      "applied_at": "2027-01-01T19:53:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -291,15 +291,15 @@
       "id": "hygrometer-bruma-bt11",
       "name": "브루마 온습도계 BT11 + 건전지",
       "status": "applied",
-      "change_type": "price_up",
+      "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "9018761962",
       "match_method": "product_id",
       "current": {
-        "price": 7110,
-        "date": "2026-12-26",
+        "price": 13800,
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 2478
@@ -319,11 +319,11 @@
         "productId": "9018761962",
         "productName": "브루마 온습도계 BT11 + 건전지, 화이트, 2개"
       },
-      "price_diff": 6690,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T03:44:47+09:00",
+      "applied_at": "2027-01-01T19:53:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -331,16 +331,16 @@
       "id": "airfryer-oyeah",
       "name": "OYEAH 저소음 에어프라이어 5.0L 시각화 대용량",
       "status": "applied",
-      "change_type": "updated_other",
+      "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "8653399396",
       "match_method": "product_id",
       "current": {
         "price": 49800,
-        "date": "2026-12-26",
-        "rocket": 0,
+        "date": "2027-01-01",
+        "rocket": 1,
         "soldout": 0,
         "reviews": 6152
       },
@@ -363,7 +363,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T03:44:47+09:00",
+      "applied_at": "2027-01-01T19:53:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -453,13 +453,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "1541104559",
       "match_method": "product_id",
       "current": {
         "price": 6590,
-        "date": "2026-12-26",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 44959
@@ -483,7 +483,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T03:44:47+09:00",
+      "applied_at": "2027-01-01T19:53:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -571,15 +571,15 @@
       "id": "monitorstand-hp",
       "name": "홈플래닛 3단 높이조절 모니터 받침대",
       "status": "applied",
-      "change_type": "price_up",
+      "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "7136986069",
       "match_method": "product_id",
       "current": {
-        "price": 12010,
-        "date": "2026-12-26",
+        "price": 12730,
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 2425
@@ -599,11 +599,11 @@
         "productId": "7136986069",
         "productName": "홈플래닛 3단 높이조절 모니터 받침대"
       },
-      "price_diff": 720,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T03:44:47+09:00",
+      "applied_at": "2027-01-01T19:53:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -651,39 +651,39 @@
       "id": "monitorlight-homeplanet",
       "name": "홈플래닛 LED 모니터 조명 터치식 스크린바, 블랙",
       "status": "applied",
-      "change_type": "price_down",
+      "change_type": "price_up",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "8561386520",
       "match_method": "product_id",
       "current": {
-        "price": 16730,
-        "date": "2026-12-26",
-        "rocket": 1,
-        "soldout": 0,
-        "reviews": 837
-      },
-      "proposed": {
         "price": 16570,
         "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 837
       },
+      "proposed": {
+        "price": 16730,
+        "date": "2027-01-01",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 837
+      },
       "observation": {
-        "price": 16570,
+        "price": 16730,
         "rocket": true,
         "soldout": null,
         "reviews": null,
         "productId": "8561386520",
         "productName": "홈플래닛 LED 모니터 조명 터치식 스크린바"
       },
-      "price_diff": -160,
+      "price_diff": 160,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T03:44:47+09:00",
+      "applied_at": "2027-01-01T19:53:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -773,13 +773,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "7600154384",
       "match_method": "product_id",
       "current": {
         "price": 9890,
-        "date": "2026-12-26",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 3546
@@ -803,7 +803,47 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T03:44:47+09:00",
+      "applied_at": "2027-01-01T19:53:19+09:00",
+      "applied_date": "2027-01-01"
+    },
+    {
+      "code": "065",
+      "id": "lamp-homeplanet",
+      "name": "홈플래닛 LED 안티 블루라이트 학습용 스탠드",
+      "status": "applied",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2027-01-01",
+      "confirmed_date": "2027-01-01",
+      "product_id": "4705808410",
+      "match_method": "product_id",
+      "current": {
+        "price": 23760,
+        "date": "2026-12-26",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 20527
+      },
+      "proposed": {
+        "price": 22270,
+        "date": "2027-01-01",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 20527
+      },
+      "observation": {
+        "price": 22270,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "4705808410",
+        "productName": "홈플래닛 LED 안티 블루라이트 학습용 스탠드"
+      },
+      "price_diff": -1490,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2027-01-01T19:53:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -853,13 +893,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "8491381679",
       "match_method": "product_id",
       "current": {
         "price": 8790,
-        "date": "2026-12-26",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 8211
@@ -883,7 +923,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T03:44:47+09:00",
+      "applied_at": "2027-01-01T19:53:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -891,15 +931,15 @@
       "id": "lantern-kometh",
       "name": "코멧 걸어서 사용하는 충전식 LED 감성 캠핑 랜턴",
       "status": "applied",
-      "change_type": "price_up",
+      "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "8512052933",
       "match_method": "product_id",
       "current": {
-        "price": 7990,
-        "date": "2026-12-26",
+        "price": 8290,
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 2691
@@ -919,11 +959,11 @@
         "productId": "8512052933",
         "productName": "코멧 걸어서 사용하는 충전식 LED 감성 캠핑 랜턴"
       },
-      "price_diff": 300,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T03:44:47+09:00",
+      "applied_at": "2027-01-01T19:53:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -933,13 +973,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "1180336066",
       "match_method": "product_id",
       "current": {
         "price": 9900,
-        "date": "2026-12-26",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 1402
@@ -963,7 +1003,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T03:44:47+09:00",
+      "applied_at": "2027-01-01T19:53:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -973,13 +1013,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "8409565251",
       "match_method": "product_id",
       "current": {
         "price": 26900,
-        "date": "2026-12-26",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 9585
@@ -1003,7 +1043,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T03:44:47+09:00",
+      "applied_at": "2027-01-01T19:53:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -1051,15 +1091,15 @@
       "id": "carmount-sinjimoru",
       "name": "신지모루 25W Qi2.2 아이스쿨 초고속 펠티어 냉각 쿨링 M 에어쿨러 터보 맥세이프 차량용 무선충전 거치대, 블랙",
       "status": "applied",
-      "change_type": "price_up",
+      "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "9344919250",
       "match_method": "product_id",
       "current": {
-        "price": 33500,
-        "date": "2026-12-26",
+        "price": 34900,
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 2539
@@ -1079,11 +1119,11 @@
         "productId": "9344919250",
         "productName": "신지모루 25W Qi2.2 아이스쿨 초고속 펠티어 냉각 쿨링 M 에어쿨러 터보 맥세이프 차량용 무선충전 거치대"
       },
-      "price_diff": 1400,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T03:44:47+09:00",
+      "applied_at": "2027-01-01T19:53:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -1093,13 +1133,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "330529808",
       "match_method": "product_id",
       "current": {
         "price": 12900,
-        "date": "2026-12-26",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 18059
@@ -1123,7 +1163,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T03:44:47+09:00",
+      "applied_at": "2027-01-01T19:53:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -1253,13 +1293,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "8028858812",
       "match_method": "product_id",
       "current": {
         "price": 17860,
-        "date": "2026-12-26",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 2318
@@ -1283,7 +1323,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T03:44:47+09:00",
+      "applied_at": "2027-01-01T19:53:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -1293,13 +1333,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "8693380689",
       "match_method": "product_id",
       "current": {
         "price": 52900,
-        "date": "2026-12-26",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 3395
@@ -1323,7 +1363,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T03:44:47+09:00",
+      "applied_at": "2027-01-01T19:53:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -1333,13 +1373,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "8520801779",
       "match_method": "product_id",
       "current": {
         "price": 32680,
-        "date": "2026-12-26",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 3206
@@ -1363,7 +1403,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T03:44:47+09:00",
+      "applied_at": "2027-01-01T19:53:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -1411,15 +1451,15 @@
       "id": "massager-zepa",
       "name": "제스파 플러스 목어깨 등 허리 마사지기, ZP187",
       "status": "applied",
-      "change_type": "price_down",
+      "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "1630536",
       "match_method": "product_id",
       "current": {
-        "price": 42600,
-        "date": "2026-12-26",
+        "price": 39900,
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 18491
@@ -1439,11 +1479,11 @@
         "productId": "1630536",
         "productName": "제스파 플러스 목어깨 등 허리 마사지기"
       },
-      "price_diff": -2700,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T03:44:47+09:00",
+      "applied_at": "2027-01-01T19:53:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -1451,39 +1491,39 @@
       "id": "heater-lzen-lzhb100",
       "name": "르젠 충전식 온수 찜질기, LZHB-100, GRAY",
       "status": "applied",
-      "change_type": "price_down",
+      "change_type": "price_up",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "37647700",
       "match_method": "product_id",
       "current": {
-        "price": 25370,
-        "date": "2026-12-26",
-        "rocket": 1,
-        "soldout": 0,
-        "reviews": 5265
-      },
-      "proposed": {
         "price": 19800,
         "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 5265
       },
+      "proposed": {
+        "price": 20800,
+        "date": "2027-01-01",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 5265
+      },
       "observation": {
-        "price": 19800,
+        "price": 20800,
         "rocket": true,
         "soldout": null,
         "reviews": null,
         "productId": "37647700",
-        "productName": "르젠 충전식 온수 찜질기"
+        "productName": "르젠 충전식 온수 찜질기, LZHB-100, GRAY"
       },
-      "price_diff": -5570,
+      "price_diff": 1000,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T03:44:47+09:00",
+      "applied_at": "2027-01-01T19:53:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -1691,15 +1731,15 @@
       "id": "pantshanger-natureliving",
       "name": "네이쳐리빙 논슬립 코팅 1단 바지걸이, 그레이, 20개",
       "status": "applied",
-      "change_type": "price_up",
+      "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "505336",
       "match_method": "product_id",
       "current": {
-        "price": 8910,
-        "date": "2026-12-26",
+        "price": 9900,
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 53171
@@ -1719,11 +1759,11 @@
         "productId": "505336",
         "productName": "네이쳐리빙 논슬립 코팅 1단 바지걸이, 그레이, 20개"
       },
-      "price_diff": 990,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T03:44:47+09:00",
+      "applied_at": "2027-01-01T19:53:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -2411,15 +2451,15 @@
       "id": "firewood-comet",
       "name": "코멧 3중 방습 국산 참나무 장작, 10kg, 1개",
       "status": "applied",
-      "change_type": "price_up",
+      "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "5381058739",
       "match_method": "product_id",
       "current": {
-        "price": 10390,
-        "date": "2026-12-26",
+        "price": 19490,
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 25593
@@ -2439,11 +2479,11 @@
         "productId": "5381058739",
         "productName": "코멧 3중 방습 국산 참나무 장작"
       },
-      "price_diff": 9100,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T03:44:47+09:00",
+      "applied_at": "2027-01-01T19:53:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -2573,13 +2613,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "7456542331",
       "match_method": "product_id",
       "current": {
         "price": 11200,
-        "date": "2026-12-26",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 5222
@@ -2603,7 +2643,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T03:44:47+09:00",
+      "applied_at": "2027-01-01T19:53:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -13105,22 +13145,22 @@
         "reviews": 59931
       },
       "proposed": {
-        "price": 33900,
+        "price": 29380,
         "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 59931
       },
       "observation": {
-        "price": 33900,
+        "price": 29380,
         "rocket": true,
         "soldout": null,
         "reviews": null,
         "productId": "7912980214",
         "productName": "하림펫푸드밥이보약 고양이 기능성 사료"
       },
-      "price_diff": -37290,
-      "reason": "가격 급변 가드: 71,190원 → 33,900원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "price_diff": -41810,
+      "reason": "가격 급변 가드: 71,190원 → 29,380원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
       "reason_code": "price_jump",
       "applied": false,
       "applied_at": null,
@@ -15851,15 +15891,15 @@
       "id": "airpurifier-alwanking-a89",
       "name": "Alwanking 미니 공기청정기 360도 음이온 UV살균 소형 공기청정기 저소음 원룸 가정용, 화이트, A-89",
       "status": "applied",
-      "change_type": "price_up",
+      "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "9048051157",
       "match_method": "product_id",
       "current": {
-        "price": 15330,
-        "date": "2026-12-25",
+        "price": 18330,
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 1366
@@ -15879,11 +15919,11 @@
         "productId": "9048051157",
         "productName": "Alwanking 미니 공기청정기 360도 음이온 UV살균 소형 공기청정기 저소음 원룸 가정용"
       },
-      "price_diff": 3000,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T03:44:47+09:00",
+      "applied_at": "2027-01-01T19:53:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -15893,13 +15933,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "6595501571",
       "match_method": "product_id",
       "current": {
         "price": 10150,
-        "date": "2026-12-25",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 4910
@@ -15923,7 +15963,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T03:44:47+09:00",
+      "applied_at": "2027-01-01T19:53:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -15931,15 +15971,15 @@
       "id": "mask-drg-red-blemish-10-2",
       "name": "닥터지 레드 블레미쉬 쿨 수딩 마스크, 10개입, 2개",
       "status": "applied",
-      "change_type": "price_up",
+      "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "8636125362",
       "match_method": "product_id",
       "current": {
-        "price": 17640,
-        "date": "2026-12-25",
+        "price": 23000,
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 5435
@@ -15959,11 +15999,11 @@
         "productId": "8636125362",
         "productName": "닥터지 레드 블레미쉬 쿨 수딩 마스크, 10개입, 2개"
       },
-      "price_diff": 5360,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T03:44:47+09:00",
+      "applied_at": "2027-01-01T19:53:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -15971,15 +16011,15 @@
       "id": "icetray-honsul-8hole-3",
       "name": "혼술반려 8구 실리콘 사각 왕얼음틀 하이볼 온더락 얼음트레이, 3개, 블랙",
       "status": "applied",
-      "change_type": "price_up",
+      "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "8395992494",
       "match_method": "product_id",
       "current": {
-        "price": 16900,
-        "date": "2026-12-25",
+        "price": 31900,
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 1260
@@ -15999,11 +16039,11 @@
         "productId": "8395992494",
         "productName": "혼술반려 8구 실리콘 사각 왕얼음틀 하이볼 온더락 얼음트레이, 3개, 블랙"
       },
-      "price_diff": 15000,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T03:44:47+09:00",
+      "applied_at": "2027-01-01T19:53:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -16011,39 +16051,39 @@
       "id": "hdd-wd-mypassport-2tb-blue",
       "name": "WD My Passport 휴대용 외장하드 + 파우치, 2TB, 블루",
       "status": "applied",
-      "change_type": "price_up",
+      "change_type": "price_down",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "1238087073",
       "match_method": "product_id",
       "current": {
-        "price": 159000,
-        "date": "2026-12-25",
-        "rocket": 1,
-        "soldout": 0,
-        "reviews": 9081
-      },
-      "proposed": {
         "price": 269000,
         "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 9081
       },
+      "proposed": {
+        "price": 169000,
+        "date": "2027-01-01",
+        "rocket": 0,
+        "soldout": 0,
+        "reviews": 9081
+      },
       "observation": {
-        "price": 269000,
-        "rocket": true,
+        "price": 169000,
+        "rocket": false,
         "soldout": null,
         "reviews": null,
         "productId": "1238087073",
-        "productName": "WD My Passport 휴대용 외장하드 + 파우치"
+        "productName": "WD My Passport 휴대용 외장하드 + 파우치 WDBYVG0020BBK-WESN"
       },
-      "price_diff": 110000,
+      "price_diff": -100000,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T03:44:47+09:00",
+      "applied_at": "2027-01-01T19:53:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -16171,15 +16211,15 @@
       "id": "cable-itslife-pd-ctype-short-2",
       "name": "이츠라이프 메탈 PD C타입 숏 고속 데이터 케이블, 블랙, 2개",
       "status": "applied",
-      "change_type": "price_up",
+      "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "2263220282",
       "match_method": "product_id",
       "current": {
-        "price": 4780,
-        "date": "2026-12-25",
+        "price": 9250,
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 2474
@@ -16199,11 +16239,11 @@
         "productId": "2263220282",
         "productName": "이츠라이프 메탈 PD C타입 숏 고속 데이터 케이블, 블랙, 2개"
       },
-      "price_diff": 4470,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T03:44:47+09:00",
+      "applied_at": "2027-01-01T19:53:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -16211,15 +16251,15 @@
       "id": "keyboard-inote-bluetooth-k608rb",
       "name": "아이노트 멀티커넥트 무선 블루투스 5.0 일반형 키보드, 화이트, K608RB, 제조사축",
       "status": "applied",
-      "change_type": "price_up",
+      "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "5728838280",
       "match_method": "product_id",
       "current": {
-        "price": 24230,
-        "date": "2026-12-25",
+        "price": 29800,
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 1919
@@ -16237,13 +16277,13 @@
         "soldout": null,
         "reviews": null,
         "productId": "5728838280",
-        "productName": "아이노트 멀티커넥트 무선 블루투스 5.0 일반형 키보드, 블랙, K608RB, 제조사축"
+        "productName": "아이노트 멀티커넥트 무선 블루투스 5.0 일반형 키보드, 화이트, K608RB, 제조사축"
       },
-      "price_diff": 5570,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T03:44:47+09:00",
+      "applied_at": "2027-01-01T19:53:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -16293,13 +16333,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "6055287141",
       "match_method": "product_id",
       "current": {
         "price": 6400,
-        "date": "2026-12-25",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 4041
@@ -16323,7 +16363,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T03:44:47+09:00",
+      "applied_at": "2027-01-01T19:53:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -16331,15 +16371,15 @@
       "id": "induction-cuchen-ih-black-3400-3",
       "name": "쿠첸 IH BLACK 3400 대화구 인덕션 3구 블랙 방문설치, CIR-PB330TOB2, 빌트인",
       "status": "applied",
-      "change_type": "price_up",
+      "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "8487607453",
       "match_method": "product_id",
       "current": {
-        "price": 296000,
-        "date": "2026-12-25",
+        "price": 305970,
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 2215
@@ -16359,11 +16399,11 @@
         "productId": "8487607453",
         "productName": "쿠첸 IH BLACK 3400 대화구 인덕션 3구 블랙 방문설치"
       },
-      "price_diff": 9970,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T03:44:47+09:00",
+      "applied_at": "2027-01-01T19:53:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -16493,13 +16533,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "2229091647",
       "match_method": "product_id",
       "current": {
         "price": 29990,
-        "date": "2026-12-25",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 9058
@@ -16523,7 +16563,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T03:44:47+09:00",
+      "applied_at": "2027-01-01T19:53:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -16531,15 +16571,15 @@
       "id": "heater-haanheeh-p5000m",
       "name": "한경희생활과학 PTC 타워형 사무실 가정용 온풍기 전기히터, HAAN-P5000M, 화이트",
       "status": "applied",
-      "change_type": "price_up",
+      "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "7645346287",
       "match_method": "product_id",
       "current": {
-        "price": 48900,
-        "date": "2026-12-25",
+        "price": 49900,
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 2116
@@ -16559,11 +16599,11 @@
         "productId": "7645346287",
         "productName": "한경희생활과학 PTC 타워형 사무실 가정용 온풍기 전기히터"
       },
-      "price_diff": 1000,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T03:44:47+09:00",
+      "applied_at": "2027-01-01T19:53:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -16573,13 +16613,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "6238975613",
       "match_method": "product_id",
       "current": {
         "price": 8400,
-        "date": "2026-12-25",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 4947
@@ -16603,7 +16643,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T03:44:47+09:00",
+      "applied_at": "2027-01-01T19:53:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -16731,15 +16771,15 @@
       "id": "dryrack-panmulsan-stainless-foldable",
       "name": "팬물산 스텐 접이식 빨래건조대, 화이트",
       "status": "applied",
-      "change_type": "price_up",
+      "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "7742165254",
       "match_method": "product_id",
       "current": {
-        "price": 12590,
-        "date": "2026-12-25",
+        "price": 15220,
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 3304
@@ -16759,11 +16799,11 @@
         "productId": "7742165254",
         "productName": "팬물산 스텐 접이식 빨래건조대"
       },
-      "price_diff": 2630,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T03:44:47+09:00",
+      "applied_at": "2027-01-01T19:53:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -16851,15 +16891,15 @@
       "id": "pillow-nemoline-zipper-cloud",
       "name": "네모라인 국내생산 지퍼형 구름베개솜, 1개",
       "status": "applied",
-      "change_type": "price_up",
+      "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "15254580",
       "match_method": "product_id",
       "current": {
-        "price": 8420,
-        "date": "2026-12-25",
+        "price": 10820,
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 14538
@@ -16879,11 +16919,11 @@
         "productId": "15254580",
         "productName": "네모라인 국내생산 지퍼형 구름베개솜"
       },
-      "price_diff": 2400,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T03:44:47+09:00",
+      "applied_at": "2027-01-01T19:53:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -16931,15 +16971,15 @@
       "id": "pillow-marcellin-allershield-white",
       "name": "마르셀린 알러쉴드 베이직 베개솜, 화이트, 1개",
       "status": "applied",
-      "change_type": "price_up",
+      "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "8490557174",
       "match_method": "product_id",
       "current": {
-        "price": 14260,
-        "date": "2026-12-25",
+        "price": 15900,
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 4184
@@ -16959,11 +16999,11 @@
         "productId": "8490557174",
         "productName": "마르셀린 알러쉴드 베이직 베개솜"
       },
-      "price_diff": 1640,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T03:44:47+09:00",
+      "applied_at": "2027-01-01T19:53:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -16971,15 +17011,15 @@
       "id": "curtain-homenest-blackout-3layer-1plus1",
       "name": "1+1 HOMEY NEST 완벽 빛차단 3중직 단열 방풍 암막커튼 거실 커텐 아일렛형",
       "status": "applied",
-      "change_type": "price_up",
+      "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "8729454920",
       "match_method": "product_id",
       "current": {
-        "price": 20270,
-        "date": "2026-12-25",
+        "price": 39900,
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 10538
@@ -16999,11 +17039,11 @@
         "productId": "8729454920",
         "productName": "1+1 HOMEY NEST 완벽 빛차단 3중직 단열 방풍 암막커튼 거실 커텐 아일렛형"
       },
-      "price_diff": 19630,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T03:44:47+09:00",
+      "applied_at": "2027-01-01T19:53:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -17011,15 +17051,15 @@
       "id": "curtain-shezhome-trudy-blackout",
       "name": "쉬즈홈 트루디 아일렛 암막 커튼 1p",
       "status": "applied",
-      "change_type": "price_down",
+      "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "33352487",
       "match_method": "product_id",
       "current": {
-        "price": 12510,
-        "date": "2026-12-25",
+        "price": 12300,
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 6305
@@ -17039,11 +17079,11 @@
         "productId": "33352487",
         "productName": "쉬즈홈 트루디 아일렛 암막 커튼 1p"
       },
-      "price_diff": -210,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T03:44:47+09:00",
+      "applied_at": "2027-01-01T19:53:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -17051,15 +17091,15 @@
       "id": "topper-lapomme-nordic-fleece-gray",
       "name": "라뽐므 노르빅 극세사 겨울 토퍼, 애쉬 그레이",
       "status": "applied",
-      "change_type": "price_up",
+      "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "1421464898",
       "match_method": "product_id",
       "current": {
-        "price": 33800,
-        "date": "2026-12-25",
+        "price": 36800,
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 5390
@@ -17079,11 +17119,11 @@
         "productId": "1421464898",
         "productName": "라뽐므 노르빅 극세사 겨울 토퍼"
       },
-      "price_diff": 3000,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T03:44:47+09:00",
+      "applied_at": "2027-01-01T19:53:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -17251,15 +17291,15 @@
       "id": "painting-kit-wongrid-lemon-splash",
       "name": "원그리드 DIY 명화그리기 세트 캔버스 유화 그림그리기, 레몬 스플래시, 1개",
       "status": "applied",
-      "change_type": "price_up",
+      "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "9098453107",
       "match_method": "product_id",
       "current": {
-        "price": 11330,
-        "date": "2026-12-25",
+        "price": 11900,
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 1371
@@ -17279,11 +17319,11 @@
         "productId": "9098453107",
         "productName": "원그리드 DIY 명화그리기 세트 캔버스 유화 그림그리기"
       },
-      "price_diff": 570,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T03:44:47+09:00",
+      "applied_at": "2027-01-01T19:53:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -17331,16 +17371,16 @@
       "id": "airmat-intex-durabim-basic",
       "name": "인텍스 듀라빔 베이직 에어매트",
       "status": "applied",
-      "change_type": "price_up",
+      "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "5196952895",
       "match_method": "product_id",
       "current": {
-        "price": 22880,
-        "date": "2026-12-25",
-        "rocket": 1,
+        "price": 30900,
+        "date": "2027-01-01",
+        "rocket": 0,
         "soldout": 0,
         "reviews": 1647
       },
@@ -17359,11 +17399,11 @@
         "productId": "5196952895",
         "productName": "인텍스 듀라빔 에어매트 베이직"
       },
-      "price_diff": 8020,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T03:44:47+09:00",
+      "applied_at": "2027-01-01T19:53:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -17373,13 +17413,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "8035204035",
       "match_method": "product_id",
       "current": {
         "price": 28350,
-        "date": "2026-12-25",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 1312
@@ -17403,7 +17443,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T03:44:47+09:00",
+      "applied_at": "2027-01-01T19:53:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -17411,15 +17451,15 @@
       "id": "runningbelt-smallishop-waterproof",
       "name": "스몰리샵 방수 런닝가방 등산 스포츠 물병 힙색 러닝벨트",
       "status": "applied",
-      "change_type": "price_down",
+      "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "8264879039",
       "match_method": "product_id",
       "current": {
-        "price": 11500,
-        "date": "2026-12-25",
+        "price": 9170,
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 1582
@@ -17439,11 +17479,11 @@
         "productId": "8264879039",
         "productName": "스몰리샵 방수 런닝가방 등산 스포츠 물병 힙색 러닝벨트"
       },
-      "price_diff": -2330,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T03:44:47+09:00",
+      "applied_at": "2027-01-01T19:53:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -17453,7 +17493,7 @@
       "status": "held_review_required",
       "change_type": "price_up",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "34357682",
       "match_method": "product_id",
@@ -17491,15 +17531,15 @@
       "id": "humidifier-haanhee-hd700m",
       "name": "한경희생활과학 초저소음 물멍 무드등 초음파 가습기, HAAN-HD700M, 핑크 그레이",
       "status": "applied",
-      "change_type": "price_up",
+      "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "8412923623",
       "match_method": "product_id",
       "current": {
-        "price": 26900,
-        "date": "2026-12-26",
+        "price": 29900,
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 4691
@@ -17519,11 +17559,11 @@
         "productId": "8412923623",
         "productName": "한경희생활과학 초저소음 물멍 무드등 초음파 가습기"
       },
-      "price_diff": 3000,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T03:44:47+09:00",
+      "applied_at": "2027-01-01T19:53:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -17571,15 +17611,15 @@
       "id": "sneakers-lemouton-mate-merino",
       "name": "르무통 메이트 발 편한 메리노울 운동화",
       "status": "applied",
-      "change_type": "price_up",
+      "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "6902113163",
       "match_method": "product_id",
       "current": {
-        "price": 111900,
-        "date": "2026-12-26",
+        "price": 118100,
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 27249
@@ -17599,11 +17639,11 @@
         "productId": "6902113163",
         "productName": "르무통 메이트 발 편한 메리노울 운동화"
       },
-      "price_diff": 6200,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T03:44:47+09:00",
+      "applied_at": "2027-01-01T19:53:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -17611,15 +17651,15 @@
       "id": "sneakers-snrd-running-sn192",
       "name": "SNRD 런닝화 SN192",
       "status": "applied",
-      "change_type": "price_up",
+      "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "140376536",
       "match_method": "product_id",
       "current": {
-        "price": 18900,
-        "date": "2026-12-26",
+        "price": 19900,
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 19373
@@ -17639,11 +17679,11 @@
         "productId": "140376536",
         "productName": "SNRD 런닝화 SN192"
       },
-      "price_diff": 1000,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T03:44:47+09:00",
+      "applied_at": "2027-01-01T19:53:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -17651,15 +17691,15 @@
       "id": "ricecooker-cuckoo-egg-6-cr0675fw",
       "name": "쿠쿠 전기보온 에그밥솥 6인용, CR-0675FW",
       "status": "applied",
-      "change_type": "price_up",
+      "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "1868813621",
       "match_method": "product_id",
       "current": {
-        "price": 64900,
-        "date": "2026-12-26",
+        "price": 69900,
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 22164
@@ -17679,11 +17719,51 @@
         "productId": "1868813621",
         "productName": "쿠쿠 전기보온 에그밥솥 6인용"
       },
-      "price_diff": 5000,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T03:44:47+09:00",
+      "applied_at": "2027-01-01T19:53:19+09:00",
+      "applied_date": "2027-01-01"
+    },
+    {
+      "code": "912",
+      "id": "ricecooker-cuchen-brain-ih-6",
+      "name": "쿠첸 브레인 IH 전기압력밥솥 6인용, CRH-TWK0670W, WHITE",
+      "status": "applied",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2027-01-01",
+      "confirmed_date": "2027-01-01",
+      "product_id": "8519963591",
+      "match_method": "product_id",
+      "current": {
+        "price": 162820,
+        "date": "2026-12-26",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 3627
+      },
+      "proposed": {
+        "price": 174800,
+        "date": "2027-01-01",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 3627
+      },
+      "observation": {
+        "price": 174800,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "8519963591",
+        "productName": "쿠첸 브레인 IH 전기압력밥솥 6인용"
+      },
+      "price_diff": 11980,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2027-01-01T19:53:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -17691,15 +17771,15 @@
       "id": "multitap-beongae-3-switch-5m",
       "name": "번개표 개별스위치 멀티탭 3구 WI-MC21633V, 5m, 화이트, 1개",
       "status": "applied",
-      "change_type": "price_down",
+      "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "218273168",
       "match_method": "product_id",
       "current": {
-        "price": 19660,
-        "date": "2026-12-26",
+        "price": 11900,
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 45537
@@ -17719,11 +17799,11 @@
         "productId": "218273168",
         "productName": "번개표 개별스위치 멀티탭 3구 WI-MC21633V"
       },
-      "price_diff": -7760,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T03:44:47+09:00",
+      "applied_at": "2027-01-01T19:53:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -17731,15 +17811,15 @@
       "id": "steamer-philips-travel-sth3010",
       "name": "필립스 접이식 여행용 핸디형 스팀다리미 3000 시리즈, STH3010/30, 라일락 + 민트",
       "status": "applied",
-      "change_type": "price_up",
+      "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "8259269054",
       "match_method": "product_id",
       "current": {
-        "price": 38710,
-        "date": "2026-12-26",
+        "price": 38810,
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 3876
@@ -17759,11 +17839,11 @@
         "productId": "8259269054",
         "productName": "필립스 접이식 여행용 핸디형 스팀다리미 3000 시리즈"
       },
-      "price_diff": 100,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T03:44:47+09:00",
+      "applied_at": "2027-01-01T19:53:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -17811,15 +17891,15 @@
       "id": "sneakers-lecaf-torino-le4r001",
       "name": "르까프 토리노 런닝화 LE4R001",
       "status": "applied",
-      "change_type": "price_up",
+      "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "8049046707",
       "match_method": "product_id",
       "current": {
-        "price": 31900,
-        "date": "2026-12-26",
+        "price": 40900,
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 1975
@@ -17839,11 +17919,11 @@
         "productId": "8049046707",
         "productName": "르까프 토리노 런닝화 LE4R001"
       },
-      "price_diff": 9000,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T03:44:47+09:00",
+      "applied_at": "2027-01-01T19:53:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -17853,7 +17933,7 @@
       "status": "held_review_required",
       "change_type": "price_up",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "9479735310",
       "match_method": "product_id",

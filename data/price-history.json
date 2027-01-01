@@ -4,7 +4,7 @@
   "currency": "KRW",
   "site": "https://altteulmarket.github.io",
   "source": "index.html",
-  "updatedAt": "2027-01-01T17:57:30+09:00",
+  "updatedAt": "2027-01-01T19:53:19+09:00",
   "dates": [
     "2026-12-23",
     "2026-12-24",
@@ -5798,7 +5798,7 @@
         "reviews": 2425
       },
       "monitorlight-homeplanet": {
-        "price": 16570,
+        "price": 16730,
         "reviews": 837
       },
       "moodlight-hp": {
@@ -5846,7 +5846,7 @@
         "reviews": 18491
       },
       "heater-lzen-lzhb100": {
-        "price": 19800,
+        "price": 20800,
         "reviews": 5265
       },
       "pantshanger-natureliving": {
@@ -5882,7 +5882,7 @@
         "reviews": 1260
       },
       "hdd-wd-mypassport-2tb-blue": {
-        "price": 269000,
+        "price": 169000,
         "reviews": 9081
       },
       "cable-itslife-pd-ctype-short-2": {
@@ -6780,6 +6780,14 @@
       "detergent-atosafe-dustmite-25l-4": {
         "price": 18400,
         "reviews": 72018
+      },
+      "lamp-homeplanet": {
+        "price": 22270,
+        "reviews": 20527
+      },
+      "ricecooker-cuchen-brain-ih-6": {
+        "price": 174800,
+        "reviews": 3627
       }
     }
   },
