@@ -1,10 +1,10 @@
 {
   "version": 1,
   "updatedAt": "2027-01-01",
-  "count": 450,
+  "count": 454,
   "readyCount": 0,
   "heldCount": 102,
-  "appliedCount": 348,
+  "appliedCount": 352,
   "proposals": [
     {
       "code": "001",
@@ -687,6 +687,46 @@
       "applied_date": "2027-01-01"
     },
     {
+      "code": "056",
+      "id": "shelf-janbio",
+      "name": "잔비오 이동식 슬림 틈새 선반, 화이트",
+      "status": "applied",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2027-01-01",
+      "confirmed_date": "2027-01-01",
+      "product_id": "9453084478",
+      "match_method": "product_id",
+      "current": {
+        "price": 10900,
+        "date": "2026-12-26",
+        "rocket": 0,
+        "soldout": 0,
+        "reviews": 1608
+      },
+      "proposed": {
+        "price": 16900,
+        "date": "2027-01-01",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 1608
+      },
+      "observation": {
+        "price": 16900,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "9453084478",
+        "productName": "잔비오 이동식 슬림 틈새 선반, 화이트"
+      },
+      "price_diff": 6000,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2027-01-01T11:56:04+09:00",
+      "applied_date": "2027-01-01"
+    },
+    {
       "code": "057",
       "id": "bathmat-natureliving",
       "name": "네이쳐리빙 모던데일 뽀송 욕실 발매트 2P",
@@ -1124,6 +1164,46 @@
       "reason_code": null,
       "applied": true,
       "applied_at": "2027-01-01T05:43:30+09:00",
+      "applied_date": "2027-01-01"
+    },
+    {
+      "code": "082",
+      "id": "inner-armodes-ar34",
+      "name": "아르메데스 3매 남성용 히트 기모 발열내의 상의 AR-34",
+      "status": "applied",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2027-01-01",
+      "confirmed_date": "2027-01-01",
+      "product_id": "315060059",
+      "match_method": "product_id",
+      "current": {
+        "price": 17200,
+        "date": "2026-12-26",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 446
+      },
+      "proposed": {
+        "price": 16520,
+        "date": "2027-01-01",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 446
+      },
+      "observation": {
+        "price": 16520,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "315060059",
+        "productName": "아르메데스 3매 남성용 히트 기모 발열내의 상의 AR-34"
+      },
+      "price_diff": -680,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2027-01-01T11:56:04+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -2404,6 +2484,46 @@
       "reason_code": null,
       "applied": true,
       "applied_at": "2027-01-01T03:44:47+09:00",
+      "applied_date": "2027-01-01"
+    },
+    {
+      "code": "120",
+      "id": "watch-galaxy8-l330n",
+      "name": "삼성전자 갤럭시워치 8 SM-L330N, 실버, 44mm, 블루투스",
+      "status": "applied",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2027-01-01",
+      "confirmed_date": "2027-01-01",
+      "product_id": "8847516888",
+      "match_method": "product_id",
+      "current": {
+        "price": 425230,
+        "date": "2026-12-26",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 9543
+      },
+      "proposed": {
+        "price": 380900,
+        "date": "2027-01-01",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 9543
+      },
+      "observation": {
+        "price": 380900,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "8847516888",
+        "productName": "삼성전자 갤럭시워치 8 스마트워치 SM-L330N"
+      },
+      "price_diff": -44330,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2027-01-01T11:56:04+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -4493,8 +4613,8 @@
       "status": "held_review_required",
       "change_type": "price_up",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
-      "confirmed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
+      "confirmed_date": "2027-01-01",
       "product_id": "106486626",
       "match_method": "product_id",
       "current": {
@@ -4506,7 +4626,7 @@
       },
       "proposed": {
         "price": 22500,
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 68497
@@ -9171,10 +9291,10 @@
       "id": "catcan-sajo-loveit-160x24",
       "name": "사조러브잇 고양이 레드라벨 간식캔, 혼합맛(흰살참치/맛살), 160g, 24개",
       "status": "applied",
-      "change_type": "price_down",
+      "change_type": "price_up",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
-      "confirmed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
+      "confirmed_date": "2027-01-01",
       "product_id": "35330985",
       "match_method": "product_id",
       "current": {
@@ -9185,26 +9305,26 @@
         "reviews": 46158
       },
       "proposed": {
-        "price": 19260,
-        "date": "2026-12-31",
-        "rocket": 1,
+        "price": 22000,
+        "date": "2027-01-01",
+        "rocket": 0,
         "soldout": 0,
         "reviews": 46158
       },
       "observation": {
-        "price": 19260,
-        "rocket": true,
+        "price": 22000,
+        "rocket": false,
         "soldout": null,
         "reviews": null,
         "productId": "35330985",
-        "productName": "사조러브잇 고양이 레드라벨 간식캔"
+        "productName": "사조러브잇 레드라벨 고양이 간식캔, 혼합맛(흰살참치/가쓰오부시), 160g, 24세트"
       },
-      "price_diff": -540,
+      "price_diff": 2200,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2026-12-31T13:54:11+09:00",
-      "applied_date": "2026-12-31"
+      "applied_at": "2027-01-01T11:56:04+09:00",
+      "applied_date": "2027-01-01"
     },
     {
       "code": "350",
@@ -14051,22 +14171,22 @@
       "id": "mealkit-freshi-millefeuille-966",
       "name": "프레시지 더큰 밀푀유 나베 밀키트 2인분, 966g, 1개",
       "status": "applied",
-      "change_type": "price_up",
+      "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
-      "confirmed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
+      "confirmed_date": "2027-01-01",
       "product_id": "273882943",
       "match_method": "product_id",
       "current": {
-        "price": 19200,
-        "date": "2026-12-25",
+        "price": 24870,
+        "date": "2026-12-31",
         "rocket": 1,
         "soldout": 0,
         "reviews": 31494
       },
       "proposed": {
         "price": 24870,
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 31494
@@ -14079,34 +14199,34 @@
         "productId": "273882943",
         "productName": "프레시지 더큰 밀푀유 나베 밀키트 2인분"
       },
-      "price_diff": 5670,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2026-12-31T19:55:55+09:00",
-      "applied_date": "2026-12-31"
+      "applied_at": "2027-01-01T11:56:04+09:00",
+      "applied_date": "2027-01-01"
     },
     {
       "code": "554",
       "id": "tteokguk-pulmuone-rice-15",
       "name": "풀무원 순쌀 떡국떡, 1.5kg, 1개",
       "status": "applied",
-      "change_type": "price_up",
+      "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
-      "confirmed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
+      "confirmed_date": "2027-01-01",
       "product_id": "1278087108",
       "match_method": "product_id",
       "current": {
-        "price": 5590,
-        "date": "2026-12-25",
+        "price": 6360,
+        "date": "2026-12-31",
         "rocket": 1,
         "soldout": 0,
         "reviews": 28596
       },
       "proposed": {
         "price": 6360,
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 28596
@@ -14119,74 +14239,74 @@
         "productId": "1278087108",
         "productName": "풀무원 순쌀 떡국떡"
       },
-      "price_diff": 770,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2026-12-31T19:55:55+09:00",
-      "applied_date": "2026-12-31"
+      "applied_at": "2027-01-01T11:56:04+09:00",
+      "applied_date": "2027-01-01"
     },
     {
       "code": "563",
       "id": "hotsauce-tabasco-350",
       "name": "타바스코 핫소스, 350ml, 1개",
       "status": "applied",
-      "change_type": "unchanged",
+      "change_type": "price_down",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
-      "confirmed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
+      "confirmed_date": "2027-01-01",
       "product_id": "177233",
       "match_method": "product_id",
       "current": {
-        "price": 9720,
-        "date": "2026-12-25",
-        "rocket": 1,
-        "soldout": 0,
-        "reviews": 41845
-      },
-      "proposed": {
         "price": 9720,
         "date": "2026-12-31",
         "rocket": 1,
         "soldout": 0,
         "reviews": 41845
       },
+      "proposed": {
+        "price": 9710,
+        "date": "2027-01-01",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 41845
+      },
       "observation": {
-        "price": 9720,
+        "price": 9710,
         "rocket": true,
         "soldout": null,
         "reviews": null,
         "productId": "177233",
         "productName": "타바스코 핫소스"
       },
-      "price_diff": 0,
+      "price_diff": -10,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2026-12-31T19:55:55+09:00",
-      "applied_date": "2026-12-31"
+      "applied_at": "2027-01-01T11:56:04+09:00",
+      "applied_date": "2027-01-01"
     },
     {
       "code": "573",
       "id": "cushion-vanic-ultimate-19",
       "name": "바닐라코 커버리셔스 얼티밋 화이트 쿠션 파운데이션 14g, 19라이트, 1개",
       "status": "applied",
-      "change_type": "price_down",
+      "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
-      "confirmed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
+      "confirmed_date": "2027-01-01",
       "product_id": "6850315736",
       "match_method": "product_id",
       "current": {
-        "price": 15680,
-        "date": "2026-12-25",
+        "price": 12600,
+        "date": "2026-12-31",
         "rocket": 1,
         "soldout": 0,
         "reviews": 9320
       },
       "proposed": {
         "price": 12600,
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 9320
@@ -14199,34 +14319,34 @@
         "productId": "6850315736",
         "productName": "바닐라코 커버리셔스 얼티밋 화이트 쿠션 파운데이션 리필 14g"
       },
-      "price_diff": -3080,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2026-12-31T19:55:55+09:00",
-      "applied_date": "2026-12-31"
+      "applied_at": "2027-01-01T11:56:04+09:00",
+      "applied_date": "2027-01-01"
     },
     {
       "code": "601",
       "id": "lunchbag-picnic-warm-green",
       "name": "피크닉 도시락 보온가방, 딥그린, 1개",
       "status": "applied",
-      "change_type": "price_up",
+      "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
-      "confirmed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
+      "confirmed_date": "2027-01-01",
       "product_id": "6101700512",
       "match_method": "product_id",
       "current": {
-        "price": 5470,
-        "date": "2026-12-25",
+        "price": 9650,
+        "date": "2026-12-31",
         "rocket": 1,
         "soldout": 0,
         "reviews": 5353
       },
       "proposed": {
         "price": 9650,
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 5353
@@ -14239,114 +14359,114 @@
         "productId": "6101700512",
         "productName": "피크닉 도시락 보온가방"
       },
-      "price_diff": 4180,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2026-12-31T19:55:55+09:00",
-      "applied_date": "2026-12-31"
+      "applied_at": "2027-01-01T11:56:04+09:00",
+      "applied_date": "2027-01-01"
     },
     {
       "code": "608",
       "id": "griddle-sisaem-castiron-40",
       "name": "시샘 인덕션 통주물 그리들 팬 + 전용가방, 40cm, 1세트",
       "status": "applied",
-      "change_type": "price_up",
+      "change_type": "price_down",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
-      "confirmed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
+      "confirmed_date": "2027-01-01",
       "product_id": "8194233933",
       "match_method": "product_id",
       "current": {
-        "price": 40520,
-        "date": "2026-12-25",
-        "rocket": 1,
-        "soldout": 0,
-        "reviews": 4356
-      },
-      "proposed": {
         "price": 40900,
         "date": "2026-12-31",
         "rocket": 1,
         "soldout": 0,
         "reviews": 4356
       },
+      "proposed": {
+        "price": 40410,
+        "date": "2027-01-01",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 4356
+      },
       "observation": {
-        "price": 40900,
+        "price": 40410,
         "rocket": true,
         "soldout": null,
         "reviews": null,
         "productId": "8194233933",
         "productName": "시샘 인덕션 통주물 그리들 팬 + 전용가방"
       },
-      "price_diff": 380,
+      "price_diff": -490,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2026-12-31T19:55:55+09:00",
-      "applied_date": "2026-12-31"
+      "applied_at": "2027-01-01T11:56:04+09:00",
+      "applied_date": "2027-01-01"
     },
     {
       "code": "612",
       "id": "mug-oslo-outback-v2-420",
       "name": "오슬로 아웃백 머그 V2, 블랙, 420ml, 1개",
       "status": "applied",
-      "change_type": "price_up",
+      "change_type": "price_down",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
-      "confirmed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
+      "confirmed_date": "2027-01-01",
       "product_id": "261345648",
       "match_method": "product_id",
       "current": {
-        "price": 12250,
-        "date": "2026-12-25",
-        "rocket": 1,
-        "soldout": 0,
-        "reviews": 4681
-      },
-      "proposed": {
         "price": 12900,
         "date": "2026-12-31",
         "rocket": 1,
         "soldout": 0,
         "reviews": 4681
       },
+      "proposed": {
+        "price": 12250,
+        "date": "2027-01-01",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 4681
+      },
       "observation": {
-        "price": 12900,
+        "price": 12250,
         "rocket": true,
         "soldout": null,
         "reviews": null,
         "productId": "261345648",
         "productName": "오슬로 아웃백 머그 V2"
       },
-      "price_diff": 650,
+      "price_diff": -650,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2026-12-31T19:55:55+09:00",
-      "applied_date": "2026-12-31"
+      "applied_at": "2027-01-01T11:56:04+09:00",
+      "applied_date": "2027-01-01"
     },
     {
       "code": "613",
       "id": "dishrack-jbj-comode-1tier",
       "name": "제이비제이 국산 코모드 식기건조대, 1단, 혼합색상, 1개",
       "status": "applied",
-      "change_type": "price_up",
+      "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
-      "confirmed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
+      "confirmed_date": "2027-01-01",
       "product_id": "4831924387",
       "match_method": "product_id",
       "current": {
-        "price": 44100,
-        "date": "2026-12-25",
+        "price": 49000,
+        "date": "2026-12-31",
         "rocket": 1,
         "soldout": 0,
         "reviews": 1396
       },
       "proposed": {
         "price": 49000,
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 1396
@@ -14359,34 +14479,34 @@
         "productId": "4831924387",
         "productName": "제이비제이 국산 코모드 식기건조대"
       },
-      "price_diff": 4900,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2026-12-31T19:55:55+09:00",
-      "applied_date": "2026-12-31"
+      "applied_at": "2027-01-01T11:56:04+09:00",
+      "applied_date": "2027-01-01"
     },
     {
       "code": "614",
       "id": "charger-ellago-gw2-stand",
       "name": "엘라고 GW2 갤럭시워치 충전거치대, 블랙, 1개",
       "status": "applied",
-      "change_type": "price_up",
+      "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
-      "confirmed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
+      "confirmed_date": "2027-01-01",
       "product_id": "6724024507",
       "match_method": "product_id",
       "current": {
-        "price": 9900,
-        "date": "2026-12-25",
+        "price": 11000,
+        "date": "2026-12-31",
         "rocket": 1,
         "soldout": 0,
         "reviews": 1926
       },
       "proposed": {
         "price": 11000,
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 1926
@@ -14399,34 +14519,34 @@
         "productId": "6724024507",
         "productName": "엘라고 GW2 갤럭시워치 충전거치대"
       },
-      "price_diff": 1100,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2026-12-31T19:55:55+09:00",
-      "applied_date": "2026-12-31"
+      "applied_at": "2027-01-01T11:56:04+09:00",
+      "applied_date": "2027-01-01"
     },
     {
       "code": "615",
       "id": "hdd-seagate-onetouch-1tb",
       "name": "씨게이트 One Touch HDD 외장하드STKY1000400데이터복구+암호화 기능+파우치+USB케이블, 1TB, 블랙",
       "status": "applied",
-      "change_type": "price_up",
+      "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
-      "confirmed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
+      "confirmed_date": "2027-01-01",
       "product_id": "7764368375",
       "match_method": "product_id",
       "current": {
-        "price": 136940,
-        "date": "2026-12-25",
+        "price": 155000,
+        "date": "2026-12-31",
         "rocket": 1,
         "soldout": 0,
         "reviews": 17783
       },
       "proposed": {
         "price": 155000,
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 17783
@@ -14439,34 +14559,34 @@
         "productId": "7764368375",
         "productName": "씨게이트 One Touch HDD 외장하드STKY1000400데이터복구+암호화 기능+파우치+USB케이블"
       },
-      "price_diff": 18060,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2026-12-31T19:55:55+09:00",
-      "applied_date": "2026-12-31"
+      "applied_at": "2027-01-01T11:56:04+09:00",
+      "applied_date": "2027-01-01"
     },
     {
       "code": "617",
       "id": "earbuds-akro-probuds-silver",
       "name": "아크로 프로버즈 블루투스 무선 이어폰, 실버",
       "status": "applied",
-      "change_type": "price_up",
+      "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
-      "confirmed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
+      "confirmed_date": "2027-01-01",
       "product_id": "6424263940",
       "match_method": "product_id",
       "current": {
-        "price": 28310,
-        "date": "2026-12-25",
+        "price": 29300,
+        "date": "2026-12-31",
         "rocket": 1,
         "soldout": 0,
         "reviews": 5965
       },
       "proposed": {
         "price": 29300,
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 5965
@@ -14479,74 +14599,74 @@
         "productId": "6424263940",
         "productName": "아크로 프로버즈 블루투스 무선 이어폰, 단일상품, 크롬블랙, 6시간, 방수가능, 단일상품, 크롬블랙"
       },
-      "price_diff": 990,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2026-12-31T19:55:55+09:00",
-      "applied_date": "2026-12-31"
+      "applied_at": "2027-01-01T11:56:04+09:00",
+      "applied_date": "2027-01-01"
     },
     {
       "code": "618",
       "id": "monitorarm-camelmount-fmav2",
       "name": "카멜마운트 상하 듀얼 모니터암 FMAV2, 블랙, 1개",
       "status": "applied",
-      "change_type": "price_up",
+      "change_type": "price_down",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
-      "confirmed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
+      "confirmed_date": "2027-01-01",
       "product_id": "6500342557",
       "match_method": "product_id",
       "current": {
-        "price": 33440,
-        "date": "2026-12-25",
-        "rocket": 1,
-        "soldout": 0,
-        "reviews": 1264
-      },
-      "proposed": {
         "price": 38000,
         "date": "2026-12-31",
         "rocket": 1,
         "soldout": 0,
         "reviews": 1264
       },
+      "proposed": {
+        "price": 34200,
+        "date": "2027-01-01",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 1264
+      },
       "observation": {
-        "price": 38000,
+        "price": 34200,
         "rocket": true,
         "soldout": null,
         "reviews": null,
         "productId": "6500342557",
         "productName": "카멜마운트 상하 듀얼 모니터암 FMAV2"
       },
-      "price_diff": 4560,
+      "price_diff": -3800,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2026-12-31T19:55:55+09:00",
-      "applied_date": "2026-12-31"
+      "applied_at": "2027-01-01T11:56:04+09:00",
+      "applied_date": "2027-01-01"
     },
     {
       "code": "619",
       "id": "charger-boltik-50w-cc",
       "name": "볼틱 초고속 충전기 C타입 50W + C to C 60W 케이블, 화이트, 1개",
       "status": "applied",
-      "change_type": "price_up",
+      "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
-      "confirmed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
+      "confirmed_date": "2027-01-01",
       "product_id": "9285126968",
       "match_method": "product_id",
       "current": {
-        "price": 11400,
-        "date": "2026-12-25",
+        "price": 13400,
+        "date": "2026-12-31",
         "rocket": 1,
         "soldout": 0,
         "reviews": 1109
       },
       "proposed": {
         "price": 13400,
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 1109
@@ -14559,12 +14679,12 @@
         "productId": "9285126968",
         "productName": "볼틱 초고속 충전기 C타입 50W + C to C 60W 케이블, 화이트, 1개"
       },
-      "price_diff": 2000,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2026-12-31T19:55:55+09:00",
-      "applied_date": "2026-12-31"
+      "applied_at": "2027-01-01T11:56:04+09:00",
+      "applied_date": "2027-01-01"
     },
     {
       "code": "621",
@@ -17204,6 +17324,46 @@
       "reason_code": null,
       "applied": true,
       "applied_at": "2027-01-01T03:44:47+09:00",
+      "applied_date": "2027-01-01"
+    },
+    {
+      "code": "919",
+      "id": "socks-nike-crew-sx7664-3",
+      "name": "나이키 장목 양말 SX7664-100 3켤레",
+      "status": "applied",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2027-01-01",
+      "confirmed_date": "2027-01-01",
+      "product_id": "8500417206",
+      "match_method": "product_id",
+      "current": {
+        "price": 17200,
+        "date": "2026-12-26",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 27930
+      },
+      "proposed": {
+        "price": 12700,
+        "date": "2027-01-01",
+        "rocket": 0,
+        "soldout": 0,
+        "reviews": 27930
+      },
+      "observation": {
+        "price": 12700,
+        "rocket": false,
+        "soldout": null,
+        "reviews": null,
+        "productId": "8500417206",
+        "productName": "나이키 스우시 쿠션 패션 양말 3족 세트"
+      },
+      "price_diff": -4500,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2027-01-01T11:56:04+09:00",
       "applied_date": "2027-01-01"
     },
     {
