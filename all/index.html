@@ -462,7 +462,7 @@ html.font-lg body{font-size:17.5px;line-height:1.6}html.font-xl body{font-size:1
     var tags = Array.isArray(p.tags) ? p.tags : [];
     var img = p.img || "";
     if (img && img.charAt(0) !== "/" && !/^https?:/i.test(img)) img = "/" + img.replace(/^\.?\//, "");
-    var hay = normalize([p.name, p.brand || "", p.catLabel || "", tags.join(" "), p.fit || "", p.search || ""].join(" "));
+    var hay = normalize([p.name, p.brand || "", p.catLabel || "", tags.join(" "), p.pros || "", p.fit || "", p.search || ""].join(" "));
     var detail = !!p.detailPage;
     var id = String(p.id || "");
     return {
@@ -475,7 +475,7 @@ html.font-lg body{font-size:17.5px;line-height:1.6}html.font-xl body{font-size:1
       priceLabel: price !== null ? price.toLocaleString("ko-KR") + "원" : "가격 확인",
       rev: rev,
       revLabel: rev !== null ? "리뷰 " + fmtInt(rev) : "리뷰 –",
-      fit: String(p.fit || ""),
+      fit: String(p.pros || p.fit || ""),
       imgSrc: img,
       link: String(p.link || ""),
       toss: !!toss,

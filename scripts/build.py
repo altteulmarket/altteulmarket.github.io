@@ -96,6 +96,11 @@ def esc_attr(value) -> str:
     return esc_text(value).replace('"', "&quot;")
 
 
+def p_pros(p: dict) -> str:
+    """v4.0.21 — 화면 '장점' 문구는 진짜 장점 pros 우선, 없으면 기존 fit 폴백."""
+    return str(p.get("pros") or p.get("fit") or "").strip()
+
+
 def fmt_count(v) -> str:
     """v26.3: 화면용 개수 표기 — 1,000종처럼 천 단위 쉼표."""
     if isinstance(v, int) and not isinstance(v, bool):
@@ -846,8 +851,8 @@ def render_card(p: dict, cats: dict, dcounts: dict, detail: set[str], trends: di
                 for i, t in enumerate(tags)
             )
             out.append(f'        <div class="p-tags">{spans}</div>')
-        if p.get("fit"):
-            out.append(f'        <p class="p-fit">{esc_text(p["fit"])}</p>')
+        if p_pros(p):
+            out.append(f'        <p class="p-fit">{esc_text(p_pros(p))}</p>')
         if p.get("con"):
             out.append(f'        <p class="p-con">{esc_text(card_con_line(p))}</p>')
     else:
@@ -2743,9 +2748,9 @@ def render_top10_board(data: dict, top10_ids: list[str], trends: dict) -> str:
         code_badge = (f'<span class="v12-rank-code" aria-label="상품번호 {esc_attr(code)}">#{esc_text(code)}</span>'
                       if code else "")
         aria = f"오늘의 추천 {i + 1}위 {p['name']} · {p.get('priceText') or ''}" + (f" · 상품번호 {code}" if code else "")
-        # v26.2.1: 장점 1줄 먼저 → 아쉬운 점 1줄 (카드와 같은 균형 · 실데이터 fit/con 만 사용)
+        # v26.2.1: 장점 1줄 먼저 → 아쉬운 점 1줄 (v4.0.21: 장점은 pros || fit)
         pc_html = ""
-        fit_txt, weak_txt = (p.get("fit") or "").strip(), card_con_weak(p)
+        fit_txt, weak_txt = p_pros(p), card_con_weak(p)
         if fit_txt or weak_txt:
             pc_html = ('<span class="v12-rank-pc">'
                        + (f'<span class="v12-rank-pro"><b>장점</b> {esc_text(fit_txt)}</span>' if fit_txt else '')
@@ -3013,7 +3018,7 @@ def _drops_row_html(it: dict, p: dict, rank: int, prev_md: str, cur_md: str) -> 
     has_p = bool(it.get("detail"))
     href = it["detail"] or f"/?code={it.get('code') or ''}"
     ghost = "상세 비교 →" if has_p else "홈에서 보기 →"
-    fit = (p.get("fit") or "").strip()
+    fit = p_pros(p)
     con_raw = (p.get("con") or "").strip()
     con = re.sub(r"^단점:\s*", "", con_raw)
     weak, pas = (con.split(" · 패스:", 1) + [""])[:2] if " · 패스:" in con else (con, "")
@@ -4203,6 +4208,11 @@ P_ALT_CARD_RE = re.compile(r'(<a class="alt-card" href="(?:/p/|/#)([^".]+)(?:\.h
 P_PCARD_RE = re.compile(r'(<a class="pcard" href="/p/([^"]+)\.html">)(.*?)(</a>)', re.S)
 
 
+# v4.0.21: /p/{id}.html 상단 판정 박스의 '장점' 줄(옛 손글씨 fit 요약)을 데이터 pros로 동기화
+DETAIL_VERDICT_PRO_RE = re.compile(
+    r'(<div class="v-row"><span class="v-pill rec">.*?</svg>장점</span>\s*<span class="v-txt">)(.*?)(</span></div>)', re.S)
+
+
 def _p_first(pattern: str, text: str, default: str = "", flags: int = 0) -> str:
     m = re.search(pattern, text, flags)
     return m.group(1) if m else default
@@ -4312,7 +4322,7 @@ def _p_sync_cmp_grid(block: str, p: dict, by_id: dict[str, dict]) -> str:
                       lambda x: x.group(1) + esc_text(_p_cmp_meta(q, x.group(2))) + x.group(3),
                       body, count=1)
         body = re.sub(r'(<span class="cmp-pro">).*?(</span>)',
-                      lambda x: x.group(1) + esc_text("장점: " + (q.get("fit") or "")) + x.group(2),
+                      lambda x: x.group(1) + esc_text("장점: " + p_pros(q)) + x.group(2),
                       body, count=1, flags=re.S)
         body = re.sub(r'(<span class="cmp-con">).*?(</span>)',
                       lambda x: x.group(1) + esc_text("아쉬운 점: " + _p_weak_con(q)) + x.group(2),
@@ -4473,6 +4483,12 @@ def apply_detail_data_sync(src: str, p: dict, data: dict) -> str:
         work = work.replace(f"\x00CMP{i}\x00", _p_sync_cmp_grid(blk, p, by_id))
     for i, blk in enumerate(alt_blocks):
         work = work.replace(f"\x00ALT{i}\x00", _p_sync_alt_grid(blk, p, by_id))
+
+    # 5) 상단 판정 박스 '장점' 줄 — 옛 fit 요약 대신 pros(진짜 장점)로 통일(멱등)
+    verdict_pro = p_pros(p)
+    if verdict_pro:
+        work = DETAIL_VERDICT_PRO_RE.sub(
+            lambda m: m.group(1) + esc_text(verdict_pro) + m.group(3), work, count=1)
     return work
 
 
@@ -4506,7 +4522,7 @@ def apply_p_index_sync(src: str, data: dict) -> str:
                       lambda x: x.group(1) + esc_text(f"리뷰 {int(q.get('reviews') or 0):,}개") + x.group(2),
                       body, count=1)
         body = re.sub(r'(<span class="pcard-fit"><b class="pcard-tag pro">장점</b> ).*?(</span>)',
-                      lambda x: x.group(1) + esc_text(q.get("fit") or "") + x.group(2),
+                      lambda x: x.group(1) + esc_text(p_pros(q)) + x.group(2),
                       body, count=1, flags=re.S)
         body = re.sub(r'(<span class="pcard-con"><b class="pcard-tag weak">아쉬운 점</b> ).*?(</span>)',
                       lambda x: x.group(1) + esc_text(card_con_line(q)) + x.group(2),
