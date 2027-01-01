@@ -3311,7 +3311,7 @@ def render_vs_index_today(src: str, data: dict, root: Path) -> str:
         if unit:
             meta += (" · " if meta else "") + unit
         return (
-            f'<a class="today-pane" href="{esc_attr(link)}"><img src="/{esc_attr((p.get("img") or "").lstrip("./"))}" alt="{esc_attr(p.get("imgAlt") or p.get("name") or "")}" width="84" height="84" loading="eager">'
+            f'<a class="today-pane" href="{esc_attr(link)}"><img src="/{esc_attr((p.get("img") or "").lstrip("./"))}" alt="{esc_attr(p.get("imgAlt") or p.get("name") or "")}" width="84" height="84" loading="eager" decoding="async">'
             f'<span class="tp-body"><span class="tp-side">{side} · {esc_text(brand)}{code_html}</span>'
             f'<span class="tp-name">{esc_text(short)}</span><span class="tp-price">{esc_text(p.get("priceText") or "")}</span>'
             f'<span class="tp-meta">{esc_text(meta)}</span></span></a>'
