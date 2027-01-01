@@ -4,7 +4,7 @@
   "currency": "KRW",
   "site": "https://altteulmarket.github.io",
   "source": "index.html",
-  "updatedAt": "2027-01-01T11:56:04+09:00",
+  "updatedAt": "2027-01-01T14:02:28+09:00",
   "dates": [
     "2026-12-23",
     "2026-12-24",
@@ -6648,6 +6648,38 @@
       "socks-nike-crew-sx7664-3": {
         "price": 12700,
         "reviews": 27930
+      },
+      "chicken-hatsal": {
+        "price": 65900,
+        "reviews": 15607
+      },
+      "fryingpan-locknlock-hardlight-30": {
+        "price": 23630,
+        "reviews": 44287
+      },
+      "wok-kitchenart-induction-28": {
+        "price": 18750,
+        "reviews": 4420
+      },
+      "heater-lumena-warmerpot-pro": {
+        "price": 68830,
+        "reviews": 1121
+      },
+      "labelprinter-bauato-sticopop": {
+        "price": 35000,
+        "reviews": 1983
+      },
+      "duvetcover-bountiful-hotel-pink": {
+        "price": 46920,
+        "reviews": 2874
+      },
+      "kettle-cuckoo-steel-ckc170tw": {
+        "price": 41330,
+        "reviews": 2028
+      },
+      "detergent-acts-powergel-floral-14l": {
+        "price": 26920,
+        "reviews": 35451
       }
     }
   },
