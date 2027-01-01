@@ -3268,6 +3268,34 @@ def compute_drops_page_updates(data: dict, root: Path) -> dict[Path, str]:
 #   · 이전에는 v26.13 정적 생성 시점의 쌍(65쌍 가운데 7번째)이 그대로 남아 홈과 다른 쌍을 '오늘'로 보여 줬다.
 # ---------------------------------------------------------------------------
 VS_TODAY_RE = re.compile(r'<section id="today" class="card" aria-labelledby="todayTitle">.*?</section>', re.S)
+VS_ITEMLIST_ITEM_RE = re.compile(
+    r'"position":(\d+),"name":"(?:[^"\\]|\\.)*","url":"https://altteulmarket\.github\.io/vs/([^"]+)\.html"'
+)
+
+
+def _vs_public_pair_keys(root: Path) -> set[str]:
+    """실제 공개된 /vs/ 쌍 페이지 키(a--b) — index.html 제외."""
+    vs_dir = root / "vs"
+    if not vs_dir.is_dir():
+        return set()
+    return {p.name[:-5] for p in vs_dir.glob("*.html") if p.name != "index.html"}
+
+
+def _vs_public_ordinal(src: str, pair_key: str) -> int | None:
+    """/vs/ index 의 ItemList JSON-LD 에 적힌 공개 목록 번호(position) — 없으면 None."""
+    for pos, key in VS_ITEMLIST_ITEM_RE.findall(src):
+        if key == pair_key:
+            return int(pos)
+    return None
+
+
+def _vs_public_total(src: str, root: Path) -> int:
+    """공개 /vs/ 쌍 수 — 실제 쌍 페이지 수 우선, 없으면 ItemList numberOfItems."""
+    n = len(_vs_public_pair_keys(root))
+    if n:
+        return n
+    m = re.search(r'"numberOfItems":(\d+)', src)
+    return int(m.group(1)) if m else 0
 
 
 def _vs_pair_verdict(root: Path, pair: dict, fallback: str) -> str:
@@ -3295,10 +3323,17 @@ def render_vs_index_today(src: str, data: dict, root: Path) -> str:
     a, b = prods.get(pair["a"]), prods.get(pair["b"])
     if not a or not b:
         return src
-    link = f"/vs/{pair['a']}--{pair['b']}.html"
+    key = f"{pair['a']}--{pair['b']}"
+    link = f"/vs/{key}.html"
     iso = info["iso"]
     wd = info["label"].split("(")[-1].rstrip(")") if "(" in info["label"] else ""
-    kicker = f"오늘의 맞대결 · {iso.replace('-', '.')} ({wd}) · {n}쌍 가운데 {idx + 1}번째"
+    # 분모·번호는 회전 풀(hero_pool: 데이터 변동으로 재계산됨)이 아니라 실제 공개된 /vs/ 쌍 기준.
+    # hero_pool 이 68쌍이어도 공개 페이지가 65쌍이면 '68쌍 가운데 12번째' 같은 불일치가 생겼다.
+    total = _vs_public_total(src, root) or n
+    ordinal = _vs_public_ordinal(src, key) or idx + 1
+    if ordinal > total:
+        ordinal = (idx % total) + 1
+    kicker = f"오늘의 맞대결 · {iso.replace('-', '.')} ({wd}) · {total}쌍 가운데 {ordinal}번째"
     verdict = _vs_pair_verdict(root, pair, pair.get("verdict") or "")
 
     def pane(side: str, p: dict, short: str, brand: str) -> str:
