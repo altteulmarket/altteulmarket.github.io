@@ -4,7 +4,7 @@
   "currency": "KRW",
   "site": "https://altteulmarket.github.io",
   "source": "index.html",
-  "updatedAt": "2027-01-02T05:42:24+09:00",
+  "updatedAt": "2027-01-02T07:39:24+09:00",
   "dates": [
     "2026-12-23",
     "2026-12-24",
@@ -6967,6 +6967,102 @@
       "kettle-cuckoo-steel-ckc170tw": {
         "price": 41330,
         "reviews": 2028
+      },
+      "keyboard-pleigo-kb10": {
+        "price": 8730,
+        "reviews": 3449
+      },
+      "pillowcover-purey-zipper": {
+        "price": 9430,
+        "reviews": 22847
+      },
+      "hygrometer-novalliving-ml0758": {
+        "price": 16000,
+        "reviews": 5469
+      },
+      "bedpad-matila-fixedband-ivory": {
+        "price": 28400,
+        "reviews": 3930
+      },
+      "keyboardset-qsen-mk210": {
+        "price": 15730,
+        "reviews": 4679
+      },
+      "lintremover-philips-gc026": {
+        "price": 12900,
+        "reviews": 43598
+      },
+      "vacuum-catchwell-thc1000": {
+        "price": 35630,
+        "reviews": 14676
+      },
+      "blender-philips-hr2602": {
+        "price": 39060,
+        "reviews": 6705
+      },
+      "toothbrushsterilizer-hanssem-hs600": {
+        "price": 12800,
+        "reviews": 2176
+      },
+      "yogamat-arif-nbr": {
+        "price": 14780,
+        "reviews": 6892
+      },
+      "kimchi-jongga-chonggak-5kg": {
+        "price": 24750,
+        "reviews": 73078
+      },
+      "protein-flymil-choco-630": {
+        "price": 44750,
+        "reviews": 5038
+      },
+      "waterwax-bullsone-hybrid-600": {
+        "price": 4060,
+        "reviews": 9976
+      },
+      "kickboard-mikou-kids-led": {
+        "price": 39510,
+        "reviews": 5595
+      },
+      "waterproofpouch-sinji-ipx8-black": {
+        "price": 15900,
+        "reviews": 3110
+      },
+      "socks-roji-color-mid-10": {
+        "price": 8200,
+        "reviews": 11147
+      },
+      "lintremover-deluce-sflt303": {
+        "price": 10900,
+        "reviews": 12349
+      },
+      "iron-tefal-fv2839k0": {
+        "price": 38900,
+        "reviews": 1554
+      },
+      "whistle-everlast-electronic": {
+        "price": 19710,
+        "reviews": 2582
+      },
+      "kickboard-21st-kids-blue": {
+        "price": 33500,
+        "reviews": 2090
+      },
+      "keyboard-abko-k560-red": {
+        "price": 30230,
+        "reviews": 9943
+      },
+      "earbuds-britz-tws7": {
+        "price": 30260,
+        "reviews": 4730
+      },
+      "candy-chupachups-mini-600": {
+        "price": 4860,
+        "reviews": 62836
+      },
+      "oven-mydear-3in1-multicooker-23l": {
+        "price": 154000,
+        "reviews": 1518
       }
     }
   },

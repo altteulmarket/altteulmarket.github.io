@@ -1,10 +1,10 @@
 {
   "version": 1,
   "updatedAt": "2027-01-02",
-  "count": 469,
+  "count": 471,
   "readyCount": 0,
   "heldCount": 105,
-  "appliedCount": 364,
+  "appliedCount": 366,
   "proposals": [
     {
       "code": "001",
@@ -3131,22 +3131,22 @@
       "id": "keyboard-pleigo-kb10",
       "name": "PLEIGO 무선 저소음 휴대용 파스텔 슬림 블루투스 키보드, 블랙, KB10, 제조사축",
       "status": "applied",
-      "change_type": "price_down",
+      "change_type": "unchanged",
       "verified": 2,
       "first_observed_date": "2027-01-01",
-      "confirmed_date": "2027-01-01",
+      "confirmed_date": "2027-01-02",
       "product_id": "8190240952",
       "match_method": "product_id",
       "current": {
-        "price": 8900,
-        "date": "2026-12-30",
+        "price": 8730,
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 3449
       },
       "proposed": {
         "price": 8730,
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 3449
@@ -3157,14 +3157,14 @@
         "soldout": null,
         "reviews": null,
         "productId": "8190240952",
-        "productName": "PLEIGO 무선 저소음 휴대용 파스텔 슬림 블루투스 키보드, 화이트, KB10, 제조사축"
+        "productName": "PLEIGO 무선 저소음 휴대용 파스텔 슬림 블루투스 키보드"
       },
-      "price_diff": -170,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T16:02:26+09:00",
-      "applied_date": "2027-01-01"
+      "applied_at": "2027-01-02T07:39:24+09:00",
+      "applied_date": "2027-01-02"
     },
     {
       "code": "148",
@@ -3290,41 +3290,41 @@
       "code": "151",
       "id": "deskmat-kyecheong-glass-60x60",
       "name": "쾌청 책상 유리대용 테이블 매트 데스크 패드 모서리 라운딩, 투명, 60cm x 60cm x 2mm, 1개",
-      "status": "applied",
-      "change_type": "unchanged",
+      "status": "held_review_required",
+      "change_type": "price_up",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
-      "confirmed_date": "2027-01-01",
+      "first_observed_date": "2027-01-01",
+      "confirmed_date": "2027-01-02",
       "product_id": "9624326783",
       "match_method": "product_id",
       "current": {
-        "price": 8660,
-        "date": "2026-12-30",
-        "rocket": 1,
-        "soldout": 0,
-        "reviews": 16549
-      },
-      "proposed": {
         "price": 8660,
         "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 16549
       },
+      "proposed": {
+        "price": 25300,
+        "date": "2027-01-02",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 16549
+      },
       "observation": {
-        "price": 8660,
+        "price": 25300,
         "rocket": true,
         "soldout": null,
         "reviews": null,
         "productId": "9624326783",
-        "productName": "쾌청 책상 유리대용 테이블 매트 데스크 패드 모서리 라운딩"
+        "productName": "쾌청 책상 데스트 식탁 테이블 매트 CNC 엣지"
       },
-      "price_diff": 0,
-      "reason": null,
-      "reason_code": null,
-      "applied": true,
-      "applied_at": "2027-01-01T07:41:09+09:00",
-      "applied_date": "2027-01-01"
+      "price_diff": 16640,
+      "reason": "가격 급변 가드: 8,660원 → 25,300원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "reason_code": "price_jump",
+      "applied": false,
+      "applied_at": null,
+      "applied_date": null
     },
     {
       "code": "152",
@@ -3931,22 +3931,22 @@
       "id": "pillowcover-purey-zipper",
       "name": "퓨어리 지퍼형 순면 양면 베개커버",
       "status": "applied",
-      "change_type": "price_down",
+      "change_type": "unchanged",
       "verified": 2,
       "first_observed_date": "2027-01-01",
-      "confirmed_date": "2027-01-01",
+      "confirmed_date": "2027-01-02",
       "product_id": "2414711",
       "match_method": "product_id",
       "current": {
-        "price": 9770,
-        "date": "2026-12-30",
+        "price": 9430,
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 22847
       },
       "proposed": {
         "price": 9430,
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 22847
@@ -3959,12 +3959,12 @@
         "productId": "2414711",
         "productName": "퓨어리 지퍼형 순면 양면 베개커버"
       },
-      "price_diff": -340,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T16:02:26+09:00",
-      "applied_date": "2027-01-01"
+      "applied_at": "2027-01-02T07:39:24+09:00",
+      "applied_date": "2027-01-02"
     },
     {
       "code": "170",
@@ -5691,22 +5691,22 @@
       "id": "hygrometer-novalliving-ml0758",
       "name": "노바리빙 디지털 온습도계 ML0758, 블랙, 1개",
       "status": "applied",
-      "change_type": "price_down",
+      "change_type": "unchanged",
       "verified": 2,
       "first_observed_date": "2027-01-01",
-      "confirmed_date": "2027-01-01",
+      "confirmed_date": "2027-01-02",
       "product_id": "136808537",
       "match_method": "product_id",
       "current": {
-        "price": 16580,
-        "date": "2026-12-30",
+        "price": 16000,
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 5469
       },
       "proposed": {
         "price": 16000,
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 5469
@@ -5719,12 +5719,12 @@
         "productId": "136808537",
         "productName": "노바리빙 디지털 온습도계 ML0758"
       },
-      "price_diff": -580,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T16:02:26+09:00",
-      "applied_date": "2027-01-01"
+      "applied_at": "2027-01-02T07:39:24+09:00",
+      "applied_date": "2027-01-02"
     },
     {
       "code": "227",
@@ -6451,22 +6451,22 @@
       "id": "bedpad-matila-fixedband-ivory",
       "name": "마틸라 스테이 고정밴드 침대패드, 아이보리",
       "status": "applied",
-      "change_type": "price_down",
+      "change_type": "unchanged",
       "verified": 2,
       "first_observed_date": "2027-01-01",
-      "confirmed_date": "2027-01-01",
+      "confirmed_date": "2027-01-02",
       "product_id": "7905028276",
       "match_method": "product_id",
       "current": {
-        "price": 39920,
-        "date": "2026-12-30",
+        "price": 28400,
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 3930
       },
       "proposed": {
         "price": 28400,
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 3930
@@ -6479,12 +6479,12 @@
         "productId": "7905028276",
         "productName": "마틸라 스테이 고정 밴드 침대 패드"
       },
-      "price_diff": -11520,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T16:02:26+09:00",
-      "applied_date": "2027-01-01"
+      "applied_at": "2027-01-02T07:39:24+09:00",
+      "applied_date": "2027-01-02"
     },
     {
       "code": "253",
@@ -8251,22 +8251,22 @@
       "id": "keyboardset-qsen-mk210",
       "name": "큐센 무선 키보드 마우스 세트 + 키스킨, MK210, 화이트, 일반형",
       "status": "applied",
-      "change_type": "price_down",
+      "change_type": "unchanged",
       "verified": 2,
       "first_observed_date": "2027-01-01",
-      "confirmed_date": "2027-01-01",
+      "confirmed_date": "2027-01-02",
       "product_id": "6211176621",
       "match_method": "product_id",
       "current": {
-        "price": 16050,
-        "date": "2026-12-31",
+        "price": 15730,
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 4679
       },
       "proposed": {
         "price": 15730,
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 4679
@@ -8279,12 +8279,12 @@
         "productId": "6211176621",
         "productName": "큐센 무선 키보드 마우스 세트  + 키스킨"
       },
-      "price_diff": -320,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T16:02:26+09:00",
-      "applied_date": "2027-01-01"
+      "applied_at": "2027-01-02T07:39:24+09:00",
+      "applied_date": "2027-01-02"
     },
     {
       "code": "309",
@@ -8331,22 +8331,22 @@
       "id": "lintremover-philips-gc026",
       "name": "필립스 보풀제거기, GC-026, 블루",
       "status": "applied",
-      "change_type": "price_up",
+      "change_type": "unchanged",
       "verified": 2,
       "first_observed_date": "2027-01-01",
-      "confirmed_date": "2027-01-01",
+      "confirmed_date": "2027-01-02",
       "product_id": "4947594003",
       "match_method": "product_id",
       "current": {
-        "price": 11900,
-        "date": "2026-12-31",
+        "price": 12900,
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 43598
       },
       "proposed": {
         "price": 12900,
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 43598
@@ -8359,34 +8359,34 @@
         "productId": "4947594003",
         "productName": "필립스 보풀제거기"
       },
-      "price_diff": 1000,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T16:02:26+09:00",
-      "applied_date": "2027-01-01"
+      "applied_at": "2027-01-02T07:39:24+09:00",
+      "applied_date": "2027-01-02"
     },
     {
       "code": "312",
       "id": "vacuum-catchwell-thc1000",
       "name": "캐치웰 텀블러 핸디형 무선 청소기, 아이언그레이, THC1000",
       "status": "applied",
-      "change_type": "price_down",
+      "change_type": "unchanged",
       "verified": 2,
       "first_observed_date": "2027-01-01",
-      "confirmed_date": "2027-01-01",
+      "confirmed_date": "2027-01-02",
       "product_id": "2123858216",
       "match_method": "product_id",
       "current": {
-        "price": 36900,
-        "date": "2026-12-31",
+        "price": 35630,
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 14676
       },
       "proposed": {
         "price": 35630,
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 14676
@@ -8399,12 +8399,12 @@
         "productId": "2123858216",
         "productName": "캐치웰 텀블러 핸디형 무선 청소기"
       },
-      "price_diff": -1270,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T16:02:26+09:00",
-      "applied_date": "2027-01-01"
+      "applied_at": "2027-01-02T07:39:24+09:00",
+      "applied_date": "2027-01-02"
     },
     {
       "code": "313",
@@ -8451,22 +8451,22 @@
       "id": "blender-philips-hr2602",
       "name": "필립스 미니 블렌더 데일리 컬렉션 시리즈 텀블러 구성 실크 베이지, HR2602/10",
       "status": "applied",
-      "change_type": "price_down",
+      "change_type": "unchanged",
       "verified": 2,
       "first_observed_date": "2027-01-01",
-      "confirmed_date": "2027-01-01",
+      "confirmed_date": "2027-01-02",
       "product_id": "328338423",
       "match_method": "product_id",
       "current": {
-        "price": 42000,
-        "date": "2026-12-31",
+        "price": 39060,
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 6705
       },
       "proposed": {
         "price": 39060,
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 6705
@@ -8479,12 +8479,12 @@
         "productId": "328338423",
         "productName": "필립스 미니 블렌더 데일리 컬렉션 시리즈 텀블러 구성 실크 베이지"
       },
-      "price_diff": -2940,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T16:02:26+09:00",
-      "applied_date": "2027-01-01"
+      "applied_at": "2027-01-02T07:39:24+09:00",
+      "applied_date": "2027-01-02"
     },
     {
       "code": "316",
@@ -8531,22 +8531,22 @@
       "id": "toothbrushsterilizer-hanssem-hs600",
       "name": "한샘 UV C LED USB 충전형 휴대용 칫솔살균기, HAF-HS600WH, 화이트",
       "status": "applied",
-      "change_type": "price_down",
+      "change_type": "unchanged",
       "verified": 2,
       "first_observed_date": "2027-01-01",
-      "confirmed_date": "2027-01-01",
+      "confirmed_date": "2027-01-02",
       "product_id": "5913419687",
       "match_method": "product_id",
       "current": {
-        "price": 13800,
-        "date": "2026-12-31",
+        "price": 12800,
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 2176
       },
       "proposed": {
         "price": 12800,
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 2176
@@ -8559,12 +8559,12 @@
         "productId": "5913419687",
         "productName": "한샘 UV C LED USB 충전형 휴대용 칫솔살균기"
       },
-      "price_diff": -1000,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T16:02:26+09:00",
-      "applied_date": "2027-01-01"
+      "applied_at": "2027-01-02T07:39:24+09:00",
+      "applied_date": "2027-01-02"
     },
     {
       "code": "321",
@@ -9851,22 +9851,22 @@
       "id": "yogamat-arif-nbr",
       "name": "아리프 NBR 요가매트, 오션틸, 1개",
       "status": "applied",
-      "change_type": "price_down",
+      "change_type": "unchanged",
       "verified": 2,
       "first_observed_date": "2027-01-01",
-      "confirmed_date": "2027-01-01",
+      "confirmed_date": "2027-01-02",
       "product_id": "275970916",
       "match_method": "product_id",
       "current": {
-        "price": 16440,
-        "date": "2026-12-31",
+        "price": 14780,
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 6892
       },
       "proposed": {
         "price": 14780,
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 6892
@@ -9879,12 +9879,12 @@
         "productId": "275970916",
         "productName": "아리프 NBR 요가매트"
       },
-      "price_diff": -1660,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T16:02:26+09:00",
-      "applied_date": "2027-01-01"
+      "applied_at": "2027-01-02T07:39:24+09:00",
+      "applied_date": "2027-01-02"
     },
     {
       "code": "373",
@@ -11253,20 +11253,20 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
-      "confirmed_date": "2027-01-01",
+      "first_observed_date": "2027-01-01",
+      "confirmed_date": "2027-01-02",
       "product_id": "5140279812",
       "match_method": "product_id",
       "current": {
         "price": 24750,
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 73078
       },
       "proposed": {
         "price": 24750,
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 73078
@@ -11283,8 +11283,8 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T07:41:09+09:00",
-      "applied_date": "2027-01-01"
+      "applied_at": "2027-01-02T07:39:24+09:00",
+      "applied_date": "2027-01-02"
     },
     {
       "code": "430",
@@ -11331,40 +11331,40 @@
       "id": "protein-flymil-choco-630",
       "name": "플라이밀 초코 고단백 쉐이크, 630g, 1개",
       "status": "applied",
-      "change_type": "price_down",
+      "change_type": "price_up",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
-      "confirmed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
+      "confirmed_date": "2027-01-02",
       "product_id": "7473190074",
       "match_method": "product_id",
       "current": {
-        "price": 25780,
-        "date": "2026-12-25",
-        "rocket": 1,
-        "soldout": 0,
-        "reviews": 5038
-      },
-      "proposed": {
         "price": 25530,
         "date": "2026-12-31",
         "rocket": 1,
         "soldout": 0,
         "reviews": 5038
       },
+      "proposed": {
+        "price": 44750,
+        "date": "2027-01-02",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 5038
+      },
       "observation": {
-        "price": 25530,
+        "price": 44750,
         "rocket": true,
         "soldout": null,
         "reviews": null,
         "productId": "7473190074",
         "productName": "플라이밀 초코 고단백 쉐이크"
       },
-      "price_diff": -250,
+      "price_diff": 19220,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2026-12-31T11:49:03+09:00",
-      "applied_date": "2026-12-31"
+      "applied_at": "2027-01-02T07:39:24+09:00",
+      "applied_date": "2027-01-02"
     },
     {
       "code": "433",
@@ -11451,22 +11451,22 @@
       "id": "waterwax-bullsone-hybrid-600",
       "name": "불스원 하이브리드 물왁스, 600ml, 1개",
       "status": "applied",
-      "change_type": "price_down",
+      "change_type": "unchanged",
       "verified": 2,
       "first_observed_date": "2027-01-01",
-      "confirmed_date": "2027-01-01",
+      "confirmed_date": "2027-01-02",
       "product_id": "209472308",
       "match_method": "product_id",
       "current": {
-        "price": 4250,
-        "date": "2026-12-31",
+        "price": 4060,
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 9976
       },
       "proposed": {
         "price": 4060,
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 9976
@@ -11479,12 +11479,12 @@
         "productId": "209472308",
         "productName": "불스원 하이브리드 물왁스"
       },
-      "price_diff": -190,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T16:02:26+09:00",
-      "applied_date": "2027-01-01"
+      "applied_at": "2027-01-02T07:39:24+09:00",
+      "applied_date": "2027-01-02"
     },
     {
       "code": "441",
@@ -11531,40 +11531,40 @@
       "id": "kickboard-mikou-kids-led",
       "name": "미코우 아동용 접이식 발광 킥보드, 쿨스토리, 1개",
       "status": "applied",
-      "change_type": "unchanged",
+      "change_type": "price_up",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
-      "confirmed_date": "2027-01-01",
+      "first_observed_date": "2027-01-01",
+      "confirmed_date": "2027-01-02",
       "product_id": "24092628",
       "match_method": "product_id",
       "current": {
-        "price": 31900,
-        "date": "2026-12-31",
-        "rocket": 1,
-        "soldout": 0,
-        "reviews": 5595
-      },
-      "proposed": {
         "price": 31900,
         "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 5595
       },
+      "proposed": {
+        "price": 39510,
+        "date": "2027-01-02",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 5595
+      },
       "observation": {
-        "price": 31900,
+        "price": 39510,
         "rocket": true,
         "soldout": null,
         "reviews": null,
         "productId": "24092628",
         "productName": "미코우 아동용 접이식 발광 킥보드"
       },
-      "price_diff": 0,
+      "price_diff": 7610,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T07:41:09+09:00",
-      "applied_date": "2027-01-01"
+      "applied_at": "2027-01-02T07:39:24+09:00",
+      "applied_date": "2027-01-02"
     },
     {
       "code": "443",
@@ -11611,22 +11611,22 @@
       "id": "waterproofpouch-sinji-ipx8-black",
       "name": "신지모루 IPX8 다용도 수납 에어쿠션 스마트폰 방수팩, 블랙, 1개",
       "status": "applied",
-      "change_type": "updated_other",
+      "change_type": "unchanged",
       "verified": 2,
       "first_observed_date": "2027-01-01",
-      "confirmed_date": "2027-01-01",
+      "confirmed_date": "2027-01-02",
       "product_id": "7330566805",
       "match_method": "product_id",
       "current": {
         "price": 15900,
-        "date": "2026-12-31",
-        "rocket": 0,
+        "date": "2027-01-01",
+        "rocket": 1,
         "soldout": 0,
         "reviews": 3110
       },
       "proposed": {
         "price": 15900,
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 3110
@@ -11643,8 +11643,8 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T16:02:26+09:00",
-      "applied_date": "2027-01-01"
+      "applied_at": "2027-01-02T07:39:24+09:00",
+      "applied_date": "2027-01-02"
     },
     {
       "code": "447",
@@ -11693,20 +11693,20 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
-      "confirmed_date": "2027-01-01",
+      "first_observed_date": "2027-01-01",
+      "confirmed_date": "2027-01-02",
       "product_id": "6036627254",
       "match_method": "product_id",
       "current": {
         "price": 8200,
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 11147
       },
       "proposed": {
         "price": 8200,
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 11147
@@ -11723,8 +11723,8 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T07:41:09+09:00",
-      "applied_date": "2027-01-01"
+      "applied_at": "2027-01-02T07:39:24+09:00",
+      "applied_date": "2027-01-02"
     },
     {
       "code": "453",
@@ -11891,40 +11891,40 @@
       "id": "lintremover-deluce-sflt303",
       "name": "델루체 보풀제거기, 화이트, SF-LT303",
       "status": "applied",
-      "change_type": "unchanged",
+      "change_type": "price_down",
       "verified": 2,
       "first_observed_date": "2027-01-01",
-      "confirmed_date": "2027-01-01",
+      "confirmed_date": "2027-01-02",
       "product_id": "6398027106",
       "match_method": "product_id",
       "current": {
-        "price": 11400,
-        "date": "2026-12-31",
-        "rocket": 1,
-        "soldout": 0,
-        "reviews": 12349
-      },
-      "proposed": {
         "price": 11400,
         "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 12349
       },
+      "proposed": {
+        "price": 10900,
+        "date": "2027-01-02",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 12349
+      },
       "observation": {
-        "price": 11400,
+        "price": 10900,
         "rocket": true,
         "soldout": null,
         "reviews": null,
         "productId": "6398027106",
-        "productName": "델루체 보풀제거기, 화이트, SF-LT303"
+        "productName": "델루체 보풀제거기"
       },
-      "price_diff": 0,
+      "price_diff": -500,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T16:02:26+09:00",
-      "applied_date": "2027-01-01"
+      "applied_at": "2027-01-02T07:39:24+09:00",
+      "applied_date": "2027-01-02"
     },
     {
       "code": "462",
@@ -11973,20 +11973,20 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
-      "confirmed_date": "2027-01-01",
+      "first_observed_date": "2027-01-01",
+      "confirmed_date": "2027-01-02",
       "product_id": "6100213284",
       "match_method": "product_id",
       "current": {
         "price": 38900,
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "rocket": 0,
         "soldout": 0,
         "reviews": 1554
       },
       "proposed": {
         "price": 38900,
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "rocket": 0,
         "soldout": 0,
         "reviews": 1554
@@ -12003,8 +12003,8 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T07:41:09+09:00",
-      "applied_date": "2027-01-01"
+      "applied_at": "2027-01-02T07:39:24+09:00",
+      "applied_date": "2027-01-02"
     },
     {
       "code": "464",
@@ -12813,8 +12813,8 @@
       "status": "held_review_required",
       "change_type": "price_down",
       "verified": 2,
-      "first_observed_date": "2027-01-01",
-      "confirmed_date": "2027-01-01",
+      "first_observed_date": "2027-01-02",
+      "confirmed_date": "2027-01-02",
       "product_id": "7912980214",
       "match_method": "product_id",
       "current": {
@@ -12826,7 +12826,7 @@
       },
       "proposed": {
         "price": 29380,
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 59931
@@ -12931,40 +12931,40 @@
       "id": "whistle-everlast-electronic",
       "name": "에버라스트 전자 휘슬, 오렌지, 1개",
       "status": "applied",
-      "change_type": "price_up",
+      "change_type": "price_down",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
-      "confirmed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
+      "confirmed_date": "2027-01-02",
       "product_id": "8520334132",
       "match_method": "product_id",
       "current": {
-        "price": 19090,
-        "date": "2026-12-25",
-        "rocket": 1,
-        "soldout": 0,
-        "reviews": 2582
-      },
-      "proposed": {
         "price": 20340,
         "date": "2026-12-31",
         "rocket": 1,
         "soldout": 0,
         "reviews": 2582
       },
+      "proposed": {
+        "price": 19710,
+        "date": "2027-01-02",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 2582
+      },
       "observation": {
-        "price": 20340,
+        "price": 19710,
         "rocket": true,
         "soldout": null,
         "reviews": null,
         "productId": "8520334132",
         "productName": "에버라스트 전자 휘슬"
       },
-      "price_diff": 1250,
+      "price_diff": -630,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2026-12-31T11:49:03+09:00",
-      "applied_date": "2026-12-31"
+      "applied_at": "2027-01-02T07:39:24+09:00",
+      "applied_date": "2027-01-02"
     },
     {
       "code": "499",
@@ -13090,11 +13090,11 @@
       "code": "503",
       "id": "kickboard-21st-kids-blue",
       "name": "21st 뉴 컬러 페인팅 탈부착식 아동용 킥보드, 스카이블루, 1개",
-      "status": "held_review_required",
-      "change_type": "price_up",
+      "status": "applied",
+      "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2027-01-01",
-      "confirmed_date": "2027-01-01",
+      "first_observed_date": "2027-01-02",
+      "confirmed_date": "2027-01-02",
       "product_id": "4326521790",
       "match_method": "product_id",
       "current": {
@@ -13105,26 +13105,26 @@
         "reviews": 2090
       },
       "proposed": {
-        "price": 75500,
-        "date": "2027-01-01",
-        "rocket": 0,
+        "price": 33500,
+        "date": "2027-01-02",
+        "rocket": 1,
         "soldout": 0,
         "reviews": 2090
       },
       "observation": {
-        "price": 75500,
-        "rocket": false,
+        "price": 33500,
+        "rocket": true,
         "soldout": null,
         "reviews": null,
         "productId": "4326521790",
         "productName": "21st 뉴 컬러 페인팅 탈부착식 아동용 킥보드"
       },
-      "price_diff": 42000,
-      "reason": "가격 급변 가드: 33,500원 → 75,500원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
-      "reason_code": "price_jump",
-      "applied": false,
-      "applied_at": null,
-      "applied_date": null
+      "price_diff": 0,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2027-01-02T07:39:24+09:00",
+      "applied_date": "2027-01-02"
     },
     {
       "code": "504",
@@ -13171,22 +13171,22 @@
       "id": "keyboard-abko-k560-red",
       "name": "앱코 축교환 레인보우 무빙 LED 기계식 유선 일반형 키보드, 블랙, K560, 적축",
       "status": "applied",
-      "change_type": "price_down",
+      "change_type": "unchanged",
       "verified": 2,
       "first_observed_date": "2027-01-01",
-      "confirmed_date": "2027-01-01",
+      "confirmed_date": "2027-01-02",
       "product_id": "5065639056",
       "match_method": "product_id",
       "current": {
-        "price": 30900,
-        "date": "2026-12-31",
+        "price": 30230,
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 9943
       },
       "proposed": {
         "price": 30230,
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 9943
@@ -13199,12 +13199,12 @@
         "productId": "5065639056",
         "productName": "앱코 축교환 레인보우 무빙 LED 기계식 유선 일반형 키보드"
       },
-      "price_diff": -670,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T16:02:26+09:00",
-      "applied_date": "2027-01-01"
+      "applied_at": "2027-01-02T07:39:24+09:00",
+      "applied_date": "2027-01-02"
     },
     {
       "code": "508",
@@ -13291,22 +13291,22 @@
       "id": "earbuds-britz-tws7",
       "name": "브리츠 Storm TWS7 5.1 블루투스 이어폰 581013(이어폰) YJ701435(배터리 케이스) 블랙 6시간 방수가능, 581013(이어폰), YJ701435(배터리 케이스)",
       "status": "applied",
-      "change_type": "price_down",
+      "change_type": "unchanged",
       "verified": 2,
       "first_observed_date": "2027-01-01",
-      "confirmed_date": "2027-01-01",
+      "confirmed_date": "2027-01-02",
       "product_id": "6226749716",
       "match_method": "product_id",
       "current": {
-        "price": 32900,
-        "date": "2026-12-31",
+        "price": 30260,
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 4730
       },
       "proposed": {
         "price": 30260,
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 4730
@@ -13319,12 +13319,12 @@
         "productId": "6226749716",
         "productName": "브리츠 Storm TWS7 5.1 블루투스 이어폰, 581013(이어폰), YJ701435(배터리 케이스), 블랙, 6시간, 방수가능"
       },
-      "price_diff": -2640,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T16:02:26+09:00",
-      "applied_date": "2027-01-01"
+      "applied_at": "2027-01-02T07:39:24+09:00",
+      "applied_date": "2027-01-02"
     },
     {
       "code": "511",
@@ -13685,6 +13685,46 @@
       "applied": false,
       "applied_at": null,
       "applied_date": null
+    },
+    {
+      "code": "523",
+      "id": "candy-chupachups-mini-600",
+      "name": "츄파춥스 미니, 600g, 1개",
+      "status": "applied",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2027-01-02",
+      "confirmed_date": "2027-01-02",
+      "product_id": "746646",
+      "match_method": "product_id",
+      "current": {
+        "price": 8120,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 62836
+      },
+      "proposed": {
+        "price": 4860,
+        "date": "2027-01-02",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 62836
+      },
+      "observation": {
+        "price": 4860,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "746646",
+        "productName": "츄파춥스 미니 막대사탕"
+      },
+      "price_diff": -3260,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2027-01-02T07:39:24+09:00",
+      "applied_date": "2027-01-02"
     },
     {
       "code": "526",
@@ -16125,6 +16165,46 @@
       "applied": true,
       "applied_at": "2027-01-01T19:53:19+09:00",
       "applied_date": "2027-01-01"
+    },
+    {
+      "code": "811",
+      "id": "oven-mydear-3in1-multicooker-23l",
+      "name": "마이디어 3 in 1 멀티쿠커 광파오븐 화이트 23L 고객직접설치, MTO2300WH",
+      "status": "applied",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2027-01-02",
+      "confirmed_date": "2027-01-02",
+      "product_id": "7634815305",
+      "match_method": "product_id",
+      "current": {
+        "price": 134000,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 1518
+      },
+      "proposed": {
+        "price": 154000,
+        "date": "2027-01-02",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 1518
+      },
+      "observation": {
+        "price": 154000,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "7634815305",
+        "productName": "마이디어 3 in 1 멀티쿠커 광파오븐 화이트 23L 고객직접설치"
+      },
+      "price_diff": 20000,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2027-01-02T07:39:24+09:00",
+      "applied_date": "2027-01-02"
     },
     {
       "code": "812",

@@ -2,7 +2,7 @@
   "schema": "harupick.category",
   "version": 1,
   "site": "https://altteulmarket.github.io",
-  "updatedAt": "2027-01-01",
+  "updatedAt": "2027-01-02",
   "category": {
     "id": "sports",
     "label": "스포츠·홈트",
@@ -439,7 +439,7 @@
       "link": "https://link.coupang.com/a/jLagFnnKEL",
       "img": "img/yogamat-arif-nbr.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/yogamat-arif-nbr.jpg",
-      "updatedAt": "2027-01-01",
+      "updatedAt": "2027-01-02",
       "tags": [
         "빠른배송",
         "요가매트",
@@ -448,7 +448,7 @@
       ],
       "band": "low",
       "search": "아리프 NBR 요가매트 오션틸",
-      "meta": "리뷰 6,892개 · NBR · 오션틸 · 1개 · 빠른배송 · 1/1 기준",
+      "meta": "리뷰 6,892개 · NBR · 오션틸 · 1개 · 빠른배송 · 1/2 기준",
       "imgAlt": "아리프 NBR 요가매트 오션틸",
       "badges": [
         {
@@ -851,8 +851,8 @@
       "kind": "ad",
       "name": "에버라스트 전자 휘슬, 오렌지, 1개",
       "brand": "에버라스트",
-      "price": 20340,
-      "priceText": "20,340원",
+      "price": 19710,
+      "priceText": "19,710원",
       "unitPrice": "오렌지 · 1개",
       "reviews": 2582,
       "fit": "운동·레슨 현장에서 크게 울리는 전자 휘슬",
@@ -861,7 +861,7 @@
       "link": "https://link.coupang.com/a/jLcPrjI5ZI",
       "img": "img/whistle-everlast-electronic.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/whistle-everlast-electronic.jpg",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-02",
       "tags": [
         "빠른배송",
         "휘슬",
@@ -870,7 +870,7 @@
       ],
       "band": "low",
       "search": "에버라스트 전자 휘슬 오렌지 1개",
-      "meta": "리뷰 2,582개 · 오렌지 · 1개 · 빠른배송 · 12/31 기준",
+      "meta": "리뷰 2,582개 · 오렌지 · 1개 · 빠른배송 · 1/2 기준",
       "imgAlt": "에버라스트 전자 휘슬 오렌지",
       "badges": [
         {
