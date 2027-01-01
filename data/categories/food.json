@@ -14,9 +14,9 @@
       "무게·보관 — 생수 2L×24개는 약 48kg, 들기·보관 부담 확인.",
       "소비 속도 — 견과 100봉·유산균 200포를 매일 같은 페이스로 먹을 수 있는지."
     ],
-    "count": 117
+    "count": 115
   },
-  "count": 117,
+  "count": 115,
   "order": [
     "water-suksu",
     "rice-hetbahn",
@@ -132,9 +132,7 @@
     "apple-ugly-hwasagwa-3kg-2",
     "ottogi-xo-gyoja-shrimp-redcrab",
     "haepyo-soybean-oil",
-    "gomgom-baked-egg",
-    "cocacola-zero-unlabeled",
-    "gomgom-airfryer-mozzarella-pork-cutlet"
+    "gomgom-baked-egg"
   ],
   "items": [
     {
@@ -7135,132 +7133,6 @@
       "code": "1006",
       "productId": "1354181605",
       "itemId": "2382768229"
-    },
-    {
-      "id": "cocacola-zero-unlabeled",
-      "cat": "food",
-      "catLabel": "식품·생수·간편식",
-      "kind": "ad",
-      "name": "코카콜라 제로 무라벨",
-      "brand": "코카콜라",
-      "price": 22270,
-      "priceText": "22,270원",
-      "unitPrice": "",
-      "reviews": 0,
-      "fit": "라벨을 뗀 무라벨 코카콜라 제로",
-      "pros": "라벨이 없어 떼지 않고 분리수거할 수 있는 코카콜라 제로예요",
-      "con": "단점: 개수·용량 표기가 없어 1개당 가격을 가늠하기 어려움 · 패스: 일반 콜라를 찾으면",
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=6955197525&itemId=17771296119&vendorItemId=88377301303&traceid=V0-143-ca7e0c48531f0d73&pt=0&slot=1",
-      "img": "img/cocacola-zero-unlabeled.jpg",
-      "imgUrl": "https://altteulmarket.github.io/img/cocacola-zero-unlabeled.jpg",
-      "updatedAt": "2026-12-31",
-      "tags": [
-        "빠른배송",
-        "코카콜라",
-        "제로",
-        "무라벨",
-        "탄산음료"
-      ],
-      "band": "mid",
-      "search": "코카콜라 제로 무라벨",
-      "meta": "빠른배송 · 12/31 기준",
-      "imgAlt": "코카콜라 제로 무라벨",
-      "badges": [
-        {
-          "class": "ad-tag",
-          "text": "광고"
-        }
-      ],
-      "buttons": [
-        {
-          "class": "btn primary",
-          "text": "쿠팡에서 현재가 확인",
-          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=6955197525&itemId=17771296119&vendorItemId=88377301303&traceid=V0-143-ca7e0c48531f0d73&pt=0&slot=1",
-          "rel": "sponsored noopener noreferrer"
-        }
-      ],
-      "tagStyles": [
-        "tag blue",
-        "tag",
-        "tag",
-        "tag",
-        "tag"
-      ],
-      "priceClass": "",
-      "detailPage": false,
-      "passTags": [
-        "consumables"
-      ],
-      "situations": [
-        "studio",
-        "parents"
-      ],
-      "code": "1023",
-      "productId": "6955197525",
-      "itemId": "17771296119"
-    },
-    {
-      "id": "gomgom-airfryer-mozzarella-pork-cutlet",
-      "cat": "food",
-      "catLabel": "식품·생수·간편식",
-      "kind": "ad",
-      "name": "곰곰 에어프라이어 모짜렐라 등심 돈까스 (냉동)",
-      "brand": "곰곰",
-      "price": 8010,
-      "priceText": "8,010원",
-      "unitPrice": "",
-      "reviews": 0,
-      "fit": "에어프라이어로 데워 먹는 모짜렐라 등심 돈까스",
-      "pros": "에어프라이어에 데우기만 하면 모짜렐라 등심 돈까스 완성, 8,010원이에요",
-      "con": "단점: 중량 표기가 없어 100g당 가격을 가늠하기 어려움 · 패스: 직접 만든 돈까스를 찾으면",
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=1608824442&itemId=2747730297&vendorItemId=70737703209&traceid=V0-143-5e97f25f9f975070&pt=0&slot=6",
-      "img": "img/gomgom-airfryer-mozzarella-pork-cutlet.jpg",
-      "imgUrl": "https://altteulmarket.github.io/img/gomgom-airfryer-mozzarella-pork-cutlet.jpg",
-      "updatedAt": "2027-01-01",
-      "tags": [
-        "빠른배송",
-        "곰곰",
-        "돈까스",
-        "모짜렐라",
-        "에어프라이어"
-      ],
-      "band": "low",
-      "search": "곰곰 에어프라이어 모짜렐라 등심 돈까스 냉동",
-      "meta": "빠른배송 · 1/1 기준",
-      "imgAlt": "곰곰 에어프라이어 모짜렐라 등심 돈까스 (냉동)",
-      "badges": [
-        {
-          "class": "ad-tag",
-          "text": "광고"
-        }
-      ],
-      "buttons": [
-        {
-          "class": "btn primary",
-          "text": "쿠팡에서 현재가 확인",
-          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=1608824442&itemId=2747730297&vendorItemId=70737703209&traceid=V0-143-5e97f25f9f975070&pt=0&slot=6",
-          "rel": "sponsored noopener noreferrer"
-        }
-      ],
-      "tagStyles": [
-        "tag blue",
-        "tag",
-        "tag",
-        "tag",
-        "tag"
-      ],
-      "priceClass": "",
-      "detailPage": false,
-      "passTags": [
-        "consumables"
-      ],
-      "situations": [
-        "studio",
-        "parents"
-      ],
-      "code": "1024",
-      "productId": "1608824442",
-      "itemId": "2747730297"
     }
   ]
 }

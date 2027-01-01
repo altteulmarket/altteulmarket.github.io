@@ -14,9 +14,9 @@
       "책상 위 차지 공간 — 받침대 가로 폭과 키보드·마우스 자리, 장패드 크기 확인.",
       "낱개당 가격 — 제트스트림 40개, 보드마카 30개, 샤프펜슬 12개처럼 묶음의 1자루당 가격을 비교."
     ],
-    "count": 101
+    "count": 99
   },
-  "count": 101,
+  "count": 99,
   "order": [
     "monitorstand-hp",
     "ipad-a16",
@@ -116,9 +116,7 @@
     "label-bluemato-rect2-f-50",
     "calculator-casio-mx120b",
     "pencil-staedtler-925-25-07",
-    "oppbag-hyerimbongtu-400",
-    "wall-calendar-2027-large-495x71",
-    "peacekorea-coated-scissors"
+    "oppbag-hyerimbongtu-400"
   ],
   "items": [
     {
@@ -6058,132 +6056,6 @@
       "code": "986",
       "productId": "9328148830",
       "itemId": "27653304184"
-    },
-    {
-      "id": "wall-calendar-2027-large-495x71",
-      "cat": "desk_office",
-      "catLabel": "사무·문구·책상템",
-      "kind": "ad",
-      "name": "2027년 대형 벽걸이 달력 49.5x71cm 2절 숫자 카렌다 큰글자 캘린더",
-      "brand": "브랜드 미표기",
-      "price": 5790,
-      "priceText": "5,790원",
-      "unitPrice": "",
-      "reviews": 0,
-      "fit": "큰 숫자로 눈이 편한 2027년 대형 벽걸이 달력",
-      "pros": "큰 글자 숫자로 멀리서도 읽히는 49.5×71cm 벽걸이 달력, 5,790원이에요",
-      "con": "단점: 49.5x71cm 2절 크기라 걸 벽의 자리를 확인해야 함 · 패스: 탁상용 달력을 찾으면",
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=8320636512&itemId=24016227600&vendorItemId=91036846739&traceid=V0-113-1bcfa60268e42987&pt=0&slot=4",
-      "img": "img/wall-calendar-2027-large-495x71.jpg",
-      "imgUrl": "https://altteulmarket.github.io/img/wall-calendar-2027-large-495x71.jpg",
-      "updatedAt": "2026-12-31",
-      "tags": [
-        "빠른배송",
-        "2027년달력",
-        "벽걸이달력",
-        "대형달력",
-        "큰글자"
-      ],
-      "band": "low",
-      "search": "2027년 대형 벽걸이 달력 49.5x71cm 2절 큰글자",
-      "meta": "빠른배송 · 12/31 기준",
-      "imgAlt": "2027년 대형 벽걸이 달력 49.5x71cm 2절 숫자 카렌다 큰글자 캘린더",
-      "badges": [
-        {
-          "class": "ad-tag",
-          "text": "광고"
-        }
-      ],
-      "buttons": [
-        {
-          "class": "btn primary",
-          "text": "쿠팡에서 현재가 확인",
-          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=8320636512&itemId=24016227600&vendorItemId=91036846739&traceid=V0-113-1bcfa60268e42987&pt=0&slot=4",
-          "rel": "sponsored noopener noreferrer"
-        }
-      ],
-      "tagStyles": [
-        "tag blue",
-        "tag",
-        "tag",
-        "tag",
-        "tag"
-      ],
-      "priceClass": "",
-      "detailPage": false,
-      "passTags": [
-        "space"
-      ],
-      "situations": [
-        "studio",
-        "desk"
-      ],
-      "code": "1029",
-      "productId": "8320636512",
-      "itemId": "24016227600"
-    },
-    {
-      "id": "peacekorea-coated-scissors",
-      "cat": "desk_office",
-      "catLabel": "사무·문구·책상템",
-      "kind": "ad",
-      "name": "피스코리아 평화 코팅 가위",
-      "brand": "피스코리아",
-      "price": 8960,
-      "priceText": "8,960원",
-      "unitPrice": "",
-      "reviews": 0,
-      "fit": "코팅 날로 오래 쓰는 피스코리아 평화 가위",
-      "pros": "코팅 날이라 오래 써도 날이 덜 상하는 가위, 8,960원이에요",
-      "con": "단점: 날 길이 표기가 없어 쓰임을 확인해야 함 · 패스: 대형 가위를 찾으면",
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=35317775&itemId=130942632&vendorItemId=3275028101&traceid=V0-113-57ca5481096146d6&pt=0&slot=40",
-      "img": "img/peacekorea-coated-scissors.jpg",
-      "imgUrl": "https://altteulmarket.github.io/img/peacekorea-coated-scissors.jpg",
-      "updatedAt": "2027-01-01",
-      "tags": [
-        "빠른배송",
-        "피스코리아",
-        "평화",
-        "가위",
-        "코팅가위"
-      ],
-      "band": "low",
-      "search": "피스코리아 평화 코팅 가위",
-      "meta": "빠른배송 · 1/1 기준",
-      "imgAlt": "피스코리아 평화 코팅 가위",
-      "badges": [
-        {
-          "class": "ad-tag",
-          "text": "광고"
-        }
-      ],
-      "buttons": [
-        {
-          "class": "btn primary",
-          "text": "쿠팡에서 현재가 확인",
-          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=35317775&itemId=130942632&vendorItemId=3275028101&traceid=V0-113-57ca5481096146d6&pt=0&slot=40",
-          "rel": "sponsored noopener noreferrer"
-        }
-      ],
-      "tagStyles": [
-        "tag blue",
-        "tag",
-        "tag",
-        "tag",
-        "tag"
-      ],
-      "priceClass": "",
-      "detailPage": false,
-      "passTags": [
-        "consumables"
-      ],
-      "situations": [
-        "desk",
-        "studio"
-      ],
-      "code": "1030",
-      "productId": "35317775",
-      "itemId": "130942632"
     }
   ]
 }

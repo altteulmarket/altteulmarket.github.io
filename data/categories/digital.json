@@ -14,9 +14,9 @@
       "책상 폭 차지 — 풀배열 키보드는 책상 폭을 많이 쓰고, 노트북 거치대는 360도 회전 여부.",
       "거치 후 사용성 — 눈높이 거치 시 노트북 자판 치기가 불편해지는지 따져 보세요."
     ],
-    "count": 76
+    "count": 74
   },
-  "count": 76,
+  "count": 74,
   "order": [
     "keyboard-aula",
     "laptopstand-jabatap",
@@ -91,9 +91,7 @@
     "lanadapter-nextu-next2200gu3",
     "usbhub-boco-4port-qg220",
     "logitech-g102ic-lightsync-mouse",
-    "tp-link-bluetooth-54-nano-usb-adapter",
-    "amsky-homecam-wifi-2k-360",
-    "mercusys-300mbps-wifi-router"
+    "tp-link-bluetooth-54-nano-usb-adapter"
   ],
   "items": [
     {
@@ -4504,130 +4502,6 @@
       "code": "1015",
       "productId": "9181600036",
       "itemId": "11261660591"
-    },
-    {
-      "id": "amsky-homecam-wifi-2k-360",
-      "cat": "digital",
-      "catLabel": "디지털·PC·주변기기",
-      "kind": "ad",
-      "name": "AMSKY 홈캠 가정용 cctv 카메라 실내용 WiFi 2K 초고화질 360도 회전",
-      "brand": "AMSKY",
-      "price": 29900,
-      "priceText": "29,900원",
-      "unitPrice": "",
-      "reviews": 0,
-      "fit": "360도로 돌아가는 실내용 WiFi 홈캠",
-      "pros": "360도로 돌아가는 2K 실내용 WiFi 홈캠, 2만원대로 집을 살펴요",
-      "con": "단점: WiFi가 닿는 자리에 놓아야 함 · 패스: 배터리형 무선 카메라를 찾으면",
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=9184169301&itemId=27089031486&vendorItemId=96433482019&traceid=V0-113-b8facd33e1bc7581&pt=0&slot=32",
-      "img": "img/amsky-homecam-wifi-2k-360.jpg",
-      "imgUrl": "https://altteulmarket.github.io/img/amsky-homecam-wifi-2k-360.jpg",
-      "updatedAt": "2027-01-01",
-      "tags": [
-        "빠른배송",
-        "AMSKY",
-        "홈캠",
-        "CCTV",
-        "2K"
-      ],
-      "band": "mid",
-      "search": "AMSKY 홈캠 가정용 cctv 카메라 실내 WiFi 2K 360도",
-      "meta": "빠른배송 · 1/1 기준",
-      "imgAlt": "AMSKY 홈캠 가정용 cctv 카메라 실내용 WiFi 2K 초고화질 360도 회전",
-      "badges": [
-        {
-          "class": "ad-tag",
-          "text": "광고"
-        }
-      ],
-      "buttons": [
-        {
-          "class": "btn primary",
-          "text": "쿠팡에서 현재가 확인",
-          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=9184169301&itemId=27089031486&vendorItemId=96433482019&traceid=V0-113-b8facd33e1bc7581&pt=0&slot=32",
-          "rel": "sponsored noopener noreferrer"
-        }
-      ],
-      "tagStyles": [
-        "tag blue",
-        "tag",
-        "tag",
-        "tag",
-        "tag"
-      ],
-      "priceClass": "",
-      "detailPage": false,
-      "passTags": [],
-      "situations": [
-        "studio",
-        "parents"
-      ],
-      "code": "1035",
-      "productId": "9184169301",
-      "itemId": "27089031486"
-    },
-    {
-      "id": "mercusys-300mbps-wifi-router",
-      "cat": "digital",
-      "catLabel": "디지털·PC·주변기기",
-      "kind": "ad",
-      "name": "머큐시스 300Mbps WiFi 공유기",
-      "brand": "머큐시스",
-      "price": 12900,
-      "priceText": "12,900원",
-      "unitPrice": "",
-      "reviews": 0,
-      "fit": "300Mbps 속도의 기본형 WiFi 공유기",
-      "pros": "300Mbps 기본형 WiFi 공유기, 12,900원이라 부담이 없어요",
-      "con": "단점: 300Mbps 급이라 기가 인터넷을 쓰면 속도를 다 못 씀 · 패스: 기가비트·WiFi 6 공유기를 찾으면",
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=5748928547&itemId=9701511776&vendorItemId=76985415854&traceid=V0-113-258a16b73b0961b8&pt=0&slot=44",
-      "img": "img/mercusys-300mbps-wifi-router.jpg",
-      "imgUrl": "https://altteulmarket.github.io/img/mercusys-300mbps-wifi-router.jpg",
-      "updatedAt": "2026-12-31",
-      "tags": [
-        "빠른배송",
-        "머큐시스",
-        "WiFi공유기",
-        "300Mbps",
-        "무선공유기"
-      ],
-      "band": "low",
-      "search": "머큐시스 300Mbps WiFi 공유기",
-      "meta": "빠른배송 · 12/31 기준",
-      "imgAlt": "머큐시스 300Mbps WiFi 공유기",
-      "badges": [
-        {
-          "class": "ad-tag",
-          "text": "광고"
-        }
-      ],
-      "buttons": [
-        {
-          "class": "btn primary",
-          "text": "쿠팡에서 현재가 확인",
-          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=5748928547&itemId=9701511776&vendorItemId=76985415854&traceid=V0-113-258a16b73b0961b8&pt=0&slot=44",
-          "rel": "sponsored noopener noreferrer"
-        }
-      ],
-      "tagStyles": [
-        "tag blue",
-        "tag",
-        "tag",
-        "tag",
-        "tag"
-      ],
-      "priceClass": "",
-      "detailPage": false,
-      "passTags": [
-        "space"
-      ],
-      "situations": [
-        "studio",
-        "desk"
-      ],
-      "code": "1036",
-      "productId": "5748928547",
-      "itemId": "9701511776"
     }
   ]
 }

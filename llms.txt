@@ -2,14 +2,14 @@
 
 > 생활용품 1,000종 이상의 가격과 단위가격(100ml당·100g당·1개당·10m당 등)을 한눈에 비교하는 한국어 가격표 사이트. 13개 카테고리 · 추천 비교 63쌍 · 꿀팁노트 11편.
 
-알뜰마켓 (Altteul Market) is a Korean price-reference catalog of 1,000+ household essentials (1,040 items as of 2026-12-31) across 13 categories. Each item shows a checked price plus a normalized unit price, and links out to the retailer (Coupang) for the current price. Prices were checked between 2026-12-25 and 2026-12-31 (KST, latest 2026-12-31) and can change at any time.
+알뜰마켓 (Altteul Market) is a Korean price-reference catalog of 1,000+ household essentials (1,020 items as of 2026-12-31) across 13 categories. Each item shows a checked price plus a normalized unit price, and links out to the retailer (Coupang) for the current price. Prices were checked between 2026-12-25 and 2026-12-31 (KST, latest 2026-12-31) and can change at any time.
 
 ## 핵심 사실 (Key facts)
 
 - 사이트 이름: 알뜰마켓 (Altteul Market)
 - 성격: 가격 비교·정보 제공 사이트. 직접 판매하지 않으며 모든 구매는 쿠팡에서 이뤄집니다.
 - 상품 수: 1,000종 이상 · 카테고리 13개 · 가격 범위 1,690원~682,290원 (빌드 2026-12-31)
-- 데이터 스펙(2026-12-31 빌드 기준): 총 1,040종 · 카테고리 13개(욕실·수납·인테리어 121, 생필품·청소·세탁 118, 식품·생수·간편식 117, 주방·조리·식기 113, 사무·문구·책상템 101, 생활·계절가전 82, 뷰티·헤어·바디 81, 디지털·PC·주변기기 76, 반려동물 64, 차량·캠핑·아웃도어 59, 패션·잡화 37, 스포츠·홈트 38, 건강·영양제·마사지 33) · 가격 확인일 2026-12-25~2026-12-31 · 추천 비교 63쌍(일시품절로 2쌍 제외) · 꿀팁노트 11편
+- 데이터 스펙(2026-12-31 빌드 기준): 총 1,020종 · 카테고리 13개(욕실·수납·인테리어 119, 생필품·청소·세탁 116, 식품·생수·간편식 115, 주방·조리·식기 111, 사무·문구·책상템 99, 생활·계절가전 80, 뷰티·헤어·바디 79, 디지털·PC·주변기기 74, 반려동물 63, 차량·캠핑·아웃도어 58, 패션·잡화 37, 스포츠·홈트 37, 건강·영양제·마사지 32) · 가격 확인일 2026-12-25~2026-12-31 · 추천 비교 63쌍(일시품절로 2쌍 제외) · 꿀팁노트 11편
 - 가격 확인일: 2026-12-25~2026-12-31 (상품별 확인일 표시, 최신 2026-12-31) — 12-25 567종 · 12-26 182종 · 12-27 72종 · 12-30 79종 · 12-31 140종
 - 상태 표시: 일시품절 5종 · 사진 준비 중 1종(대체 이미지) · 빠른배송 표시 980종
 - 콘텐츠: 추천 비교 63쌍 · 꿀팁노트 11편(한국소비자원 비교공감 발표 정리 5편 포함)
@@ -34,19 +34,19 @@
 
 ## 카테고리 (13)
 
-- [욕실·수납·인테리어 (121종)](https://altteulmarket.github.io/?cat=living_interior): 디퓨저, 호텔수건, 방수 매트리스커버, 바지걸이, 렌즈 세정액
-- [생필품·청소·세탁 (118종)](https://altteulmarket.github.io/?cat=daily_clean): 화장지, 키친타월, 섬유유연제, 세탁세제, 핸드솝, 배수구 세정제
-- [식품·생수·간편식 (117종)](https://altteulmarket.github.io/?cat=food): 우유, 즉석밥, 라면, 보리차, 생수, 방울토마토
-- [주방·조리·식기 (113종)](https://altteulmarket.github.io/?cat=kitchen): 주방세제, 캡슐커피, 텀블러, 프라이팬, 전자레인지, 도마
-- [사무·문구·책상템 (101종)](https://altteulmarket.github.io/?cat=desk_office): 볼펜, 무선마우스, 모니터암, 데스크 매트, 책상 정리함, 복사용지
-- [생활·계절가전 (82종)](https://altteulmarket.github.io/?cat=appliance): 전기요, 전기장판, 가습기, 핫팩, 온풍기, 멀티탭
-- [뷰티·헤어·바디 (81종)](https://altteulmarket.github.io/?cat=beauty): 염색제, 샴푸, 핸드워시, 클렌징오일, 컨디셔너, 립밤
-- [디지털·PC·주변기기 (76종)](https://altteulmarket.github.io/?cat=digital): C타입 케이블, 강화유리 액정보호필름, 무선 키보드, 멀티탭, 외장하드, 무선마우스
-- [반려동물 (64종)](https://altteulmarket.github.io/?cat=pet): 배변패드, 강아지 기능성 사료, 고양이 기능성 사료, 고양이 간식, 강아지 간식
-- [차량·캠핑·아웃도어 (59종)](https://altteulmarket.github.io/?cat=outdoor): 와이퍼, 자동차 에어컨필터, 캠핑의자, 장작, 차량용 디퓨저, 캠핑 랜턴
+- [욕실·수납·인테리어 (119종)](https://altteulmarket.github.io/?cat=living_interior): 디퓨저, 호텔수건, 방수 매트리스커버, 바지걸이, 렌즈 세정액
+- [생필품·청소·세탁 (116종)](https://altteulmarket.github.io/?cat=daily_clean): 화장지, 키친타월, 섬유유연제, 세탁세제, 핸드솝, 배수구 세정제
+- [식품·생수·간편식 (115종)](https://altteulmarket.github.io/?cat=food): 우유, 즉석밥, 라면, 보리차, 생수, 방울토마토
+- [주방·조리·식기 (111종)](https://altteulmarket.github.io/?cat=kitchen): 주방세제, 캡슐커피, 텀블러, 프라이팬, 전자레인지, 도마
+- [사무·문구·책상템 (99종)](https://altteulmarket.github.io/?cat=desk_office): 볼펜, 무선마우스, 모니터암, 데스크 매트, 책상 정리함, 복사용지
+- [생활·계절가전 (80종)](https://altteulmarket.github.io/?cat=appliance): 전기요, 전기장판, 가습기, 핫팩, 온풍기, 멀티탭
+- [뷰티·헤어·바디 (79종)](https://altteulmarket.github.io/?cat=beauty): 염색제, 샴푸, 핸드워시, 클렌징오일, 컨디셔너, 립밤
+- [디지털·PC·주변기기 (74종)](https://altteulmarket.github.io/?cat=digital): C타입 케이블, 강화유리 액정보호필름, 무선 키보드, 멀티탭, 외장하드, 무선마우스
+- [반려동물 (63종)](https://altteulmarket.github.io/?cat=pet): 배변패드, 강아지 기능성 사료, 고양이 기능성 사료, 고양이 간식, 강아지 간식
+- [차량·캠핑·아웃도어 (58종)](https://altteulmarket.github.io/?cat=outdoor): 와이퍼, 자동차 에어컨필터, 캠핑의자, 장작, 차량용 디퓨저, 캠핑 랜턴
 - [패션·잡화 (37종)](https://altteulmarket.github.io/?cat=fashion): 양말, 신발깔창, 운동화, 우산, 넥워머, 발열내의, 방한장갑
-- [스포츠·홈트 (38종)](https://altteulmarket.github.io/?cat=sports): 요가매트, 라텍스밴드, 헬스장갑, 아령, 요가블럭, 배드민턴 라켓
-- [건강·영양제·마사지 (33종)](https://altteulmarket.github.io/?cat=health): 비타C, 마사지기, 파스, 보건용 마스크, 무릎보호대, 반창고
+- [스포츠·홈트 (37종)](https://altteulmarket.github.io/?cat=sports): 요가매트, 라텍스밴드, 헬스장갑, 아령, 요가블럭, 배드민턴 라켓
+- [건강·영양제·마사지 (32종)](https://altteulmarket.github.io/?cat=health): 비타C, 마사지기, 파스, 보건용 마스크, 무릎보호대, 반창고
 
 ## 꿀팁노트 (11)
 

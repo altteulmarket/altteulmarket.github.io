@@ -14,9 +14,9 @@
       "중량·단위가격 — 사료 1.2~5kg, 껌 60g×10개·1kg, 배변패드 50매×2의 1g·1매당 가격을 비교.",
       "기능·보관 — 뼈/관절·장건강 기능성 사료는 성분을, 간식 120개·24캔은 보관 공간을 확인."
     ],
-    "count": 64
+    "count": 63
   },
-  "count": 64,
+  "count": 63,
   "order": [
     "puppypad-tamsa-50x2",
     "catsnack-temptations-mixup-75x5",
@@ -80,8 +80,7 @@
     "catgum-harim-bobiyak-yanggaeng",
     "cattreat-goodbalance-hairball-12g-2",
     "drblank-dog-shampoo-baby-powder",
-    "tamsa-cat-tofu-litter-15mm",
-    "virbac-cet-toothpaste-chicken"
+    "tamsa-cat-tofu-litter-15mm"
   ],
   "items": [
     {
@@ -3984,69 +3983,6 @@
       "code": "1020",
       "productId": "7657506775",
       "itemId": "20391690814"
-    },
-    {
-      "id": "virbac-cet-toothpaste-chicken",
-      "cat": "pet",
-      "catLabel": "반려동물",
-      "kind": "ad",
-      "name": "버박 CET 치약 닭고기맛",
-      "brand": "버박",
-      "price": 19800,
-      "priceText": "19,800원",
-      "unitPrice": "",
-      "reviews": 0,
-      "fit": "닭고기맛으로 반려동물 양치를 돕는 치약",
-      "pros": "닭고기맛으로 반려동물 양치를 돕는 버박 CET 치약이에요",
-      "con": "단점: 용량 표기가 없어 100g당 가격을 가늠하기 어려움 · 패스: 덴탈껌을 찾으면",
-      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=1686971&itemId=7345638&vendorItemId=96116900849&traceid=V0-113-7560f3d79aa15ae0&pt=0&slot=10",
-      "img": "img/virbac-cet-toothpaste-chicken.jpg",
-      "imgUrl": "https://altteulmarket.github.io/img/virbac-cet-toothpaste-chicken.jpg",
-      "updatedAt": "2027-01-01",
-      "tags": [
-        "빠른배송",
-        "버박",
-        "CET치약",
-        "반려동물치약",
-        "닭고기맛"
-      ],
-      "band": "low",
-      "search": "버박 CET 치약 닭고기맛",
-      "meta": "빠른배송 · 1/1 기준",
-      "imgAlt": "버박 CET 치약 닭고기맛",
-      "badges": [
-        {
-          "class": "ad-tag",
-          "text": "광고"
-        }
-      ],
-      "buttons": [
-        {
-          "class": "btn primary",
-          "text": "쿠팡에서 현재가 확인",
-          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=1686971&itemId=7345638&vendorItemId=96116900849&traceid=V0-113-7560f3d79aa15ae0&pt=0&slot=10",
-          "rel": "sponsored noopener noreferrer"
-        }
-      ],
-      "tagStyles": [
-        "tag blue",
-        "tag",
-        "tag",
-        "tag",
-        "tag"
-      ],
-      "priceClass": "",
-      "detailPage": false,
-      "passTags": [
-        "consumables"
-      ],
-      "situations": [
-        "studio",
-        "parents"
-      ],
-      "code": "1037",
-      "productId": "1686971",
-      "itemId": "7345638"
     }
   ]
 }
