@@ -4,7 +4,7 @@
   "currency": "KRW",
   "site": "https://altteulmarket.github.io",
   "source": "index.html",
-  "updatedAt": "2027-01-01T14:02:28+09:00",
+  "updatedAt": "2027-01-01T16:02:26+09:00",
   "dates": [
     "2026-12-23",
     "2026-12-24",
@@ -6680,6 +6680,98 @@
       "detergent-acts-powergel-floral-14l": {
         "price": 26920,
         "reviews": 35451
+      },
+      "brita-maxtra-pro-pure-performance-3p": {
+        "price": 21900,
+        "reviews": 0
+      },
+      "keyboard-pleigo-kb10": {
+        "price": 8730,
+        "reviews": 3449
+      },
+      "bedpad-dejari-quilted": {
+        "price": 13900,
+        "reviews": 32679
+      },
+      "pillowcover-purey-zipper": {
+        "price": 9430,
+        "reviews": 22847
+      },
+      "fuel-bullsone-shot-extreme-500": {
+        "price": 26520,
+        "reviews": 9930
+      },
+      "hygrometer-novalliving-ml0758": {
+        "price": 16000,
+        "reviews": 5469
+      },
+      "bedpad-matila-fixedband-ivory": {
+        "price": 28400,
+        "reviews": 3930
+      },
+      "keyboardset-qsen-mk210": {
+        "price": 15730,
+        "reviews": 4679
+      },
+      "lintremover-philips-gc026": {
+        "price": 12900,
+        "reviews": 43598
+      },
+      "vacuum-catchwell-thc1000": {
+        "price": 35630,
+        "reviews": 14676
+      },
+      "blender-philips-hr2602": {
+        "price": 39060,
+        "reviews": 6705
+      },
+      "toothbrushsterilizer-hanssem-hs600": {
+        "price": 12800,
+        "reviews": 2176
+      },
+      "iron-shinil-sei-gy58a": {
+        "price": 37720,
+        "reviews": 1660
+      },
+      "yogamat-arif-nbr": {
+        "price": 14780,
+        "reviews": 6892
+      },
+      "waterwax-bullsone-hybrid-600": {
+        "price": 4060,
+        "reviews": 9976
+      },
+      "backpack-nike-brasilia-mini": {
+        "price": 38200,
+        "reviews": 3339
+      },
+      "waterproofpouch-sinji-ipx8-black": {
+        "price": 15900,
+        "reviews": 3110
+      },
+      "lintremover-deluce-sflt303": {
+        "price": 11400,
+        "reviews": 12349
+      },
+      "keyboard-abko-k560-red": {
+        "price": 30230,
+        "reviews": 9943
+      },
+      "earbuds-britz-tws7": {
+        "price": 30260,
+        "reviews": 4730
+      },
+      "toothbrush-bitvae-d2": {
+        "price": 38900,
+        "reviews": 1364
+      },
+      "toothbrushsterilizer-oa-purepro": {
+        "price": 19120,
+        "reviews": 1483
+      },
+      "dogfood-naturalcore-eco2-7": {
+        "price": 61930,
+        "reviews": 5084
       }
     }
   },
