@@ -3,8 +3,8 @@
   "updatedAt": "2027-01-02",
   "count": 469,
   "readyCount": 0,
-  "heldCount": 106,
-  "appliedCount": 363,
+  "heldCount": 105,
+  "appliedCount": 364,
   "proposals": [
     {
       "code": "001",
@@ -2451,22 +2451,22 @@
       "id": "fryingpan-locknlock-hardlight-30",
       "name": "락앤락 하드앤라이트 프라이팬, 30cm, 1개",
       "status": "applied",
-      "change_type": "price_down",
+      "change_type": "unchanged",
       "verified": 2,
       "first_observed_date": "2027-01-01",
-      "confirmed_date": "2027-01-01",
+      "confirmed_date": "2027-01-02",
       "product_id": "5428206617",
       "match_method": "product_id",
       "current": {
-        "price": 25070,
-        "date": "2026-12-27",
+        "price": 23630,
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 44287
       },
       "proposed": {
         "price": 23630,
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 44287
@@ -2479,12 +2479,12 @@
         "productId": "5428206617",
         "productName": "락앤락 하드앤라이트 프라이팬"
       },
-      "price_diff": -1440,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T14:02:28+09:00",
-      "applied_date": "2027-01-01"
+      "applied_at": "2027-01-02T05:42:24+09:00",
+      "applied_date": "2027-01-02"
     },
     {
       "code": "128",
@@ -2531,22 +2531,22 @@
       "id": "wok-kitchenart-induction-28",
       "name": "키친아트 인덕션 꼬뜨 실버 궁중팬, 28cm, 1개",
       "status": "applied",
-      "change_type": "price_up",
+      "change_type": "unchanged",
       "verified": 2,
       "first_observed_date": "2027-01-01",
-      "confirmed_date": "2027-01-01",
+      "confirmed_date": "2027-01-02",
       "product_id": "1505689780",
       "match_method": "product_id",
       "current": {
-        "price": 13400,
-        "date": "2026-12-27",
+        "price": 18750,
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 4420
       },
       "proposed": {
         "price": 18750,
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 4420
@@ -2557,14 +2557,14 @@
         "soldout": null,
         "reviews": null,
         "productId": "1505689780",
-        "productName": "키친아트 인덕션 꼬뜨 실버 궁중팬"
+        "productName": "키친아트 인덕션 꼬뜨 실버 궁중팬, 28cm, 1개"
       },
-      "price_diff": 5350,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T14:02:28+09:00",
-      "applied_date": "2027-01-01"
+      "applied_at": "2027-01-02T05:42:24+09:00",
+      "applied_date": "2027-01-02"
     },
     {
       "code": "130",
@@ -2854,37 +2854,37 @@
       "change_type": "price_down",
       "verified": 2,
       "first_observed_date": "2027-01-01",
-      "confirmed_date": "2027-01-01",
+      "confirmed_date": "2027-01-02",
       "product_id": "8438884995",
       "match_method": "product_id",
       "current": {
-        "price": 68980,
-        "date": "2026-12-27",
-        "rocket": 1,
-        "soldout": 0,
-        "reviews": 1121
-      },
-      "proposed": {
         "price": 68830,
         "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 1121
       },
+      "proposed": {
+        "price": 68820,
+        "date": "2027-01-02",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 1121
+      },
       "observation": {
-        "price": 68830,
+        "price": 68820,
         "rocket": true,
         "soldout": null,
         "reviews": null,
         "productId": "8438884995",
         "productName": "루메나 온풍기 WARMER POT PRO"
       },
-      "price_diff": -150,
+      "price_diff": -10,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T14:02:28+09:00",
-      "applied_date": "2027-01-01"
+      "applied_at": "2027-01-02T05:42:24+09:00",
+      "applied_date": "2027-01-02"
     },
     {
       "code": "138",
@@ -4570,11 +4570,11 @@
       "code": "188",
       "id": "moldspray-homestar-750",
       "name": "홈스타 뿌리는 곰팡이 싹 후로랄향 세정제, 750ml, 1개",
-      "status": "held_review_required",
+      "status": "applied",
       "change_type": "price_up",
       "verified": 2,
       "first_observed_date": "2027-01-01",
-      "confirmed_date": "2027-01-01",
+      "confirmed_date": "2027-01-02",
       "product_id": "106486626",
       "match_method": "product_id",
       "current": {
@@ -4585,26 +4585,26 @@
         "reviews": 68497
       },
       "proposed": {
-        "price": 22500,
-        "date": "2027-01-01",
+        "price": 4950,
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 68497
       },
       "observation": {
-        "price": 22500,
+        "price": 4950,
         "rocket": true,
         "soldout": null,
         "reviews": null,
         "productId": "106486626",
         "productName": "홈스타 뿌리는 곰팡이 싹 후로랄향 세정제"
       },
-      "price_diff": 17860,
-      "reason": "가격 급변 가드: 4,640원 → 22,500원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
-      "reason_code": "price_jump",
-      "applied": false,
-      "applied_at": null,
-      "applied_date": null
+      "price_diff": 310,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2027-01-02T05:42:24+09:00",
+      "applied_date": "2027-01-02"
     },
     {
       "code": "189",
@@ -17771,22 +17771,22 @@
       "id": "labelprinter-bauato-sticopop",
       "name": "바우아토 스티코팝 멀티 라벨 네임스티커 무선 블루투스 미니 감열식 라벨 프린터, 화이트, 1개",
       "status": "applied",
-      "change_type": "price_up",
+      "change_type": "unchanged",
       "verified": 2,
       "first_observed_date": "2027-01-01",
-      "confirmed_date": "2027-01-01",
+      "confirmed_date": "2027-01-02",
       "product_id": "8973908721",
       "match_method": "product_id",
       "current": {
-        "price": 32000,
-        "date": "2026-12-26",
+        "price": 35000,
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 1983
       },
       "proposed": {
         "price": 35000,
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 1983
@@ -17799,12 +17799,12 @@
         "productId": "8973908721",
         "productName": "바우아토 스티코팝 멀티 라벨 네임스티커 무선 블루투스 미니 감열식 라벨 프린터"
       },
-      "price_diff": 3000,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T14:02:28+09:00",
-      "applied_date": "2027-01-01"
+      "applied_at": "2027-01-02T05:42:24+09:00",
+      "applied_date": "2027-01-02"
     },
     {
       "code": "938",
@@ -18293,38 +18293,38 @@
       "status": "applied",
       "change_type": "price_up",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
-      "confirmed_date": "2027-01-01",
+      "first_observed_date": "2027-01-01",
+      "confirmed_date": "2027-01-02",
       "product_id": "8466580836",
       "match_method": "product_id",
       "current": {
-        "price": 13410,
-        "date": "2026-12-26",
-        "rocket": 1,
-        "soldout": 0,
-        "reviews": 1738
-      },
-      "proposed": {
         "price": 14900,
         "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 1738
       },
+      "proposed": {
+        "price": 16900,
+        "date": "2027-01-02",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 1738
+      },
       "observation": {
-        "price": 14900,
+        "price": 16900,
         "rocket": true,
         "soldout": null,
         "reviews": null,
         "productId": "8466580836",
         "productName": "메이튼 자동차 운전석 코일 카매트"
       },
-      "price_diff": 1490,
+      "price_diff": 2000,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T05:43:30+09:00",
-      "applied_date": "2027-01-01"
+      "applied_at": "2027-01-02T05:42:24+09:00",
+      "applied_date": "2027-01-02"
     },
     {
       "code": "964",
@@ -18571,22 +18571,22 @@
       "id": "kettle-cuckoo-steel-ckc170tw",
       "name": "쿠쿠 스테인리스 전기주전자, CK-C170TW",
       "status": "applied",
-      "change_type": "price_up",
+      "change_type": "unchanged",
       "verified": 2,
       "first_observed_date": "2027-01-01",
-      "confirmed_date": "2027-01-01",
+      "confirmed_date": "2027-01-02",
       "product_id": "6612363209",
       "match_method": "product_id",
       "current": {
-        "price": 40900,
-        "date": "2026-12-26",
+        "price": 41330,
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 2028
       },
       "proposed": {
         "price": 41330,
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 2028
@@ -18599,12 +18599,12 @@
         "productId": "6612363209",
         "productName": "쿠쿠 스테인리스 전기주전자"
       },
-      "price_diff": 430,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T14:02:28+09:00",
-      "applied_date": "2027-01-01"
+      "applied_at": "2027-01-02T05:42:24+09:00",
+      "applied_date": "2027-01-02"
     },
     {
       "code": "984",

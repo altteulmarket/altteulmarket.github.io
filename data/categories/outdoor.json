@@ -2,7 +2,7 @@
   "schema": "harupick.category",
   "version": 1,
   "site": "https://altteulmarket.github.io",
-  "updatedAt": "2027-01-01",
+  "updatedAt": "2027-01-02",
   "category": {
     "id": "outdoor",
     "label": "차량·캠핑·아웃도어",
@@ -3453,8 +3453,8 @@
       "kind": "ad",
       "name": "메이튼 자동차 운전석 코일 카매트, 기아 스포티지NQ5 (21년7월~) 휘발유/디젤), 그레이",
       "brand": "메이튼",
-      "price": 14900,
-      "priceText": "14,900원",
+      "price": 16900,
+      "priceText": "16,900원",
       "unitPrice": "운전석 · 스포티지 NQ5 · 그레이",
       "reviews": 1738,
       "fit": "기아 스포티지 NQ5 운전석에 까는 코일 매트",
@@ -3463,7 +3463,7 @@
       "link": "https://link.coupang.com/a/jM2hvK8cge",
       "img": "img/carmat-maetun-coil-sportage-nq5.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/carmat-maetun-coil-sportage-nq5.jpg",
-      "updatedAt": "2027-01-01",
+      "updatedAt": "2027-01-02",
       "tags": [
         "빠른배송",
         "메이튼",
@@ -3473,7 +3473,7 @@
       ],
       "band": "low",
       "search": "메이튼 운전석 코일 카매트 스포티지NQ5",
-      "meta": "리뷰 1,738개 · 운전석 · 스포티지 NQ5 · 그레이 · 빠른배송 · 1/1 기준",
+      "meta": "리뷰 1,738개 · 운전석 · 스포티지 NQ5 · 그레이 · 빠른배송 · 1/2 기준",
       "imgAlt": "메이튼 스포티지NQ5 코일 카매트",
       "badges": [
         {

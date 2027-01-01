@@ -4,7 +4,7 @@
   "currency": "KRW",
   "site": "https://altteulmarket.github.io",
   "source": "index.html",
-  "updatedAt": "2027-01-02T03:39:49+09:00",
+  "updatedAt": "2027-01-02T05:42:24+09:00",
   "dates": [
     "2026-12-23",
     "2026-12-24",
@@ -6939,6 +6939,34 @@
       "duvet-matilla-dessert": {
         "price": 36000,
         "reviews": 5472
+      },
+      "fryingpan-locknlock-hardlight-30": {
+        "price": 23630,
+        "reviews": 44287
+      },
+      "wok-kitchenart-induction-28": {
+        "price": 18750,
+        "reviews": 4420
+      },
+      "heater-lumena-warmerpot-pro": {
+        "price": 68820,
+        "reviews": 1121
+      },
+      "moldspray-homestar-750": {
+        "price": 4950,
+        "reviews": 68497
+      },
+      "labelprinter-bauato-sticopop": {
+        "price": 35000,
+        "reviews": 1983
+      },
+      "carmat-maetun-coil-sportage-nq5": {
+        "price": 16900,
+        "reviews": 1738
+      },
+      "kettle-cuckoo-steel-ckc170tw": {
+        "price": 41330,
+        "reviews": 2028
       }
     }
   },
