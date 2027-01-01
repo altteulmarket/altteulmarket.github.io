@@ -1084,7 +1084,7 @@ def check_site(rep: Report, data: dict):
                      '고객센터 · 협업 문의', '오류·상품·제휴 제보',
                      'class="ft-arrow" aria-hidden="true">→</span>',
                      '알뜰마켓은 판매자가 아니에요', '배송·반품은 구매처(쿠팡 등) 고객센터로',
-                     '<div class="foot-end">', '© 2026 알뜰마켓 · 검증 상품 ',
+                     '<div class="foot-end">', '© 2027 알뜰마켓 · 검증 상품 ',
                      '전체 상품 한눈에', 'English', '中文', 'id="viewModeBtn"',
                      '쿠팡 파트너스·토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.',
                      '‘순수 정보’ 표시 글에는 제휴 링크가 없으며'):
@@ -1148,7 +1148,7 @@ def check_site(rep: Report, data: dict):
                   'href="https://www.youtube.com/@harupick_note"'):
         if _need not in index_text:
             rep.err(f"footer_copy: v26.13 channel copy/link missing in index.html: {_need}")
-    rep.ok("footer_copy: 공개 페이지 '익명 운영' 0 · 구버전 '리틀리 · 유튜브·블로그' 0 · 구 채널 문구 '리틀리 · 유튜브 쇼츠 · 스레드' 0 · '유튜브 · 블로그' 0 · 신 채널 문구 '유튜브 · 스레드' + Threads/YouTube 링크 · 중단 블로그 링크 0 · copyright '© 2026 알뜰마켓' (index/all/drops/p/guide/vs/en/zh)")
+    rep.ok("footer_copy: 공개 페이지 '익명 운영' 0 · 구버전 '리틀리 · 유튜브·블로그' 0 · 구 채널 문구 '리틀리 · 유튜브 쇼츠 · 스레드' 0 · '유튜브 · 블로그' 0 · 신 채널 문구 '유튜브 · 스레드' + Threads/YouTube 링크 · 중단 블로그 링크 0 · copyright '© 2027 알뜰마켓' (index/all/drops/p/guide/vs/en/zh)")
 
     # v26.2.1: '알뜰마켓이 처음이신가요?' — 초간단 3스텝 카드 온보딩 (열린 뒤에만 · 자동 팝업 0)
     for need in (

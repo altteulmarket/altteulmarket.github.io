@@ -958,11 +958,12 @@ html[data-tone="dark"][data-cardstyle="solid"] .card { box-shadow: 0 3px 10px rg
 .c-hit img { width: 100%; height: 100%; object-fit: contain; pointer-events: none; transition: transform 250ms ease; }
 .c-hit:focus-visible { outline: 3px solid var(--accent); outline-offset: -3px; }
 .c-tag {
-  position: absolute; top: 8px; left: 8px; z-index: 2; display: inline-flex; align-items: center; height: 24px; padding: 0 7px; border-radius: 7px;
-  background: var(--surface); border: 1px solid var(--line-strong); font-size: 12px; font-weight: 800; letter-spacing: 0.01em;
+  position: absolute; top: 10px; left: 10px; z-index: 2; display: inline-flex; align-items: center; height: 24px; padding: 0 8px; border-radius: 9px;
+  background: color-mix(in srgb, var(--surface) 94%, transparent); border: 1px solid var(--line-strong); font-size: 12px; font-weight: 800; letter-spacing: 0.01em;
   color: var(--ink); font-variant-numeric: tabular-nums; line-height: 1; pointer-events: none;
+  -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); box-shadow: 0 1px 3px rgba(20, 20, 19, .08);
 }
-.c-badge { position: absolute; top: 8px; right: 8px; z-index: 2; display: inline-flex; align-items: center; height: 24px; padding: 0 8px; border-radius: 7px; font-size: 12px; font-weight: 700; line-height: 1; letter-spacing: -0.01em; pointer-events: none; }
+.c-badge { position: absolute; top: 10px; right: 10px; z-index: 2; display: inline-flex; align-items: center; height: 24px; padding: 0 8px; border-radius: 9px; font-size: 12px; font-weight: 700; line-height: 1; letter-spacing: -0.01em; pointer-events: none; box-shadow: 0 1px 3px rgba(20, 20, 19, .08); }
 .c-badge.fast { background: var(--accent-soft); color: var(--accent-ink); }
 .c-badge.out { background: var(--ink); color: var(--bg); }
 .card.out .c-hit img { opacity: .42; }
@@ -1853,21 +1854,22 @@ html[data-tone="dark"] .pv-badge {
   border: 1px solid rgba(125,211,252,.32);
 }
 
-/* ④ 상단 카테고리 칩 바 — v3.7: 네이티브 가로 스크롤 + rAF 자동 흐름 (터치 스와이프 지원 · 양끝 24px 페이드)
-   · 자동 이동은 requestAnimationFrame 이 scrollLeft 를 천천히 밀어 줌 (half 폭에서 순환)
-   · touchstart/pointerdown/wheel/mouseenter/focusin 즉시 정지 → 손 뗀 뒤 2.5초 후 재개
-   · ‹ / › 는 실제 scrollLeft 기준 ±180px 부드러운 스크롤 */
-.chips-marquee { position: relative; display: flex; align-items: center; gap: 2px; margin: 0 -14px; padding: 0 8px; }
+/* ④ 상단 카테고리 칩 바 — v4.0.25: 자동 마키(무한 흐름) 제거 → 첫 칩 「전체」가 항상 맨 앞(scrollLeft 0)에서 시작
+   · 네이티브 가로 스크롤(터치 스와이프·휠) · 양끝은 16px 그라데이션 페이드 + 안쪽 여백(스크롤 패딩)이라
+     칩이 화살표 바로 밑에서 툭 잘리지 않고 부드럽게 사라지고, 쉬는 위치에서는 첫 칩·끝 칩이 온전히 보인다
+   · ‹ / › 는 실제 scrollLeft 기준 부드러운 스크롤, 끝에 닿으면 해당 화살표를 흐리게 비활성 */
+.chips-marquee { position: relative; display: flex; align-items: center; gap: 6px; margin: 0 -14px; padding: 0 8px; }
 #catChips {
-  flex: 1 1 auto; min-width: 0; display: block; overflow-x: auto; overflow-y: hidden; margin: 0; padding: 8px 0 2px;
-  scroll-snap-type: none; scrollbar-width: none; -ms-overflow-style: none; -webkit-overflow-scrolling: touch;
+  flex: 1 1 auto; min-width: 0; display: block; overflow-x: auto; overflow-y: hidden; margin: 0; padding: 8px 16px 2px;
+  scroll-snap-type: x proximity; scroll-padding-left: 16px; scroll-padding-right: 16px;
+  scrollbar-width: none; -ms-overflow-style: none; -webkit-overflow-scrolling: touch;
   overscroll-behavior-x: contain;
-  -webkit-mask-image: linear-gradient(to right, transparent, #000 24px, #000 calc(100% - 24px), transparent);
-  mask-image: linear-gradient(to right, transparent, #000 24px, #000 calc(100% - 24px), transparent);
+  -webkit-mask-image: linear-gradient(to right, transparent 0, #000 16px, #000 calc(100% - 16px), transparent 100%);
+  mask-image: linear-gradient(to right, transparent 0, #000 16px, #000 calc(100% - 16px), transparent 100%);
 }
 #catChips::-webkit-scrollbar { display: none; }
 #catChips .chips-track { display: flex; width: max-content; }
-#catChips .chips-set { flex: none; display: flex; gap: 6px; padding-right: 6px; }
+#catChips .chips-set { flex: none; display: flex; gap: 6px; }
 #catChips.is-fit .chips-dup { display: none; }
 /* 좌우 화살표 — 은은한 왕복 너지(1.6s) · 32px 원형 pill + 44px 터치 영역 */
 .chips-arrow {
@@ -1879,12 +1881,13 @@ html[data-tone="dark"] .pv-badge {
   color: var(--ink); font-size: 20px; font-weight: 800; line-height: 1;
   box-shadow: 0 2px 8px rgba(20, 20, 19, .12);
   animation: chipArrowL 1.6s ease-in-out infinite;
-  transition: background-color 150ms ease, scale 120ms ease;
+  transition: background-color 150ms ease, scale 120ms ease, opacity 150ms ease;
 }
 .chips-arrow.right { animation-name: chipArrowR; }
 .chips-arrow::after { content: ""; position: absolute; inset: -6px; border-radius: 999px; }
 .chips-arrow:active { scale: .92; }
 .chips-arrow:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.chips-arrow:disabled, .chips-arrow.is-edge { opacity: .32; animation: none; box-shadow: none; }
 @keyframes chipArrowL { 0%, 100% { transform: translateX(0); } 50% { transform: translateX(-2px); } }
 @keyframes chipArrowR { 0%, 100% { transform: translateX(0); } 50% { transform: translateX(2px); } }
 @media (min-width: 700px) { .chips-marquee { margin: 0; } }
@@ -1947,11 +1950,12 @@ html[data-tone="dark"] .pv-badge {
 
 /* 카드 · 검색 행 · 상세 ♡ 토글 (포인트 컬러 채움 + pop) */
 .c-wish {
-  position: absolute; right: 8px; bottom: 8px; z-index: 3;
+  position: absolute; right: 10px; bottom: 10px; z-index: 3;
   width: 40px; height: 40px; border-radius: 50%;
   display: inline-flex; align-items: center; justify-content: center;
-  background: var(--surface); border: 1px solid var(--line-strong); color: var(--ink);
-  box-shadow: 0 2px 8px rgba(20, 20, 19, .16);
+  background: color-mix(in srgb, var(--surface) 94%, transparent); border: 1px solid var(--line-strong); color: var(--ink);
+  -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
+  box-shadow: 0 2px 10px rgba(20, 20, 19, .14);
   transition: transform 100ms ease, color 150ms ease, border-color 150ms ease, background-color 150ms ease;
 }
 .c-wish .heart-ic { width: 21px; height: 21px; }
@@ -2165,10 +2169,21 @@ html[data-tone="dark"] .ttabs.is-stuck { box-shadow: 0 6px 14px -10px rgba(0, 0,
 .ttab.on { background: var(--ink); border-color: var(--ink); color: var(--bg); font-weight: 800; }
 html[data-font="lg"] .ttab { height: 40px; padding: 0 16px; font-size: 14.5px; }
 
-/* 최상급 TOP 10 카드 — 2열(모바일) / 4열(PC) · 모든 카드 하단선 수평 정렬 */
+/* 최상급 TOP 10 카드 — v4.0.25: 모바일 2열×5행 그대로 · 900px+ 5열×2행(10개가 빈칸 없이 딱 맞음) · 모든 카드 하단선 수평 정렬
+   (3열은 10번째 카드가 홀로 남아 오른쪽 절반이 비어 보여 폐기 · 4열은 4+4+2로 두 칸이 빈칸이었음) */
 html .grid.top-mode { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; max-width: none; margin: 0; }
-@media (min-width: 700px) { html .grid.top-mode { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; } }
-@media (min-width: 1060px) { html .grid.top-mode { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; } }
+@media (min-width: 900px) { html .grid.top-mode { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 14px; } }
+@media (min-width: 1060px) { html .grid.top-mode { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 18px; } }
+/* 5열(900~1059px)에서는 카드 폭이 모바일 2열과 비슷해지므로 하단 CTA 행을 모바일 크기로 되돌려 '후기 + 현재가 보기'가 잘리지 않게 */
+@media (min-width: 900px) and (max-width: 1059px) {
+  html[data-font="base"] .grid.top-mode .t-buy { height: 34px; padding: 0 10px; font-size: 12px; }
+  html[data-font="base"] .grid.top-mode .t-rev { font-size: 11px; }
+  html .grid.top-mode .t-name { font-size: var(--f-title); }
+  html .grid.top-mode .t-price { font-size: calc(var(--f-price) + 1px); }
+  html .grid.top-mode .t-rank { height: 26px; padding: 0 9px; }
+  html .grid.top-mode .t-rank b { font-size: 14px; }
+  html .grid.top-mode .t-code { height: 23px; padding: 0 8px; font-size: 11.5px; }
+}
 html[data-layout="gallery"] .t-card { display: flex; flex-direction: column; }
 .t-card { position: relative; display: flex; flex-direction: column; min-width: 0; padding: 8px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-card); overflow: hidden; text-align: left; color: var(--ink); transition: transform 140ms ease, border-color 140ms ease, box-shadow 200ms var(--ease); }
 html[data-cardstyle="line"] .t-card { border-color: var(--line); box-shadow: none; }
@@ -2183,8 +2198,8 @@ html[data-tone="dark"][data-cardstyle="solid"] .t-card { box-shadow: 0 3px 10px 
 .t-hit img { width: 100%; height: 100%; object-fit: contain; pointer-events: none; transition: transform 250ms ease; }
 .t-hit:focus-visible { outline: 3px solid var(--accent); outline-offset: -3px; }
 @media (hover: hover) and (min-width: 700px) { .t-card:hover .t-hit img { transform: scale(1.04); } }
-.t-code { position: absolute; top: 8px; left: 8px; z-index: 2; display: inline-flex; align-items: center; height: 23px; padding: 0 8px; border-radius: 8px; background: var(--surface); border: 1px solid var(--line-strong); color: var(--ink); font-size: 11.5px; font-weight: 800; letter-spacing: 0.01em; line-height: 1; pointer-events: none; font-variant-numeric: tabular-nums; }
-.t-rank { position: absolute; left: 8px; bottom: 8px; z-index: 2; display: inline-flex; align-items: center; gap: 3px; height: 26px; padding: 0 10px; border-radius: 9px; font-size: 12px; font-weight: 800; letter-spacing: 0.01em; line-height: 1; pointer-events: none; font-variant-numeric: tabular-nums; box-shadow: 0 2px 8px rgba(20, 20, 19, .16); }
+.t-code { position: absolute; top: 10px; left: 10px; z-index: 2; display: inline-flex; align-items: center; height: 23px; padding: 0 8px; border-radius: 9px; background: color-mix(in srgb, var(--surface) 94%, transparent); border: 1px solid var(--line-strong); color: var(--ink); font-size: 11.5px; font-weight: 800; letter-spacing: 0.01em; line-height: 1; pointer-events: none; font-variant-numeric: tabular-nums; -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); box-shadow: 0 1px 3px rgba(20, 20, 19, .08); }
+.t-rank { position: absolute; left: 10px; bottom: 10px; z-index: 2; display: inline-flex; align-items: center; gap: 3px; height: 26px; padding: 0 10px; border-radius: 9px; font-size: 12px; font-weight: 800; letter-spacing: 0.01em; line-height: 1; pointer-events: none; font-variant-numeric: tabular-nums; box-shadow: 0 2px 8px rgba(20, 20, 19, .18); }
 .t-rank .t-rk { font-size: 9.5px; font-weight: 800; letter-spacing: 0.07em; opacity: .9; }
 .t-rank b { font-size: 14px; font-weight: 800; letter-spacing: -0.02em; }
 .t-rank.t-r1 { background: var(--accent); color: var(--on-accent); }
@@ -2326,9 +2341,11 @@ html[data-font="lg"] .ft-vm { font-size: 14px; }
 html[data-font="lg"] .ft-link { font-size: 15px; }
 html[data-font="lg"] .ft-disc { font-size: 13.5px; }
 @media (min-width: 760px) {
-  .ft-in { flex-direction: row; align-items: center; justify-content: space-between; gap: 28px; padding: 24px 24px 16px; }
-  .ft-main { flex: 1 1 auto; }
-  .ft-links { flex: none; display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 8px; }
+  /* v4.0.25 — 760~1102px에서 푸터가 옆으로 넘치거나(980px) 왼쪽 문구가 한 글자씩 세로로 찌그러지던(1024px) 문제 수정:
+     공간이 모자라면 링크 줄이 자기 줄로 내려가고, 좌우 문구는 최소 140px 폭을 지킨다 */
+  .ft-in { flex-direction: row; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 28px; padding: 24px 24px 16px; }
+  .ft-main { flex: 1 1 140px; min-width: 140px; }
+  .ft-links { flex: 0 1 auto; min-width: 0; max-width: 100%; margin-left: auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 8px; }
   .ft-link { flex: none; }
   .ft-link span { flex: none; }
   .ft-link .ft-arr { display: none; }
@@ -2691,7 +2708,7 @@ html[data-font="lg"] .drop-tag { font-size: 12px; height: 23px; }
     </div>
     <div class="ft-bottom">
       <div class="ft-bottom-in">
-        <span>© 2026 알뜰마켓</span>
+        <span>© 2027 알뜰마켓</span>
         <span>가격은 확인일 기준이며 변동될 수 있어요</span>
       </div>
       <!-- v4.0.17 — 해외 버전은 푸터 맨 밑 작은 텍스트 링크로 -->
@@ -3612,8 +3629,12 @@ window.hpTrack = window.hpTrack || function (name, params) {
   }
   function cardReviews(n) {
     n = Number(n) || 0;
-    /* v4.0.10 — 10만 이상은 정수 만 단위로 깔끔하게(90.1만 → 90만, 171만 그대로) */
-    if (n >= 100000) return Math.round(n / 10000) + '만';
+    /* v4.0.25 — 카드 후기 표기 통일: 1만 미만은 쉼표 숫자(9,983) · 1만 이상은 만 단위(8.4만·25만)
+       10만 이상은 소수점 없이 정수 만(25만·12만), 1만~10만 미만은 소수 한 자리(8.4만·6.0만) */
+    if (n >= 10000) {
+      var r = Math.round(n / 1000) / 10;
+      return r >= 10 ? Math.round(n / 10000) + '만' : r.toFixed(1) + '만';
+    }
     return fmt(n);
   }
   function mdOf(dateStr) {
@@ -5376,13 +5397,12 @@ window.hpTrack = window.hpTrack || function (name, params) {
 
   /* ---------- Render: category chips ---------- */
   function buildChips() {
-    /* v3.6 polish — 무한 마키: 동일 칩 세트 2벌(복제벌 aria-hidden · tabindex -1)을 트랙에 배치 */
+    /* v4.0.25 — 자동 마키 제거: 복제 세트 없이 한 벌만(첫 칩 「전체」가 항상 맨 앞) */
     var set = '<button type="button" class="chip on" data-cat="all" aria-pressed="true">전체<span class="n">' + fmt(PRODUCTS.length) + '</span></button>';
     set += CATS.map(function (c) {
       return '<button type="button" class="chip" data-cat="' + esc(c.id) + '" aria-pressed="false">' + esc(c.short || c.label) + '<span class="n">' + fmt(c.count) + '</span></button>';
     }).join('');
-    var clone = set.replace(/<button type="button"/g, '<button type="button" tabindex="-1"');
-    catChips.innerHTML = '<div class="chips-track"><div class="chips-set">' + set + '</div><div class="chips-set chips-dup" aria-hidden="true">' + clone + '</div></div>';
+    catChips.innerHTML = '<div class="chips-track"><div class="chips-set">' + set + '</div></div>';
   }
   function syncQuickPill() {
     if (!fQuick) return;
@@ -5948,7 +5968,7 @@ window.hpTrack = window.hpTrack || function (name, params) {
     if (t === 'compare') renderCompare();
     else if (t === 'guides') renderGuides();
     else renderProducts();
-    if (t === 'products') { chipsFitCheck(); chipsSchedule(); }
+    if (t === 'products') syncChipArrows();
     if (!skipScroll) window.scrollTo(0, 0);
     syncBnav();
     syncCatSheet();
@@ -6487,132 +6507,38 @@ window.hpTrack = window.hpTrack || function (name, params) {
     }
   });
 
-  /* v3.7 — 카테고리 칩 바: CSS transform 마키 → 네이티브 overflow-x:auto + rAF 자동 스크롤
-     · 38초/바퀴 속도로 scrollLeft 를 천천히 밀고, 첫 세트 폭(half)을 지나면 -half 로 순환(점프 없음)
-     · touchstart/pointerdown/wheel/mouseenter/focusin → 즉시 정지, 손 뗀 뒤 2.5초 후 재개 (hover/focus 유지 중이면 계속 정지)
-     · ‹ / › 화살표 = 실제 scrollLeft 기준 ±180px 부드러운 스크롤
-     · prefers-reduced-motion: 자동 스크롤 OFF (순수 터치/마우스 스크롤만) */
-  var CHIP_MARQ_SEC = 38;
-  var CHIP_RESUME_MS = 2500;
-  var CHIP_ARROW_PX = 180;
-  var chipsPaused = false, chipsHover = false, chipsFocus = false, chipsResumeT = null;
-  var chipsRaf = null, chipsLastTs = 0, chipsPos = null, chipsApplied = null;
+  /* v4.0.25 — 카테고리 칩 바: 자동 마키(무한 흐름) 제거 → 첫 칩 「전체」가 항상 맨 앞(scrollLeft 0)에서 시작하고
+     칩이 화살표 밑에서 툭 잘리지 않는다(양끝은 CSS 16px 그라데이션 페이드 + 스크롤 패딩).
+     · 터치 스와이프·휠 가로 스크롤은 네이티브 그대로
+     · ‹ / › 화살표 = 현재 보이는 폭의 60%씩 부드러운 스크롤, 끝에 닿으면 해당 화살표를 흐리게 비활성 */
   var chipsReduce = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
-  var chipsHoverMedia = window.matchMedia ? window.matchMedia('(hover: hover)') : null;
-  function chipsTrackEl() { return catChips.querySelector('.chips-track'); }
-  function chipsDupEl() { return catChips.querySelector('.chips-dup'); }
-  function chipsSetEl() { return catChips.querySelector('.chips-set:not(.chips-dup)'); }
-  function chipsHalfW() {
-    var e = chipsSetEl(); if (!e) return 0;
-    var r = e.getBoundingClientRect();
-    return r.width ? r.width : e.scrollWidth;
-  }
-  function chipsCanAuto() {
-    if (chipsReduce) return false;
-    var dup = chipsDupEl();
-    if (!dup || getComputedStyle(dup).display === 'none') return false;
-    return chipsHalfW() > catChips.clientWidth + 2;
-  }
-  function chipsFitCheck() {
-    var half = chipsHalfW();
-    var fit = !half || half <= catChips.clientWidth + 2;
-    catChips.classList.toggle('is-fit', fit);
-    return fit;
-  }
-  function chipsSchedule() {
-    if (chipsRaf) return;
-    if (chipsPaused || chipsHover || chipsFocus || document.hidden || !chipsCanAuto()) { chipsLastTs = 0; return; }
-    chipsRaf = requestAnimationFrame(chipsStep);
-  }
-  function chipsStep(ts) {
-    chipsRaf = null;
-    if (chipsPaused || chipsHover || chipsFocus || document.hidden || !chipsCanAuto()) { chipsLastTs = 0; return; }
-    if (!chipsLastTs) chipsLastTs = ts;
-    var dt = Math.min(80, Math.max(0, ts - chipsLastTs));
-    chipsLastTs = ts;
-    var half = chipsHalfW();
-    if (half > 0) {
-      /* scrollLeft 는 정수로 반올림되므로 내부 소수 위치(chipsPos)를 따로 누적해 정확한 속도를 유지 */
-      if (chipsPos === null || chipsApplied === null || Math.abs(catChips.scrollLeft - chipsApplied) > 1.5) chipsPos = catChips.scrollLeft;
-      var x = chipsPos + (half / CHIP_MARQ_SEC) * dt / 1000;
-      if (x >= half) x -= half;
-      if (x < 0) x += half;
-      chipsPos = x;
-      catChips.scrollLeft = x;
-      chipsApplied = catChips.scrollLeft;
-    }
-    chipsSchedule();
-  }
-  function chipsPause() {
-    chipsPaused = true;
-    catChips.classList.add('is-paused');
-    chipsLastTs = 0;
-    chipsPos = null; chipsApplied = null;
-    if (chipsRaf) { cancelAnimationFrame(chipsRaf); chipsRaf = null; }
-  }
-  function chipsResumeNow() {
-    if (chipsHover || chipsFocus) return;
-    chipsPaused = false;
-    catChips.classList.remove('is-paused');
-    chipsLastTs = 0;
-    chipsSchedule();
-  }
-  function chipsArmResume(ms) {
-    if (chipsResumeT) { clearTimeout(chipsResumeT); chipsResumeT = null; }
-    chipsResumeT = setTimeout(function () { chipsResumeT = null; chipsResumeNow(); }, ms == null ? CHIP_RESUME_MS : ms);
+  var chipArrowsRaf = 0;
+  function syncChipArrows() {
+    if (!catChips) return;
+    var max = Math.max(0, catChips.scrollWidth - catChips.clientWidth);
+    var atStart = catChips.scrollLeft <= 1;
+    var atEnd = catChips.scrollLeft >= max - 1;
+    if (chipsPrev) { chipsPrev.disabled = atStart; chipsPrev.classList.toggle('is-edge', atStart); }
+    if (chipsNext) { chipsNext.disabled = atEnd; chipsNext.classList.toggle('is-edge', atEnd); }
   }
   function chipArrowClick(dir) {
-    chipsPause();
-    var delta = dir * CHIP_ARROW_PX;
-    var half = chipsHalfW();
-    if (!chipsReduce && half > 0) {
-      if (delta < 0 && catChips.scrollLeft + delta < 0) catChips.scrollLeft += half;
-      else if (delta > 0 && catChips.scrollLeft + delta >= half) catChips.scrollLeft -= half;
-    }
+    var step = Math.max(180, Math.round(catChips.clientWidth * 0.6));
     var beh = chipsReduce ? 'auto' : 'smooth';
-    try { catChips.scrollBy({ left: delta, behavior: beh }); }
-    catch (e) { catChips.scrollLeft += delta; }
-    chipsArmResume();
-  }
-  function chipsInit() {
-    chipsFitCheck();
-    chipsSchedule();
+    try { catChips.scrollBy({ left: dir * step, behavior: beh }); }
+    catch (e) { catChips.scrollLeft += dir * step; }
   }
   if (chipsPrev) chipsPrev.addEventListener('click', function (e) { if (e.detail > 0) chipsPrev.blur(); chipArrowClick(-1); });
   if (chipsNext) chipsNext.addEventListener('click', function (e) { if (e.detail > 0) chipsNext.blur(); chipArrowClick(1); });
-  if (chipsMarquee) {
-    var chipsTouchDown = function () { chipsPause(); };
-    var chipsTouchUp = function () { chipsArmResume(); };
-    chipsMarquee.addEventListener('touchstart', chipsTouchDown, { passive: true });
-    chipsMarquee.addEventListener('touchend', chipsTouchUp, { passive: true });
-    chipsMarquee.addEventListener('touchcancel', chipsTouchUp, { passive: true });
-    chipsMarquee.addEventListener('pointerdown', chipsTouchDown, { passive: true });
-    chipsMarquee.addEventListener('pointerup', chipsTouchUp, { passive: true });
-    chipsMarquee.addEventListener('pointercancel', chipsTouchUp, { passive: true });
-    chipsMarquee.addEventListener('wheel', function () { chipsPause(); chipsArmResume(); }, { passive: true });
-    chipsMarquee.addEventListener('mouseenter', function () {
-      if (chipsHoverMedia && !chipsHoverMedia.matches) return;
-      chipsHover = true; chipsPause();
-    });
-    chipsMarquee.addEventListener('mouseleave', function () {
-      if (!chipsHover) return;
-      chipsHover = false; chipsArmResume();
-    });
-    chipsMarquee.addEventListener('focusin', function () { chipsFocus = true; chipsPause(); });
-    chipsMarquee.addEventListener('focusout', function () {
-      var to = null;
-      try { to = event && event.relatedTarget; } catch (e) {}
-      chipsFocus = false; chipsArmResume();
-    });
+  if (catChips) {
+    catChips.addEventListener('scroll', function () {
+      if (chipArrowsRaf) return;
+      chipArrowsRaf = requestAnimationFrame(function () { chipArrowsRaf = 0; syncChipArrows(); });
+    }, { passive: true });
   }
-  document.addEventListener('visibilitychange', function () {
-    if (document.hidden) { chipsPause(); }
-    else if (!chipsHover && !chipsFocus && !chipsResumeT) { chipsResumeNow(); }
-  });
   var chipsResizeT = null;
   window.addEventListener('resize', function () {
     if (chipsResizeT) clearTimeout(chipsResizeT);
-    chipsResizeT = setTimeout(function () { chipsResizeT = null; chipsFitCheck(); chipsSchedule(); }, 150);
+    chipsResizeT = setTimeout(function () { chipsResizeT = null; syncChipArrows(); }, 150);
   });
 
   sortSel.addEventListener('change', function () {
@@ -6959,7 +6885,7 @@ window.hpTrack = window.hpTrack || function (name, params) {
   syncQuickChips();
   syncPriceNote();
   setPalPreview(false);
-  chipsInit();
+  syncChipArrows();
   loadCoupangDeeplinks();
   /* v4.0.23 — 실관측 가격 추이(price-history.json)는 첫 화면을 그린 뒤 한가할 때 지연 로드 */
   if (window.requestIdleCallback) window.requestIdleCallback(function () { phLoad(); }, { timeout: 1800 });
