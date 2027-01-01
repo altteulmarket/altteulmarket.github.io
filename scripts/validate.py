@@ -3308,7 +3308,7 @@ def check_v252(rep: Report, data: dict):
     else:
         hp = json.loads(m.group(1).replace("\\u003c", "<"))
         pool = hp.get("pairs") or []
-        exp_pairs = len(builder.hero_pool(data))
+        exp_pairs = len(builder.hero_rotation_pool(data, ROOT))   # v27.2: 공개 /vs/ 페이지가 있는 쌍만 회전 풀
         if len(pool) != exp_pairs:
             rep.err(f"v252_verdict: expected {exp_pairs} pairs (found {len(pool)})")
         bad = [p.get("key") for p in pool if not (p.get("verdict") or "").strip() or len(p.get("verdict") or "") > 30
@@ -3395,7 +3395,7 @@ def check_v255(rep: Report, data: dict):
     else:
         hp = json.loads(m.group(1).replace("\\u003c", "<"))
         pool = hp.get("pairs") or []
-        exp_pairs = len(builder.hero_pool(data))
+        exp_pairs = len(builder.hero_rotation_pool(data, ROOT))   # v27.2: 공개 /vs/ 페이지가 있는 쌍만 회전 풀
         if len(pool) != exp_pairs:
             rep.err(f"v255_cons: expected {exp_pairs} hero pairs (found {len(pool)})")
         empty, same, norm_same = [], [], []
@@ -4212,6 +4212,46 @@ def check_v2613(rep: Report, data: dict):
            "/vs/ 404 0·65쌍·'맞대결 N / 65'·JSON-LD 65 · sitemap 144 · Threads 링크·'유튜브 · 스레드'")
 
 
+def check_vs_rollover_pool(rep: Report, data: dict):
+    """v27.2 — 오늘의 맞대결 회전 풀(hero_rotation_pool)이 공개 /vs/ 페이지가 실제로 있는 쌍만 담고,
+    오늘부터 365일 어느 날에도 dayNum % len(pool) 이 존재하는 /vs/{a}--{b}.html 을 가리키는지 전수 검증.
+    (회전 풀이 hero_pool(68쌍) 그대로이면 공개 페이지가 없는 12쌍이 뽑혀 /vs/ 오늘 카드 링크가 404 가 된다)"""
+    vidx_path = ROOT / "vs" / "index.html"
+    if not vidx_path.is_file():
+        rep.err("v272_vs_pool: /vs/index.html missing")
+        return
+    public = builder._vs_public_pair_keys(ROOT)
+    if not public:
+        rep.err("v272_vs_pool: no public /vs/ pair pages found")
+        return
+    pool = builder.hero_rotation_pool(data, ROOT)
+    if not pool:
+        rep.err("v272_vs_pool: rotation pool is empty")
+        return
+    n = len(pool)
+    outside = [f"{p['a']}--{p['b']}" for p in pool if f"{p['a']}--{p['b']}" not in public]
+    if outside:
+        rep.err(f"v272_vs_pool: rotation pool has {len(outside)} pair(s) without a public /vs/ page: {outside[:3]}")
+    start = builder.kst_today()["dayNum"]
+    broken = []
+    for off in range(365):
+        p = pool[(start + off) % n]
+        if not (ROOT / "vs" / f"{p['a']}--{p['b']}.html").is_file():
+            broken.append(f"{p['a']}--{p['b']} (day+{off})")
+    if broken:
+        rep.err(f"v272_vs_pool: {len(broken)}/365 days would link to a missing /vs/ page: {broken[:3]}")
+    vidx = vidx_path.read_text(encoding="utf-8")
+    m = builder.VS_TODAY_RE.search(vidx)
+    if not m:
+        rep.err("v272_vs_pool: /vs/ index #today section missing")
+    else:
+        dead = sorted({k for k in re.findall(r'href="/vs/([^"#]+?)\.html"', m.group(0)) if k not in public})
+        if dead:
+            rep.err(f"v272_vs_pool: /vs/ today card links to missing page(s): {dead[:3]}")
+    rep.ok(f"v27.2 오늘의 맞대결 롤오버 풀: 공개 /vs/ {len(public)}쌍 중 회전 풀 {n}쌍(hero_pool ∩ 공개 /vs/) · "
+           f"오늘~365일 시뮬레이션 깨진 링크 {len(broken)} · 회전 풀 공개 페이지 밖 {len(outside)} · /vs/ 오늘 카드 링크 실존 확인")
+
+
 def main() -> int:
     global _FAST, _BUILD_PROC, _SKIP_BUILD_CHECK
     _ap = argparse.ArgumentParser(description="알뜰마켓 정적 사이트 검증기")
@@ -4236,6 +4276,7 @@ def main() -> int:
             print(f"FAIL: cannot load data/products.json: {e}")
             return 1
         check_products(rep, data)
+        check_vs_rollover_pool(rep, data)   # v27.2: /vs/ 오늘의 맞대결 롤오버 회전 풀 전수 검증(v4 홈 모드에서도 실행)
         if rep.errors:
             print(f"FAIL: {len(rep.errors)} error(s)")
             for e in rep.errors:
@@ -4278,6 +4319,7 @@ def main() -> int:
     check_v268(rep, data)
     check_v269(rep, data)
     check_v2613(rep, data)
+    check_vs_rollover_pool(rep, data)
 
     if rep.errors:
         print(f"FAIL: {len(rep.errors)} error(s)")

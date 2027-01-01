@@ -2847,8 +2847,9 @@ def render_pc_history(root: Path) -> str:
             + f'      <p class="pc-collect" id="pcCollectNote">{esc_text(note)}</p>')
 
 
-def render_hero_blocks(html: str, data: dict) -> str:
-    pool = hero_pool(data)
+def render_hero_blocks(html: str, data: dict, root: Path) -> str:
+    # v27.2: 회전 풀은 공개 /vs/{a}--{b}.html 이 실제로 있는 쌍만(hero_rotation_pool) — 404 쌍이 오늘의 맞대결로 뽑히는 것 원천 차단
+    pool = hero_rotation_pool(data, root)
     info = kst_today()
     n = len(pool)
     # v26: 히어로 데이터 경량화 — 화면·검증에서 쓰지 않는 'lead' 필드는 payload 에서 뺀다
@@ -3264,7 +3265,8 @@ def compute_drops_page_updates(data: dict, root: Path) -> dict[Path, str]:
 
 
 # ---------------------------------------------------------------------------
-# v26.15: /vs/ '오늘의 맞대결' 오늘 카드 — 홈 히어로와 같은 쌍(hero_pool[dayNum % n])으로 통일
+# v26.15: /vs/ '오늘의 맞대결' 오늘 카드 — 홈 히어로와 같은 쌍(hero_rotation_pool[dayNum % n])으로 통일
+#   · v27.2: 회전 풀 = hero_pool ∩ 공개 /vs/ 페이지(hero_rotation_pool) — 공개 페이지가 없는 쌍이 뽑혀 404 가 되던 문제 제거
 #   · 이전에는 v26.13 정적 생성 시점의 쌍(65쌍 가운데 7번째)이 그대로 남아 홈과 다른 쌍을 '오늘'로 보여 줬다.
 # ---------------------------------------------------------------------------
 VS_TODAY_RE = re.compile(r'<section id="today" class="card" aria-labelledby="todayTitle">.*?</section>', re.S)
@@ -3279,6 +3281,22 @@ def _vs_public_pair_keys(root: Path) -> set[str]:
     if not vs_dir.is_dir():
         return set()
     return {p.name[:-5] for p in vs_dir.glob("*.html") if p.name != "index.html"}
+
+
+def hero_rotation_pool(data: dict, root: Path) -> list[dict]:
+    """v27.2: 오늘의 맞대결 회전 풀 — hero_pool(products.json 재계산) 가운데 실제 공개된
+    /vs/{a}--{b}.html 페이지가 있는 쌍만 남긴다.
+    hero_pool 은 데이터 변동으로 매일 다시 계산되는데(예: 68쌍) 공개 /vs/ 페이지는 고정
+    스냅샷(65쌍)이라, 공개 페이지가 없는 쌍이 dayNum % n 에 뽑히면 /vs/ 오늘 카드 링크가
+    죽은 링크(404)가 됐다. 회전 풀을 공개 페이지 실존 쌍으로 제한해 어떤 날짜에도
+    dayNum % len(pool) 이 반드시 존재하는 /vs/{a}--{b}.html 을 가리키게 한다.
+    홈 히어로(render_hero_blocks)와 /vs/ 오늘 카드(render_vs_index_today)가 같은 풀을 쓴다.
+    """
+    pool = hero_pool(data)
+    public = _vs_public_pair_keys(root)
+    if not public:
+        return pool
+    return [p for p in pool if f"{p['a']}--{p['b']}" in public]
 
 
 def _vs_public_ordinal(src: str, pair_key: str) -> int | None:
@@ -3312,7 +3330,7 @@ def render_vs_index_today(src: str, data: dict, root: Path) -> str:
     """vs/index.html 의 #today 섹션을 홈 '오늘의 맞대결'과 같은 쌍·같은 날짜로 다시 그린다(멱등)."""
     if not VS_TODAY_RE.search(src):
         return src
-    pool = hero_pool(data)
+    pool = hero_rotation_pool(data, root)   # v27.2: 공개 /vs/ 페이지가 있는 쌍만 회전
     if not pool:
         return src
     info = kst_today()
@@ -3327,8 +3345,8 @@ def render_vs_index_today(src: str, data: dict, root: Path) -> str:
     link = f"/vs/{key}.html"
     iso = info["iso"]
     wd = info["label"].split("(")[-1].rstrip(")") if "(" in info["label"] else ""
-    # 분모·번호는 회전 풀(hero_pool: 데이터 변동으로 재계산됨)이 아니라 실제 공개된 /vs/ 쌍 기준.
-    # hero_pool 이 68쌍이어도 공개 페이지가 65쌍이면 '68쌍 가운데 12번째' 같은 불일치가 생겼다.
+    # 분모·번호는 회전 풀(hero_rotation_pool: 데이터 변동으로 재계산됨)이 아니라 실제 공개된 /vs/ 쌍 기준.
+    # v27.2: 회전 풀 자체가 공개 페이지 실존 쌍(hero_pool ∩ 공개 /vs/)만 담으므로 뽑힌 쌍의 페이지는 항상 있다.
     total = _vs_public_total(src, root) or n
     ordinal = _vs_public_ordinal(src, key) or idx + 1
     if ordinal > total:
@@ -3791,7 +3809,7 @@ def render_index(html: str, data: dict, root: Path, shelf_cache: dict | None = N
 
     date = data.get("updatedAt") or ""
     html = re.sub(r"<!--BUILD:DATE-->.*?<!--/BUILD:DATE-->", lambda m: f"<!--BUILD:DATE-->{esc_text(date)}<!--/BUILD:DATE-->", html, flags=re.S)
-    html = render_hero_blocks(html, data)
+    html = render_hero_blocks(html, data, root)
     # v25.3: 날짜 kicker(#v12Today) 도 build 시점 KST 날짜로 갱신(정적 텍스트 stale 방지)
     if "<!-- BUILD:TODAY_START -->" in html:
         html = replace_block(html, "TODAY", f'        <p class="v12-kicker" id="v12Today">{esc_text(kst_today()["label"])} · 알뜰마켓 셀렉션</p>')
