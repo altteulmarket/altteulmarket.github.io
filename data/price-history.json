@@ -4,7 +4,7 @@
   "currency": "KRW",
   "site": "https://altteulmarket.github.io",
   "source": "index.html",
-  "updatedAt": "2027-01-01T21:50:19+09:00",
+  "updatedAt": "2027-01-01T23:54:19+09:00",
   "dates": [
     "2026-12-23",
     "2026-12-24",
@@ -6246,7 +6246,7 @@
         "reviews": 4073
       },
       "bathmat-diatom-shiba": {
-        "price": 12650,
+        "price": 12150,
         "reviews": 14972
       },
       "shelf-monsterrack-4tier": {
@@ -6286,7 +6286,7 @@
         "reviews": 1018
       },
       "hipass-tipass-tl720c": {
-        "price": 42810,
+        "price": 39210,
         "reviews": 8276
       },
       "bathmat-dailylike-otter": {
@@ -6768,6 +6768,34 @@
       "dogfood-anf-sixfree-indoor-9kg": {
         "price": 85570,
         "reviews": 32662
+      },
+      "cetaphil-moisturizing-lotion": {
+        "price": 12360,
+        "reviews": 0
+      },
+      "kneebrace-zamst-jkband-2": {
+        "price": 34540,
+        "reviews": 18322
+      },
+      "diffuser-ascent-greenairy-8": {
+        "price": 38880,
+        "reviews": 26413
+      },
+      "bedpad-bordrae-quilted-snow": {
+        "price": 23120,
+        "reviews": 5754
+      },
+      "blender-uniq-unba9100": {
+        "price": 38900,
+        "reviews": 11329
+      },
+      "dogfood-nutrena-health-12": {
+        "price": 15960,
+        "reviews": 43142
+      },
+      "mug-stanley-togo-354": {
+        "price": 32760,
+        "reviews": 7565
       }
     }
   },

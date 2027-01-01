@@ -1,9 +1,9 @@
 {
   "version": 1,
   "updatedAt": "2027-01-01",
-  "count": 466,
+  "count": 467,
   "readyCount": 0,
-  "heldCount": 105,
+  "heldCount": 106,
   "appliedCount": 361,
   "proposals": [
     {
@@ -1613,13 +1613,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "2311796549",
       "match_method": "product_id",
       "current": {
         "price": 6000,
-        "date": "2026-12-30",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 0
@@ -1643,7 +1643,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T07:41:09+09:00",
+      "applied_at": "2027-01-01T23:54:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -1653,13 +1653,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "7755865565",
       "match_method": "product_id",
       "current": {
         "price": 8990,
-        "date": "2026-12-30",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 0
@@ -1683,7 +1683,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T07:41:09+09:00",
+      "applied_at": "2027-01-01T23:54:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -1693,13 +1693,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "487322",
       "match_method": "product_id",
       "current": {
         "price": 10790,
-        "date": "2026-12-30",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 0
@@ -1723,7 +1723,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T07:41:09+09:00",
+      "applied_at": "2027-01-01T23:54:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -1733,13 +1733,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "8304729560",
       "match_method": "product_id",
       "current": {
         "price": 4990,
-        "date": "2026-12-30",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 0
@@ -1763,7 +1763,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T07:41:09+09:00",
+      "applied_at": "2027-01-01T23:54:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -1771,15 +1771,15 @@
       "id": "jeilbas-showerhose-pvc",
       "name": "제일바스 물때방지 PVC 샤워호스",
       "status": "applied",
-      "change_type": "price_down",
+      "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "8734178184",
       "match_method": "product_id",
       "current": {
-        "price": 8420,
-        "date": "2026-12-30",
+        "price": 7490,
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 0
@@ -1799,11 +1799,11 @@
         "productId": "8734178184",
         "productName": "제일바스 국내산 물때방지 pvc 샤워호스"
       },
-      "price_diff": -930,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T07:41:09+09:00",
+      "applied_at": "2027-01-01T23:54:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -1851,15 +1851,15 @@
       "id": "comet-home-basic-stand-hanger",
       "name": "코멧 홈 베이직 스탠드 행거",
       "status": "applied",
-      "change_type": "price_up",
+      "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "1676362802",
       "match_method": "product_id",
       "current": {
-        "price": 11990,
-        "date": "2026-12-30",
+        "price": 12090,
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 0
@@ -1879,11 +1879,11 @@
         "productId": "1676362802",
         "productName": "코멧 홈 베이직 스탠드 행거"
       },
-      "price_diff": 100,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T07:41:09+09:00",
+      "applied_at": "2027-01-01T23:54:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -1893,13 +1893,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "7414945933",
       "match_method": "product_id",
       "current": {
         "price": 5790,
-        "date": "2026-12-30",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 0
@@ -1923,7 +1923,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T07:41:09+09:00",
+      "applied_at": "2027-01-01T23:54:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -1933,13 +1933,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "8729115745",
       "match_method": "product_id",
       "current": {
         "price": 22500,
-        "date": "2026-12-30",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 0
@@ -1963,7 +1963,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T07:41:09+09:00",
+      "applied_at": "2027-01-01T23:54:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -1973,13 +1973,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "9181600036",
       "match_method": "product_id",
       "current": {
         "price": 7900,
-        "date": "2026-12-30",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 0
@@ -2003,7 +2003,47 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T07:41:09+09:00",
+      "applied_at": "2027-01-01T23:54:19+09:00",
+      "applied_date": "2027-01-01"
+    },
+    {
+      "code": "1016",
+      "id": "cetaphil-moisturizing-lotion",
+      "name": "세타필 모이스춰라이징 로션",
+      "status": "applied",
+      "change_type": "unchanged",
+      "verified": 2,
+      "first_observed_date": "2027-01-01",
+      "confirmed_date": "2027-01-01",
+      "product_id": "7164345502",
+      "match_method": "product_id",
+      "current": {
+        "price": 12360,
+        "date": "2026-12-30",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 0
+      },
+      "proposed": {
+        "price": 12360,
+        "date": "2027-01-01",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 0
+      },
+      "observation": {
+        "price": 12360,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "7164345502",
+        "productName": "세타필 모이스춰라이징 로션, 591ml, 1개"
+      },
+      "price_diff": 0,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2027-01-01T23:54:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -3133,13 +3173,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "8586588219",
       "match_method": "product_id",
       "current": {
         "price": 29000,
-        "date": "2026-12-30",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 4855
@@ -3163,7 +3203,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T07:41:09+09:00",
+      "applied_at": "2027-01-01T23:54:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -3173,13 +3213,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "7786103272",
       "match_method": "product_id",
       "current": {
         "price": 9990,
-        "date": "2026-12-30",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 2544
@@ -3197,13 +3237,13 @@
         "soldout": null,
         "reviews": null,
         "productId": "7786103272",
-        "productName": "아임홈리빙 심플C 모니터 받침대, 블랙"
+        "productName": "아임홈리빙 심플C 모니터 받침대"
       },
       "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T07:41:09+09:00",
+      "applied_at": "2027-01-01T23:54:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -3253,13 +3293,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "5597399414",
       "match_method": "product_id",
       "current": {
         "price": 9700,
-        "date": "2026-12-30",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 15807
@@ -3283,7 +3323,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T07:41:09+09:00",
+      "applied_at": "2027-01-01T23:54:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -3293,13 +3333,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "1629823500",
       "match_method": "product_id",
       "current": {
         "price": 7460,
-        "date": "2026-12-30",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 18422
@@ -3323,7 +3363,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T07:41:09+09:00",
+      "applied_at": "2027-01-01T23:54:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -3333,13 +3373,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "2532098",
       "match_method": "product_id",
       "current": {
         "price": 18070,
-        "date": "2026-12-30",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 13351
@@ -3363,7 +3403,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T07:41:09+09:00",
+      "applied_at": "2027-01-01T23:54:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -3371,15 +3411,15 @@
       "id": "calculator-casio-js40b",
       "name": "카시오 일반 계산기 JS-40B, 블랙, 1개",
       "status": "applied",
-      "change_type": "price_up",
+      "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "6137101349",
       "match_method": "product_id",
       "current": {
-        "price": 42820,
-        "date": "2026-12-31",
+        "price": 42930,
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 1457
@@ -3399,11 +3439,11 @@
         "productId": "6137101349",
         "productName": "카시오 일반 계산기 JS-40B"
       },
-      "price_diff": 110,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T07:41:09+09:00",
+      "applied_at": "2027-01-01T23:54:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -3413,13 +3453,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "9006939493",
       "match_method": "product_id",
       "current": {
         "price": 65900,
-        "date": "2026-12-30",
+        "date": "2027-01-01",
         "rocket": 0,
         "soldout": 0,
         "reviews": 2378
@@ -3443,7 +3483,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T07:41:09+09:00",
+      "applied_at": "2027-01-01T23:54:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -3453,13 +3493,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "9768018726",
       "match_method": "product_id",
       "current": {
         "price": 29900,
-        "date": "2026-12-30",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 4073
@@ -3483,7 +3523,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T07:41:09+09:00",
+      "applied_at": "2027-01-01T23:54:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -3733,37 +3773,37 @@
       "status": "applied",
       "change_type": "price_down",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "6396133388",
       "match_method": "product_id",
       "current": {
-        "price": 16550,
-        "date": "2026-12-31",
-        "rocket": 1,
-        "soldout": 0,
-        "reviews": 14972
-      },
-      "proposed": {
         "price": 12650,
         "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 14972
       },
+      "proposed": {
+        "price": 12150,
+        "date": "2027-01-01",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 14972
+      },
       "observation": {
-        "price": 12650,
+        "price": 12150,
         "rocket": true,
         "soldout": null,
         "reviews": null,
         "productId": "6396133388",
         "productName": "일상나눔 빨아쓰는 깨지지 않는 규조토 발매트"
       },
-      "price_diff": -3900,
+      "price_diff": -500,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T07:41:09+09:00",
+      "applied_at": "2027-01-01T23:54:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -3773,13 +3813,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "9614894903",
       "match_method": "product_id",
       "current": {
         "price": 92160,
-        "date": "2026-12-30",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 1166
@@ -3803,7 +3843,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T07:41:09+09:00",
+      "applied_at": "2027-01-01T23:54:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -3893,13 +3933,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "8284328169",
       "match_method": "product_id",
       "current": {
         "price": 125100,
-        "date": "2026-12-30",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 16528
@@ -3923,7 +3963,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T07:41:09+09:00",
+      "applied_at": "2027-01-01T23:54:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -3933,13 +3973,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "2160094975",
       "match_method": "product_id",
       "current": {
         "price": 19580,
-        "date": "2026-12-30",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 32695
@@ -3963,7 +4003,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T07:41:09+09:00",
+      "applied_at": "2027-01-01T23:54:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -4091,15 +4131,15 @@
       "id": "bedpad-amante-fleece",
       "name": "아망떼 소울메이트 장모 극세사 침대패드, 소프트핑크",
       "status": "applied",
-      "change_type": "price_down",
+      "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "6764152921",
       "match_method": "product_id",
       "current": {
-        "price": 34230,
-        "date": "2026-12-30",
+        "price": 27920,
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 4210
@@ -4119,11 +4159,11 @@
         "productId": "6764152921",
         "productName": "아망떼 소울메이트 장모 극세사 침대패드"
       },
-      "price_diff": -6310,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T07:41:09+09:00",
+      "applied_at": "2027-01-01T23:54:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -4813,13 +4853,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "7769994860",
       "match_method": "product_id",
       "current": {
         "price": 14500,
-        "date": "2026-12-30",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 106138
@@ -4843,7 +4883,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T07:41:09+09:00",
+      "applied_at": "2027-01-01T23:54:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -4933,38 +4973,38 @@
       "status": "applied",
       "change_type": "price_up",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
-      "confirmed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
+      "confirmed_date": "2027-01-01",
       "product_id": "24406364",
       "match_method": "product_id",
       "current": {
-        "price": 29400,
-        "date": "2026-12-25",
-        "rocket": 1,
-        "soldout": 0,
-        "reviews": 18322
-      },
-      "proposed": {
         "price": 34320,
         "date": "2026-12-31",
         "rocket": 1,
         "soldout": 0,
         "reviews": 18322
       },
+      "proposed": {
+        "price": 34540,
+        "date": "2027-01-01",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 18322
+      },
       "observation": {
-        "price": 34320,
+        "price": 34540,
         "rocket": true,
         "soldout": null,
         "reviews": null,
         "productId": "24406364",
         "productName": "잠스트 JK-BAND 무릎보호대, 2개, 블랙"
       },
-      "price_diff": 4920,
+      "price_diff": 220,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2026-12-31T23:54:42+09:00",
-      "applied_date": "2026-12-31"
+      "applied_at": "2027-01-01T23:54:19+09:00",
+      "applied_date": "2027-01-01"
     },
     {
       "code": "204",
@@ -4973,13 +5013,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "179028185",
       "match_method": "product_id",
       "current": {
         "price": 89000,
-        "date": "2026-12-30",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 7674
@@ -5003,7 +5043,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T07:41:09+09:00",
+      "applied_at": "2027-01-01T23:54:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -5053,13 +5093,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "150405882",
       "match_method": "product_id",
       "current": {
         "price": 6500,
-        "date": "2026-12-30",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 6900
@@ -5083,7 +5123,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T07:41:09+09:00",
+      "applied_at": "2027-01-01T23:54:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -5133,13 +5173,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "9731722117",
       "match_method": "product_id",
       "current": {
         "price": 9990,
-        "date": "2026-12-30",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 1299
@@ -5163,7 +5203,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T07:41:09+09:00",
+      "applied_at": "2027-01-01T23:54:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -5173,13 +5213,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "7778820177",
       "match_method": "product_id",
       "current": {
         "price": 64900,
-        "date": "2026-12-30",
+        "date": "2027-01-01",
         "rocket": 0,
         "soldout": 0,
         "reviews": 1018
@@ -5203,7 +5243,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T07:41:09+09:00",
+      "applied_at": "2027-01-01T23:54:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -5211,39 +5251,39 @@
       "id": "hipass-tipass-tl720c",
       "name": "티패스 무선 하이패스 단말기 TL-720C, 화이트, 단품",
       "status": "applied",
-      "change_type": "unchanged",
+      "change_type": "price_down",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "1369895229",
       "match_method": "product_id",
       "current": {
-        "price": 42810,
-        "date": "2026-12-30",
-        "rocket": 1,
-        "soldout": 0,
-        "reviews": 8276
-      },
-      "proposed": {
         "price": 42810,
         "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 8276
       },
+      "proposed": {
+        "price": 39210,
+        "date": "2027-01-01",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 8276
+      },
       "observation": {
-        "price": 42810,
+        "price": 39210,
         "rocket": true,
         "soldout": null,
         "reviews": null,
         "productId": "1369895229",
-        "productName": "티패스 무선 하이패스 단말기 TL-720C, 블랙, 단품"
+        "productName": "티패스 무선 하이패스 단말기 TL-720C"
       },
-      "price_diff": 0,
+      "price_diff": -3600,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T07:41:09+09:00",
+      "applied_at": "2027-01-01T23:54:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -5653,13 +5693,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "5672074779",
       "match_method": "product_id",
       "current": {
         "price": 12160,
-        "date": "2026-12-30",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 5294
@@ -5683,7 +5723,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T07:41:09+09:00",
+      "applied_at": "2027-01-01T23:54:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -5693,13 +5733,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "7375803434",
       "match_method": "product_id",
       "current": {
         "price": 23570,
-        "date": "2026-12-30",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 1260
@@ -5723,7 +5763,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T07:41:09+09:00",
+      "applied_at": "2027-01-01T23:54:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -6173,38 +6213,38 @@
       "status": "applied",
       "change_type": "price_up",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
-      "confirmed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
+      "confirmed_date": "2027-01-01",
       "product_id": "8989816517",
       "match_method": "product_id",
       "current": {
-        "price": 34760,
-        "date": "2026-12-25",
-        "rocket": 1,
-        "soldout": 0,
-        "reviews": 26413
-      },
-      "proposed": {
         "price": 36880,
         "date": "2026-12-31",
         "rocket": 1,
         "soldout": 0,
         "reviews": 26413
       },
+      "proposed": {
+        "price": 38880,
+        "date": "2027-01-01",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 26413
+      },
       "observation": {
-        "price": 36880,
+        "price": 38880,
         "rocket": true,
         "soldout": null,
         "reviews": null,
         "productId": "8989816517",
         "productName": "에이센트 퍼퓸드 디퓨저, 시그니처솝, 200ml, 8개"
       },
-      "price_diff": 2120,
+      "price_diff": 2000,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2026-12-31T23:54:42+09:00",
-      "applied_date": "2026-12-31"
+      "applied_at": "2027-01-01T23:54:19+09:00",
+      "applied_date": "2027-01-01"
     },
     {
       "code": "246",
@@ -6333,38 +6373,38 @@
       "status": "applied",
       "change_type": "price_up",
       "verified": 2,
-      "first_observed_date": "2026-12-30",
-      "confirmed_date": "2026-12-30",
+      "first_observed_date": "2027-01-01",
+      "confirmed_date": "2027-01-01",
       "product_id": "6944396",
       "match_method": "product_id",
       "current": {
-        "price": 19360,
-        "date": "2026-12-25",
-        "rocket": 1,
-        "soldout": 0,
-        "reviews": 5754
-      },
-      "proposed": {
         "price": 20570,
         "date": "2026-12-30",
         "rocket": 1,
         "soldout": 0,
         "reviews": 5754
       },
+      "proposed": {
+        "price": 23120,
+        "date": "2027-01-01",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 5754
+      },
       "observation": {
-        "price": 20570,
+        "price": 23120,
         "rocket": true,
         "soldout": null,
         "reviews": null,
         "productId": "6944396",
         "productName": "보드래 순면 누빔패드"
       },
-      "price_diff": 1210,
+      "price_diff": 2550,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2026-12-30T19:36:59+09:00",
-      "applied_date": "2026-12-30"
+      "applied_at": "2027-01-01T23:54:19+09:00",
+      "applied_date": "2027-01-01"
     },
     {
       "code": "251",
@@ -6413,13 +6453,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "4896786122",
       "match_method": "product_id",
       "current": {
         "price": 35340,
-        "date": "2026-12-30",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 2030
@@ -6443,7 +6483,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T07:41:09+09:00",
+      "applied_at": "2027-01-01T23:54:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -6451,15 +6491,15 @@
       "id": "mattress-sensemom-signature9",
       "name": "센스맘 라돈불검출 뉴 시그니처9 매트리스",
       "status": "applied",
-      "change_type": "price_down",
+      "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "7090790171",
       "match_method": "product_id",
       "current": {
-        "price": 129000,
-        "date": "2026-12-30",
+        "price": 125130,
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 2940
@@ -6479,11 +6519,11 @@
         "productId": "7090790171",
         "productName": "센스맘 라돈불검출 뉴 시그니처9 매트리스"
       },
-      "price_diff": -3870,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T07:41:09+09:00",
+      "applied_at": "2027-01-01T23:54:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -6533,13 +6573,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "8909448516",
       "match_method": "product_id",
       "current": {
         "price": 55050,
-        "date": "2026-12-30",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 1296
@@ -6563,7 +6603,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T07:41:09+09:00",
+      "applied_at": "2027-01-01T23:54:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -6571,15 +6611,15 @@
       "id": "paint-noroo-pantone-egret-4l",
       "name": "노루페인트 팬톤 멀티 에그쉘광 페인트, Egret (11-0103), 4L, 1개",
       "status": "applied",
-      "change_type": "price_down",
+      "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "9574817980",
       "match_method": "product_id",
       "current": {
-        "price": 54840,
-        "date": "2026-12-31",
+        "price": 47710,
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 16143
@@ -6599,11 +6639,11 @@
         "productId": "9574817980",
         "productName": "노루페인트 팬톤 멀티 에그쉘광 페인트"
       },
-      "price_diff": -7130,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T07:41:09+09:00",
+      "applied_at": "2027-01-01T23:54:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -6613,13 +6653,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "6372462774",
       "match_method": "product_id",
       "current": {
         "price": 25660,
-        "date": "2026-12-30",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 2224
@@ -6643,7 +6683,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T07:41:09+09:00",
+      "applied_at": "2027-01-01T23:54:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -7331,15 +7371,15 @@
       "id": "dryingrack-itemtalk-blanket",
       "name": "아이템톡 하이얀 이불 빨래 건조대, 화이트",
       "status": "applied",
-      "change_type": "price_down",
+      "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "4962292827",
       "match_method": "product_id",
       "current": {
-        "price": 28440,
-        "date": "2026-12-30",
+        "price": 25860,
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 2405
@@ -7359,11 +7399,11 @@
         "productId": "4962292827",
         "productName": "아이템톡 하이얀 이불 빨래 건조대"
       },
-      "price_diff": -2580,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T07:41:09+09:00",
+      "applied_at": "2027-01-01T23:54:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -8091,15 +8131,15 @@
       "id": "keyboard-cox-ck420-mech",
       "name": "COX 축교환식 레인보우 LED 기계식 게이밍 유선 일반형 키보드, 블랙, CK420, 청축",
       "status": "applied",
-      "change_type": "price_down",
+      "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "4527316191",
       "match_method": "product_id",
       "current": {
-        "price": 31900,
-        "date": "2026-12-31",
+        "price": 31580,
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 18159
@@ -8119,11 +8159,11 @@
         "productId": "4527316191",
         "productName": "COX 축교환식 레인보우 LED 기계식 게이밍 유선 일반형 키보드"
       },
-      "price_diff": -320,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T07:41:09+09:00",
+      "applied_at": "2027-01-01T23:54:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -8133,13 +8173,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "132687601",
       "match_method": "product_id",
       "current": {
         "price": 12900,
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 16861
@@ -8163,7 +8203,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T07:41:09+09:00",
+      "applied_at": "2027-01-01T23:54:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -8331,40 +8371,40 @@
       "id": "blender-uniq-unba9100",
       "name": "유닉스 푸드 다용도 믹서기, UNB-A9100",
       "status": "applied",
-      "change_type": "price_up",
+      "change_type": "price_down",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
-      "confirmed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
+      "confirmed_date": "2027-01-01",
       "product_id": "263161528",
       "match_method": "product_id",
       "current": {
-        "price": 38900,
-        "date": "2026-12-25",
-        "rocket": 1,
-        "soldout": 0,
-        "reviews": 11329
-      },
-      "proposed": {
         "price": 39900,
         "date": "2026-12-31",
         "rocket": 1,
         "soldout": 0,
         "reviews": 11329
       },
+      "proposed": {
+        "price": 38900,
+        "date": "2027-01-01",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 11329
+      },
       "observation": {
-        "price": 39900,
+        "price": 38900,
         "rocket": true,
         "soldout": null,
         "reviews": null,
         "productId": "263161528",
-        "productName": "유닉스 푸드 다용도 믹서기, UNB-A9100"
+        "productName": "유닉스 푸드 다용도 믹서기"
       },
-      "price_diff": 1000,
+      "price_diff": -1000,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2026-12-31T05:33:22+09:00",
-      "applied_date": "2026-12-31"
+      "applied_at": "2027-01-01T23:54:19+09:00",
+      "applied_date": "2027-01-01"
     },
     {
       "code": "314",
@@ -8413,13 +8453,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "14969398",
       "match_method": "product_id",
       "current": {
         "price": 35900,
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 4050
@@ -8443,7 +8483,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T07:41:09+09:00",
+      "applied_at": "2027-01-01T23:54:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -8771,15 +8811,15 @@
       "id": "tumbler-oslo-outback-350",
       "name": "오슬로 아웃백 트래블 텀블러, 아이보리, 350ml, 1개",
       "status": "applied",
-      "change_type": "price_up",
+      "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "6796099330",
       "match_method": "product_id",
       "current": {
-        "price": 17500,
-        "date": "2026-12-31",
+        "price": 21370,
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 14983
@@ -8799,11 +8839,11 @@
         "productId": "6796099330",
         "productName": "오슬로 아웃백 트래블 텀블러"
       },
-      "price_diff": 3870,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T07:41:09+09:00",
+      "applied_at": "2027-01-01T23:54:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -8813,13 +8853,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "8202504703",
       "match_method": "product_id",
       "current": {
         "price": 21800,
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 14105
@@ -8843,7 +8883,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T07:41:09+09:00",
+      "applied_at": "2027-01-01T23:54:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -9211,22 +9251,22 @@
       "id": "dogfood-nutrena-health-12",
       "name": "뉴트리나건강백서 강아지 기능성 사료, 뼈/관절강화, 1.2kg, 1개",
       "status": "applied",
-      "change_type": "price_up",
+      "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
-      "confirmed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
+      "confirmed_date": "2027-01-01",
       "product_id": "1380963",
       "match_method": "product_id",
       "current": {
-        "price": 9400,
-        "date": "2026-12-25",
+        "price": 15960,
+        "date": "2026-12-31",
         "rocket": 1,
         "soldout": 0,
         "reviews": 43142
       },
       "proposed": {
         "price": 15960,
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 43142
@@ -9239,12 +9279,12 @@
         "productId": "1380963",
         "productName": "뉴트리나건강백서 강아지 기능성 사료"
       },
-      "price_diff": 6560,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2026-12-31T23:54:42+09:00",
-      "applied_date": "2026-12-31"
+      "applied_at": "2027-01-01T23:54:19+09:00",
+      "applied_date": "2027-01-01"
     },
     {
       "code": "351",
@@ -9653,13 +9693,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "227558249",
       "match_method": "product_id",
       "current": {
         "price": 14310,
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "rocket": 0,
         "soldout": 0,
         "reviews": 8264
@@ -9683,7 +9723,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T07:41:09+09:00",
+      "applied_at": "2027-01-01T23:54:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -9733,13 +9773,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "8508622987",
       "match_method": "product_id",
       "current": {
         "price": 13320,
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 7429
@@ -9763,7 +9803,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T07:41:09+09:00",
+      "applied_at": "2027-01-01T23:54:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -9890,41 +9930,41 @@
       "code": "376",
       "id": "dumbbell-arif-octagon-18",
       "name": "아리프 다이나믹 옥타곤 아령, 18kg, 1개",
-      "status": "applied",
-      "change_type": "price_down",
+      "status": "held_review_required",
+      "change_type": "price_up",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
-      "confirmed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
+      "confirmed_date": "2027-01-01",
       "product_id": "177200988",
       "match_method": "product_id",
       "current": {
-        "price": 28640,
-        "date": "2026-12-25",
-        "rocket": 1,
-        "soldout": 0,
-        "reviews": 5080
-      },
-      "proposed": {
         "price": 20840,
         "date": "2026-12-31",
         "rocket": 1,
         "soldout": 0,
         "reviews": 5080
       },
+      "proposed": {
+        "price": 43000,
+        "date": "2027-01-01",
+        "rocket": 0,
+        "soldout": 0,
+        "reviews": 5080
+      },
       "observation": {
-        "price": 20840,
-        "rocket": true,
+        "price": 43000,
+        "rocket": false,
         "soldout": null,
         "reviews": null,
         "productId": "177200988",
         "productName": "아리프 다이나믹 옥타곤 아령"
       },
-      "price_diff": -7800,
-      "reason": null,
-      "reason_code": null,
-      "applied": true,
-      "applied_at": "2026-12-31T11:49:03+09:00",
-      "applied_date": "2026-12-31"
+      "price_diff": 22160,
+      "reason": "가격 급변 가드: 20,840원 → 43,000원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "reason_code": "price_jump",
+      "applied": false,
+      "applied_at": null,
+      "applied_date": null
     },
     {
       "code": "378",
@@ -10293,13 +10333,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "8879949207",
       "match_method": "product_id",
       "current": {
         "price": 24900,
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 4898
@@ -10317,13 +10357,13 @@
         "soldout": null,
         "reviews": null,
         "productId": "8879949207",
-        "productName": "닌텐도스위치 및 OLED 호환 조이콘, 퍼플+오렌지, 1세트, HS-SW506"
+        "productName": "닌텐도스위치 및 OLED 호환 조이콘"
       },
       "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T07:41:09+09:00",
+      "applied_at": "2027-01-01T23:54:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -10333,13 +10373,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "8527100141",
       "match_method": "product_id",
       "current": {
         "price": 12900,
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "rocket": 0,
         "soldout": 0,
         "reviews": 3521
@@ -10363,7 +10403,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T07:41:09+09:00",
+      "applied_at": "2027-01-01T23:54:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -10373,13 +10413,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "6441624878",
       "match_method": "product_id",
       "current": {
         "price": 69000,
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 1606
@@ -10403,7 +10443,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T07:41:09+09:00",
+      "applied_at": "2027-01-01T23:54:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -10693,13 +10733,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "8405273773",
       "match_method": "product_id",
       "current": {
         "price": 14400,
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 4409
@@ -10723,7 +10763,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T07:41:09+09:00",
+      "applied_at": "2027-01-01T23:54:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -11413,13 +11453,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "6523619421",
       "match_method": "product_id",
       "current": {
         "price": 12000,
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 6855
@@ -11443,7 +11483,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T07:41:09+09:00",
+      "applied_at": "2027-01-01T23:54:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -11653,13 +11693,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "1379447438",
       "match_method": "product_id",
       "current": {
         "price": 9900,
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 15095
@@ -11683,7 +11723,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T07:41:09+09:00",
+      "applied_at": "2027-01-01T23:54:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -11693,13 +11733,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "7973255737",
       "match_method": "product_id",
       "current": {
         "price": 4410,
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 6854
@@ -11723,7 +11763,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T07:41:09+09:00",
+      "applied_at": "2027-01-01T23:54:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -11733,13 +11773,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "205024924",
       "match_method": "product_id",
       "current": {
         "price": 10900,
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 6579
@@ -11763,7 +11803,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T07:41:09+09:00",
+      "applied_at": "2027-01-01T23:54:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -11773,13 +11813,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "153709569",
       "match_method": "product_id",
       "current": {
         "price": 9900,
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 6221
@@ -11803,7 +11843,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T07:41:09+09:00",
+      "applied_at": "2027-01-01T23:54:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -11853,13 +11893,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "7699345653",
       "match_method": "product_id",
       "current": {
         "price": 18500,
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 1873
@@ -11883,7 +11923,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T07:41:09+09:00",
+      "applied_at": "2027-01-01T23:54:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -11933,13 +11973,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "7503367956",
       "match_method": "product_id",
       "current": {
         "price": 45500,
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 2630
@@ -11963,7 +12003,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T07:41:09+09:00",
+      "applied_at": "2027-01-01T23:54:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -11973,13 +12013,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "257669005",
       "match_method": "product_id",
       "current": {
         "price": 34000,
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 1253
@@ -12003,7 +12043,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T07:41:09+09:00",
+      "applied_at": "2027-01-01T23:54:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -12013,13 +12053,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "1291560738",
       "match_method": "product_id",
       "current": {
         "price": 30610,
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "rocket": 0,
         "soldout": 0,
         "reviews": 3339
@@ -12043,7 +12083,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T07:41:09+09:00",
+      "applied_at": "2027-01-01T23:54:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -12173,13 +12213,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "6330577378",
       "match_method": "product_id",
       "current": {
         "price": 6200,
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 35797
@@ -12203,7 +12243,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T07:41:09+09:00",
+      "applied_at": "2027-01-01T23:54:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -12253,13 +12293,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "8213767478",
       "match_method": "product_id",
       "current": {
         "price": 9800,
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 22651
@@ -12283,7 +12323,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T07:41:09+09:00",
+      "applied_at": "2027-01-01T23:54:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -12573,13 +12613,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "8596108828",
       "match_method": "product_id",
       "current": {
         "price": 29550,
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 26608
@@ -12603,7 +12643,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T07:41:09+09:00",
+      "applied_at": "2027-01-01T23:54:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -12973,13 +13013,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "9809128817",
       "match_method": "product_id",
       "current": {
         "price": 35910,
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "rocket": 0,
         "soldout": 0,
         "reviews": 3234
@@ -13003,7 +13043,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T07:41:09+09:00",
+      "applied_at": "2027-01-01T23:54:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -13053,13 +13093,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "153506426",
       "match_method": "product_id",
       "current": {
         "price": 69700,
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 1627
@@ -13083,7 +13123,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T07:41:09+09:00",
+      "applied_at": "2027-01-01T23:54:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -13133,13 +13173,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "56643675",
       "match_method": "product_id",
       "current": {
         "price": 28250,
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 2206
@@ -13163,7 +13203,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T07:41:09+09:00",
+      "applied_at": "2027-01-01T23:54:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -13333,13 +13373,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "5391887777",
       "match_method": "product_id",
       "current": {
         "price": 38000,
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 9366
@@ -13363,7 +13403,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T07:41:09+09:00",
+      "applied_at": "2027-01-01T23:54:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -13373,13 +13413,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "345081678",
       "match_method": "product_id",
       "current": {
         "price": 19900,
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 5305
@@ -13403,7 +13443,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T07:41:09+09:00",
+      "applied_at": "2027-01-01T23:54:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -13453,38 +13493,38 @@
       "status": "applied",
       "change_type": "price_up",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
-      "confirmed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
+      "confirmed_date": "2027-01-01",
       "product_id": "8541263151",
       "match_method": "product_id",
       "current": {
-        "price": 30000,
-        "date": "2026-12-25",
-        "rocket": 1,
-        "soldout": 0,
-        "reviews": 7565
-      },
-      "proposed": {
         "price": 31490,
         "date": "2026-12-31",
         "rocket": 1,
         "soldout": 0,
         "reviews": 7565
       },
+      "proposed": {
+        "price": 32760,
+        "date": "2027-01-01",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 7565
+      },
       "observation": {
-        "price": 31490,
+        "price": 32760,
         "rocket": true,
         "soldout": null,
         "reviews": null,
         "productId": "8541263151",
         "productName": "스탠리 카페 투고 트래블 머그"
       },
-      "price_diff": 1490,
+      "price_diff": 1270,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2026-12-31T11:49:03+09:00",
-      "applied_date": "2026-12-31"
+      "applied_at": "2027-01-01T23:54:19+09:00",
+      "applied_date": "2027-01-01"
     },
     {
       "code": "520",
@@ -13493,13 +13533,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "314033590",
       "match_method": "product_id",
       "current": {
         "price": 57960,
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 3727
@@ -13523,7 +13563,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T07:41:09+09:00",
+      "applied_at": "2027-01-01T23:54:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -13733,13 +13773,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "7959752386",
       "match_method": "product_id",
       "current": {
         "price": 163000,
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 1512
@@ -13763,7 +13803,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T07:41:09+09:00",
+      "applied_at": "2027-01-01T23:54:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -13813,13 +13853,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "8280048108",
       "match_method": "product_id",
       "current": {
         "price": 227920,
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 1053
@@ -13843,7 +13883,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T07:41:09+09:00",
+      "applied_at": "2027-01-01T23:54:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
