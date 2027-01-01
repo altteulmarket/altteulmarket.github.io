@@ -2511,6 +2511,56 @@ html[data-font="lg"] .drop-tag { font-size: 12px; height: 23px; }
 .modal[data-landing="1"] .d-pro { margin-top: 10px; padding: 11px 13px 12px; }
 .modal[data-landing="1"] .d-pro p { margin-top: 7px; line-height: 1.5; }
 .wish-item .drop-tag { align-self: center; }
+
+/* ============================================================
+   v4.0.26 — 모바일 첫 화면(above the fold) 정돈 (≤699px 전용 · PC 700px+ 무변경)
+   ① 상단 카테고리 칩 바: 좌우 ‹ › 화살표 숨김 → #catChips 좌우 14px 풀폭(네이티브 스와이프 그대로)
+   ② 첫 화면 압축: 공정위 고지·설치 배너·헤더·검색창·쿠팡 바로구매·섹션 헤더·분류 탭의 세로 여백을 슬림하게
+      (공정위 문구·배너 문구·기능은 100% 유지, 높이만 정돈) → 360×680에서 TOP 1·2 상품 사진이 하단 탭 바 위로 온전히 보임
+   ③ '찜한 상품 (0)' 필: 찜이 0개일 때 숨김(1개 이상일 때만 표시 · 헤더 ♡ 버튼은 그대로)
+   ④ TOP 10 분류 탭(.ttabs)은 기능 유지, 높이·여백만 컴팩트하게
+   ============================================================ */
+@media (max-width: 699px) {
+  /* 헤더 */
+  .hd-in { padding: 4px 14px 6px; }
+  /* 공정위 고지 — 문구 그대로, 글자·상하 여백만 살짝 슬림 */
+  .disc p { padding: 1px 12px 2px; font-size: 11px; line-height: 1.25; }
+  /* 홈 화면에 두고 바로 열기 배너 — 40px대 슬림 */
+  .inst-in { min-height: 40px; padding: 4px 12px; gap: 7px; }
+  .inst-ic { width: 22px; height: 22px; border-radius: 6px; }
+  .inst-txt { font-size: 13px; }
+  .inst-go { height: 30px; padding: 0 12px; font-size: 12.5px; }
+  .inst-x { width: 30px; height: 30px; margin-right: -5px; }
+  /* 상단 카테고리 칩 바 — 화살표 숨기고 풀폭 */
+  .chips-marquee { margin: 0 -14px; padding: 0; gap: 0; }
+  .chips-arrow { display: none; }
+  #catChips {
+    padding: 6px 14px 2px; scroll-padding-left: 14px; scroll-padding-right: 14px;
+    -webkit-mask-image: linear-gradient(to right, transparent 0, #000 14px, #000 calc(100% - 14px), transparent 100%);
+    mask-image: linear-gradient(to right, transparent 0, #000 14px, #000 calc(100% - 14px), transparent 100%);
+  }
+  /* 검색창 */
+  .search-wrap { margin-top: 8px; }
+  .search-box { height: 56px; border-radius: 16px; padding: 0 6px 0 14px; gap: 9px; }
+  .search-ic { width: 22px; height: 22px; }
+  .q-go { height: 42px; min-width: 56px; padding: 0 13px; font-size: 15px; }
+  /* 쿠팡에서 바로 구매 */
+  .cp-direct { height: 42px; margin-top: 8px; padding: 0 10px 0 7px; border-radius: 14px; font-size: 13px; }
+  .cp-direct-ic { width: 28px; height: 28px; border-radius: 9px; }
+  /* 오늘의 추천 TOP 10 헤더 */
+  .bar.top-bar { padding: 10px 0 4px; gap: 8px; }
+  .bar.top-bar .bar-left { gap: 8px; }
+  .bar.top-bar #count { font-size: 20px; }
+  .bar.top-bar .top-date { height: 24px; padding: 0 8px; font-size: 11px; }
+  /* 찜 0개일 때는 필 숨김 (1개 이상이면 .has → 표시) */
+  .wish-pill:not(.has) { display: none; }
+  /* TOP 10 분류 탭 — 기능 유지, 높이만 컴팩트 */
+  .ttabs { padding: 5px 14px 6px; gap: 6px; }
+  .ttab { height: 34px; padding: 0 13px; font-size: 12.5px; }
+}
+@media (max-width: 380px) {
+  .hd-in { padding-left: 10px; padding-right: 10px; }
+}
 </style>
 </head>
 <body>
