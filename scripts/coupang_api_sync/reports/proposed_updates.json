@@ -1,10 +1,10 @@
 {
   "version": 1,
   "updatedAt": "2027-01-01",
-  "count": 468,
+  "count": 470,
   "readyCount": 0,
   "heldCount": 106,
-  "appliedCount": 362,
+  "appliedCount": 364,
   "proposals": [
     {
       "code": "001",
@@ -13,7 +13,7 @@
       "status": "held_review_required",
       "change_type": "price_down",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "6485384010",
       "match_method": "product_id",
@@ -8253,8 +8253,8 @@
       "status": "held_review_required",
       "change_type": "price_down",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
-      "confirmed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
+      "confirmed_date": "2027-01-01",
       "product_id": "6098208824",
       "match_method": "product_id",
       "current": {
@@ -8265,22 +8265,22 @@
         "reviews": 27585
       },
       "proposed": {
-        "price": 15860,
-        "date": "2026-12-31",
+        "price": 11900,
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 27585
       },
       "observation": {
-        "price": 15860,
+        "price": 11900,
         "rocket": true,
         "soldout": null,
         "reviews": null,
         "productId": "6098208824",
-        "productName": "더블유드레스룸 퍼퓸 탈취제 97번 에이프릴코튼 본품"
+        "productName": "더블유드레스룸 퍼퓸 탈취제 97번 에이프릴코튼 본품 3p"
       },
-      "price_diff": -17340,
-      "reason": "가격 급변 가드: 33,200원 → 15,860원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "price_diff": -21300,
+      "reason": "가격 급변 가드: 33,200원 → 11,900원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
       "reason_code": "price_jump",
       "applied": false,
       "applied_at": null,
@@ -15053,13 +15053,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "30303356",
       "match_method": "product_id",
       "current": {
         "price": 39000,
-        "date": "2026-12-25",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 1902
@@ -15083,7 +15083,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T01:55:19+09:00",
+      "applied_at": "2027-01-01T17:57:30+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -15131,15 +15131,15 @@
       "id": "beautydevice-clo-medisonic",
       "name": "CLO 메디소닉 갈바닉 마사지기 얼굴 고주파 피부관리기 뷰티디바이스 가정용, ZHX-CM01, 화이트",
       "status": "applied",
-      "change_type": "price_up",
+      "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "7881275663",
       "match_method": "product_id",
       "current": {
-        "price": 61920,
-        "date": "2026-12-25",
+        "price": 69500,
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 1537
@@ -15159,11 +15159,11 @@
         "productId": "7881275663",
         "productName": "CLO 메디소닉 갈바닉 마사지기 얼굴 고주파 피부관리기 뷰티디바이스 가정용"
       },
-      "price_diff": 7580,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T01:55:19+09:00",
+      "applied_at": "2027-01-01T17:57:30+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -15171,15 +15171,15 @@
       "id": "balloon-lifegraphy-stick-200",
       "name": "라이프그래피 막대풍선, 랜덤 발송, 200개",
       "status": "applied",
-      "change_type": "price_up",
+      "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "7440305311",
       "match_method": "product_id",
       "current": {
-        "price": 10300,
-        "date": "2026-12-25",
+        "price": 10900,
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 2553
@@ -15199,11 +15199,11 @@
         "productId": "7440305311",
         "productName": "라이프그래피 막대풍선, 랜덤 발송, 200개"
       },
-      "price_diff": 600,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T01:55:19+09:00",
+      "applied_at": "2027-01-01T17:57:30+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -15251,16 +15251,16 @@
       "id": "cuttingboard-komex-color-green",
       "name": "코멕스 업소용 컬러 위생도마, 녹색, 1개",
       "status": "applied",
-      "change_type": "price_down",
+      "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "8816496194",
       "match_method": "product_id",
       "current": {
-        "price": 22260,
-        "date": "2026-12-25",
-        "rocket": 1,
+        "price": 12440,
+        "date": "2027-01-01",
+        "rocket": 0,
         "soldout": 0,
         "reviews": 8789
       },
@@ -15279,11 +15279,11 @@
         "productId": "8816496194",
         "productName": "코멕스 업소용 컬러 위생도마"
       },
-      "price_diff": -9820,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T01:55:19+09:00",
+      "applied_at": "2027-01-01T17:57:30+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -15291,15 +15291,15 @@
       "id": "banchan-praca-3section",
       "name": "프라카 폴란드풍 원형 3절 나눔 찬통, 피오니아, 1개",
       "status": "applied",
-      "change_type": "price_up",
+      "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "8610712850",
       "match_method": "product_id",
       "current": {
-        "price": 8720,
-        "date": "2026-12-25",
+        "price": 15760,
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 4179
@@ -15319,11 +15319,11 @@
         "productId": "8610712850",
         "productName": "프라카 폴란드풍 원형 3절 나눔 찬통"
       },
-      "price_diff": 7040,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T01:55:19+09:00",
+      "applied_at": "2027-01-01T17:57:30+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -15371,15 +15371,15 @@
       "id": "pot-cookin-wood-ceramic-20",
       "name": "쿠킨 인덕션 우드 세라믹 편수 냄비, 20cm, 그린, 1개",
       "status": "applied",
-      "change_type": "price_up",
+      "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "6847585107",
       "match_method": "product_id",
       "current": {
-        "price": 17370,
-        "date": "2026-12-25",
+        "price": 17900,
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 1996
@@ -15399,11 +15399,11 @@
         "productId": "6847585107",
         "productName": "쿠킨 인덕션 우드 세라믹 편수 냄비"
       },
-      "price_diff": 530,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T01:55:19+09:00",
+      "applied_at": "2027-01-01T17:57:30+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -15411,15 +15411,15 @@
       "id": "catfood-naturalbalance-ultra-68",
       "name": "내추럴발란스 고양이 오리지날 울트라 레시피 기능성 사료, 닭+연어, 6.8kg, 1개",
       "status": "applied",
-      "change_type": "price_up",
+      "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "9395265929",
       "match_method": "product_id",
       "current": {
-        "price": 83930,
-        "date": "2026-12-25",
+        "price": 94700,
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 14066
@@ -15439,11 +15439,11 @@
         "productId": "9395265929",
         "productName": "내추럴발란스 고양이 오리지날 울트라 그레인프리 레시피 기능성 사료"
       },
-      "price_diff": 10770,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T01:55:19+09:00",
+      "applied_at": "2027-01-01T17:57:30+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -15531,15 +15531,15 @@
       "id": "watchstrap-kantam-classic-metal",
       "name": "칸탐 갤럭시워치 클래식 메탈 스트랩, 티타늄, 1개",
       "status": "applied",
-      "change_type": "price_up",
+      "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "8847585334",
       "match_method": "product_id",
       "current": {
-        "price": 17010,
-        "date": "2026-12-25",
+        "price": 20800,
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 4156
@@ -15559,11 +15559,11 @@
         "productId": "8847585334",
         "productName": "칸탐 갤럭시워치 클래식 메탈 스트랩"
       },
-      "price_diff": 3790,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T01:55:19+09:00",
+      "applied_at": "2027-01-01T17:57:30+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -15653,13 +15653,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "4848459479",
       "match_method": "product_id",
       "current": {
         "price": 13320,
-        "date": "2026-12-25",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 2213
@@ -15683,7 +15683,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T01:55:19+09:00",
+      "applied_at": "2027-01-01T17:57:30+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -15731,15 +15731,15 @@
       "id": "headband-fila-white",
       "name": "휠라 헤어밴드, 화이트, 1개",
       "status": "applied",
-      "change_type": "price_up",
+      "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "8099572824",
       "match_method": "product_id",
       "current": {
-        "price": 8460,
-        "date": "2026-12-25",
+        "price": 8900,
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 2773
@@ -15759,11 +15759,11 @@
         "productId": "8099572824",
         "productName": "휠라 헤어밴드"
       },
-      "price_diff": 440,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T01:55:19+09:00",
+      "applied_at": "2027-01-01T17:57:30+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -15773,13 +15773,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "181204088",
       "match_method": "product_id",
       "current": {
         "price": 46150,
-        "date": "2026-12-25",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 1760
@@ -15803,7 +15803,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T01:55:19+09:00",
+      "applied_at": "2027-01-01T17:57:30+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -15813,13 +15813,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "7415491590",
       "match_method": "product_id",
       "current": {
         "price": 8540,
-        "date": "2026-12-25",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 2407
@@ -15843,7 +15843,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T01:55:19+09:00",
+      "applied_at": "2027-01-01T17:57:30+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -16044,6 +16044,46 @@
       "reason_code": null,
       "applied": true,
       "applied_at": "2027-01-01T03:44:47+09:00",
+      "applied_date": "2027-01-01"
+    },
+    {
+      "code": "784",
+      "id": "game-nintendo-switch-minecraft",
+      "name": "닌텐도 스위치 마인크래프트 한글판",
+      "status": "applied",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2027-01-01",
+      "confirmed_date": "2027-01-01",
+      "product_id": "9793817997",
+      "match_method": "product_id",
+      "current": {
+        "price": 29970,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 4274
+      },
+      "proposed": {
+        "price": 39500,
+        "date": "2027-01-01",
+        "rocket": 0,
+        "soldout": 0,
+        "reviews": 4274
+      },
+      "observation": {
+        "price": 39500,
+        "rocket": false,
+        "soldout": null,
+        "reviews": null,
+        "productId": "9793817997",
+        "productName": "닌텐도 스위치2 마인크래프트 한글판"
+      },
+      "price_diff": 9530,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2027-01-01T17:57:30+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -16733,7 +16773,7 @@
       "status": "held_review_required",
       "change_type": "price_down",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "21614346",
       "match_method": "product_id",
@@ -16765,6 +16805,46 @@
       "applied": false,
       "applied_at": null,
       "applied_date": null
+    },
+    {
+      "code": "861",
+      "id": "detergent-atosafe-dustmite-25l-4",
+      "name": "아토세이프 집먼지 진드기 세탁 액상세제 본품, 2.5L, 4개",
+      "status": "applied",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2027-01-01",
+      "confirmed_date": "2027-01-01",
+      "product_id": "7150103173",
+      "match_method": "product_id",
+      "current": {
+        "price": 17910,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 72018
+      },
+      "proposed": {
+        "price": 18400,
+        "date": "2027-01-01",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 72018
+      },
+      "observation": {
+        "price": 18400,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "7150103173",
+        "productName": "아토세이프 집먼지 진드기 세탁 액상세제 본품, 2.5L, 4개"
+      },
+      "price_diff": 490,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2027-01-01T17:57:30+09:00",
+      "applied_date": "2027-01-01"
     },
     {
       "code": "864",
