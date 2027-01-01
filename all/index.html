@@ -294,6 +294,17 @@ button{cursor:pointer}
   html{scroll-behavior:auto}
   .to-top,.lrow,.mini,.chip-toggle,.view-btn,.ccard,.search-input{transition:none}
 }
+/* v4.0.23 — /all/ 찜(홈 sm_wishlist_v1 공유) · 실관측 가격 배지 */
+.awish{position:relative;z-index:2;display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;padding:0;flex:none;border:1px solid var(--line-strong);border-radius:50%;background:var(--surface);color:var(--ink-2);transition:border-color .15s,color .15s,background .15s}
+.awish svg{width:15px;height:15px;display:block}
+.awish svg path{fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.awish:hover{border-color:var(--ink);color:var(--ink)}
+.awish.on{color:var(--accent-ink);border-color:var(--accent);background:var(--accent-soft)}
+.awish.on svg path{fill:currentColor}
+.awish::after{content:"";position:absolute;inset:-7px;border-radius:50%}
+.ldrop{display:inline-flex;align-items:center;height:19px;margin-left:5px;padding:0 6px;border-radius:4px;border:1px solid var(--accent);background:var(--accent-soft);color:var(--accent-ink);font-size:10px;font-weight:700;line-height:1;white-space:nowrap;font-variant-numeric:tabular-nums;letter-spacing:-.01em;vertical-align:1px}
+.cprice-row .ldrop{margin-left:0}
+.awish-link{text-decoration:none}
 </style>
 <!-- BUILD:GA4_START · v25.5 GA4(gtag.js) 알뜰마켓 웹 스트림 · 비동기 로드(CLS 영향 0) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-Y08EGM8ENF"></script>
@@ -307,7 +318,7 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
 <!-- BUILD:GA4_END -->
 <!-- hp-subpage-font:start -->
 <style id="hp-subpage-font">
-html.font-lg body{font-size:17.5px;line-height:1.6}html.font-xl body{font-size:19.5px;line-height:1.62}html.font-lg .brand-name{font-size:18.5px}html.font-lg .brand-en{font-size:12px}html.font-lg .head-nav a{font-size:13px}html.font-lg .top-disclosure{font-size:12.5px}html.font-lg .kicker{font-size:12px}html.font-lg .intro h1{font-size:clamp(25.5px,2.8vw,35.5px)}html.font-lg .intro p{font-size:15px}html.font-lg .intro .intro-meta{font-size:13px}html.font-lg .search-input{font-size:15.5px}html.font-lg .reset-btn{font-size:14px}html.font-lg .sort-sel{font-size:14.5px}html.font-lg .view-btn{font-size:13px}html.font-lg .chip-toggle{font-size:13px}html.font-lg .count-line{font-size:14px}html.font-lg .state-msg{font-size:14.5px}html.font-lg .empty-msg{font-size:14.5px}html.font-lg .list-head{font-size:12px}html.font-lg .lname{font-size:15px}html.font-lg .lsub{font-size:12px}html.font-lg .lprice{font-size:15px}html.font-lg .lrev{font-size:12.5px}html.font-lg .mini{font-size:12px}html.font-lg .ccat{font-size:12px}html.font-lg .cname{font-size:14.5px}html.font-lg .cprice{font-size:17px}html.font-lg .crev{font-size:12px}html.font-lg .cfit{font-size:12.5px}html.font-lg .tg-title{font-size:15px}html.font-lg .tg-desc{font-size:13px}html.font-lg .tg-btn{font-size:14px}html.font-lg .support-title{font-size:15px}html.font-lg .support-desc{font-size:13px}html.font-lg .support-btn{font-size:14px}html.font-lg .foot-about{font-size:14px}html.font-lg .disclosure{font-size:13px}html.font-lg .disclosure-title{font-size:12px}html.font-lg .foot-bottom{font-size:12.5px}html.font-lg .foot-links{font-size:13px}@media (max-width:520px){html.font-lg .brand-name{font-size:17px}html.font-lg .head-nav a{font-size:12.5px}}@media (max-width:380px){html.font-lg .brand-name{font-size:16px}html.font-lg .head-nav a{font-size:12px}}@media (max-width:760px){html.font-lg .lname{font-size:14.5px}html.font-lg .lprice{font-size:14.5px}}@media (max-width:560px){html.font-lg .cname{font-size:13px}html.font-lg .cprice{font-size:15.5px}html.font-lg .mini{font-size:12px}}html.font-xl .brand-name{font-size:21px}html.font-xl .brand-en{font-size:14px}html.font-xl .head-nav a{font-size:15px}html.font-xl .top-disclosure{font-size:14.5px}html.font-xl .kicker{font-size:14px}html.font-xl .intro h1{font-size:clamp(28.5px,2.8vw,40.5px)}html.font-xl .intro p{font-size:17px}html.font-xl .intro .intro-meta{font-size:15px}html.font-xl .search-input{font-size:17.5px}html.font-xl .reset-btn{font-size:15.5px}html.font-xl .sort-sel{font-size:16px}html.font-xl .view-btn{font-size:15px}html.font-xl .chip-toggle{font-size:15px}html.font-xl .count-line{font-size:15.5px}html.font-xl .state-msg{font-size:16px}html.font-xl .empty-msg{font-size:16px}html.font-xl .list-head{font-size:14px}html.font-xl .lname{font-size:17px}html.font-xl .lsub{font-size:14px}html.font-xl .lprice{font-size:17px}html.font-xl .lrev{font-size:14.5px}html.font-xl .mini{font-size:14px}html.font-xl .ccat{font-size:14px}html.font-xl .cname{font-size:16px}html.font-xl .cprice{font-size:19.5px}html.font-xl .crev{font-size:14px}html.font-xl .cfit{font-size:14.5px}html.font-xl .tg-title{font-size:17px}html.font-xl .tg-desc{font-size:15px}html.font-xl .tg-btn{font-size:15.5px}html.font-xl .support-title{font-size:17px}html.font-xl .support-desc{font-size:15px}html.font-xl .support-btn{font-size:15.5px}html.font-xl .foot-about{font-size:15.5px}html.font-xl .disclosure{font-size:15px}html.font-xl .disclosure-title{font-size:14px}html.font-xl .foot-bottom{font-size:14.5px}html.font-xl .foot-links{font-size:15px}@media (max-width:520px){html.font-xl .brand-name{font-size:19.5px}html.font-xl .head-nav a{font-size:14.5px}}@media (max-width:380px){html.font-xl .brand-name{font-size:18px}html.font-xl .head-nav a{font-size:14px}}@media (max-width:760px){html.font-xl .lname{font-size:16px}html.font-xl .lprice{font-size:16px}}@media (max-width:560px){html.font-xl .cname{font-size:15px}html.font-xl .cprice{font-size:17.5px}html.font-xl .mini{font-size:14px}}html.font-lg .btn{min-height:50px}html.font-xl .btn{min-height:54px}
+html.font-lg body{font-size:17.5px;line-height:1.6}html.font-xl body{font-size:19.5px;line-height:1.62}html.font-lg .brand-name{font-size:18.5px}html.font-lg .brand-en{font-size:12px}html.font-lg .head-nav a{font-size:13px}html.font-lg .top-disclosure{font-size:12.5px}html.font-lg .kicker{font-size:12px}html.font-lg .intro h1{font-size:clamp(25.5px,2.8vw,35.5px)}html.font-lg .intro p{font-size:15px}html.font-lg .intro .intro-meta{font-size:13px}html.font-lg .search-input{font-size:15.5px}html.font-lg .reset-btn{font-size:14px}html.font-lg .sort-sel{font-size:14.5px}html.font-lg .view-btn{font-size:13px}html.font-lg .chip-toggle{font-size:13px}html.font-lg .count-line{font-size:14px}html.font-lg .state-msg{font-size:14.5px}html.font-lg .empty-msg{font-size:14.5px}html.font-lg .list-head{font-size:12px}html.font-lg .lname{font-size:15px}html.font-lg .lsub{font-size:12px}html.font-lg .lprice{font-size:15px}html.font-lg .lrev{font-size:12.5px}html.font-lg .mini{font-size:12px}html.font-lg .ccat{font-size:12px}html.font-lg .cname{font-size:14.5px}html.font-lg .cprice{font-size:17px}html.font-lg .crev{font-size:12px}html.font-lg .cfit{font-size:12.5px}html.font-lg .tg-title{font-size:15px}html.font-lg .tg-desc{font-size:13px}html.font-lg .tg-btn{font-size:14px}html.font-lg .support-title{font-size:15px}html.font-lg .support-desc{font-size:13px}html.font-lg .support-btn{font-size:14px}html.font-lg .foot-about{font-size:14px}html.font-lg .disclosure{font-size:13px}html.font-lg .disclosure-title{font-size:12px}html.font-lg .foot-bottom{font-size:12.5px}html.font-lg .foot-links{font-size:13px}html.font-lg .ldrop{font-size:12px}@media (max-width:520px){html.font-lg .brand-name{font-size:17px}html.font-lg .head-nav a{font-size:12.5px}}@media (max-width:380px){html.font-lg .brand-name{font-size:16px}html.font-lg .head-nav a{font-size:12px}}@media (max-width:760px){html.font-lg .lname{font-size:14.5px}html.font-lg .lprice{font-size:14.5px}}@media (max-width:560px){html.font-lg .cname{font-size:13px}html.font-lg .cprice{font-size:15.5px}html.font-lg .mini{font-size:12px}}html.font-xl .brand-name{font-size:21px}html.font-xl .brand-en{font-size:14px}html.font-xl .head-nav a{font-size:15px}html.font-xl .top-disclosure{font-size:14.5px}html.font-xl .kicker{font-size:14px}html.font-xl .intro h1{font-size:clamp(28.5px,2.8vw,40.5px)}html.font-xl .intro p{font-size:17px}html.font-xl .intro .intro-meta{font-size:15px}html.font-xl .search-input{font-size:17.5px}html.font-xl .reset-btn{font-size:15.5px}html.font-xl .sort-sel{font-size:16px}html.font-xl .view-btn{font-size:15px}html.font-xl .chip-toggle{font-size:15px}html.font-xl .count-line{font-size:15.5px}html.font-xl .state-msg{font-size:16px}html.font-xl .empty-msg{font-size:16px}html.font-xl .list-head{font-size:14px}html.font-xl .lname{font-size:17px}html.font-xl .lsub{font-size:14px}html.font-xl .lprice{font-size:17px}html.font-xl .lrev{font-size:14.5px}html.font-xl .mini{font-size:14px}html.font-xl .ccat{font-size:14px}html.font-xl .cname{font-size:16px}html.font-xl .cprice{font-size:19.5px}html.font-xl .crev{font-size:14px}html.font-xl .cfit{font-size:14.5px}html.font-xl .tg-title{font-size:17px}html.font-xl .tg-desc{font-size:15px}html.font-xl .tg-btn{font-size:15.5px}html.font-xl .support-title{font-size:17px}html.font-xl .support-desc{font-size:15px}html.font-xl .support-btn{font-size:15.5px}html.font-xl .foot-about{font-size:15.5px}html.font-xl .disclosure{font-size:15px}html.font-xl .disclosure-title{font-size:14px}html.font-xl .foot-bottom{font-size:14.5px}html.font-xl .foot-links{font-size:15px}html.font-xl .ldrop{font-size:14px}@media (max-width:520px){html.font-xl .brand-name{font-size:19.5px}html.font-xl .head-nav a{font-size:14.5px}}@media (max-width:380px){html.font-xl .brand-name{font-size:18px}html.font-xl .head-nav a{font-size:14px}}@media (max-width:760px){html.font-xl .lname{font-size:16px}html.font-xl .lprice{font-size:16px}}@media (max-width:560px){html.font-xl .cname{font-size:15px}html.font-xl .cprice{font-size:17.5px}html.font-xl .mini{font-size:14px}}html.font-lg .btn{min-height:50px}html.font-xl .btn{min-height:54px}
 </style>
 <!-- hp-subpage-font:end -->
 </head>
@@ -359,6 +370,7 @@ html.font-lg body{font-size:17.5px;line-height:1.6}html.font-xl body{font-size:1
     <div class="ctrl-row ctrl-foot">
       <button type="button" class="chip-toggle" id="tossOnly" aria-pressed="false">토스 비교 가능만 <b id="tossCount">–</b></button>
       <button type="button" class="chip-toggle" id="detailOnly" aria-pressed="false">상세 비교표만 <b id="detailCount">–</b></button>
+      <a class="chip-toggle awish-link" id="allWishLink" href="https://altteulmarket.github.io/?wish=1" aria-label="찜한 상품 보기, 0개">♡ 찜한 상품 <b id="allWishCount">(0)</b></a>
       <span class="count-line" id="countLine" aria-live="polite">표시 <b id="shownCount">–</b>종 / 전체 <b id="totalCount">–</b>종 이상</span>
     </div>
   </section>
@@ -451,6 +463,75 @@ html.font-lg body{font-size:17.5px;line-height:1.6}html.font-xl body{font-size:1
   var ready = false;
   var rafId = 0;
 
+  /* v4.0.23 — 홈(index.html)과 같은 localStorage 키의 찜 상태를 그대로 공유 */
+  var WISH_KEY = "sm_wishlist_v1";
+  function readWish(){
+    try {
+      var arr = JSON.parse(localStorage.getItem(WISH_KEY) || "[]");
+      if (!Array.isArray(arr)) return [];
+      var out = [];
+      arr.forEach(function(c){ c = String(c == null ? "" : c).trim().replace(/^#/, ""); if (c && out.indexOf(c) === -1) out.push(c); });
+      return out;
+    } catch (e) { return []; }
+  }
+  var wishList = readWish();
+  function saveWish(){ try { localStorage.setItem(WISH_KEY, JSON.stringify(wishList)); } catch (e) {} }
+  function wishHas(code){ return wishList.indexOf(String(code)) !== -1; }
+  var HEART_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.4c-.4 0-.8-.1-1.1-.4C8.2 17.8 3.6 14 3.6 9.4 3.6 6.5 5.7 4.5 8.4 4.5c1.5 0 2.8.7 3.6 1.9.8-1.2 2.1-1.9 3.6-1.9 2.7 0 4.8 2 4.8 4.9 0 4.6-4.6 8.4-7.3 10.6-.3.3-.7.4-1.1.4z"/></svg>';
+  function syncWishAll(){
+    var n = wishList.length;
+    var cnt = $("#allWishCount");
+    if (cnt) cnt.textContent = "(" + n + ")";
+    var link = $("#allWishLink");
+    if (link) link.setAttribute("aria-label", "찜한 상품 보기, " + n + "개");
+    var btns = document.querySelectorAll("[data-awish]");
+    for (var i = 0; i < btns.length; i++){
+      var b = btns[i], on = wishHas(b.getAttribute("data-awish"));
+      b.classList.toggle("on", on);
+      b.setAttribute("aria-pressed", on ? "true" : "false");
+      var nm = b.getAttribute("data-awname") || "";
+      if (nm) b.setAttribute("aria-label", nm + (on ? " 찜 해제" : " 찜하기"));
+    }
+  }
+  /* v4.0.23 — 실관측 가격 추이 배지: 홈과 같은 규칙(직전 관측 대비 내림 + 최신 관측가 = 현재 표시 가격)만 */
+  var DROPS = {};
+  function loadHistory(){
+    try {
+      fetch("/data/price-history.json", { cache: "no-cache" })
+        .then(function(res){ if (!res.ok) throw new Error("HTTP " + res.status); return res.json(); })
+        .then(function(j){
+          var h = (j && j.history) || {};
+          var dates = (j && Array.isArray(j.dates) ? j.dates.slice() : Object.keys(h)).sort();
+          var obs = {};
+          dates.forEach(function(d){
+            var day = h[d] || {};
+            Object.keys(day).forEach(function(pid){
+              var rec = day[pid], pr = rec && rec.price;
+              if (typeof pr !== "number" || !isFinite(pr) || pr <= 0) return;
+              (obs[pid] = obs[pid] || []).push(Math.round(pr));
+            });
+          });
+          var out = {};
+          Object.keys(obs).forEach(function(pid){
+            var s = obs[pid];
+            if (s.length < 2) return;
+            var last = s[s.length - 1], prev = s[s.length - 2];
+            var it = byId[pid];
+            if (prev > 0 && last < prev && it && it.price === last) out[pid] = { prev: prev, last: last, pct: (prev - last) / prev * 100 };
+          });
+          DROPS = out;
+          schedule();
+        })
+        .catch(function(){});
+    } catch (e) {}
+  }
+  function dropTagHTML(it){
+    var d = DROPS[it.id];
+    if (!d) return "";
+    var s = (Math.round(d.pct * 10) / 10).toFixed(1).replace(/\.0$/, "");
+    return '<span class="ldrop" title="직전 관측 ' + d.prev + '원 → ' + d.last + '원">관측 ↓ ' + s + '%</span>';
+  }
+
   function normalize(s){
     return String(s == null ? "" : s).toLowerCase().replace(/\s+/g, " ").trim();
   }
@@ -519,7 +600,7 @@ html.font-lg body{font-size:17.5px;line-height:1.6}html.font-xl body{font-size:1
   }
 
   function miniLinks(it){
-    var h = "";
+    var h = '<button type="button" class="awish' + (wishHas(it.code) ? ' on' : '') + '" data-awish="' + esc(it.code) + '" data-awname="' + esc(it.name) + '" aria-pressed="' + (wishHas(it.code) ? 'true' : 'false') + '" aria-label="' + esc(it.name) + (wishHas(it.code) ? ' 찜 해제' : ' 찜하기') + '">' + HEART_SVG + '</button>';
     if (it.link) h += '<a class="mini cp" href="' + esc(it.link) + '" target="_blank" rel="nofollow sponsored noopener" title="쿠팡에서 현재가 확인 (새 창)">쿠팡에서 현재가 확인</a>';
     if (it.toss) h += '<a class="mini ts" href="' + esc(it.tossUrl) + '" target="_blank" rel="nofollow sponsored noopener" title="토스쇼핑에서 가격 확인 (새 창)">토스 가격 확인</a>';
     if (it.detail) h += '<a class="mini gh" href="' + esc(it.href) + '" title="상세 비교표 보기">비교표 →</a>';
@@ -533,7 +614,7 @@ html.font-lg body{font-size:17.5px;line-height:1.6}html.font-xl body{font-size:1
       '<a class="lthumb" href="' + esc(it.href) + '" tabindex="-1" aria-hidden="true"><img src="' + esc(it.imgSrc) + '" alt="" width="40" height="40" loading="lazy" decoding="async"></a>' +
       '<div class="lmain"><a class="lname" href="' + esc(it.href) + '" title="' + esc(it.name) + '">' + esc(it.name) + '</a><span class="lsub">' + esc(sub) + '</span></div>' +
       '<div class="lmeta">' +
-        '<span class="lprice num">' + esc(it.priceLabel) + '</span>' +
+        '<span class="lprice num">' + esc(it.priceLabel) + dropTagHTML(it) + '</span>' +
         '<span class="lrev num">' + esc(it.revLabel) + '</span>' +
         '<span class="llinks">' + miniLinks(it) + '</span>' +
       '</div>' +
@@ -546,7 +627,7 @@ html.font-lg body{font-size:17.5px;line-height:1.6}html.font-xl body{font-size:1
       '<div class="cbody">' +
         '<span class="ccat">' + esc(it.catLabel) + '</span>' +
         '<h3 class="cname"><a href="' + esc(it.href) + '" title="' + esc(it.name) + '">' + esc(it.name) + '</a></h3>' +
-        '<div class="cprice-row"><strong class="cprice num">' + esc(it.priceLabel) + '</strong><span class="crev num">' + esc(it.revLabel) + '</span></div>' +
+        '<div class="cprice-row"><strong class="cprice num">' + esc(it.priceLabel) + '</strong>' + dropTagHTML(it) + '<span class="crev num">' + esc(it.revLabel) + '</span></div>' +
         '<p class="cfit">' + esc(it.fit) + '</p>' +
         '<div class="cchips">' + miniLinks(it) + '</div>' +
       '</div>' +
@@ -640,6 +721,17 @@ html.font-lg body{font-size:17.5px;line-height:1.6}html.font-xl body{font-size:1
   }
 
   function bind(){
+    document.addEventListener("click", function(e){
+      var b = (e.target && e.target.closest) ? e.target.closest("[data-awish]") : null;
+      if (!b) return;
+      e.preventDefault();
+      var code = String(b.getAttribute("data-awish") || "");
+      if (!code) return;
+      var i = wishList.indexOf(code);
+      if (i !== -1) wishList.splice(i, 1); else wishList.push(code);
+      saveWish();
+      syncWishAll();
+    });
     els.q.addEventListener("input", function(){
       state.q = els.q.value;
       syncClear();
@@ -705,6 +797,8 @@ html.font-lg body{font-size:17.5px;line-height:1.6}html.font-xl body{font-size:1
     els.listView.classList.remove("is-loading");
     syncControls();
     paint();
+    syncWishAll();
+    loadHistory();
   }
 
   bind();

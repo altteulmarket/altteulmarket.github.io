@@ -2430,6 +2430,70 @@ html[data-font="lg"] .ft-sublinks .ft-link { font-size: 14.5px; }
   .ft-sublinks .ft-link { flex: none; min-height: 36px; padding: 0 11px; border-radius: 999px; font-size: 12.5px; }
   .ft-sublinks .ft-link span { flex: none; }
 }
+
+/* ===== v4.0.23 · 실관측 가격 추이 배지 · 찜 진입 필 · ?code= 착지 컴팩트 ===== */
+.drop-tag {
+  display: inline-flex; align-items: center; align-self: flex-start; flex: none;
+  height: 21px; padding: 0 7px; border-radius: 6px;
+  background: var(--surface); border: 1px solid color-mix(in srgb, var(--accent) 46%, transparent);
+  color: var(--accent-ink); font-size: 11px; font-weight: 800; line-height: 1; letter-spacing: -0.01em;
+  white-space: nowrap; font-variant-numeric: tabular-nums;
+}
+html[data-font="lg"] .drop-tag { font-size: 12px; height: 23px; }
+/* 카드 ♡ 터치 영역 44px 이상 (보이는 원 40px 유지) */
+.c-wish::after { content: ""; position: absolute; inset: -4px; border-radius: 50%; }
+.s-wish { position: relative; }
+.s-wish::after { content: ""; position: absolute; inset: -3px; border-radius: 50%; }
+/* 홈 상단 '찜한 상품 (N)' 진입 필 */
+.wish-pill {
+  position: relative; flex: none; align-self: center;
+  display: inline-flex; align-items: center; gap: 5px; height: 32px; padding: 0 11px;
+  border-radius: 999px; background: var(--surface); border: 1px solid var(--line-strong);
+  font-size: 12.5px; font-weight: 800; letter-spacing: -0.01em; color: var(--ink-2); white-space: nowrap;
+  transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease;
+}
+.wish-pill .heart-ic { width: 15px; height: 15px; }
+.wish-pill b { font-weight: 800; color: var(--accent-ink); font-variant-numeric: tabular-nums; }
+.wish-pill.has { border-color: var(--accent); background: var(--accent-soft); color: var(--accent-ink); }
+.wish-pill.has .heart-ic path { fill: currentColor; }
+.wish-pill::after { content: ""; position: absolute; inset: -6px; border-radius: 999px; }
+.wish-pill:active { transform: scale(.98); }
+.wish-pill:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+/* 상세 모달 가격 추이 */
+.d-trend { margin-top: 8px; padding: 13px 15px 14px; border-radius: var(--r-card); background: var(--surface); border: 1px solid var(--line); }
+.d-trend-h { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+.d-trend-lbl { display: inline-flex; align-items: center; gap: 4px; height: 26px; padding: 0 9px; border-radius: 7px; background: var(--surface-2); color: var(--ink-2); font-size: 12.5px; font-weight: 800; line-height: 1; letter-spacing: -0.01em; white-space: nowrap; }
+.d-trend-meta { font-size: 12px; font-weight: 700; color: var(--sub); font-variant-numeric: tabular-nums; }
+.d-trend-svg { display: block; width: 100%; height: auto; max-height: 132px; margin: 10px 0 3px; }
+.d-trend-svg .tr-area { fill: var(--accent); opacity: .10; }
+.d-trend-svg .tr-grid { stroke: var(--line-strong); stroke-width: 1; stroke-dasharray: 3 4; opacity: .8; }
+.d-trend-svg .tr-line { fill: none; stroke: var(--accent); stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
+.d-trend-svg .tr-dot { fill: var(--surface); stroke: var(--accent); stroke-width: 2.2; }
+.d-trend-svg .tr-dot.now { fill: var(--accent); }
+.d-trend-x { display: flex; justify-content: space-between; gap: 8px; font-size: 11.5px; font-weight: 700; color: var(--sub); font-variant-numeric: tabular-nums; }
+.d-trend-now { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 8px; margin-top: 9px; }
+.d-trend-now b { font-family: var(--font-num); font-size: 19px; font-weight: 800; letter-spacing: -0.03em; line-height: 1.15; color: var(--ink); font-variant-numeric: tabular-nums; }
+.d-trend-now small { font-size: 12px; font-weight: 700; color: var(--sub); font-variant-numeric: tabular-nums; }
+.d-tr-delta { display: inline-flex; align-items: center; height: 24px; padding: 0 9px; border-radius: 999px; font-size: 12px; font-weight: 800; letter-spacing: -0.01em; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.d-tr-delta.down { background: var(--accent-soft); color: var(--accent-ink); border: 1px solid color-mix(in srgb, var(--accent) 40%, transparent); }
+.d-tr-delta.up, .d-tr-delta.flat { background: var(--surface-2); color: var(--ink-2); border: 1px solid var(--line); }
+.d-trend-minmax { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.d-trend-mm { display: inline-flex; align-items: baseline; gap: 4px; padding: 5px 9px; border-radius: 9px; background: var(--surface-2); font-size: 12px; font-weight: 700; color: var(--ink-2); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.d-trend-mm b { font-weight: 800; color: var(--ink); }
+.d-trend-obs { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 7px; }
+.d-trend-obs span { display: inline-flex; align-items: center; height: 22px; padding: 0 7px; border-radius: 6px; border: 1px solid var(--line); background: var(--surface); font-size: 11.5px; font-weight: 700; color: var(--sub); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.d-trend-note { margin: 8px 0 0; font-size: 12px; line-height: 1.5; font-weight: 600; color: var(--sub); word-break: keep-all; }
+.d-trend-wait { margin: 8px 0 0; font-size: 13.5px; line-height: 1.55; font-weight: 700; color: var(--ink-2); word-break: keep-all; }
+/* ?code= 착지(딥링크) 상세 — 첫 화면에 사진·제목·가격·단위·장점·찜·CTA가 한눈에 보이도록 사진만 줄임 */
+.modal[data-landing="1"] .sheet-scroll { padding-top: 8px; }
+.modal[data-landing="1"] .d-media { width: min(58%, 200px); margin: 0 auto 10px; }
+.modal[data-landing="1"] .d-meta { margin-bottom: 5px; }
+.modal[data-landing="1"] .d-title { margin-bottom: 7px; }
+.modal[data-landing="1"] .d-unit { margin-top: 6px; }
+.modal[data-landing="1"] .d-actrow { margin-top: 10px; }
+.modal[data-landing="1"] .d-pro { margin-top: 10px; padding: 11px 13px 12px; }
+.modal[data-landing="1"] .d-pro p { margin-top: 7px; line-height: 1.5; }
+.wish-item .drop-tag { align-self: center; }
 </style>
 </head>
 <body>
@@ -2504,6 +2568,7 @@ html[data-font="lg"] .ft-sublinks .ft-link { font-size: 14.5px; }
         <button type="button" class="f-pill" id="fSheet" hidden aria-label="빠른 필터 해제">필터 0개 <span aria-hidden="true">×</span></button>
         <button type="button" class="f-pill" id="fRocket" hidden aria-label="빠른배송만 보기 해제">빠른배송만 <span aria-hidden="true">×</span></button>
         <span class="hint" id="hint" hidden></span>
+        <button type="button" class="wish-pill" id="wishPill" aria-haspopup="dialog" aria-controls="wishSheet" aria-label="찜한 상품 보기, 0개"><svg class="heart-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.4c-.4 0-.8-.1-1.1-.4C8.2 17.8 3.6 14 3.6 9.4 3.6 6.5 5.7 4.5 8.4 4.5c1.5 0 2.8.7 3.6 1.9.8-1.2 2.1-1.9 3.6-1.9 2.7 0 4.8 2 4.8 4.9 0 4.6-4.6 8.4-7.3 10.6-.3.3-.7.4-1.1.4z"/></svg><span>찜한 상품</span> <b id="wishPillN">(0)</b></button>
       </div>
       <label class="sort" id="sortWrap">
         <span class="sr">정렬</span>
@@ -3290,6 +3355,8 @@ window.hpTrack = window.hpTrack || function (name, params) {
   var wishTabRecent = $('wishTabRecent');
   var wishTabWishN = $('wishTabWishN');
   var wishTabRecentN = $('wishTabRecentN');
+  var wishPill = $('wishPill');
+  var wishPillN = $('wishPillN');
   var hotChips = $('hotChips');
   var sSort = $('sSort');
   var topTabs = $('topTabs');
@@ -4273,7 +4340,7 @@ window.hpTrack = window.hpTrack || function (name, params) {
         '<img class="s-thumb" src="' + esc(p.img) + '" alt="" loading="lazy" decoding="async">' +
         '<span class="s-main">' +
           '<span class="s-top"><span class="s-code">#' + esc(p.code) + '</span><span class="s-name">' + esc(niceName(p.name)) + '</span></span>' +
-          '<span class="s-sub"><span class="s-price">' + fmt(p.price) + '<span class="won">원</span></span>' + (unit ? '<span class="s-unit">' + esc(unit) + '</span>' : '') + '</span>' +
+          '<span class="s-sub"><span class="s-price">' + fmt(p.price) + '<span class="won">원</span></span>' + (unit ? '<span class="s-unit">' + esc(unit) + '</span>' : '') + dropTagHTML(p) + '</span>' +
         '</span>' +
       '</button>' +
       pcListHTML(p, 's-pc') +
@@ -4829,6 +4896,11 @@ window.hpTrack = window.hpTrack || function (name, params) {
       wishBtn.classList.toggle('has', n > 0);
       wishBtn.setAttribute('aria-label', n > 0 ? '내 보관함 열기, 찜 ' + n + '개' : '내 보관함 열기, 비어 있음');
     }
+    if (wishPill) {
+      wishPill.classList.toggle('has', n > 0);
+      wishPill.setAttribute('aria-label', '찜한 상품 보기, ' + n + '개');
+      if (wishPillN) wishPillN.textContent = '(' + n + ')';
+    }
     var btns = document.querySelectorAll('[data-wish]');
     for (var i = 0; i < btns.length; i++) {
       var b = btns[i], c = normalizeCode(b.getAttribute('data-wish')), on = wishHas(c);
@@ -4871,7 +4943,7 @@ window.hpTrack = window.hpTrack || function (name, params) {
         '<button type="button" class="wish-name-btn" data-code="' + esc(p.code) + '" aria-label="' + esc(p.name) + ' 자세히 보기">' +
           '<span class="wish-code">#' + esc(p.code) + '</span><span class="wish-name">' + esc(prettyName(p.name)) + '</span>' +
         '</button>' +
-        '<div class="wish-sub"><span class="wish-price">' + fmt(p.price) + '<span class="won">원</span></span>' + (unit ? '<span class="wish-unit">' + esc(unit) + '</span>' : '') + '</div>' +
+        '<div class="wish-sub"><span class="wish-price">' + fmt(p.price) + '<span class="won">원</span></span>' + (unit ? '<span class="wish-unit">' + esc(unit) + '</span>' : '') + dropTagHTML(p) + '</div>' +
         '<div class="wish-actions">' +
           '<a class="wish-buy" href="' + esc(p.link || '#') + '" target="_blank" rel="noopener noreferrer sponsored" aria-label="' + esc(p.name) + ' 쿠팡에서 현재가 보기">현재가 보기</a>' +
           '<button type="button" class="wish-del" data-wdel="' + esc(p.code) + '" aria-label="' + esc(p.name) + ' 보관함에서 빼기">♡ 해제</button>' +
@@ -4963,7 +5035,7 @@ window.hpTrack = window.hpTrack || function (name, params) {
       wishBody.innerHTML = '<div class="wish-empty" data-empty="wish">' +
         '<span class="wish-empty-ic" aria-hidden="true">' + HEART_SVG + '</span>' +
         '<p class="wish-empty-t">아직 보관함이 비어 있어요</p>' +
-        '<p class="wish-empty-s">마음에 드는 상품의 <b>♡</b>를 누르면 여기에 차곡차곡 모여요.<br>2~4개를 골라 나란히 비교해 볼 수 있어요.</p>' +
+        '<p class="wish-empty-s">하트를 눌러 자주 사는 생필품을 모아 보세요.<br>모은 상품은 관측 가격 변화를 다시 확인하거나 나란히 비교해 볼 수 있어요.</p>' +
         '<button type="button" class="empty-btn" id="wishTopBtn">오늘의 TOP 10 보기</button>' +
       '</div>';
       return;
@@ -4998,6 +5070,134 @@ window.hpTrack = window.hpTrack || function (name, params) {
     syncBsOpen(); syncBnav();
     if (instant) { wishScrim.hidden = true; return; }
     wishTimer = setTimeout(function () { wishScrim.hidden = true; wishTimer = null; }, 220);
+  }
+
+  /* ---------- v4.0.23 실관측 가격 추이 (data/price-history.json 지연 로드 · 실제 관측값만) ----------
+     · data/price-history.json = { dates[], history{ date: { productId: { price, reviews } } } }
+     · 초기 로딩을 방해하지 않도록 idle 뒤에 따로 받아오고, 실패해도 화면은 그대로 동작한다.
+     · 직전 관측가 대비 내려간 상품(최신 관측가 = 현재 표시 가격)만 '관측 ↓ N%' 배지를 단다.
+     · 관측이 1회뿐이면 그래프를 그리지 않고 '관측 데이터 수집 중'만 사실대로 안내한다. */
+  var PH = { loaded: false, loading: false, failed: false, byId: {} };
+  function phPctText(x) {
+    var s = (Math.round(x * 10) / 10).toFixed(1);
+    return s.replace(/\.0$/, '');
+  }
+  function phSeries(p) { return (p && p.id && PH.byId[p.id]) || []; }
+  function phDrop(p) {
+    if (!PH.loaded || !p || !p.price) return null;
+    var s = phSeries(p);
+    if (s.length < 2) return null;
+    var last = s[s.length - 1], prev = s[s.length - 2];
+    if (last.p === p.price && prev.p > 0 && last.p < prev.p) {
+      return { pct: (prev.p - last.p) / prev.p * 100, prev: prev, last: last };
+    }
+    return null;
+  }
+  function dropTagHTML(p, cls) {
+    var d = phDrop(p);
+    if (!d) return '';
+    return '<span class="drop-tag' + (cls ? ' ' + cls : '') + '" title="관측 ' + esc(d.prev.d) + ' ' + fmt(d.prev.p) + '원 → ' + esc(d.last.d) + ' ' + fmt(d.last.p) + '원">관측 ↓ ' + phPctText(d.pct) + '%</span>';
+  }
+  function phLoad() {
+    if (PH.loaded || PH.loading) return;
+    PH.loading = true;
+    try {
+      fetch('data/price-history.json', { cache: 'no-cache' })
+        .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+        .then(function (j) {
+          var h = (j && j.history) || {};
+          var dates = (j && Array.isArray(j.dates) ? j.dates.slice() : Object.keys(h)).sort();
+          var byId = {};
+          for (var di = 0; di < dates.length; di++) {
+            var day = h[dates[di]];
+            if (!day) continue;
+            for (var pid in day) {
+              if (!Object.prototype.hasOwnProperty.call(day, pid)) continue;
+              var rec = day[pid];
+              var pr = rec && rec.price;
+              if (typeof pr !== 'number' || !isFinite(pr) || pr <= 0) continue;
+              (byId[pid] = byId[pid] || []).push({ d: dates[di], p: Math.round(pr) });
+            }
+          }
+          PH.byId = byId; PH.loaded = true; PH.loading = false;
+          phOnReady();
+        })
+        .catch(function () {
+          PH.loading = false; PH.failed = true;
+          if (currentDetail) refreshDetailTrend();
+        });
+    } catch (e) { PH.loading = false; PH.failed = true; }
+  }
+  function phOnReady() {
+    try { renderProducts(); } catch (e) {}
+    if (bsOpen === 'wish' && wishTab === 'wish') { try { renderWishSheet(); } catch (e) {} }
+    if (currentDetail) refreshDetailTrend();
+  }
+  function refreshDetailTrend() {
+    if (!currentDetail) return;
+    var el = document.getElementById('dTrend');
+    if (el) el.innerHTML = trendBlockInner(currentDetail);
+  }
+  function trendBlockInner(p) {
+    var head = '<div class="d-trend-h"><span class="d-trend-lbl">가격 관측 기록</span>';
+    if (!PH.loaded) {
+      return head + '</div><p class="d-trend-wait">' + (PH.failed ? '가격 기록을 불러오지 못했어요. 잠시 후 다시 확인해 주세요.' : '가격 기록을 불러오는 중이에요…') + '</p>';
+    }
+    var s = phSeries(p);
+    if (!s.length) {
+      return head + '</div><p class="d-trend-wait">관측 데이터 수집 중(첫 확인 대기) · 가격이 확인되면 여기에 추이를 보여 드려요.</p>';
+    }
+    if (s.length === 1) {
+      return head + '<span class="d-trend-meta">관측 1회</span></div>' +
+        '<p class="d-trend-wait">관측 데이터 수집 중(첫 확인일 ' + fullDate(s[0].d) + ' · ' + fmt(s[0].p) + '원)</p>' +
+        '<p class="d-trend-note">실제 확인된 관측값만 표시하며, 확인이 쌓이면 추이가 여기에 그려져요.</p>';
+    }
+    var n = s.length, first = s[0], last = s[n - 1], prev = s[n - 2];
+    var low = s[0], high = s[0];
+    for (var i = 1; i < n; i++) {
+      if (s[i].p < low.p) low = s[i];
+      if (s[i].p > high.p) high = s[i];
+    }
+    var delta = last.p - prev.p;
+    var pct = prev.p > 0 ? Math.abs(delta) / prev.p * 100 : 0;
+    var deltaCls = delta < 0 ? 'down' : (delta > 0 ? 'up' : 'flat');
+    var deltaTxt = delta < 0 ? ('↓ ' + phPctText(pct) + '%') : (delta > 0 ? ('↑ ' + phPctText(pct) + '%') : '관측 변동 없음');
+    var W = 320, H = 92, padX = 14, padTop = 12, padBot = 12;
+    var span = high.p - low.p;
+    var lo = span > 0 ? low.p : low.p * 0.98, hi = span > 0 ? high.p : high.p * 1.02;
+    function X(i) { return n === 1 ? W / 2 : padX + (W - 2 * padX) * i / (n - 1); }
+    function Y(v) { return padTop + (H - padTop - padBot) * (1 - (v - lo) / ((hi - lo) || 1)); }
+    var pts = [];
+    for (var k = 0; k < n; k++) pts.push([X(k), Y(s[k].p)]);
+    var line = '', dots = '';
+    for (var q = 0; q < n; q++) {
+      line += (q ? ' L' : 'M') + pts[q][0].toFixed(1) + ' ' + pts[q][1].toFixed(1);
+      dots += '<circle class="tr-dot' + (q === n - 1 ? ' now' : '') + '" cx="' + pts[q][0].toFixed(1) + '" cy="' + pts[q][1].toFixed(1) + '" r="' + (q === n - 1 ? 4.2 : 3.4) + '"/>';
+    }
+    var area = line + ' L' + pts[n - 1][0].toFixed(1) + ' ' + (H - padBot) + ' L' + pts[0][0].toFixed(1) + ' ' + (H - padBot) + ' Z';
+    var grid = span > 0
+      ? '<line class="tr-grid" x1="' + padX + '" y1="' + Y(high.p).toFixed(1) + '" x2="' + (W - padX) + '" y2="' + Y(high.p).toFixed(1) + '"/><line class="tr-grid" x1="' + padX + '" y1="' + Y(low.p).toFixed(1) + '" x2="' + (W - padX) + '" y2="' + Y(low.p).toFixed(1) + '"/>'
+      : '<line class="tr-grid" x1="' + padX + '" y1="' + Y(low.p).toFixed(1) + '" x2="' + (W - padX) + '" y2="' + Y(low.p).toFixed(1) + '"/>';
+    var aria = '가격 관측 추이 ' + n + '회 · ' + s.map(function (o) { return fullDate(o.d) + ' ' + fmt(o.p) + '원'; }).join(', ');
+    var obs = '';
+    for (var z = 0; z < n; z++) obs += '<span>' + mdOf(s[z].d) + ' · ' + fmt(s[z].p) + '원</span>';
+    var cur = p.price !== last.p
+      ? '<p class="d-trend-note">현재 표시 가격 ' + fmt(p.price) + '원(' + fullDate(p.date) + ' 확인)은 마지막 관측(' + fullDate(last.d) + ')과 다를 수 있어요.</p>'
+      : '';
+    return head + '<span class="d-trend-meta">관측 ' + n + '회 · ' + fullDate(first.d) + ' ~ ' + fullDate(last.d) + '</span></div>' +
+      '<svg class="d-trend-svg" viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="' + esc(aria) + '">' +
+        '<path class="tr-area" d="' + area + '"/>' + grid +
+        '<path class="tr-line" d="' + line + '"/>' + dots +
+      '</svg>' +
+      '<div class="d-trend-x" aria-hidden="true"><span>' + fullDate(first.d) + '</span><span>' + fullDate(last.d) + '</span></div>' +
+      '<div class="d-trend-now"><b>' + fmt(last.p) + '원</b><small>최근 관측 ' + fullDate(last.d) + '</small>' +
+        '<span class="d-tr-delta ' + deltaCls + '">' + deltaTxt + '</span>' +
+        '<small>직전 관측 ' + fmt(prev.p) + '원(' + mdOf(prev.d) + ') 대비</small></div>' +
+      '<div class="d-trend-minmax"><span class="d-trend-mm">관측 기준 최저 <b>' + fmt(low.p) + '원</b> (' + mdOf(low.d) + ')</span>' +
+        '<span class="d-trend-mm">관측 기준 최고 <b>' + fmt(high.p) + '원</b> (' + mdOf(high.d) + ')</span></div>' +
+      '<div class="d-trend-obs" aria-label="관측 날짜별 가격">' + obs + '</div>' +
+      cur +
+      '<p class="d-trend-note">실제 확인된 관측값만 표시하며, 현재 판매가와 다를 수 있어요.</p>';
   }
 
   /* ---------- Matrix computations (data-honest) ---------- */
@@ -5368,6 +5568,7 @@ window.hpTrack = window.hpTrack || function (name, params) {
       '<div class="t-pricing">' +
         '<span class="t-price">' + fmt(p.price) + '<span class="t-won">원</span></span>' +
         '<span class="t-unit">' + esc(unit) + '</span>' +
+        dropTagHTML(p) +
       '</div>' +
       '<div class="t-foot">' +
         '<span class="t-rev">후기 ' + cardReviews(p.reviews) + '</span>' +
@@ -5397,6 +5598,7 @@ window.hpTrack = window.hpTrack || function (name, params) {
         pc +
         '<span class="c-price">' + fmt(p.price) + '<span class="won">원</span></span>' +
         '<span class="c-unit">' + esc(unit) + '</span>' +
+        dropTagHTML(p) +
       '</button>' +
       '<div class="c-foot">' +
         '<span class="c-meta">후기 ' + cardReviews(p.reviews) + '<span class="c-date"> · ' + mdOf(p.date) + '</span></span>' +
@@ -5686,6 +5888,7 @@ window.hpTrack = window.hpTrack || function (name, params) {
       '</div>' +
       '<div class="d-pro"><span class="d-pro-lbl">' + PC_CHK_SVG + '장점 · 추천 이유</span>' + ((p.pros || p.fit) ? '<p>' + esc(p.pros || p.fit).replace(/\u00b7/g, '\u2060\u00b7\u2060') + '</p>' : '<p>등록된 추천 이유가 없어요.</p>') + '</div>' +
       '<div class="d-con"><span class="d-con-lbl">' + PC_TRI_SVG + '단점 · 구매 전 참고</span>' + (p.con ? '<p>' + esc(p.con) + '</p>' : '') + (p.pass ? '<p class="d-con-pass"><b>이런 분께는 비추천</b> ' + esc(p.pass) + '</p>' : '') + '</div>' +
+      '<div class="d-trend" id="dTrend">' + trendBlockInner(p) + '</div>' +
       '<div class="d-summary">' +
         (p.meta ? '<div class="d-block"><span class="d-lbl plain">제품 정보</span><p class="d-meta-p">' + esc(p.meta) + '</p></div>' : '') +
       '</div>' +
@@ -5704,7 +5907,7 @@ window.hpTrack = window.hpTrack || function (name, params) {
     } catch (e) {}
   }
 
-  function openDetail(code) {
+  function openDetail(code, landing) {
     var key = normalizeCode(code);
     var p = BY_CODE[key];
     if (!p) return;
@@ -5712,6 +5915,8 @@ window.hpTrack = window.hpTrack || function (name, params) {
     currentDetail = p;
     addRecent(p.code);
     if (bsOpen === 'wish' && wishTab === 'recent') renderWishSheet();
+    if (landing) modal.setAttribute('data-landing', '1'); else modal.removeAttribute('data-landing');
+    if (!PH.loaded && !PH.loading) phLoad();
     renderDetail(p);
     hideAC();
     closePal(true);
@@ -6608,6 +6813,7 @@ window.hpTrack = window.hpTrack || function (name, params) {
     } });
   });
   if (wishBtn) wishBtn.addEventListener('click', function () { openWishSheet(); });
+  if (wishPill) wishPill.addEventListener('click', function () { wishTab = 'wish'; syncWishTabs(); openWishSheet(); });
   if (wishBd) wishBd.addEventListener('click', function () { closeWishSheet(); });
   if (wishSheetX) wishSheetX.addEventListener('click', function () { closeWishSheet(); });
   if (wishTabsEl) wishTabsEl.addEventListener('click', function (e) {
@@ -6755,6 +6961,9 @@ window.hpTrack = window.hpTrack || function (name, params) {
   setPalPreview(false);
   chipsInit();
   loadCoupangDeeplinks();
+  /* v4.0.23 — 실관측 가격 추이(price-history.json)는 첫 화면을 그린 뒤 한가할 때 지연 로드 */
+  if (window.requestIdleCallback) window.requestIdleCallback(function () { phLoad(); }, { timeout: 1800 });
+  else setTimeout(phLoad, 500);
 
   /* Daily TOP 10 auto-rotation: check KST date every minute while the page stays open */
   setInterval(function () {
@@ -6811,7 +7020,7 @@ window.hpTrack = window.hpTrack || function (name, params) {
     var guideParam = params.get('guide');
     if (guideParam) { state.guide = guideParam; setTab('guides'); }
     var codeParam = params.get('code');
-    if (codeParam) openDetail(codeParam);
+    if (codeParam) openDetail(codeParam, true);
     /* v4.0.19 — ?q= 검색 딥링크(JSON-LD SearchAction 대응): 검색어로 상품 결과 바로 표시 */
     var qParam = params.get('q');
     if (qParam && qParam.trim()) {
