@@ -1,7 +1,7 @@
 {
   "version": 1,
   "updatedAt": "2027-01-01",
-  "productCount": 346,
+  "productCount": 348,
   "products": {
     "001": {
       "productId": "6485384010",
@@ -1263,6 +1263,11 @@
       "productName": "Alwanking 미니 공기청정기 360도 음이온 UV살균 소형 공기청정기 저소음 원룸 가정용",
       "matchedAt": "2027-01-01"
     },
+    "756": {
+      "productId": "8609228498",
+      "productName": "셀퓨전씨 잡티 토닝 썬스크린 SPF50+ PA++++",
+      "matchedAt": "2027-01-01"
+    },
     "757": {
       "productId": "6595501571",
       "productName": "김정문알로에 큐어 에어라이트 UV 쉴드 선스틱 SPF50+ PA++++",
@@ -1600,7 +1605,7 @@
     },
     "938": {
       "productId": "8835019810",
-      "productName": "아이리버 클립 LED 북라이트 다용도 핸디 랜턴 ICL-100, 화이트",
+      "productName": "아이리버 클립 LED 북라이트 다용도 핸디 랜턴 ICL-100",
       "matchedAt": "2027-01-01"
     },
     "941": {
@@ -1625,7 +1630,7 @@
     },
     "953": {
       "productId": "7412675093",
-      "productName": "디누스 별 2인용 극세사 전기방석 JH2018A, 네이비, 45 x 87 cm",
+      "productName": "디누스 별 2인용 극세사 전기방석 JH2018A",
       "matchedAt": "2027-01-01"
     },
     "954": {
@@ -1641,6 +1646,11 @@
     "956": {
       "productId": "6823122292",
       "productName": "바운티풀 프리미엄 코마사 사틴면 호텔 이불커버",
+      "matchedAt": "2027-01-01"
+    },
+    "958": {
+      "productId": "1316647608",
+      "productName": "마틸라 디저트 차렵이불",
       "matchedAt": "2027-01-01"
     },
     "959": {

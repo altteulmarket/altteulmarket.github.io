@@ -1,10 +1,10 @@
 {
   "version": 1,
   "updatedAt": "2027-01-01",
-  "count": 459,
+  "count": 466,
   "readyCount": 0,
-  "heldCount": 104,
-  "appliedCount": 355,
+  "heldCount": 105,
+  "appliedCount": 361,
   "proposals": [
     {
       "code": "001",
@@ -244,6 +244,46 @@
       "reason_code": null,
       "applied": true,
       "applied_at": "2027-01-01T09:45:33+09:00",
+      "applied_date": "2027-01-01"
+    },
+    {
+      "code": "014",
+      "id": "heater-nico-nkh1001s",
+      "name": "니코 컨벡션 히터 NKH-1001S",
+      "status": "applied",
+      "change_type": "unchanged",
+      "verified": 2,
+      "first_observed_date": "2027-01-01",
+      "confirmed_date": "2027-01-01",
+      "product_id": "7689230196",
+      "match_method": "product_id",
+      "current": {
+        "price": 19800,
+        "date": "2026-12-27",
+        "rocket": 0,
+        "soldout": 0,
+        "reviews": 192
+      },
+      "proposed": {
+        "price": 19800,
+        "date": "2027-01-01",
+        "rocket": 0,
+        "soldout": 0,
+        "reviews": 192
+      },
+      "observation": {
+        "price": 19800,
+        "rocket": false,
+        "soldout": null,
+        "reviews": null,
+        "productId": "7689230196",
+        "productName": "니코 컨벡션 히터"
+      },
+      "price_diff": 0,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2027-01-01T21:50:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -533,7 +573,7 @@
       "status": "held_review_required",
       "change_type": "price_up",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "8777756255",
       "match_method": "product_id",
@@ -545,22 +585,22 @@
         "reviews": 1155
       },
       "proposed": {
-        "price": 169000,
+        "price": 50700,
         "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 1155
       },
       "observation": {
-        "price": 169000,
+        "price": 50700,
         "rocket": true,
         "soldout": null,
         "reviews": null,
         "productId": "8777756255",
-        "productName": "굿밸류 GaN 65W 멀티 3포트 초고속 충전기, 화이트, 10개"
+        "productName": "굿밸류 GaN 65W 멀티 3포트 초고속 충전기, 화이트, 3개"
       },
-      "price_diff": 152100,
-      "reason": "가격 급변 가드: 16,900원 → 169,000원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "price_diff": 33800,
+      "reason": "가격 급변 가드: 16,900원 → 50,700원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
       "reason_code": "price_jump",
       "applied": false,
       "applied_at": null,
@@ -613,13 +653,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "8561094194",
       "match_method": "product_id",
       "current": {
         "price": 29000,
-        "date": "2026-12-27",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 8315
@@ -643,7 +683,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T05:43:30+09:00",
+      "applied_at": "2027-01-01T21:50:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -733,13 +773,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "7983886137",
       "match_method": "product_id",
       "current": {
         "price": 8720,
-        "date": "2026-12-27",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 1988
@@ -763,7 +803,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T05:43:30+09:00",
+      "applied_at": "2027-01-01T21:50:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -853,13 +893,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "8251998216",
       "match_method": "product_id",
       "current": {
         "price": 8250,
-        "date": "2026-12-27",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 1589
@@ -883,7 +923,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T05:43:30+09:00",
+      "applied_at": "2027-01-01T21:50:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -1053,13 +1093,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "4760383959",
       "match_method": "product_id",
       "current": {
         "price": 27990,
-        "date": "2026-12-27",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 13591
@@ -1083,7 +1123,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T05:43:30+09:00",
+      "applied_at": "2027-01-01T21:50:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -1253,13 +1293,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "8391396859",
       "match_method": "product_id",
       "current": {
         "price": 4990,
-        "date": "2026-12-27",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 746
@@ -1283,7 +1323,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T05:43:30+09:00",
+      "applied_at": "2027-01-01T21:50:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -1324,6 +1364,46 @@
       "reason_code": null,
       "applied": true,
       "applied_at": "2027-01-01T19:53:19+09:00",
+      "applied_date": "2027-01-01"
+    },
+    {
+      "code": "088",
+      "id": "softener-downy",
+      "name": "다우니 초고농축 호텔 컬렉션 섬유유연제 미스티크 리필, 4.1L, 1개",
+      "status": "applied",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2027-01-01",
+      "confirmed_date": "2027-01-01",
+      "product_id": "8276935584",
+      "match_method": "product_id",
+      "current": {
+        "price": 22900,
+        "date": "2026-12-27",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 60835
+      },
+      "proposed": {
+        "price": 42100,
+        "date": "2027-01-01",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 60835
+      },
+      "observation": {
+        "price": 42100,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "8276935584",
+        "productName": "다우니 초고농축 호텔 컬렉션 섬유유연제 미스티크 리필"
+      },
+      "price_diff": 19200,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2027-01-01T21:50:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -1971,39 +2051,39 @@
       "id": "neckwarmer-incon",
       "name": "인콘트로 이중 후드 넥 워머, 블랙, 1개",
       "status": "applied",
-      "change_type": "price_up",
+      "change_type": "price_down",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "931655",
       "match_method": "product_id",
       "current": {
-        "price": 9470,
-        "date": "2026-12-27",
-        "rocket": 1,
-        "soldout": 0,
-        "reviews": 2441
-      },
-      "proposed": {
         "price": 9900,
         "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 2441
       },
+      "proposed": {
+        "price": 9710,
+        "date": "2027-01-01",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 2441
+      },
       "observation": {
-        "price": 9900,
+        "price": 9710,
         "rocket": true,
         "soldout": null,
         "reviews": null,
         "productId": "931655",
         "productName": "인콘트로 이중 후드 넥 워머"
       },
-      "price_diff": 430,
+      "price_diff": -190,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T05:43:30+09:00",
+      "applied_at": "2027-01-01T21:50:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -2013,13 +2093,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "149545881",
       "match_method": "product_id",
       "current": {
         "price": 5590,
-        "date": "2026-12-27",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 1397
@@ -2043,7 +2123,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T05:43:30+09:00",
+      "applied_at": "2027-01-01T21:50:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -2171,15 +2251,15 @@
       "id": "ricecooker-cuckoo-6in-cr0685gwm",
       "name": "쿠쿠 전기밥솥 6인용, CR-0685GWM, 그레이스화이트",
       "status": "applied",
-      "change_type": "price_up",
+      "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "7678316641",
       "match_method": "product_id",
       "current": {
-        "price": 72880,
-        "date": "2026-12-27",
+        "price": 76000,
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 3241
@@ -2199,11 +2279,11 @@
         "productId": "7678316641",
         "productName": "쿠쿠 전기밥솥 6인용"
       },
-      "price_diff": 3120,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T05:43:30+09:00",
+      "applied_at": "2027-01-01T21:50:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -2211,15 +2291,15 @@
       "id": "eggcooker-bear-7gu-2tier",
       "name": "Bear 올스텐 다용도 7구 계란찜기, 2단 계란찜기",
       "status": "applied",
-      "change_type": "price_down",
+      "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "7045799503",
       "match_method": "product_id",
       "current": {
-        "price": 32980,
-        "date": "2026-12-27",
+        "price": 28600,
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 10843
@@ -2239,11 +2319,11 @@
         "productId": "7045799503",
         "productName": "Bear 올스텐 다용도 7구 계란찜기"
       },
-      "price_diff": -4380,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T05:43:30+09:00",
+      "applied_at": "2027-01-01T21:50:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -2251,15 +2331,15 @@
       "id": "cuttingboard-angelcook-double",
       "name": "엔젤쿡 다용도 양면 스텐 도마, 혼합색상, 1개",
       "status": "applied",
-      "change_type": "price_down",
+      "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "8096854841",
       "match_method": "product_id",
       "current": {
-        "price": 23900,
-        "date": "2026-12-27",
+        "price": 19900,
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 8736
@@ -2279,11 +2359,11 @@
         "productId": "8096854841",
         "productName": "엔젤쿡 다용도 양면 스텐도마, 혼합색상, 1개"
       },
-      "price_diff": -4000,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T05:43:30+09:00",
+      "applied_at": "2027-01-01T21:50:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -2331,39 +2411,39 @@
       "id": "tumbler-cleana-onetouch-500",
       "name": "클리나 원터치 텀블러, 블랙, 500ml, 1개",
       "status": "applied",
-      "change_type": "updated_other",
+      "change_type": "price_up",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "13180563",
       "match_method": "product_id",
       "current": {
-        "price": 9900,
-        "date": "2026-12-27",
-        "rocket": 1,
-        "soldout": 0,
-        "reviews": 28192
-      },
-      "proposed": {
         "price": 9900,
         "date": "2027-01-01",
         "rocket": 0,
         "soldout": 0,
         "reviews": 28192
       },
+      "proposed": {
+        "price": 16070,
+        "date": "2027-01-01",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 28192
+      },
       "observation": {
-        "price": 9900,
-        "rocket": false,
+        "price": 16070,
+        "rocket": true,
         "soldout": null,
         "reviews": null,
         "productId": "13180563",
         "productName": "클리나 원터치 텀블러"
       },
-      "price_diff": 0,
+      "price_diff": 6170,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T05:43:30+09:00",
+      "applied_at": "2027-01-01T21:50:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -2413,13 +2493,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "207899870",
       "match_method": "product_id",
       "current": {
         "price": 108400,
-        "date": "2026-12-27",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 1399
@@ -2443,7 +2523,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T05:43:30+09:00",
+      "applied_at": "2027-01-01T21:50:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -2453,13 +2533,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "8493338943",
       "match_method": "product_id",
       "current": {
         "price": 62900,
-        "date": "2026-12-27",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 3316
@@ -2483,7 +2563,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T05:43:30+09:00",
+      "applied_at": "2027-01-01T21:50:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -2491,15 +2571,15 @@
       "id": "mat-gompyohanil-msc100gy-single",
       "name": "곰표한일 EMF 카본 탄소매트 전기장판 MSP-C100GY, 진그레이, 싱글(105 x 180 cm)",
       "status": "applied",
-      "change_type": "price_up",
+      "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "6804119462",
       "match_method": "product_id",
       "current": {
-        "price": 42900,
-        "date": "2026-12-27",
+        "price": 52900,
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 14762
@@ -2519,11 +2599,11 @@
         "productId": "6804119462",
         "productName": "곰표한일 EMF 카본 탄소매트 전기장판 MSP-C100GY"
       },
-      "price_diff": 10000,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T05:43:30+09:00",
+      "applied_at": "2027-01-01T21:50:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -2533,13 +2613,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "6073583477",
       "match_method": "product_id",
       "current": {
         "price": 34990,
-        "date": "2026-12-27",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 7328
@@ -2563,7 +2643,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T05:43:30+09:00",
+      "applied_at": "2027-01-01T21:50:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -2573,7 +2653,7 @@
       "status": "held_review_required",
       "change_type": "price_down",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "54713265",
       "match_method": "product_id",
@@ -2607,20 +2687,60 @@
       "applied_date": null
     },
     {
+      "code": "135",
+      "id": "radiator-nico-whm05",
+      "name": "니코 미니 오일 라디에이터, WH-M05",
+      "status": "applied",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2027-01-01",
+      "confirmed_date": "2027-01-01",
+      "product_id": "1195421",
+      "match_method": "product_id",
+      "current": {
+        "price": 29900,
+        "date": "2026-12-27",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 2142
+      },
+      "proposed": {
+        "price": 26800,
+        "date": "2027-01-01",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 2142
+      },
+      "observation": {
+        "price": 26800,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "1195421",
+        "productName": "니코 미니 오일 라디에이터"
+      },
+      "price_diff": -3100,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2027-01-01T21:50:19+09:00",
+      "applied_date": "2027-01-01"
+    },
+    {
       "code": "136",
       "id": "dehumidifier-winix-19l-dxje193",
       "name": "위닉스 뽀송 인버터 제습기 19L, DXJE193-LMK",
       "status": "applied",
-      "change_type": "updated_other",
+      "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "8105168255",
       "match_method": "product_id",
       "current": {
         "price": 401630,
-        "date": "2026-12-27",
-        "rocket": 1,
+        "date": "2027-01-01",
+        "rocket": 0,
         "soldout": 0,
         "reviews": 1011
       },
@@ -2643,7 +2763,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T05:43:30+09:00",
+      "applied_at": "2027-01-01T21:50:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -2691,16 +2811,16 @@
       "id": "mat-hanilplus-hip3000-large",
       "name": "한일플러스 고급 양면 전기요 HIP-3000, 해링본그레이, 대",
       "status": "applied",
-      "change_type": "price_down",
+      "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "6069452849",
       "match_method": "product_id",
       "current": {
-        "price": 32000,
-        "date": "2026-12-27",
-        "rocket": 1,
+        "price": 29800,
+        "date": "2027-01-01",
+        "rocket": 0,
         "soldout": 0,
         "reviews": 1833
       },
@@ -2719,11 +2839,11 @@
         "productId": "6069452849",
         "productName": "한일플러스 고급 양면 전기요 HIP-3000"
       },
-      "price_diff": -2200,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T05:43:30+09:00",
+      "applied_at": "2027-01-01T21:50:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -2733,7 +2853,7 @@
       "status": "held_review_required",
       "change_type": "price_up",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "7075579844",
       "match_method": "product_id",
@@ -2773,13 +2893,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "310774469",
       "match_method": "product_id",
       "current": {
         "price": 7290,
-        "date": "2026-12-27",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 1,
         "reviews": 26642
@@ -2803,7 +2923,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T05:43:30+09:00",
+      "applied_at": "2027-01-01T21:50:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -2811,16 +2931,16 @@
       "id": "hdd-wd-elements-2tb",
       "name": "WD Elements Portable 휴대용 외장하드 + 파우치, 2TB, 블랙",
       "status": "applied",
-      "change_type": "updated_other",
+      "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "25271683",
       "match_method": "product_id",
       "current": {
         "price": 175000,
-        "date": "2026-12-27",
-        "rocket": 1,
+        "date": "2027-01-01",
+        "rocket": 0,
         "soldout": 0,
         "reviews": 10590
       },
@@ -2843,7 +2963,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T05:43:30+09:00",
+      "applied_at": "2027-01-01T21:50:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -2853,13 +2973,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "4315787913",
       "match_method": "product_id",
       "current": {
         "price": 20300,
-        "date": "2026-12-27",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 11234
@@ -2883,7 +3003,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T05:43:30+09:00",
+      "applied_at": "2027-01-01T21:50:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -2891,15 +3011,15 @@
       "id": "headset-qcy-h2-pro",
       "name": "QCY H2 PRO 블루투스 헤드셋, 블랙, QCY-H2APP PRO",
       "status": "applied",
-      "change_type": "price_up",
+      "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "7576485480",
       "match_method": "product_id",
       "current": {
-        "price": 22400,
-        "date": "2026-12-27",
+        "price": 25900,
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 5942
@@ -2919,11 +3039,11 @@
         "productId": "7576485480",
         "productName": "QCY H2 PRO 블루투스 헤드셋"
       },
-      "price_diff": 3500,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T05:43:30+09:00",
+      "applied_at": "2027-01-01T21:50:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -2971,15 +3091,15 @@
       "id": "laptopstand-reto-lcs-s01",
       "name": "레토 메탈 듀얼쿨러 노트북 거치대 LCS-S01, 블랙, 1개",
       "status": "applied",
-      "change_type": "price_down",
+      "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "1323490",
       "match_method": "product_id",
       "current": {
-        "price": 13800,
-        "date": "2026-12-27",
+        "price": 9800,
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 14694
@@ -2999,11 +3119,11 @@
         "productId": "1323490",
         "productName": "레토 메탈 듀얼쿨러 노트북 거치대 LCS-S01"
       },
-      "price_diff": -4000,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T05:43:30+09:00",
+      "applied_at": "2027-01-01T21:50:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -15007,6 +15127,46 @@
       "applied_date": "2027-01-01"
     },
     {
+      "code": "686",
+      "id": "dogsnack-escadorosi-hwangtae-2",
+      "name": "에스카도로시 강아지 수제간식, 황태순살, 45g, 2개",
+      "status": "applied",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2027-01-01",
+      "confirmed_date": "2027-01-01",
+      "product_id": "8595862720",
+      "match_method": "product_id",
+      "current": {
+        "price": 10620,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 10402
+      },
+      "proposed": {
+        "price": 11800,
+        "date": "2027-01-01",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 10402
+      },
+      "observation": {
+        "price": 11800,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "8595862720",
+        "productName": "에스카도로시 강아지 수제간식, 황태순살, 45g, 2개"
+      },
+      "price_diff": 1180,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2027-01-01T21:50:19+09:00",
+      "applied_date": "2027-01-01"
+    },
+    {
       "code": "699",
       "id": "hdd-seagate-expansion-1tb",
       "name": "씨게이트 외장하드 Expansion 1TB STKM1000400+데이터복구+파우치, 블랙",
@@ -17453,37 +17613,37 @@
       "status": "applied",
       "change_type": "price_down",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "8222739740",
       "match_method": "product_id",
       "current": {
-        "price": 19040,
-        "date": "2026-12-26",
-        "rocket": 1,
-        "soldout": 0,
-        "reviews": 2275
-      },
-      "proposed": {
         "price": 17300,
         "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 2275
       },
+      "proposed": {
+        "price": 16600,
+        "date": "2027-01-01",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 2275
+      },
       "observation": {
-        "price": 17300,
+        "price": 16600,
         "rocket": true,
         "soldout": null,
         "reviews": null,
         "productId": "8222739740",
         "productName": "동아피엠에스 전문가용 고급 색연필"
       },
-      "price_diff": -1740,
+      "price_diff": -700,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T05:43:30+09:00",
+      "applied_at": "2027-01-01T21:50:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -17491,15 +17651,15 @@
       "id": "footrest-duoback-easyfoot-2step",
       "name": "듀오백 이지풋 2단 각도조절 책상 발받침대, 그레이",
       "status": "applied",
-      "change_type": "price_up",
+      "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "111326847",
       "match_method": "product_id",
       "current": {
-        "price": 41300,
-        "date": "2026-12-26",
+        "price": 47000,
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 1247
@@ -17519,11 +17679,11 @@
         "productId": "111326847",
         "productName": "듀오백 이지풋 2단 각도조절 책상 발받침대, 블랙"
       },
-      "price_diff": 5700,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T05:43:30+09:00",
+      "applied_at": "2027-01-01T21:50:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -17571,15 +17731,15 @@
       "id": "booklight-iriver-clip-icl100",
       "name": "아이리버 클립 LED 북라이트 다용도 핸디 랜턴 ICL-100, 화이트",
       "status": "applied",
-      "change_type": "price_up",
+      "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "8835019810",
       "match_method": "product_id",
       "current": {
-        "price": 8730,
-        "date": "2026-12-26",
+        "price": 9520,
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 1094
@@ -17597,13 +17757,13 @@
         "soldout": null,
         "reviews": null,
         "productId": "8835019810",
-        "productName": "아이리버 클립 LED 북라이트 다용도 핸디 랜턴 ICL-100, 화이트"
+        "productName": "아이리버 클립 LED 북라이트 다용도 핸디 랜턴 ICL-100"
       },
-      "price_diff": 790,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T05:43:30+09:00",
+      "applied_at": "2027-01-01T21:50:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -17613,13 +17773,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "5314541138",
       "match_method": "product_id",
       "current": {
         "price": 10100,
-        "date": "2026-12-26",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 1567
@@ -17643,7 +17803,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T05:43:30+09:00",
+      "applied_at": "2027-01-01T21:50:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -17651,16 +17811,16 @@
       "id": "pencil-staedtler-925-25-07",
       "name": "[스테들러]925 25 실버샤프, 0.7mm, 1개",
       "status": "applied",
-      "change_type": "price_up",
+      "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "7524787844",
       "match_method": "product_id",
       "current": {
-        "price": 9900,
-        "date": "2026-12-26",
-        "rocket": 1,
+        "price": 11130,
+        "date": "2027-01-01",
+        "rocket": 0,
         "soldout": 0,
         "reviews": 2394
       },
@@ -17679,11 +17839,51 @@
         "productId": "7524787844",
         "productName": "[스테들러]925 25 실버샤프"
       },
-      "price_diff": 1230,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T05:43:30+09:00",
+      "applied_at": "2027-01-01T21:50:19+09:00",
+      "applied_date": "2027-01-01"
+    },
+    {
+      "code": "948",
+      "id": "detergent-pigeon-moracella-indoor-23l",
+      "name": "피지 모락셀라 빨래쉰내 냄새제거 실내건조 세탁세제 코튼향 리필, 2.3L, 1개",
+      "status": "applied",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2027-01-01",
+      "confirmed_date": "2027-01-01",
+      "product_id": "8542806480",
+      "match_method": "product_id",
+      "current": {
+        "price": 15900,
+        "date": "2026-12-26",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 19855
+      },
+      "proposed": {
+        "price": 27130,
+        "date": "2027-01-01",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 19855
+      },
+      "observation": {
+        "price": 27130,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "8542806480",
+        "productName": "피지 모락셀라 빨래쉰내 냄새제거 실내건조 세탁세제 코튼향 리필"
+      },
+      "price_diff": 11230,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2027-01-01T21:50:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -17693,13 +17893,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "7412675093",
       "match_method": "product_id",
       "current": {
         "price": 25900,
-        "date": "2026-12-26",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 9535
@@ -17717,13 +17917,13 @@
         "soldout": null,
         "reviews": null,
         "productId": "7412675093",
-        "productName": "디누스 별 2인용 극세사 전기방석 JH2018A, 네이비, 45 x 87 cm"
+        "productName": "디누스 별 2인용 극세사 전기방석 JH2018A"
       },
       "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T05:43:30+09:00",
+      "applied_at": "2027-01-01T21:50:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -17731,16 +17931,16 @@
       "id": "pillowcover-aftersix-band-pigment",
       "name": "애프터식스 교체가 편리한 패밀리 밴드형 누빔 패밀리 피그먼트 순면 베개커버",
       "status": "applied",
-      "change_type": "price_up",
+      "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "9788624144",
       "match_method": "product_id",
       "current": {
-        "price": 15920,
-        "date": "2026-12-26",
-        "rocket": 1,
+        "price": 16620,
+        "date": "2027-01-01",
+        "rocket": 0,
         "soldout": 0,
         "reviews": 6522
       },
@@ -17759,11 +17959,11 @@
         "productId": "9788624144",
         "productName": "애프터식스 교체가 편리한 패밀리 밴드형 누빔 패밀리 피그먼트 순면 베개커버"
       },
-      "price_diff": 700,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T05:43:30+09:00",
+      "applied_at": "2027-01-01T21:50:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -17771,15 +17971,15 @@
       "id": "duvetinsert-amante-seasonal-white",
       "name": "아망떼 깨끗하고 폭신한 간절기 이불솜, 화이트",
       "status": "applied",
-      "change_type": "price_up",
+      "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "27653965",
       "match_method": "product_id",
       "current": {
-        "price": 28420,
-        "date": "2026-12-26",
+        "price": 29550,
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 2165
@@ -17799,11 +17999,11 @@
         "productId": "27653965",
         "productName": "아망떼 깨끗하고 폭신한 간절기 이불솜"
       },
-      "price_diff": 1130,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T05:43:30+09:00",
+      "applied_at": "2027-01-01T21:50:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -17847,19 +18047,59 @@
       "applied_date": "2027-01-01"
     },
     {
+      "code": "959",
+      "id": "carfilter-bullsone-carbon-8-2",
+      "name": "불스원 활성탄 에어컨 필터 2p, 8번, 2개",
+      "status": "held_review_required",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2027-01-01",
+      "confirmed_date": "2027-01-01",
+      "product_id": "7749076910",
+      "match_method": "product_id",
+      "current": {
+        "price": 38820,
+        "date": "2026-12-26",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 6319
+      },
+      "proposed": {
+        "price": 19410,
+        "date": "2027-01-01",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 6319
+      },
+      "observation": {
+        "price": 19410,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "7749076910",
+        "productName": "불스원 활성탄 에어컨 필터 2p"
+      },
+      "price_diff": -19410,
+      "reason": "가격 급변 가드: 38,820원 → 19,410원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "reason_code": "price_jump",
+      "applied": false,
+      "applied_at": null,
+      "applied_date": null
+    },
+    {
       "code": "961",
       "id": "jerrycan-toolid-khaki-20l",
       "name": "툴리드 제리캔 기름통 캠핑 등유통 휘발유 석유 연료통, 카키20L, 1개, 카키",
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "8271390163",
       "match_method": "product_id",
       "current": {
         "price": 22900,
-        "date": "2026-12-26",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 1635
@@ -17883,7 +18123,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T05:43:30+09:00",
+      "applied_at": "2027-01-01T21:50:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -17893,13 +18133,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "6357662294",
       "match_method": "product_id",
       "current": {
         "price": 10510,
-        "date": "2026-12-26",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 2576
@@ -17923,7 +18163,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T05:43:30+09:00",
+      "applied_at": "2027-01-01T21:50:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -17967,43 +18207,83 @@
       "applied_date": "2027-01-01"
     },
     {
+      "code": "964",
+      "id": "dogfood-anf-sixfree-indoor-9kg",
+      "name": "ANF 식스프리플러스 인도어 독 건식사료, 소+연어, 9.2kg, 1개",
+      "status": "applied",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2027-01-01",
+      "confirmed_date": "2027-01-01",
+      "product_id": "8181555076",
+      "match_method": "product_id",
+      "current": {
+        "price": 80940,
+        "date": "2026-12-26",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 32662
+      },
+      "proposed": {
+        "price": 85570,
+        "date": "2027-01-01",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 32662
+      },
+      "observation": {
+        "price": 85570,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "8181555076",
+        "productName": "ANF 식스프리플러스 인도어 독 건식사료"
+      },
+      "price_diff": 4630,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2027-01-01T21:50:19+09:00",
+      "applied_date": "2027-01-01"
+    },
+    {
       "code": "965",
       "id": "dogtreat-daengdaengstar-dental-300x2",
       "name": "댕댕스타 강아지 덴탈프랜즈 간식, 혼합맛(밀크/치즈), 300g, 2개",
       "status": "applied",
-      "change_type": "price_up",
+      "change_type": "price_down",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "7973090141",
       "match_method": "product_id",
       "current": {
-        "price": 8600,
-        "date": "2026-12-26",
-        "rocket": 1,
-        "soldout": 0,
-        "reviews": 8971
-      },
-      "proposed": {
         "price": 12800,
         "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 8971
       },
+      "proposed": {
+        "price": 12470,
+        "date": "2027-01-01",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 8971
+      },
       "observation": {
-        "price": 12800,
+        "price": 12470,
         "rocket": true,
         "soldout": null,
         "reviews": null,
         "productId": "7973090141",
         "productName": "댕댕스타 강아지 덴탈프렌즈 껌, 딸기, 300g, 2개"
       },
-      "price_diff": 4200,
+      "price_diff": -330,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T05:43:30+09:00",
+      "applied_at": "2027-01-01T21:50:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -18053,13 +18333,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "1916471525",
       "match_method": "product_id",
       "current": {
         "price": 18900,
-        "date": "2026-12-26",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 5742
@@ -18083,7 +18363,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T05:43:30+09:00",
+      "applied_at": "2027-01-01T21:50:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -18091,15 +18371,15 @@
       "id": "usbhub-boco-4port-qg220",
       "name": "보코 4포트 USB 멀티탭 2구 QG-220, 2m, 화이트, 1개",
       "status": "applied",
-      "change_type": "price_up",
+      "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "7142243779",
       "match_method": "product_id",
       "current": {
-        "price": 20900,
-        "date": "2026-12-26",
+        "price": 23900,
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 1257
@@ -18119,11 +18399,11 @@
         "productId": "7142243779",
         "productName": "보코 4포트 USB 멀티탭 2구 QG-220"
       },
-      "price_diff": 3000,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T05:43:30+09:00",
+      "applied_at": "2027-01-01T21:50:19+09:00",
       "applied_date": "2027-01-01"
     },
     {
@@ -18131,16 +18411,16 @@
       "id": "clog-crocs-bayaband-navy-205089",
       "name": "크록스 공용 바야밴드 콜로그 네이비페퍼 (205089_4CC)",
       "status": "applied",
-      "change_type": "price_up",
+      "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
+      "first_observed_date": "2027-01-01",
       "confirmed_date": "2027-01-01",
       "product_id": "1366252118",
       "match_method": "product_id",
       "current": {
-        "price": 34950,
-        "date": "2026-12-26",
-        "rocket": 1,
+        "price": 52150,
+        "date": "2027-01-01",
+        "rocket": 0,
         "soldout": 0,
         "reviews": 17540
       },
@@ -18159,11 +18439,11 @@
         "productId": "1366252118",
         "productName": "크록스 공용 바야밴드 콜로그 네이비페퍼 (205089_4CC)"
       },
-      "price_diff": 17200,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T05:43:30+09:00",
+      "applied_at": "2027-01-01T21:50:19+09:00",
       "applied_date": "2027-01-01"
     },
     {

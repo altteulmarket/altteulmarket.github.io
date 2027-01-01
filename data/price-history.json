@@ -4,7 +4,7 @@
   "currency": "KRW",
   "site": "https://altteulmarket.github.io",
   "source": "index.html",
-  "updatedAt": "2027-01-01T19:53:19+09:00",
+  "updatedAt": "2027-01-01T21:50:19+09:00",
   "dates": [
     "2026-12-23",
     "2026-12-24",
@@ -6034,7 +6034,7 @@
         "reviews": 746
       },
       "neckwarmer-incon": {
-        "price": 9900,
+        "price": 9710,
         "reviews": 2441
       },
       "gloves-zeco-zmg1605": {
@@ -6054,7 +6054,7 @@
         "reviews": 8736
       },
       "tumbler-cleana-onetouch-500": {
-        "price": 9900,
+        "price": 16070,
         "reviews": 28192
       },
       "microwave-magicchef-memgw20u": {
@@ -6102,7 +6102,7 @@
         "reviews": 14694
       },
       "coloredpencil-dongapms-72": {
-        "price": 17300,
+        "price": 16600,
         "reviews": 2275
       },
       "footrest-duoback-easyfoot-2step": {
@@ -6146,7 +6146,7 @@
         "reviews": 1738
       },
       "dogtreat-daengdaengstar-dental-300x2": {
-        "price": 12800,
+        "price": 12470,
         "reviews": 8971
       },
       "speaker-creative-pebble2-mf1680": {
@@ -6744,6 +6744,30 @@
       "ricecooker-cuchen-brain-ih-6": {
         "price": 174800,
         "reviews": 3627
+      },
+      "heater-nico-nkh1001s": {
+        "price": 19800,
+        "reviews": 192
+      },
+      "softener-downy": {
+        "price": 42100,
+        "reviews": 60835
+      },
+      "radiator-nico-whm05": {
+        "price": 26800,
+        "reviews": 2142
+      },
+      "dogsnack-escadorosi-hwangtae-2": {
+        "price": 11800,
+        "reviews": 10402
+      },
+      "detergent-pigeon-moracella-indoor-23l": {
+        "price": 27130,
+        "reviews": 19855
+      },
+      "dogfood-anf-sixfree-indoor-9kg": {
+        "price": 85570,
+        "reviews": 32662
       }
     }
   },
