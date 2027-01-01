@@ -2,7 +2,7 @@
   "schema": "harupick.category",
   "version": 1,
   "site": "https://altteulmarket.github.io",
-  "updatedAt": "2027-01-01",
+  "updatedAt": "2027-01-02",
   "category": {
     "id": "fashion",
     "label": "패션·잡화",
@@ -328,7 +328,7 @@
       "link": "https://link.coupang.com/a/jH1R3rQ2TI",
       "img": "img/inner-armodes-ar34.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/inner-armodes-ar34.jpg",
-      "updatedAt": "2027-01-01",
+      "updatedAt": "2027-01-02",
       "tags": [
         "빠른배송",
         "3매",
@@ -336,7 +336,7 @@
       ],
       "band": "low",
       "search": "아르메데스 3매 남성용 히트 기모 발열내의 상의 AR-34 겨울 내복",
-      "meta": "리뷰 446개 · 3매 · 기모 · 빠른배송 · 1/1 기준",
+      "meta": "리뷰 446개 · 3매 · 기모 · 빠른배송 · 1/2 기준",
       "imgAlt": "아르메데스 3매 남성용 히트 기모 발열내의 상의 AR-34",
       "badges": [
         {

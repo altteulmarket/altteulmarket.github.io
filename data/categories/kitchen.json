@@ -2,7 +2,7 @@
   "schema": "harupick.category",
   "version": 1,
   "site": "https://altteulmarket.github.io",
-  "updatedAt": "2027-01-01",
+  "updatedAt": "2027-01-02",
   "category": {
     "id": "kitchen",
     "label": "주방·조리·식기",
@@ -393,8 +393,8 @@
       "kind": "ad",
       "name": "닌자 프로페셔널 초퍼 핸드블렌더 NJ1001KR",
       "brand": "닌자",
-      "price": 50400,
-      "priceText": "50,400원",
+      "price": 52170,
+      "priceText": "52,170원",
       "unitPrice": "",
       "reviews": 14159,
       "fit": "칼 없이 마늘·양파를 다지는 500ml 초퍼",
@@ -403,7 +403,7 @@
       "link": "https://link.coupang.com/a/jGFHkvsgN2",
       "img": "img/chopper-ninja.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/chopper-ninja.jpg",
-      "updatedAt": "2027-01-01",
+      "updatedAt": "2027-01-02",
       "tags": [
         "1인용",
         "500ml",
@@ -412,7 +412,7 @@
       ],
       "band": "mid",
       "search": "닌자 프로페셔널 초퍼 핸드블렌더 NJ1001KR 마늘 양파 다지기 500ml 빠른배송",
-      "meta": "리뷰 14,159개 · 500ml · 200W · 4.8점 · 빠른배송 · 1/1 기준",
+      "meta": "리뷰 14,159개 · 500ml · 200W · 4.8점 · 빠른배송 · 1/2 기준",
       "imgAlt": "닌자 프로페셔널 초퍼 핸드블렌더",
       "badges": [
         {
@@ -4191,17 +4191,17 @@
       "kind": "ad",
       "name": "피크닉 도시락 보온가방, 딥그린, 1개",
       "brand": "피크닉",
-      "price": 9650,
-      "priceText": "9,650원",
-      "unitPrice": "1개 · 1개당 9,650원",
+      "price": 9630,
+      "priceText": "9,630원",
+      "unitPrice": "1개 · 1개당 9,630원",
       "reviews": 5353,
       "fit": "도시락을 따뜻하게 들고 다니는 보온가방",
-      "pros": "9,650원 도시락 보온가방, 점심을 따뜻하게 들고 다니기 좋아요",
+      "pros": "9,630원 도시락 보온가방, 점심을 따뜻하게 들고 다니기 좋아요",
       "con": "단점: 보온 시간이 길지 않아 오래 들고 다니면 식음 · 패스: 대용량 쿨러백을 원하면",
       "link": "https://link.coupang.com/a/jLeCBWrJZc",
       "img": "img/lunchbag-picnic-warm-green.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/lunchbag-picnic-warm-green.jpg",
-      "updatedAt": "2027-01-01",
+      "updatedAt": "2027-01-02",
       "tags": [
         "빠른배송",
         "도시락가방",
@@ -4210,7 +4210,7 @@
       ],
       "band": "low",
       "search": "피크닉 도시락 보온가방 딥그린",
-      "meta": "리뷰 5,353개 · 1개 · 1개당 9,650원 · 빠른배송 · 1/1 기준",
+      "meta": "리뷰 5,353개 · 1개 · 1개당 9,630원 · 빠른배송 · 1/2 기준",
       "imgAlt": "피크닉 도시락 보온가방",
       "badges": [
         {
@@ -4623,7 +4623,7 @@
       "link": "https://link.coupang.com/a/jLeJ66JWMf",
       "img": "img/griddle-sisaem-castiron-40.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/griddle-sisaem-castiron-40.jpg",
-      "updatedAt": "2027-01-01",
+      "updatedAt": "2027-01-02",
       "tags": [
         "빠른배송",
         "그리들팬",
@@ -4632,7 +4632,7 @@
       ],
       "band": "mid",
       "search": "시샘 인덕션 통주물 그리들 팬 40cm 전용가방 세트",
-      "meta": "리뷰 4,356개 · 40cm · 1세트 · 빠른배송 · 1/1 기준",
+      "meta": "리뷰 4,356개 · 40cm · 1세트 · 빠른배송 · 1/2 기준",
       "imgAlt": "시샘 통주물 그리들 팬",
       "badges": [
         {
@@ -4865,7 +4865,7 @@
       "link": "https://link.coupang.com/a/jLe1tXWp3c",
       "img": "img/mug-oslo-outback-v2-420.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/mug-oslo-outback-v2-420.jpg",
-      "updatedAt": "2027-01-01",
+      "updatedAt": "2027-01-02",
       "tags": [
         "빠른배송",
         "머그컵",
@@ -4874,7 +4874,7 @@
       ],
       "band": "low",
       "search": "오슬로 아웃백 머그 V2 420ml 블랙",
-      "meta": "리뷰 4,681개 · 420ml · 1개 · 빠른배송 · 1/1 기준",
+      "meta": "리뷰 4,681개 · 420ml · 1개 · 빠른배송 · 1/2 기준",
       "imgAlt": "오슬로 아웃백 머그 V2",
       "badges": [
         {
@@ -4924,7 +4924,7 @@
       "link": "https://link.coupang.com/a/jLe2ilgEw0",
       "img": "img/dishrack-jbj-comode-1tier.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/dishrack-jbj-comode-1tier.jpg",
-      "updatedAt": "2027-01-01",
+      "updatedAt": "2027-01-02",
       "tags": [
         "빠른배송",
         "식기건조대",
@@ -4933,7 +4933,7 @@
       ],
       "band": "mid",
       "search": "제이비제이 국산 코모드 식기건조대 1단",
-      "meta": "리뷰 1,396개 · 1단 · 1개 · 빠른배송 · 1/1 기준",
+      "meta": "리뷰 1,396개 · 1단 · 1개 · 빠른배송 · 1/2 기준",
       "imgAlt": "제이비제이 코모드 식기건조대",
       "badges": [
         {

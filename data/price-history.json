@@ -4,7 +4,7 @@
   "currency": "KRW",
   "site": "https://altteulmarket.github.io",
   "source": "index.html",
-  "updatedAt": "2027-01-02T01:51:34+09:00",
+  "updatedAt": "2027-01-02T03:39:49+09:00",
   "dates": [
     "2026-12-23",
     "2026-12-24",
@@ -6863,6 +6863,82 @@
       "box-houdifurniture-color-4tier": {
         "price": 25120,
         "reviews": 12171
+      },
+      "chopper-ninja": {
+        "price": 52170,
+        "reviews": 14159
+      },
+      "inner-armodes-ar34": {
+        "price": 16520,
+        "reviews": 446
+      },
+      "watch-galaxy8-l330n": {
+        "price": 380900,
+        "reviews": 9543
+      },
+      "mealkit-freshi-millefeuille-966": {
+        "price": 24870,
+        "reviews": 31494
+      },
+      "tteokguk-pulmuone-rice-15": {
+        "price": 6360,
+        "reviews": 28596
+      },
+      "hotsauce-tabasco-350": {
+        "price": 9710,
+        "reviews": 41845
+      },
+      "cushion-vanic-ultimate-19": {
+        "price": 12600,
+        "reviews": 9320
+      },
+      "lunchbag-picnic-warm-green": {
+        "price": 9630,
+        "reviews": 5353
+      },
+      "griddle-sisaem-castiron-40": {
+        "price": 40410,
+        "reviews": 4356
+      },
+      "mug-oslo-outback-v2-420": {
+        "price": 12250,
+        "reviews": 4681
+      },
+      "dishrack-jbj-comode-1tier": {
+        "price": 49000,
+        "reviews": 1396
+      },
+      "charger-ellago-gw2-stand": {
+        "price": 11000,
+        "reviews": 1926
+      },
+      "hdd-seagate-onetouch-1tb": {
+        "price": 155000,
+        "reviews": 17783
+      },
+      "earbuds-akro-probuds-silver": {
+        "price": 29300,
+        "reviews": 5965
+      },
+      "monitorarm-camelmount-fmav2": {
+        "price": 33440,
+        "reviews": 1264
+      },
+      "charger-boltik-50w-cc": {
+        "price": 13400,
+        "reviews": 1109
+      },
+      "ceilinglight-laiton-led-50w": {
+        "price": 11500,
+        "reviews": 3523
+      },
+      "electricblanket-perffier-carbon-single": {
+        "price": 44900,
+        "reviews": 1217
+      },
+      "duvet-matilla-dessert": {
+        "price": 36000,
+        "reviews": 5472
       }
     }
   },

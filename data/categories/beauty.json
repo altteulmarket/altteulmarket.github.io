@@ -2,7 +2,7 @@
   "schema": "harupick.category",
   "version": 1,
   "site": "https://altteulmarket.github.io",
-  "updatedAt": "2027-01-01",
+  "updatedAt": "2027-01-02",
   "category": {
     "id": "beauty",
     "label": "뷰티·헤어·바디",
@@ -1702,7 +1702,7 @@
       "link": "https://link.coupang.com/a/jLd92KGPvg",
       "img": "img/cushion-vanic-ultimate-19.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/cushion-vanic-ultimate-19.jpg",
-      "updatedAt": "2027-01-01",
+      "updatedAt": "2027-01-02",
       "tags": [
         "빠른배송",
         "쿠션",
@@ -1711,7 +1711,7 @@
       ],
       "band": "low",
       "search": "바닐라코 커버리셔스 얼티밋 화이트 쿠션 19라이트",
-      "meta": "리뷰 9,320개 · 14g · 19라이트 · 빠른배송 · 1/1 기준",
+      "meta": "리뷰 9,320개 · 14g · 19라이트 · 빠른배송 · 1/2 기준",
       "imgAlt": "바닐라코 커버리셔스 쿠션",
       "badges": [
         {

@@ -1,10 +1,10 @@
 {
   "version": 1,
   "updatedAt": "2027-01-02",
-  "count": 468,
+  "count": 469,
   "readyCount": 0,
   "heldCount": 106,
-  "appliedCount": 362,
+  "appliedCount": 363,
   "proposals": [
     {
       "code": "001",
@@ -493,38 +493,38 @@
       "status": "applied",
       "change_type": "price_up",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
-      "confirmed_date": "2027-01-01",
+      "first_observed_date": "2027-01-01",
+      "confirmed_date": "2027-01-02",
       "product_id": "4604878225",
       "match_method": "product_id",
       "current": {
-        "price": 50000,
-        "date": "2026-12-26",
-        "rocket": 1,
-        "soldout": 0,
-        "reviews": 14159
-      },
-      "proposed": {
         "price": 50400,
         "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 14159
       },
+      "proposed": {
+        "price": 52170,
+        "date": "2027-01-02",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 14159
+      },
       "observation": {
-        "price": 50400,
+        "price": 52170,
         "rocket": true,
         "soldout": null,
         "reviews": null,
         "productId": "4604878225",
         "productName": "닌자 프로페셔널 초퍼 핸드블렌더"
       },
-      "price_diff": 400,
+      "price_diff": 1770,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T03:44:47+09:00",
-      "applied_date": "2027-01-01"
+      "applied_at": "2027-01-02T03:39:49+09:00",
+      "applied_date": "2027-01-02"
     },
     {
       "code": "024",
@@ -1291,22 +1291,22 @@
       "id": "inner-armodes-ar34",
       "name": "아르메데스 3매 남성용 히트 기모 발열내의 상의 AR-34",
       "status": "applied",
-      "change_type": "price_down",
+      "change_type": "unchanged",
       "verified": 2,
       "first_observed_date": "2027-01-01",
-      "confirmed_date": "2027-01-01",
+      "confirmed_date": "2027-01-02",
       "product_id": "315060059",
       "match_method": "product_id",
       "current": {
-        "price": 17200,
-        "date": "2026-12-26",
+        "price": 16520,
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 446
       },
       "proposed": {
         "price": 16520,
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 446
@@ -1319,12 +1319,12 @@
         "productId": "315060059",
         "productName": "아르메데스 3매 남성용 히트 기모 발열내의 상의 AR-34"
       },
-      "price_diff": -680,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T11:56:04+09:00",
-      "applied_date": "2027-01-01"
+      "applied_at": "2027-01-02T03:39:49+09:00",
+      "applied_date": "2027-01-02"
     },
     {
       "code": "083",
@@ -2291,22 +2291,22 @@
       "id": "watch-galaxy8-l330n",
       "name": "삼성전자 갤럭시워치 8 SM-L330N, 실버, 44mm, 블루투스",
       "status": "applied",
-      "change_type": "price_down",
+      "change_type": "unchanged",
       "verified": 2,
       "first_observed_date": "2027-01-01",
-      "confirmed_date": "2027-01-01",
+      "confirmed_date": "2027-01-02",
       "product_id": "8847516888",
       "match_method": "product_id",
       "current": {
-        "price": 425230,
-        "date": "2026-12-26",
+        "price": 380900,
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 9543
       },
       "proposed": {
         "price": 380900,
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 9543
@@ -2319,12 +2319,12 @@
         "productId": "8847516888",
         "productName": "삼성전자 갤럭시워치 8 스마트워치 SM-L330N"
       },
-      "price_diff": -44330,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T11:56:04+09:00",
-      "applied_date": "2027-01-01"
+      "applied_at": "2027-01-02T03:39:49+09:00",
+      "applied_date": "2027-01-02"
     },
     {
       "code": "121",
@@ -14134,19 +14134,19 @@
       "change_type": "unchanged",
       "verified": 2,
       "first_observed_date": "2027-01-01",
-      "confirmed_date": "2027-01-01",
+      "confirmed_date": "2027-01-02",
       "product_id": "273882943",
       "match_method": "product_id",
       "current": {
         "price": 24870,
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 31494
       },
       "proposed": {
         "price": 24870,
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 31494
@@ -14163,8 +14163,8 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T11:56:04+09:00",
-      "applied_date": "2027-01-01"
+      "applied_at": "2027-01-02T03:39:49+09:00",
+      "applied_date": "2027-01-02"
     },
     {
       "code": "554",
@@ -14174,19 +14174,19 @@
       "change_type": "unchanged",
       "verified": 2,
       "first_observed_date": "2027-01-01",
-      "confirmed_date": "2027-01-01",
+      "confirmed_date": "2027-01-02",
       "product_id": "1278087108",
       "match_method": "product_id",
       "current": {
         "price": 6360,
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 28596
       },
       "proposed": {
         "price": 6360,
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 28596
@@ -14203,30 +14203,30 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T11:56:04+09:00",
-      "applied_date": "2027-01-01"
+      "applied_at": "2027-01-02T03:39:49+09:00",
+      "applied_date": "2027-01-02"
     },
     {
       "code": "563",
       "id": "hotsauce-tabasco-350",
       "name": "타바스코 핫소스, 350ml, 1개",
       "status": "applied",
-      "change_type": "price_down",
+      "change_type": "unchanged",
       "verified": 2,
       "first_observed_date": "2027-01-01",
-      "confirmed_date": "2027-01-01",
+      "confirmed_date": "2027-01-02",
       "product_id": "177233",
       "match_method": "product_id",
       "current": {
-        "price": 9720,
-        "date": "2026-12-31",
+        "price": 9710,
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 41845
       },
       "proposed": {
         "price": 9710,
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 41845
@@ -14239,12 +14239,12 @@
         "productId": "177233",
         "productName": "타바스코 핫소스"
       },
-      "price_diff": -10,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T11:56:04+09:00",
-      "applied_date": "2027-01-01"
+      "applied_at": "2027-01-02T03:39:49+09:00",
+      "applied_date": "2027-01-02"
     },
     {
       "code": "573",
@@ -14254,19 +14254,19 @@
       "change_type": "unchanged",
       "verified": 2,
       "first_observed_date": "2027-01-01",
-      "confirmed_date": "2027-01-01",
+      "confirmed_date": "2027-01-02",
       "product_id": "6850315736",
       "match_method": "product_id",
       "current": {
         "price": 12600,
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 9320
       },
       "proposed": {
         "price": 12600,
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 9320
@@ -14283,8 +14283,8 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T11:56:04+09:00",
-      "applied_date": "2027-01-01"
+      "applied_at": "2027-01-02T03:39:49+09:00",
+      "applied_date": "2027-01-02"
     },
     {
       "code": "596",
@@ -14331,40 +14331,40 @@
       "id": "lunchbag-picnic-warm-green",
       "name": "피크닉 도시락 보온가방, 딥그린, 1개",
       "status": "applied",
-      "change_type": "unchanged",
+      "change_type": "price_down",
       "verified": 2,
       "first_observed_date": "2027-01-01",
-      "confirmed_date": "2027-01-01",
+      "confirmed_date": "2027-01-02",
       "product_id": "6101700512",
       "match_method": "product_id",
       "current": {
-        "price": 9650,
-        "date": "2026-12-31",
-        "rocket": 1,
-        "soldout": 0,
-        "reviews": 5353
-      },
-      "proposed": {
         "price": 9650,
         "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 5353
       },
+      "proposed": {
+        "price": 9630,
+        "date": "2027-01-02",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 5353
+      },
       "observation": {
-        "price": 9650,
+        "price": 9630,
         "rocket": true,
         "soldout": null,
         "reviews": null,
         "productId": "6101700512",
         "productName": "피크닉 도시락 보온가방"
       },
-      "price_diff": 0,
+      "price_diff": -20,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T11:56:04+09:00",
-      "applied_date": "2027-01-01"
+      "applied_at": "2027-01-02T03:39:49+09:00",
+      "applied_date": "2027-01-02"
     },
     {
       "code": "606",
@@ -14411,22 +14411,22 @@
       "id": "griddle-sisaem-castiron-40",
       "name": "시샘 인덕션 통주물 그리들 팬 + 전용가방, 40cm, 1세트",
       "status": "applied",
-      "change_type": "price_down",
+      "change_type": "unchanged",
       "verified": 2,
       "first_observed_date": "2027-01-01",
-      "confirmed_date": "2027-01-01",
+      "confirmed_date": "2027-01-02",
       "product_id": "8194233933",
       "match_method": "product_id",
       "current": {
-        "price": 40900,
-        "date": "2026-12-31",
+        "price": 40410,
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 4356
       },
       "proposed": {
         "price": 40410,
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 4356
@@ -14439,34 +14439,34 @@
         "productId": "8194233933",
         "productName": "시샘 인덕션 통주물 그리들 팬 + 전용가방"
       },
-      "price_diff": -490,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T11:56:04+09:00",
-      "applied_date": "2027-01-01"
+      "applied_at": "2027-01-02T03:39:49+09:00",
+      "applied_date": "2027-01-02"
     },
     {
       "code": "612",
       "id": "mug-oslo-outback-v2-420",
       "name": "오슬로 아웃백 머그 V2, 블랙, 420ml, 1개",
       "status": "applied",
-      "change_type": "price_down",
+      "change_type": "unchanged",
       "verified": 2,
       "first_observed_date": "2027-01-01",
-      "confirmed_date": "2027-01-01",
+      "confirmed_date": "2027-01-02",
       "product_id": "261345648",
       "match_method": "product_id",
       "current": {
-        "price": 12900,
-        "date": "2026-12-31",
+        "price": 12250,
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 4681
       },
       "proposed": {
         "price": 12250,
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 4681
@@ -14479,12 +14479,12 @@
         "productId": "261345648",
         "productName": "오슬로 아웃백 머그 V2"
       },
-      "price_diff": -650,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T11:56:04+09:00",
-      "applied_date": "2027-01-01"
+      "applied_at": "2027-01-02T03:39:49+09:00",
+      "applied_date": "2027-01-02"
     },
     {
       "code": "613",
@@ -14494,19 +14494,19 @@
       "change_type": "unchanged",
       "verified": 2,
       "first_observed_date": "2027-01-01",
-      "confirmed_date": "2027-01-01",
+      "confirmed_date": "2027-01-02",
       "product_id": "4831924387",
       "match_method": "product_id",
       "current": {
         "price": 49000,
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 1396
       },
       "proposed": {
         "price": 49000,
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 1396
@@ -14523,8 +14523,8 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T11:56:04+09:00",
-      "applied_date": "2027-01-01"
+      "applied_at": "2027-01-02T03:39:49+09:00",
+      "applied_date": "2027-01-02"
     },
     {
       "code": "614",
@@ -14534,19 +14534,19 @@
       "change_type": "unchanged",
       "verified": 2,
       "first_observed_date": "2027-01-01",
-      "confirmed_date": "2027-01-01",
+      "confirmed_date": "2027-01-02",
       "product_id": "6724024507",
       "match_method": "product_id",
       "current": {
         "price": 11000,
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 1926
       },
       "proposed": {
         "price": 11000,
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 1926
@@ -14557,14 +14557,14 @@
         "soldout": null,
         "reviews": null,
         "productId": "6724024507",
-        "productName": "엘라고 GW2 갤럭시워치 충전거치대"
+        "productName": "엘라고 GW2 갤럭시워치 충전거치대, 화이트, 1개"
       },
       "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T11:56:04+09:00",
-      "applied_date": "2027-01-01"
+      "applied_at": "2027-01-02T03:39:49+09:00",
+      "applied_date": "2027-01-02"
     },
     {
       "code": "615",
@@ -14574,19 +14574,19 @@
       "change_type": "unchanged",
       "verified": 2,
       "first_observed_date": "2027-01-01",
-      "confirmed_date": "2027-01-01",
+      "confirmed_date": "2027-01-02",
       "product_id": "7764368375",
       "match_method": "product_id",
       "current": {
         "price": 155000,
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 17783
       },
       "proposed": {
         "price": 155000,
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 17783
@@ -14603,8 +14603,8 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T11:56:04+09:00",
-      "applied_date": "2027-01-01"
+      "applied_at": "2027-01-02T03:39:49+09:00",
+      "applied_date": "2027-01-02"
     },
     {
       "code": "617",
@@ -14614,19 +14614,19 @@
       "change_type": "unchanged",
       "verified": 2,
       "first_observed_date": "2027-01-01",
-      "confirmed_date": "2027-01-01",
+      "confirmed_date": "2027-01-02",
       "product_id": "6424263940",
       "match_method": "product_id",
       "current": {
         "price": 29300,
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 5965
       },
       "proposed": {
         "price": 29300,
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 5965
@@ -14643,8 +14643,8 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T11:56:04+09:00",
-      "applied_date": "2027-01-01"
+      "applied_at": "2027-01-02T03:39:49+09:00",
+      "applied_date": "2027-01-02"
     },
     {
       "code": "618",
@@ -14654,37 +14654,37 @@
       "change_type": "price_down",
       "verified": 2,
       "first_observed_date": "2027-01-01",
-      "confirmed_date": "2027-01-01",
+      "confirmed_date": "2027-01-02",
       "product_id": "6500342557",
       "match_method": "product_id",
       "current": {
-        "price": 38000,
-        "date": "2026-12-31",
-        "rocket": 1,
-        "soldout": 0,
-        "reviews": 1264
-      },
-      "proposed": {
         "price": 34200,
         "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 1264
       },
+      "proposed": {
+        "price": 33440,
+        "date": "2027-01-02",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 1264
+      },
       "observation": {
-        "price": 34200,
+        "price": 33440,
         "rocket": true,
         "soldout": null,
         "reviews": null,
         "productId": "6500342557",
         "productName": "카멜마운트 상하 듀얼 모니터암 FMAV2"
       },
-      "price_diff": -3800,
+      "price_diff": -760,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T11:56:04+09:00",
-      "applied_date": "2027-01-01"
+      "applied_at": "2027-01-02T03:39:49+09:00",
+      "applied_date": "2027-01-02"
     },
     {
       "code": "619",
@@ -14694,19 +14694,19 @@
       "change_type": "unchanged",
       "verified": 2,
       "first_observed_date": "2027-01-01",
-      "confirmed_date": "2027-01-01",
+      "confirmed_date": "2027-01-02",
       "product_id": "9285126968",
       "match_method": "product_id",
       "current": {
         "price": 13400,
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 1109
       },
       "proposed": {
         "price": 13400,
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 1109
@@ -14723,8 +14723,8 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T11:56:04+09:00",
-      "applied_date": "2027-01-01"
+      "applied_at": "2027-01-02T03:39:49+09:00",
+      "applied_date": "2027-01-02"
     },
     {
       "code": "621",
@@ -15054,7 +15054,7 @@
       "change_type": "price_up",
       "verified": 2,
       "first_observed_date": "2027-01-01",
-      "confirmed_date": "2027-01-01",
+      "confirmed_date": "2027-01-02",
       "product_id": "8941344512",
       "match_method": "product_id",
       "current": {
@@ -15066,7 +15066,7 @@
       },
       "proposed": {
         "price": 10600,
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 3304
@@ -16933,38 +16933,38 @@
       "status": "applied",
       "change_type": "price_up",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
-      "confirmed_date": "2027-01-01",
+      "first_observed_date": "2027-01-01",
+      "confirmed_date": "2027-01-02",
       "product_id": "6658614353",
       "match_method": "product_id",
       "current": {
-        "price": 9900,
-        "date": "2026-12-25",
-        "rocket": 1,
-        "soldout": 0,
-        "reviews": 3523
-      },
-      "proposed": {
         "price": 10800,
         "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 3523
       },
+      "proposed": {
+        "price": 11500,
+        "date": "2027-01-02",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 3523
+      },
       "observation": {
-        "price": 10800,
+        "price": 11500,
         "rocket": true,
         "soldout": null,
         "reviews": null,
         "productId": "6658614353",
-        "productName": "라이톤 LED 일자 천장등 등기구 50W"
+        "productName": "원하 LED 라이톤 일자 주방등 조명 50W 주광색"
       },
-      "price_diff": 900,
+      "price_diff": 700,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T03:44:47+09:00",
-      "applied_date": "2027-01-01"
+      "applied_at": "2027-01-02T03:39:49+09:00",
+      "applied_date": "2027-01-02"
     },
     {
       "code": "874",
@@ -17293,20 +17293,20 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
-      "confirmed_date": "2027-01-01",
+      "first_observed_date": "2027-01-01",
+      "confirmed_date": "2027-01-02",
       "product_id": "9700558167",
       "match_method": "product_id",
       "current": {
         "price": 44900,
-        "date": "2026-12-26",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 1217
       },
       "proposed": {
         "price": 44900,
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 1217
@@ -17323,8 +17323,8 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T03:44:47+09:00",
-      "applied_date": "2027-01-01"
+      "applied_at": "2027-01-02T03:39:49+09:00",
+      "applied_date": "2027-01-02"
     },
     {
       "code": "906",
@@ -18127,6 +18127,46 @@
       "applied_date": "2027-01-01"
     },
     {
+      "code": "958",
+      "id": "duvet-matilla-dessert",
+      "name": "마틸라 디저트 차렵이불",
+      "status": "applied",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2027-01-01",
+      "confirmed_date": "2027-01-02",
+      "product_id": "1316647608",
+      "match_method": "product_id",
+      "current": {
+        "price": 34910,
+        "date": "2026-12-26",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 5472
+      },
+      "proposed": {
+        "price": 36000,
+        "date": "2027-01-02",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 5472
+      },
+      "observation": {
+        "price": 36000,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "1316647608",
+        "productName": "마틸라 디저트 차렵이불"
+      },
+      "price_diff": 1090,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2027-01-02T03:39:49+09:00",
+      "applied_date": "2027-01-02"
+    },
+    {
       "code": "959",
       "id": "carfilter-bullsone-carbon-8-2",
       "name": "불스원 활성탄 에어컨 필터 2p, 8번, 2개",
@@ -18374,7 +18414,7 @@
       "change_type": "price_up",
       "verified": 2,
       "first_observed_date": "2027-01-01",
-      "confirmed_date": "2027-01-01",
+      "confirmed_date": "2027-01-02",
       "product_id": "6467835002",
       "match_method": "product_id",
       "current": {
@@ -18385,22 +18425,22 @@
         "reviews": 5997
       },
       "proposed": {
-        "price": 29680,
-        "date": "2027-01-01",
-        "rocket": 1,
+        "price": 39800,
+        "date": "2027-01-02",
+        "rocket": 0,
         "soldout": 0,
         "reviews": 5997
       },
       "observation": {
-        "price": 29680,
-        "rocket": true,
+        "price": 39800,
+        "rocket": false,
         "soldout": null,
         "reviews": null,
         "productId": "6467835002",
         "productName": "하림펫푸드밥이보약 캣 하루양갱"
       },
-      "price_diff": 18880,
-      "reason": "가격 급변 가드: 10,800원 → 29,680원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "price_diff": 29000,
+      "reason": "가격 급변 가드: 10,800원 → 39,800원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
       "reason_code": "price_jump",
       "applied": false,
       "applied_at": null,
