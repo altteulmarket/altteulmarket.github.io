@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01",
-  "count": 467,
+  "updatedAt": "2027-01-02",
+  "count": 468,
   "readyCount": 0,
   "heldCount": 106,
-  "appliedCount": 361,
+  "appliedCount": 362,
   "proposals": [
     {
       "code": "001",
@@ -91,40 +91,40 @@
       "id": "dehumidifier-duplex",
       "name": "듀플렉스 제습기 11L, D11",
       "status": "applied",
-      "change_type": "price_up",
+      "change_type": "price_down",
       "verified": 2,
       "first_observed_date": "2027-01-01",
-      "confirmed_date": "2027-01-01",
+      "confirmed_date": "2027-01-02",
       "product_id": "8104066792",
       "match_method": "product_id",
       "current": {
-        "price": 118000,
-        "date": "2026-12-26",
-        "rocket": 1,
-        "soldout": 0,
-        "reviews": 2212
-      },
-      "proposed": {
         "price": 148000,
         "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 2212
       },
+      "proposed": {
+        "price": 143320,
+        "date": "2027-01-02",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 2212
+      },
       "observation": {
-        "price": 148000,
+        "price": 143320,
         "rocket": true,
         "soldout": null,
         "reviews": null,
         "productId": "8104066792",
         "productName": "듀플렉스 제습기 11L"
       },
-      "price_diff": 30000,
+      "price_diff": -4680,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T09:45:33+09:00",
-      "applied_date": "2027-01-01"
+      "applied_at": "2027-01-02T01:51:34+09:00",
+      "applied_date": "2027-01-02"
     },
     {
       "code": "006",
@@ -207,44 +207,84 @@
       "applied_date": "2027-01-01"
     },
     {
+      "code": "008",
+      "id": "heater-seh",
+      "name": "신일 전기 석영관 히터 SEH-W800S 화이트",
+      "status": "applied",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2027-01-01",
+      "confirmed_date": "2027-01-02",
+      "product_id": "7790267623",
+      "match_method": "product_id",
+      "current": {
+        "price": 19900,
+        "date": "2026-12-26",
+        "rocket": 0,
+        "soldout": 0,
+        "reviews": 10597
+      },
+      "proposed": {
+        "price": 19460,
+        "date": "2027-01-02",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 10597
+      },
+      "observation": {
+        "price": 19460,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "7790267623",
+        "productName": "신일 전기 석영관 히터, SEH-W800S, 화이트"
+      },
+      "price_diff": -440,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2027-01-02T01:51:34+09:00",
+      "applied_date": "2027-01-02"
+    },
+    {
       "code": "012",
       "id": "heater-ab992ph",
       "name": "에어보나 판넬식 접이식 파티션 히터 AB-992PH",
       "status": "applied",
-      "change_type": "updated_other",
+      "change_type": "price_down",
       "verified": 2,
       "first_observed_date": "2027-01-01",
-      "confirmed_date": "2027-01-01",
+      "confirmed_date": "2027-01-02",
       "product_id": "6774858421",
       "match_method": "product_id",
       "current": {
-        "price": 37740,
-        "date": "2026-12-26",
-        "rocket": 0,
-        "soldout": 0,
-        "reviews": 2322
-      },
-      "proposed": {
         "price": 37740,
         "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 2322
       },
+      "proposed": {
+        "price": 37720,
+        "date": "2027-01-02",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 2322
+      },
       "observation": {
-        "price": 37740,
+        "price": 37720,
         "rocket": true,
         "soldout": null,
         "reviews": null,
         "productId": "6774858421",
         "productName": "에어보나 판넬식 접이식 파티션 히터, AB-992PH, 혼합색상"
       },
-      "price_diff": 0,
+      "price_diff": -20,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T09:45:33+09:00",
-      "applied_date": "2027-01-01"
+      "applied_at": "2027-01-02T01:51:34+09:00",
+      "applied_date": "2027-01-02"
     },
     {
       "code": "014",
@@ -10693,8 +10733,8 @@
       "status": "held_review_required",
       "change_type": "price_up",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
-      "confirmed_date": "2027-01-01",
+      "first_observed_date": "2027-01-01",
+      "confirmed_date": "2027-01-02",
       "product_id": "8486036852",
       "match_method": "product_id",
       "current": {
@@ -10705,22 +10745,22 @@
         "reviews": 4433
       },
       "proposed": {
-        "price": 48570,
-        "date": "2027-01-01",
+        "price": 46410,
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 4433
       },
       "observation": {
-        "price": 48570,
+        "price": 46410,
         "rocket": true,
         "soldout": null,
         "reviews": null,
         "productId": "8486036852",
         "productName": "알라딘상사 포켓몬스터 자동 비밀금고"
       },
-      "price_diff": 32790,
-      "reason": "가격 급변 가드: 15,780원 → 48,570원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "price_diff": 30630,
+      "reason": "가격 급변 가드: 15,780원 → 46,410원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
       "reason_code": "price_jump",
       "applied": false,
       "applied_at": null,
@@ -14774,19 +14814,19 @@
       "change_type": "unchanged",
       "verified": 2,
       "first_observed_date": "2027-01-01",
-      "confirmed_date": "2027-01-01",
+      "confirmed_date": "2027-01-02",
       "product_id": "42151113",
       "match_method": "product_id",
       "current": {
         "price": 44800,
-        "date": "2026-12-25",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 1186
       },
       "proposed": {
         "price": 44800,
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 1186
@@ -14803,8 +14843,8 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T09:45:33+09:00",
-      "applied_date": "2027-01-01"
+      "applied_at": "2027-01-02T01:51:34+09:00",
+      "applied_date": "2027-01-02"
     },
     {
       "code": "631",
@@ -15211,40 +15251,40 @@
       "id": "hdd-seagate-expansion-1tb",
       "name": "씨게이트 외장하드 Expansion 1TB STKM1000400+데이터복구+파우치, 블랙",
       "status": "applied",
-      "change_type": "price_up",
+      "change_type": "price_down",
       "verified": 2,
-      "first_observed_date": "2026-12-31",
-      "confirmed_date": "2027-01-01",
+      "first_observed_date": "2027-01-01",
+      "confirmed_date": "2027-01-02",
       "product_id": "6120297837",
       "match_method": "product_id",
       "current": {
-        "price": 147870,
-        "date": "2026-12-25",
-        "rocket": 1,
-        "soldout": 0,
-        "reviews": 9999
-      },
-      "proposed": {
         "price": 149000,
         "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 9999
       },
+      "proposed": {
+        "price": 145800,
+        "date": "2027-01-02",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 9999
+      },
       "observation": {
-        "price": 149000,
+        "price": 145800,
         "rocket": true,
         "soldout": null,
         "reviews": null,
         "productId": "6120297837",
         "productName": "씨게이트 외장하드 Expansion 1TB STKM1000400+데이터복구+파우치"
       },
-      "price_diff": 1130,
+      "price_diff": -3200,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T01:55:19+09:00",
-      "applied_date": "2027-01-01"
+      "applied_at": "2027-01-02T01:51:34+09:00",
+      "applied_date": "2027-01-02"
     },
     {
       "code": "702",
@@ -15291,22 +15331,22 @@
       "id": "keyboard-qsen-mk450-set",
       "name": "큐센 무선 키보드 + 마우스 + 키스킨 세트, MK450, 화이트, 일반형",
       "status": "applied",
-      "change_type": "price_up",
+      "change_type": "unchanged",
       "verified": 2,
       "first_observed_date": "2027-01-01",
-      "confirmed_date": "2027-01-01",
+      "confirmed_date": "2027-01-02",
       "product_id": "6713579162",
       "match_method": "product_id",
       "current": {
-        "price": 18360,
-        "date": "2026-12-25",
+        "price": 19250,
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 3084
       },
       "proposed": {
         "price": 19250,
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 3084
@@ -15319,34 +15359,34 @@
         "productId": "6713579162",
         "productName": "큐센 무선 키보드 + 마우스 + 키스킨 세트"
       },
-      "price_diff": 890,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T09:45:33+09:00",
-      "applied_date": "2027-01-01"
+      "applied_at": "2027-01-02T01:51:34+09:00",
+      "applied_date": "2027-01-02"
     },
     {
       "code": "704",
       "id": "keyboard-cox-ck01-red",
       "name": "COX CK01 교체축 사이드 RGB 게이밍 기계식 유선 일반형 키보드, 네이비, CK01NV(적축), 적축",
       "status": "applied",
-      "change_type": "price_up",
+      "change_type": "unchanged",
       "verified": 2,
       "first_observed_date": "2027-01-01",
-      "confirmed_date": "2027-01-01",
+      "confirmed_date": "2027-01-02",
       "product_id": "5065431750",
       "match_method": "product_id",
       "current": {
-        "price": 22600,
-        "date": "2026-12-25",
+        "price": 27620,
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 2454
       },
       "proposed": {
         "price": 27620,
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 2454
@@ -15359,12 +15399,12 @@
         "productId": "5065431750",
         "productName": "COX CK01 교체축 사이드 RGB 게이밍 기계식 유선 일반형 키보드"
       },
-      "price_diff": 5020,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T09:45:33+09:00",
-      "applied_date": "2027-01-01"
+      "applied_at": "2027-01-02T01:51:34+09:00",
+      "applied_date": "2027-01-02"
     },
     {
       "code": "708",
@@ -15811,22 +15851,22 @@
       "id": "watchstrap-imol-galaxy-airfit-magnetic",
       "name": "아이몰 갤럭시워치 초경량 에어핏 실리콘 마그네틱 스트랩, 블랙차콜, 1개",
       "status": "applied",
-      "change_type": "price_up",
+      "change_type": "unchanged",
       "verified": 2,
       "first_observed_date": "2027-01-01",
-      "confirmed_date": "2027-01-01",
+      "confirmed_date": "2027-01-02",
       "product_id": "8405025558",
       "match_method": "product_id",
       "current": {
-        "price": 17800,
-        "date": "2026-12-25",
+        "price": 19800,
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 3442
       },
       "proposed": {
         "price": 19800,
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 3442
@@ -15839,34 +15879,34 @@
         "productId": "8405025558",
         "productName": "아이몰 갤럭시워치 초경량 에어핏 실리콘 마그네틱 스트랩"
       },
-      "price_diff": 2000,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T09:45:33+09:00",
-      "applied_date": "2027-01-01"
+      "applied_at": "2027-01-02T01:51:34+09:00",
+      "applied_date": "2027-01-02"
     },
     {
       "code": "787",
       "id": "earcase-skinplayer-ng-airpodspro3",
       "name": "스킨플레이어 내셔널지오그래픽 러기드 범퍼 오토 락 케이스, 에어팟프로3, 토프, 1개",
       "status": "applied",
-      "change_type": "price_up",
+      "change_type": "unchanged",
       "verified": 2,
       "first_observed_date": "2027-01-01",
-      "confirmed_date": "2027-01-01",
+      "confirmed_date": "2027-01-02",
       "product_id": "7970107901",
       "match_method": "product_id",
       "current": {
-        "price": 19900,
-        "date": "2026-12-25",
+        "price": 20310,
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 2570
       },
       "proposed": {
         "price": 20310,
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 2570
@@ -15879,12 +15919,12 @@
         "productId": "7970107901",
         "productName": "스킨플레이어 내셔널지오그래픽 러기드 범퍼 오토 락 케이스"
       },
-      "price_diff": 410,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T09:45:33+09:00",
-      "applied_date": "2027-01-01"
+      "applied_at": "2027-01-02T01:51:34+09:00",
+      "applied_date": "2027-01-02"
     },
     {
       "code": "788",
@@ -15971,22 +16011,22 @@
       "id": "mouse-redbean-dual-receiver-a37r",
       "name": "레드빈 무소음 충전식 듀얼리시버 마우스, 매트블랙, A37R",
       "status": "applied",
-      "change_type": "price_up",
+      "change_type": "unchanged",
       "verified": 2,
       "first_observed_date": "2027-01-01",
-      "confirmed_date": "2027-01-01",
+      "confirmed_date": "2027-01-02",
       "product_id": "196821795",
       "match_method": "product_id",
       "current": {
-        "price": 23900,
-        "date": "2026-12-25",
+        "price": 26400,
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 1700
       },
       "proposed": {
         "price": 26400,
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 1700
@@ -15999,12 +16039,12 @@
         "productId": "196821795",
         "productName": "레드빈 무소음 충전식 듀얼리시버 마우스"
       },
-      "price_diff": 2500,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T09:45:33+09:00",
-      "applied_date": "2027-01-01"
+      "applied_at": "2027-01-02T01:51:34+09:00",
+      "applied_date": "2027-01-02"
     },
     {
       "code": "791",
@@ -16094,59 +16134,59 @@
       "change_type": "price_up",
       "verified": 2,
       "first_observed_date": "2027-01-01",
-      "confirmed_date": "2027-01-01",
+      "confirmed_date": "2027-01-02",
       "product_id": "6511908960",
       "match_method": "product_id",
       "current": {
-        "price": 55900,
-        "date": "2026-12-25",
-        "rocket": 1,
-        "soldout": 0,
-        "reviews": 4304
-      },
-      "proposed": {
         "price": 61110,
         "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 4304
       },
+      "proposed": {
+        "price": 67900,
+        "date": "2027-01-02",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 4304
+      },
       "observation": {
-        "price": 61110,
+        "price": 67900,
         "rocket": true,
         "soldout": null,
         "reviews": null,
         "productId": "6511908960",
         "productName": "마이디어 컨벤셔널 오븐 35L 고객직접설치"
       },
-      "price_diff": 5210,
+      "price_diff": 6790,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T09:45:33+09:00",
-      "applied_date": "2027-01-01"
+      "applied_at": "2027-01-02T01:51:34+09:00",
+      "applied_date": "2027-01-02"
     },
     {
       "code": "823",
       "id": "toothbrush-philips-sonicare-3100-hx4039",
       "name": "필립스 소닉케어 3100 시리즈 더블핸들 전동칫솔 2종 세트, HX4039/23, 블랙, 화이트, 1세트",
       "status": "applied",
-      "change_type": "price_up",
+      "change_type": "unchanged",
       "verified": 2,
       "first_observed_date": "2027-01-01",
-      "confirmed_date": "2027-01-01",
+      "confirmed_date": "2027-01-02",
       "product_id": "6136644207",
       "match_method": "product_id",
       "current": {
-        "price": 94900,
-        "date": "2026-12-25",
+        "price": 104940,
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 3480
       },
       "proposed": {
         "price": 104940,
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 3480
@@ -16159,12 +16199,12 @@
         "productId": "6136644207",
         "productName": "필립스 소닉케어 3100 시리즈 더블핸들 전동칫솔 2종 세트"
       },
-      "price_diff": 10040,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T09:45:33+09:00",
-      "applied_date": "2027-01-01"
+      "applied_at": "2027-01-02T01:51:34+09:00",
+      "applied_date": "2027-01-02"
     },
     {
       "code": "830",
@@ -16334,19 +16374,19 @@
       "change_type": "unchanged",
       "verified": 2,
       "first_observed_date": "2027-01-01",
-      "confirmed_date": "2027-01-01",
+      "confirmed_date": "2027-01-02",
       "product_id": "7972093411",
       "match_method": "product_id",
       "current": {
         "price": 9110,
-        "date": "2026-12-25",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 3136
       },
       "proposed": {
         "price": 9110,
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 3136
@@ -16363,8 +16403,8 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T09:45:33+09:00",
-      "applied_date": "2027-01-01"
+      "applied_at": "2027-01-02T01:51:34+09:00",
+      "applied_date": "2027-01-02"
     },
     {
       "code": "837",
@@ -16611,22 +16651,22 @@
       "id": "bedpad-amante-newdays-beige",
       "name": "아망떼 뉴데이즈 먼지없는 무소음 침대패드, 베이지",
       "status": "applied",
-      "change_type": "price_down",
+      "change_type": "unchanged",
       "verified": 2,
       "first_observed_date": "2027-01-01",
-      "confirmed_date": "2027-01-01",
+      "confirmed_date": "2027-01-02",
       "product_id": "7077720988",
       "match_method": "product_id",
       "current": {
-        "price": 27450,
-        "date": "2026-12-25",
+        "price": 23900,
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 6199
       },
       "proposed": {
         "price": 23900,
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 6199
@@ -16637,14 +16677,14 @@
         "soldout": null,
         "reviews": null,
         "productId": "7077720988",
-        "productName": "아망떼 뉴데이즈 먼지없는 무소음 침대패드"
+        "productName": "아망떼 뉴데이즈 먼지없는 무소음 침대패드, 화이트"
       },
-      "price_diff": -3550,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T09:45:33+09:00",
-      "applied_date": "2027-01-01"
+      "applied_at": "2027-01-02T01:51:34+09:00",
+      "applied_date": "2027-01-02"
     },
     {
       "code": "866",
@@ -16854,19 +16894,19 @@
       "change_type": "unchanged",
       "verified": 2,
       "first_observed_date": "2027-01-01",
-      "confirmed_date": "2027-01-01",
+      "confirmed_date": "2027-01-02",
       "product_id": "1414547072",
       "match_method": "product_id",
       "current": {
         "price": 21740,
-        "date": "2026-12-25",
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 1672
       },
       "proposed": {
         "price": 21740,
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 1672
@@ -16883,8 +16923,8 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T09:45:33+09:00",
-      "applied_date": "2027-01-01"
+      "applied_at": "2027-01-02T01:51:34+09:00",
+      "applied_date": "2027-01-02"
     },
     {
       "code": "872",
@@ -16931,22 +16971,22 @@
       "id": "box-houdifurniture-color-4tier",
       "name": "하우디가구 칼라 박스, 엔틱옹이, 4단",
       "status": "applied",
-      "change_type": "price_down",
+      "change_type": "unchanged",
       "verified": 2,
       "first_observed_date": "2027-01-01",
-      "confirmed_date": "2027-01-01",
+      "confirmed_date": "2027-01-02",
       "product_id": "25860539",
       "match_method": "product_id",
       "current": {
-        "price": 29350,
-        "date": "2026-12-25",
+        "price": 25120,
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 12171
       },
       "proposed": {
         "price": 25120,
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 12171
@@ -16959,12 +16999,12 @@
         "productId": "25860539",
         "productName": "하우디가구 칸높은 DIY 칼라박스"
       },
-      "price_diff": -4230,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T09:45:33+09:00",
-      "applied_date": "2027-01-01"
+      "applied_at": "2027-01-02T01:51:34+09:00",
+      "applied_date": "2027-01-02"
     },
     {
       "code": "882",

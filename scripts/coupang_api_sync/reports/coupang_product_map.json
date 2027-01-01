@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01",
+  "updatedAt": "2027-01-02",
   "productCount": 348,
   "products": {
     "001": {
       "productId": "6485384010",
       "productName": "홈플래닛 2in1 유선 청소기 MC607B 전용필터",
-      "matchedAt": "2027-01-01"
+      "matchedAt": "2027-01-02"
     },
     "003": {
       "productId": "310080038",
@@ -16,7 +16,7 @@
     "004": {
       "productId": "8104066792",
       "productName": "듀플렉스 제습기 11L",
-      "matchedAt": "2027-01-01"
+      "matchedAt": "2027-01-02"
     },
     "006": {
       "productId": "9396032989",
@@ -30,13 +30,13 @@
     },
     "008": {
       "productId": "7790267623",
-      "productName": "신일 전기 석영관 히터",
-      "matchedAt": "2027-01-01"
+      "productName": "신일 전기 석영관 히터, SEH-W800S, 화이트",
+      "matchedAt": "2027-01-02"
     },
     "012": {
       "productId": "6774858421",
-      "productName": "에어보나 판넬식 접이식 파티션 히터",
-      "matchedAt": "2027-01-01"
+      "productName": "에어보나 판넬식 접이식 파티션 히터, AB-992PH, 혼합색상",
+      "matchedAt": "2027-01-02"
     },
     "014": {
       "productId": "7689230196",
@@ -821,7 +821,7 @@
     "412": {
       "productId": "8486036852",
       "productName": "알라딘상사 포켓몬스터 자동 비밀금고",
-      "matchedAt": "2027-01-01"
+      "matchedAt": "2027-01-02"
     },
     "413": {
       "productId": "8405273773",
@@ -946,7 +946,7 @@
     "490": {
       "productId": "7912980214",
       "productName": "하림펫푸드밥이보약 고양이 기능성 사료",
-      "matchedAt": "2027-01-01"
+      "matchedAt": "2027-01-02"
     },
     "498": {
       "productId": "8520334132",
@@ -961,7 +961,7 @@
     "500": {
       "productId": "18040108",
       "productName": "스포니 소프트핏 배드민턴 오버그립 N-1000, 옐로우, 100개",
-      "matchedAt": "2027-01-01"
+      "matchedAt": "2027-01-02"
     },
     "502": {
       "productId": "9809128817",
@@ -971,7 +971,7 @@
     "503": {
       "productId": "4326521790",
       "productName": "21st 뉴 컬러 페인팅 탈부착식 아동용 킥보드",
-      "matchedAt": "2027-01-01"
+      "matchedAt": "2027-01-02"
     },
     "504": {
       "productId": "153506426",
@@ -1016,7 +1016,7 @@
     "523": {
       "productId": "746646",
       "productName": "츄파춥스 미니 막대사탕",
-      "matchedAt": "2027-01-01"
+      "matchedAt": "2027-01-02"
     },
     "531": {
       "productId": "7959752386",
@@ -1141,22 +1141,22 @@
     "625": {
       "productId": "30303356",
       "productName": "페락 스케이트보드",
-      "matchedAt": "2027-01-01"
+      "matchedAt": "2027-01-02"
     },
     "630": {
       "productId": "42151113",
       "productName": "에버넷 보조키형 도어락 번호전용",
-      "matchedAt": "2027-01-01"
+      "matchedAt": "2027-01-02"
     },
     "631": {
       "productId": "7881275663",
       "productName": "CLO 메디소닉 갈바닉 마사지기 얼굴 고주파 피부관리기 뷰티디바이스 가정용",
-      "matchedAt": "2027-01-01"
+      "matchedAt": "2027-01-02"
     },
     "634": {
       "productId": "7440305311",
       "productName": "라이프그래피 막대풍선, 랜덤 발송, 200개",
-      "matchedAt": "2027-01-01"
+      "matchedAt": "2027-01-02"
     },
     "648": {
       "productId": "1656825434",
@@ -1171,12 +1171,12 @@
     "671": {
       "productId": "8816496194",
       "productName": "코멕스 업소용 컬러 위생도마",
-      "matchedAt": "2027-01-01"
+      "matchedAt": "2027-01-02"
     },
     "673": {
       "productId": "8610712850",
       "productName": "프라카 폴란드풍 원형 3절 나눔 찬통",
-      "matchedAt": "2027-01-01"
+      "matchedAt": "2027-01-02"
     },
     "674": {
       "productId": "8941344512",
@@ -1186,7 +1186,7 @@
     "676": {
       "productId": "6847585107",
       "productName": "쿠킨 인덕션 우드 세라믹 편수 냄비",
-      "matchedAt": "2027-01-01"
+      "matchedAt": "2027-01-02"
     },
     "677": {
       "productId": "4647963116",
@@ -1196,7 +1196,7 @@
     "680": {
       "productId": "9395265929",
       "productName": "내추럴발란스 고양이 오리지날 울트라 그레인프리 레시피 기능성 사료",
-      "matchedAt": "2027-01-01"
+      "matchedAt": "2027-01-02"
     },
     "684": {
       "productId": "7689821776",
@@ -1211,22 +1211,22 @@
     "699": {
       "productId": "6120297837",
       "productName": "씨게이트 외장하드 Expansion 1TB STKM1000400+데이터복구+파우치",
-      "matchedAt": "2027-01-01"
+      "matchedAt": "2027-01-02"
     },
     "702": {
       "productId": "8847585334",
       "productName": "칸탐 갤럭시워치 클래식 메탈 스트랩",
-      "matchedAt": "2027-01-01"
+      "matchedAt": "2027-01-02"
     },
     "703": {
       "productId": "6713579162",
       "productName": "큐센 무선 키보드 + 마우스 + 키스킨 세트",
-      "matchedAt": "2027-01-01"
+      "matchedAt": "2027-01-02"
     },
     "704": {
       "productId": "5065431750",
       "productName": "COX CK01 교체축 사이드 RGB 게이밍 기계식 유선 일반형 키보드",
-      "matchedAt": "2027-01-01"
+      "matchedAt": "2027-01-02"
     },
     "705": {
       "productId": "1316144485",
@@ -1236,27 +1236,27 @@
     "708": {
       "productId": "4848459479",
       "productName": "에바핏 TPE 파스텔 6mm 매트",
-      "matchedAt": "2027-01-01"
+      "matchedAt": "2027-01-02"
     },
     "709": {
       "productId": "191119804",
-      "productName": "코마 골프채정리 클럽꽂이 클럽거치대 아이언 홀더",
-      "matchedAt": "2027-01-01"
+      "productName": "코마 아이언홀더 KM01",
+      "matchedAt": "2027-01-02"
     },
     "714": {
       "productId": "8099572824",
       "productName": "휠라 헤어밴드",
-      "matchedAt": "2027-01-01"
+      "matchedAt": "2027-01-02"
     },
     "715": {
       "productId": "181204088",
       "productName": "21st 뉴 페인팅 접이식 아동용 킥보드",
-      "matchedAt": "2027-01-01"
+      "matchedAt": "2027-01-02"
     },
     "717": {
       "productId": "7415491590",
       "productName": "NUNUHANA USB충전팬 휴대용 탁상용 목걸이 핸디 선풍기",
-      "matchedAt": "2027-01-01"
+      "matchedAt": "2027-01-02"
     },
     "719": {
       "productId": "9048051157",
@@ -1301,12 +1301,12 @@
     "784": {
       "productId": "9793817997",
       "productName": "닌텐도 스위치2 마인크래프트 한글판",
-      "matchedAt": "2027-01-01"
+      "matchedAt": "2027-01-02"
     },
     "785": {
       "productId": "8405025558",
       "productName": "아이몰 갤럭시워치 초경량 에어핏 실리콘 마그네틱 스트랩",
-      "matchedAt": "2027-01-01"
+      "matchedAt": "2027-01-02"
     },
     "786": {
       "productId": "1060096037",
@@ -1316,7 +1316,7 @@
     "787": {
       "productId": "7970107901",
       "productName": "스킨플레이어 내셔널지오그래픽 러기드 범퍼 오토 락 케이스",
-      "matchedAt": "2027-01-01"
+      "matchedAt": "2027-01-02"
     },
     "788": {
       "productId": "2263220282",
@@ -1331,7 +1331,7 @@
     "790": {
       "productId": "196821795",
       "productName": "레드빈 무소음 충전식 듀얼리시버 마우스",
-      "matchedAt": "2027-01-01"
+      "matchedAt": "2027-01-02"
     },
     "791": {
       "productId": "6055287141",
@@ -1346,12 +1346,12 @@
     "811": {
       "productId": "7634815305",
       "productName": "마이디어 3 in 1 멀티쿠커 광파오븐 화이트 23L 고객직접설치",
-      "matchedAt": "2027-01-01"
+      "matchedAt": "2027-01-02"
     },
     "812": {
       "productId": "6511908960",
       "productName": "마이디어 컨벤셔널 오븐 35L 고객직접설치",
-      "matchedAt": "2027-01-01"
+      "matchedAt": "2027-01-02"
     },
     "819": {
       "productId": "162935602",
@@ -1361,7 +1361,7 @@
     "823": {
       "productId": "6136644207",
       "productName": "필립스 소닉케어 3100 시리즈 더블핸들 전동칫솔 2종 세트",
-      "matchedAt": "2027-01-01"
+      "matchedAt": "2027-01-02"
     },
     "829": {
       "productId": "24234528",
@@ -1391,7 +1391,7 @@
     "835": {
       "productId": "7972093411",
       "productName": "메종드아야 심플 물빠짐 목욕가방",
-      "matchedAt": "2027-01-01"
+      "matchedAt": "2027-01-02"
     },
     "837": {
       "productId": "8252415779",
@@ -1421,17 +1421,17 @@
     "856": {
       "productId": "21614346",
       "productName": "러버메이드 커머셜 리빌 스프레이맙 밀대청소기 + 청소물통 + 극세사패드 3p",
-      "matchedAt": "2027-01-01"
+      "matchedAt": "2027-01-02"
     },
     "861": {
       "productId": "7150103173",
       "productName": "아토세이프 집먼지 진드기 세탁 액상세제 본품, 2.5L, 4개",
-      "matchedAt": "2027-01-01"
+      "matchedAt": "2027-01-02"
     },
     "862": {
       "productId": "6715891271",
       "productName": "스너글 초고농축 섬유유연제 허거블 코튼",
-      "matchedAt": "2027-01-01"
+      "matchedAt": "2027-01-02"
     },
     "864": {
       "productId": "15254580",
@@ -1440,8 +1440,8 @@
     },
     "865": {
       "productId": "7077720988",
-      "productName": "아망떼 뉴데이즈 먼지없는 무소음 침대패드",
-      "matchedAt": "2027-01-01"
+      "productName": "아망떼 뉴데이즈 먼지없는 무소음 침대패드, 화이트",
+      "matchedAt": "2027-01-02"
     },
     "866": {
       "productId": "8490557174",
@@ -1471,7 +1471,7 @@
     "871": {
       "productId": "1414547072",
       "productName": "조우니 모모독 바디필로우",
-      "matchedAt": "2027-01-01"
+      "matchedAt": "2027-01-02"
     },
     "872": {
       "productId": "6658614353",
@@ -1481,7 +1481,7 @@
     "874": {
       "productId": "25860539",
       "productName": "하우디가구 칸높은 DIY 칼라박스",
-      "matchedAt": "2027-01-01"
+      "matchedAt": "2027-01-02"
     },
     "878": {
       "productId": "5827327571",
@@ -1496,7 +1496,7 @@
     "883": {
       "productId": "335175250",
       "productName": "노스바이크 메모리폼 깔창 NCSI-001 2족",
-      "matchedAt": "2027-01-01"
+      "matchedAt": "2027-01-02"
     },
     "886": {
       "productId": "5196952895",

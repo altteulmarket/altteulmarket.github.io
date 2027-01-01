@@ -2,7 +2,7 @@
   "schema": "harupick.category",
   "version": 1,
   "site": "https://altteulmarket.github.io",
-  "updatedAt": "2027-01-01",
+  "updatedAt": "2027-01-02",
   "category": {
     "id": "health",
     "label": "건강·영양제·마사지",
@@ -1662,7 +1662,7 @@
       "link": "https://link.coupang.com/a/jLiYwaV3OS",
       "img": "img/toothbrush-philips-sonicare-3100-hx4039.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/toothbrush-philips-sonicare-3100-hx4039.jpg",
-      "updatedAt": "2027-01-01",
+      "updatedAt": "2027-01-02",
       "tags": [
         "빠른배송",
         "필립스",
@@ -1671,7 +1671,7 @@
       ],
       "band": "high",
       "search": "필립스 소닉케어 3100 전동칫솔 HX4039/23",
-      "meta": "리뷰 3,480개 · HX4039/23 · 2종 세트 · 빠른배송 · 1/1 기준",
+      "meta": "리뷰 3,480개 · HX4039/23 · 2종 세트 · 빠른배송 · 1/2 기준",
       "imgAlt": "필립스 소닉케어 3100 전동칫솔 2종 세트",
       "badges": [
         {
