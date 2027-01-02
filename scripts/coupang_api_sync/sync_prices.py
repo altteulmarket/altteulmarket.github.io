@@ -1121,6 +1121,29 @@ class MatchResult:
     method: str  # "product_id" | "name_fuzzy" | "none"
     reason: Optional[str] = None
     alternatives: Optional[list] = None  # 실패 시 상위 후보 [{'productId','productName','score'}] — 리포트용
+    # 핀 productId 후보가 스펙 충돌로 차단될 때의 진단 메타데이터(리포트·로그 전용) — 매칭·가격 계산에 관여하지 않는다
+    conflict_detail: Optional[dict[str, Any]] = None
+
+
+def _conflict_detail(
+    product: Mapping[str, Any], candidate: Mapping[str, Any], conflicts: Sequence[str]
+) -> dict[str, Any]:
+    """스펙 충돌 차단 후보의 진단 정보 — productId·상품명·후보가·사이트가 대비 비율·충돌 항목.
+
+    2027-01-02: 핀 분기에서 spec_conflict가 나면 후보 가격·이름을 버리고 반환해
+    "가드가 맞게 막았는지(단품가 덮어쓰기)" vs "이름만 수량 누락인 같은 가격"인지 구분할 수 없었다.
+    이 함수는 그 진단 정보만 만든다 — 반환값(MatchResult)의 candidate/method/reason은 그대로다.
+    """
+    api_price = parse_positive_int(candidate.get("productPrice"))
+    current_price = parse_positive_int(product.get("price"))
+    ratio = round(api_price / current_price, 3) if (api_price is not None and current_price) else None
+    return {
+        "productId": str(candidate.get("productId") or ""),
+        "productName": str(candidate.get("productName") or ""),
+        "productPrice": api_price,
+        "ratio": ratio,
+        "conflicts": list(conflicts),
+    }
 
 
 def _top_alternatives(scored: Sequence[tuple], limit: int = 3) -> list[dict[str, Any]]:
@@ -1168,8 +1191,14 @@ def match_product(
         want = str(pinned_product_id).strip()
         for cand, pid, price in normalized:
             if pid == want:
-                if spec_conflicts(name, cand.get("productName") or ""):
-                    return MatchResult(None, "none", "spec_conflict")
+                conflicts = spec_conflicts(name, cand.get("productName") or "")
+                if conflicts:
+                    return MatchResult(
+                        None,
+                        "none",
+                        "spec_conflict",
+                        conflict_detail=_conflict_detail(product, cand, conflicts),
+                    )
                 if price is None:
                     return MatchResult(cand, "product_id", "invalid_price")
                 return MatchResult(cand, "product_id", None)
@@ -2319,6 +2348,15 @@ def run_live_sync(
                     + " / ".join(
                         f"{a['score']:.2f}:{a['productName'][:30]}" for a in match.alternatives
                     )
+                )
+            if match.conflict_detail:
+                # 핀 후보가 스펙 충돌로 차단된 진단 정보(기록 전용 — 아래 [보존] 동작·레코드 상태는 그대로)
+                rec["conflict_detail"] = match.conflict_detail
+                cd = match.conflict_detail
+                log(
+                    f"  [충돌] #{code} productId {cd.get('productId')} · 후보 {cd.get('productPrice')}원 · "
+                    f"비율 {cd.get('ratio')} · 충돌 {'/'.join(cd.get('conflicts') or []) or '-'} · "
+                    f"{str(cd.get('productName') or '')[:60]}"
                 )
             records.append(rec)
             log(f"  [보존] #{code} {STATUS_LABELS[status]} — {REASON_KR.get(reason_code, reason_code)}")

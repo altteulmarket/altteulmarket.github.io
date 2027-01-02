@@ -784,6 +784,50 @@ class TestMatchingV2(unittest.TestCase):
         self.assertIsNone(m.candidate)
         self.assertEqual(m.reason, "spec_conflict")
 
+    def test_pinned_spec_conflict_records_conflict_detail(self):
+        # 2027-01-02: 핀 후보가 스펙 충돌로 차단될 때도 진단 정보(후보 가격·이름·비율·충돌 항목)를 남긴다.
+        #  차단 동작(candidate None · method none · reason spec_conflict)은 종전과 100% 같아야 한다.
+        p = make_product(code="171", name="오스람 안정기내장형램프 20W E26, 주광색, 25개", brand="오스람", price=38840)
+        cands = [cand(111, "오스람 안정기내장형램프 20W E26, 주광색, 6개", 19000, rocket=True)]
+        m = sp.match_product(p, cands, pinned_product_id="111")
+        self.assertIsNone(m.candidate)
+        self.assertEqual(m.method, "none")
+        self.assertEqual(m.reason, "spec_conflict")
+        self.assertIsNone(m.alternatives)
+        self.assertEqual(
+            m.conflict_detail,
+            {
+                "productId": "111",
+                "productName": "오스람 안정기내장형램프 20W E26, 주광색, 6개",
+                "productPrice": 19000,
+                "ratio": round(19000 / 38840, 3),
+                "conflicts": ["cnt"],
+            },
+        )
+
+    def test_pinned_spec_conflict_detail_ratio_none_without_current_price(self):
+        # 현재가가 없거나 0이면 비율은 계산하지 않는다(None) — 후보 가격·충돌 항목은 그대로 기록.
+        p = make_product(code="171", name="락앤락 음식물 쓰레기통, 브라운, 2개", brand="락앤락", price=0)
+        cands = [cand(111, "락앤락 음식물 쓰레기통", 12000)]
+        m = sp.match_product(p, cands, pinned_product_id="111")
+        self.assertIsNone(m.candidate)
+        self.assertEqual(m.reason, "spec_conflict")
+        self.assertEqual(m.conflict_detail["productId"], "111")
+        self.assertEqual(m.conflict_detail["productPrice"], 12000)
+        self.assertIsNone(m.conflict_detail["ratio"])
+        self.assertEqual(m.conflict_detail["conflicts"], ["cnt"])
+
+    def test_pinned_conflict_detail_does_not_change_successful_pin_match(self):
+        # 충돌이 없는 핀 일치 후보는 종전처럼 후보를 그대로 채택하고 conflict_detail은 비어 있다.
+        p = make_product(code="087", name="퐁퐁 베이킹소다 주방세제 깔끔한 민트향 리필형, 1.2L × 2개", brand="퐁퐁", price=5490)
+        cands = [cand(111, "퐁퐁 베이킹소다 주방세제 깔끔한 민트향 리필형, 1.2L x 2개", 5490, rocket=True)]
+        m = sp.match_product(p, cands, pinned_product_id="111")
+        self.assertIsNotNone(m.candidate)
+        self.assertEqual(str(m.candidate["productId"]), "111")
+        self.assertEqual(m.method, "product_id")
+        self.assertIsNone(m.reason)
+        self.assertIsNone(m.conflict_detail)
+
     def test_missing_option_on_candidate_is_not_a_conflict(self):
         # 2026-12-31 P0: >1 다팩 수량 토큰이 후보에 없으면 '개수 누락'으로 차단한다.
         self.assertIn("cnt", sp.spec_conflicts("락앤락 음식물 쓰레기통, 브라운, 2개", "락앤락 음식물 쓰레기통"))
@@ -2764,6 +2808,39 @@ class TestSamePriceInstantDateRefresh(unittest.TestCase):
         self.assertEqual(rec["reason_code"], "spec_conflict")
         self.assertEqual(report["summary"]["applied"], 0)
         self.assertEqual(report["summary"]["price_same"], 0)
+        self.assertEqual(self._read_json("pending_observations.json")["count"], 0)
+        self.assertEqual(self._read_json("proposed_updates.json")["count"], 0)
+        self.assertEqual(self.data_path.read_text(encoding="utf-8"), sp.dump_data_js(make_data([self.product])))
+
+    def test_pinned_spec_conflict_writes_conflict_detail_to_report_and_log(self):
+        # 2027-01-02 1단계: 핀 spec_conflict 레코드에만 진단 정보(conflict_detail)가 붙는다.
+        #  기존 레코드 필드(status·reason_code·api_price·product_id)와 data.js는 전혀 바뀌지 않는다.
+        unit_name = "퐁퐁 베이킹소다 주방세제 깔끔한 민트향 리필형 1.2L"
+        resp = json_resp(search_ok([cand(111, unit_name, 5490, rocket=True)]))
+        code, out, _t = self._run(
+            "2027-01-02", [resp], "--apply", "--out", str(self.out_path), "--codes", "087"
+        )
+        self.assertEqual(code, 0)
+        self.assertFalse(self.out_path.exists())
+        rec = self._read_json("diff_report.json")["records"][0]
+        self.assertEqual(rec["status"], "unmatched")
+        self.assertEqual(rec["reason_code"], "spec_conflict")
+        self.assertIsNone(rec["api_price"])
+        self.assertIsNone(rec["product_id"])
+        self.assertEqual(rec["from_price"], 5490)
+        self.assertEqual(
+            rec["conflict_detail"],
+            {
+                "productId": "111",
+                "productName": unit_name,
+                "productPrice": 5490,
+                "ratio": 1.0,
+                "conflicts": ["cnt"],
+            },
+        )
+        self.assertIn("[충돌] #087 productId 111", out)
+        self.assertIn("비율 1.0", out)
+        self.assertIn("충돌 cnt", out)
         self.assertEqual(self._read_json("pending_observations.json")["count"], 0)
         self.assertEqual(self._read_json("proposed_updates.json")["count"], 0)
         self.assertEqual(self.data_path.read_text(encoding="utf-8"), sp.dump_data_js(make_data([self.product])))
