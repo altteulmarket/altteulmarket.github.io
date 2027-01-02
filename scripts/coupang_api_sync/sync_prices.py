@@ -6,6 +6,10 @@
   · 그래서 **1회 관측값 즉시 반영 금지**. 관측을 pending_observations.json에 쌓고,
     **2회 연속 같은 값(가격·빠른배송·품절·리뷰·productId)이 관측**돼야만
     proposed_updates.json에 '검증 통과 제안(ready)'으로 올린다.
+  · 예외 — **동일가 1회 확인(2027-01-02)**: 핀 productId가 정확히 일치하는 신뢰 매칭(product_id)이고
+    가격·빠른배송·품절·리뷰가 지금 data.js 값과 하나도 다르지 않으면(바뀐 값 없음),
+    2회 연속 대기 없이 **기준일(date·meta 날짜)만 오늘로** 갱신한다.
+    (가격 인하/인상과 빠른배송·품절·리뷰 변동은 기존 2회 연속 일치 규칙을 그대로 거친다 — 날짜만 바꾸는 경우에만 허용)
   · 제안 가격이 기존 data.js 가격보다 **2배 이상(또는 1/2 이하) 급변**하면 자동 반영 보류
     (status=held_review_required — 사람이 확인).
   · `--apply`일 때만 proposed_updates.json의 ready 제안을 data.js에 반영한다(원자적 쓰기 + 기록 전 검증).
@@ -88,6 +92,9 @@ DEFAULT_MATCH_THRESHOLD = 0.85
 DEFAULT_MIN_MARGIN = 0.05
 DEFAULT_MAX_CHANGE_RATIO = 2.0   # 직전(기존 data.js) 대비 2배 이상 급변 → 자동 반영 보류
 REQUIRED_CONSECUTIVE_MATCHES = 2  # 2회 연속 일치해야 제안 생성
+# 동일가(무변동) 1회 확인으로 기준일만 즉시 갱신할 수 있는 '신뢰 매칭' 방법.
+# 핀 productId가 검색 결과에서 정확히 일치(product_id)한 경우만 — 이름 유사도(name_fuzzy)는 2회 연속 유지.
+TRUSTED_SAME_PRICE_METHODS = ("product_id",)
 
 # 최종 상태 분류 ---------------------------------------------------------------
 # 검증 통과(2/2) — proposed_updates.json에 제안으로 올라간 상태
@@ -1328,6 +1335,30 @@ def is_price_jump(old_price: Any, new_price: int, max_change_ratio: float) -> bo
     return (new_price / old_price) >= max_change_ratio or (old_price / new_price) >= max_change_ratio
 
 
+def is_same_price_state(product: Mapping[str, Any], obs: Mapping[str, Any]) -> bool:
+    """관측값이 지금 data.js의 가격·빠른배송·품절·리뷰와 '하나도 다르지 않은' 상태인지.
+
+    apply_candidate가 실제로 바꾸는 값만 비교한다. 응답에 없는 필드(None)는
+    apply_candidate와 마찬가지로 '변경 없음'으로 본다. 가격이 다르면(인하·인상) 즉시 False,
+    가격이 같아도 빠른배송·품절·리뷰가 다르면 False → 기존 2회 연속 일치 규칙으로 간다.
+    """
+    cur_price = product.get("price")
+    if isinstance(cur_price, bool) or not isinstance(cur_price, int) or cur_price <= 0:
+        return False
+    if parse_positive_int(obs.get("price")) != cur_price:
+        return False
+    obs_rocket = obs.get("rocket")
+    if obs_rocket is not None and (1 if obs_rocket else 0) != product.get("rocket"):
+        return False
+    obs_soldout = obs.get("soldout")
+    if obs_soldout is not None and int(obs_soldout) != product.get("soldout"):
+        return False
+    obs_reviews = obs.get("reviews")
+    if obs_reviews is not None and int(obs_reviews) != product.get("reviews"):
+        return False
+    return True
+
+
 # ---------------------------------------------------------------------------
 # 대상 선택 / 상태 파일 (product map · pending · proposals)
 # ---------------------------------------------------------------------------
@@ -2001,7 +2032,7 @@ def render_summary_md(report: Mapping[str, Any]) -> str:
         f"대상 **{s.get('targets_selected', 0)}종** / 전체 {s.get('total_products', 0):,}종"
     )
     md.append(
-        f"- 2회 연속 일치 검증 통과 **{s.get('confirmed', 0)}건** 중 data.js 반영 **{s.get('applied', 0)}건** · "
+        f"- 검증 통과 **{s.get('confirmed', 0)}건**(동일가 1회 확인 {s.get('price_same', 0)}건 포함) 중 data.js 반영 **{s.get('applied', 0)}건** · "
         f"검증 대기(1/2) {s.get('pending', 0)}건 (누적 대기 {s.get('pending_saved', 0)}종)"
     )
     md.append(
@@ -2134,6 +2165,7 @@ def render_summary_md(report: Mapping[str, Any]) -> str:
     md.append("## 참고")
     md.append("")
     md.append("- 1회 관측값은 data.js에 반영하지 않습니다. **2회 연속 같은 값이 관측**돼야 `proposed_updates.json`에 제안(ready)이 생깁니다.")
+    md.append("- 단, 핀 `productId`가 정확히 일치하는 신뢰 매칭에서 가격·빠른배송·품절·리뷰가 지금과 하나도 다르지 않으면(동일가) 1회 확인만으로 기준일만 오늘로 갱신합니다. 가격 변동·빠른배송·품절·리뷰 변동은 2회 연속 일치 규칙 그대로입니다.")
     md.append("- 가격이 바뀌면 unit·unitPrice·meta·con·fit·pros·bc의 금액 문구를 새 가격 비율로 자동 환산하고, 모호한 가격 언급은 stale_price_warnings에 기록합니다.")
     md.append("- 응답이 모호하거나 실패한 상품은 기존 가격·기준일·링크를 그대로 보존했습니다.")
     md.append("- `products/search`에는 재고(품절) 필드가 없어, 품절은 응답에 명시적 필드가 있을 때만 갱신합니다(추정 금지).")
@@ -2321,6 +2353,29 @@ def run_live_sync(
         pending_entry = pending.get(code)
         existing_prop = proposals.get(code)
 
+        # ---- (0) 동일가 1회 확인 → 기준일만 즉시 갱신 ------------------------------
+        # 핀 productId가 정확히 일치하는 신뢰 매칭(product_id)이고, 가격·빠른배송·품절·리뷰가
+        # 지금 data.js 값과 하나도 다르지 않으면(바뀐 값 없음) 2회 연속 대기를 기다리지 않고
+        # 기준일(date·meta 날짜)만 오늘로 갱신하는 ready 제안을 바로 만든다.
+        # 날짜 외에 바뀌는 값이 하나라도 있으면(가격 인하·인상, 빠른배송·품절·리뷰 변동) 여기로 오지 않고
+        # 아래 (A)/(C)의 기존 2회 연속 일치 규칙을 그대로 거친다. 이름 유사도(name_fuzzy) 매칭도 2회 규칙 유지.
+        if match.method in TRUSTED_SAME_PRICE_METHODS and is_same_price_state(product, obs):
+            pending.pop(code, None)  # 무변동 확인 → 다른 값의 대기 관측은 폐기
+            prop = build_proposal_entry(product, obs, today, match.method, today, 1)
+            prop["same_price_instant"] = True
+            prop["reason_code"] = "same_price_confirmed_once"
+            prop["reason"] = (
+                "동일가 1회 확인(핀 productId 일치) — 가격·배송·품절·리뷰 변동 없음, 기준일만 오늘로 갱신"
+            )
+            proposals[code] = prop
+            rec = proposal_record(product, prop, status="proposal_ready", applied=False)
+            records.append(rec)
+            log(
+                f"  [동일가 확인] #{code} {int(obs['price']):,}원 — 1회 확인으로 기준일 갱신 "
+                f"(productId {pid})"
+            )
+            continue
+
         # ---- (A) 직전 관측과 비교 --------------------------------------------
         if pending_entry and observations_equal(pending_entry, obs):
             count = int(pending_entry.get("count") or 1) + 1
@@ -2427,6 +2482,11 @@ def run_live_sync(
                 res["status"] = "proposal_applied"
                 res["applied"] = True
                 res["observation_count"] = prop.get("verified", REQUIRED_CONSECUTIVE_MATCHES)
+                if prop.get("same_price_instant"):
+                    # 동일가 1회 확인 경로 — 기록에도 근거를 남긴다
+                    res["reason"] = prop.get("reason")
+                    res["reason_code"] = "same_price_confirmed_once"
+                    res["same_price_instant"] = True
                 prop["status"] = "applied"
                 prop["applied"] = True
                 prop["applied_at"] = now_kst_iso()
@@ -2497,6 +2557,7 @@ def run_live_sync(
         "records": records,
         "notes": [
             "1회 관측은 반영하지 않습니다. 2회 연속 같은 값이 관측돼야 proposed_updates.json에 ready 제안이 생깁니다.",
+            "단, 핀 productId가 정확히 일치(product_id)하고 가격·빠른배송·품절·리뷰가 지금과 같으면(동일가·무변동) 1회 확인으로 기준일(date·meta 날짜)만 오늘로 갱신합니다. 가격 인하·인상과 빠른배송·품절·리뷰 변동은 2회 연속 일치 규칙을 그대로 거칩니다.",
             "응답이 모호하거나 실패한 상품은 기존 가격·기준일·링크를 보존합니다.",
             "제휴 링크(link.coupang.com)는 절대 수정하지 않습니다.",
             "배송 표기는 `빠른배송`으로 통일합니다.",
@@ -2591,7 +2652,7 @@ def _print_final_summary(report: Mapping[str, Any]) -> None:
     s = report["summary"]
     print("[coupang-sync] ── 결과 요약 ─────────────────────────────")
     print(
-        f"  대상 {s['targets_selected']}종 · API 호출 {s['api_calls']}회 · 2회 검증 통과 {s['confirmed']}건 · "
+        f"  대상 {s['targets_selected']}종 · API 호출 {s['api_calls']}회 · 검증 통과 {s['confirmed']}건 · "
         f"data.js 반영 {s['applied']}건"
     )
     print(

@@ -1,0 +1,71 @@
+{
+  "generatedAt": "2027-01-02T20:25:36+09:00",
+  "date": "2027-01-02",
+  "description": "미등록 상품 쿠팡 productId 안전 핀 시드 — coupang_product_map.json 에 안전 규칙 통과분만 등록",
+  "before": {
+    "productCount": 375
+  },
+  "after": {
+    "productCount": 1037,
+    "coverage": "1037/1037"
+  },
+  "seeded": 662,
+  "seededBySource": {
+    "verify_cache_redirect": 66,
+    "products_json_productId+verify_cache_redirect": 589,
+    "products_json_productId+link_pageKey": 7
+  },
+  "sourceLabels": {
+    "verify_cache_redirect": "verify_cache 302 리다이렉트 location_pid (products.json productId 필드 없음)",
+    "products_json_productId+verify_cache_redirect": "products.json productId (verify_cache 302 리다이렉트와 일치)",
+    "products_json_productId+link_pageKey": "products.json productId (제휴 링크 pageKey와 일치)"
+  },
+  "seededBreakdown": {
+    "from_products_json_productId_field": 596,
+    "verify_cache_redirect_only": 66
+  },
+  "excluded": [],
+  "excludedCount": 0,
+  "safetyChecks": [
+    "productId 숫자형(4자리 이상)만 채택",
+    "기존 핀 productId·시드 내부 중복 0건 확인",
+    "name·brand 비어 있지 않은 상품만 채택",
+    "products.json productId 는 verify_cache(link.coupang.com 302 Location)와 일치 확인",
+    "verify_cache 의존 66종 전수 + 필드 유래 589종 중 무작위 40종을 2027-01-02 링크 리다이렉트로 재확인(106/106 일치)"
+  ],
+  "redirectRecheck20270102": {
+    "checked_at": "2027-01-02",
+    "total": 106,
+    "same": 106,
+    "diff": 0,
+    "cache_only_66_same": 66,
+    "cache_only_66_total": 66,
+    "field_sample_40_same": 40,
+    "field_sample_40_total": 40
+  },
+  "notTouched": [
+    "sync_rotation.json",
+    "pending_observations.json",
+    "proposed_updates.json",
+    "data.js",
+    "data/products.json"
+  ],
+  "existingPinDiff31": {
+    "total_diff": 31,
+    "categories": {
+      "옵션·구성이 다름(다른 상품일 수 있음)": 15,
+      "핵심 상품명 같음 · 옵션 표기만 다름/없음": 11,
+      "같은 상품명·다른 productId(다른 판매처/재등록 추정)": 5
+    },
+    "link_redirect_rechecked": 31,
+    "link_redirect_still_field_pid": 31
+  },
+  "entrySchema": {
+    "productId": "핀 고정 productId",
+    "productName": "사이트 상품명(첫 API 관측 때 API productName 으로 갱신됨)",
+    "matchedAt": "시드 기준일(YYYY-MM-DD)",
+    "seedSource": "핀 근거 출처",
+    "seededAt": "시드한 날짜(YYYY-MM-DD)"
+  },
+  "note": "sync_prices.py 는 productId·keyword 만 읽는다(matchedAt 은 날짜 파싱하지 않음). 첫 API 관측이 성공하면 productName·matchedAt 이 실제 관측값으로 갱신된다."
+}

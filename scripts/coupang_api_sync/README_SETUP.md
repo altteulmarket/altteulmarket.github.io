@@ -66,6 +66,7 @@ GitHub에서는 **Actions → Coupang API Price Sync → Run workflow** 를 누�
    → 1회 관측값은 `pending_observations.json`에만 저장(대기 1/2)하고,
    → 다음 실행에서 **가격·빠른배송·품절·리뷰·productId가 모두 같은 값**으로 다시 관측돼야 `proposed_updates.json`에 `ready` 제안이 생깁니다.
    → 기존 `data.js` 가격 대비 **2배 이상(또는 1/2 이하)** 변동은 **자동 반영 보류**(`status: held_review_required`)로만 기록합니다.
+3. **동일가 1회 확인 예외 (2027-01-02)** — 핀으로 고정한 `productId`가 검색 결과에서 정확히 일치(`product_id`)했고, 가격·빠른배송·품절·리뷰가 지금 `data.js` 값과 하나도 다르지 않으면(바뀐 값 없음) 2회를 기다리지 않고 **기준일(`date`·`meta` 날짜)만 오늘로** 갱신합니다. 가격 인하·인상과 빠른배송·품절·리뷰 변동, 이름 유사도(`name_fuzzy`) 매칭은 기존 2회 연속 일치 규칙 그대로입니다.
 
 ### 상태 흐름 한눈에
 ```

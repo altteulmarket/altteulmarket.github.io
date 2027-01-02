@@ -2505,6 +2505,326 @@ class TestRotationSelection(unittest.TestCase):
 
 
 # ===========================================================================
+# 10f. 동일가 1회 확인 → 기준일 즉시 갱신 (2027-01-02)
+#   · 핀 productId가 정확히 일치(product_id)하고 가격·빠른배송·품절·리뷰가 지금과 같으면
+#     2회 연속 대기 없이 기준일(date·meta 날짜)만 오늘로 갱신한다.
+#   · 가격 인하/인상·빠른배송·품절·리뷰 변동과 이름 유사도(name_fuzzy) 매칭은 기존 2회 규칙 유지.
+#   · 다팩(수량 누락) 차단 같은 스펙 충돌 가드는 그대로다.
+# ===========================================================================
+class TestSamePriceInstantDateRefresh(unittest.TestCase):
+    GOOD_NAME = "퐁퐁 베이킹소다 주방세제 깔끔한 민트향 리필형 1.2L x 2개"
+
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.dir = Path(self.tmp.name)
+        # price 5490 · rocket 1 · soldout 0 · reviews 76127 · date 2026-12-26
+        self.product = make_product(date="2026-12-26")
+        self.data_path = write_data(self.dir, [self.product])
+        self.out_path = self.dir / "out" / "data.js"
+        self.report_dir = self.dir / "reports"
+        # 리다이렉트로 확인한 productId를 핀으로 고정해 둔 상태(신뢰 매칭)
+        sp.save_product_map(
+            self.report_dir / sp.MAP_NAME,
+            {"087": {"productId": "111", "productName": self.GOOD_NAME, "matchedAt": "2027-01-01"}},
+            "2027-01-01",
+        )
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def _argv(self, today: str, *extra: str, report_dir: Path | None = None):
+        return [
+            "--data", str(self.data_path),
+            "--report-dir", str(report_dir or self.report_dir),
+            "--min-interval", "0",
+            "--today", today,
+            *extra,
+        ]
+
+    def _read_json(self, name: str, report_dir: Path | None = None) -> dict:
+        return json.loads((report_dir or self.report_dir).joinpath(name).read_text(encoding="utf-8"))
+
+    def _run(self, today: str, responses, *extra: str, report_dir: Path | None = None):
+        transport = FakeTransport(responses)
+        code, out, _clock = run_main(self._argv(today, *extra, report_dir=report_dir), transport)
+        return code, out, transport
+
+    def _same_price_resp(self, **cand_extra):
+        return json_resp(search_ok([cand(111, self.GOOD_NAME, 5490, rocket=True, **cand_extra)]))
+
+    # ---- 단위: is_same_price_state -------------------------------------------
+    def test_is_same_price_state_compares_only_observed_fields(self):
+        p = self.product
+        base = {"price": 5490, "rocket": True, "soldout": None, "reviews": None, "productId": "111"}
+        self.assertTrue(sp.is_same_price_state(p, base))
+        self.assertTrue(sp.is_same_price_state(p, {**base, "rocket": None}))  # 응답에 없으면 변경 없음
+        self.assertFalse(sp.is_same_price_state(p, {**base, "price": 4990}))  # 가격 변동
+        self.assertFalse(sp.is_same_price_state(p, {**base, "rocket": False}))  # 빠른배송 변동
+        self.assertFalse(sp.is_same_price_state(p, {**base, "soldout": 1}))  # 품절 변동
+        self.assertFalse(sp.is_same_price_state(p, {**base, "reviews": 76000}))  # 리뷰 변동
+        self.assertTrue(sp.is_same_price_state(p, {**base, "soldout": 0, "reviews": 76127}))
+        self.assertFalse(sp.is_same_price_state({**p, "price": 0}, base))  # 현재가 비정상
+
+    # ---- 핵심: 핀 일치 + 동일가 1회 → 기준일 즉시 갱신 -------------------------
+    def test_pinned_same_price_single_observation_refreshes_date_immediately(self):
+        code, out, transport = self._run(
+            "2027-01-02", [self._same_price_resp()],
+            "--apply", "--out", str(self.out_path), "--codes", "087",
+        )
+        self.assertEqual(code, 0)
+        self.assertEqual(len(transport.calls), 1)
+        self.assertIn("[동일가 확인] #087", out)
+        self.assertIn("[반영] #087", out)
+        self.assertTrue(self.out_path.exists())
+        out_data, out_text = sp.load_data_js(self.out_path)
+        product = out_data["products"][0]
+        self.assertEqual(product["price"], 5490)  # 가격은 그대로
+        self.assertEqual(product["date"], "2027-01-02")  # 기준일만 오늘로
+        self.assertIn("1월 2일 기준", product["meta"])
+        self.assertNotIn("12월 26일 기준", product["meta"])
+        self.assertEqual(product["link"], self.product["link"])
+        self.assertNotIn("로켓", out_text)
+
+        report = self._read_json("diff_report.json")
+        rec = report["records"][0]
+        self.assertEqual(rec["status"], "proposal_applied")
+        self.assertEqual(rec["change_type"], "unchanged")
+        self.assertEqual(rec["observation_count"], 1)
+        self.assertEqual(rec["reason_code"], "same_price_confirmed_once")
+        self.assertTrue(rec["applied"])
+        self.assertEqual(rec["from_date"], "2026-12-26")
+        self.assertEqual(rec["to_date"], "2027-01-02")
+        self.assertEqual(report["summary"]["confirmed"], 1)
+        self.assertEqual(report["summary"]["applied"], 1)
+        self.assertEqual(report["summary"]["price_same"], 1)
+        self.assertEqual(report["summary"]["price_down"], 0)
+        self.assertEqual(report["summary"]["pending"], 0)
+        self.assertEqual(report["applied_codes"], ["087"])
+        self.assertEqual(report["summary"]["links_changed"], 0)
+        # 대기·제안 파일: 2회 대기 없음 · verified=1 · 즉시 경로 표시
+        self.assertEqual(self._read_json("pending_observations.json")["count"], 0)
+        proposals = self._read_json("proposed_updates.json")
+        self.assertEqual(proposals["appliedCount"], 1)
+        prop = proposals["proposals"][0]
+        self.assertEqual(prop["status"], "applied")
+        self.assertEqual(prop["verified"], 1)
+        self.assertTrue(prop["same_price_instant"])
+        self.assertEqual(prop["current"]["date"], "2026-12-26")
+        self.assertEqual(prop["proposed"]["date"], "2027-01-02")
+        self.assertEqual(out_data["meta"]["dateCounts"], {"2027-01-02": 1})
+
+    def test_pinned_same_price_without_apply_only_creates_ready_proposal(self):
+        code, out, _transport = self._run("2027-01-02", [self._same_price_resp()], "--codes", "087")
+        self.assertEqual(code, 0)
+        self.assertFalse(self.out_path.exists())
+        self.assertEqual(self.data_path.read_text(encoding="utf-8"), sp.dump_data_js(make_data([self.product])))
+        report = self._read_json("diff_report.json")
+        rec = report["records"][0]
+        self.assertEqual(rec["status"], "proposal_ready")
+        self.assertEqual(rec["change_type"], "unchanged")
+        self.assertEqual(rec["observation_count"], 1)
+        self.assertFalse(rec["applied"])
+        self.assertEqual(report["summary"]["confirmed"], 1)
+        self.assertEqual(report["summary"]["applied"], 0)
+        self.assertFalse(report["data_written"])
+        proposals = self._read_json("proposed_updates.json")
+        self.assertEqual(proposals["readyCount"], 1)
+        self.assertEqual(proposals["proposals"][0]["verified"], 1)
+        self.assertTrue(proposals["proposals"][0]["same_price_instant"])
+        self.assertEqual(self._read_json("pending_observations.json")["count"], 0)
+        self.assertIn("[동일가 확인] #087", out)
+
+    # ---- 가격 변경은 1회 관측으로 절대 반영하지 않는다(2회 규칙 유지) --------------
+    def test_pinned_price_drop_single_observation_still_waits_1of2(self):
+        resp = json_resp(search_ok([cand(111, self.GOOD_NAME, 4990, rocket=True)]))
+        code, out, _transport = self._run(
+            "2027-01-02", [resp], "--apply", "--out", str(self.out_path), "--codes", "087"
+        )
+        self.assertEqual(code, 0)
+        self.assertFalse(self.out_path.exists())  # 1회 관측으로는 미반영
+        self.assertIn("[대기 1/2] #087", out)
+        self.assertNotIn("[동일가 확인]", out)
+        report = self._read_json("diff_report.json")
+        rec = report["records"][0]
+        self.assertEqual(rec["status"], "pending_1of2")
+        self.assertEqual(rec["observation_count"], 1)
+        self.assertEqual(report["summary"]["applied"], 0)
+        self.assertEqual(report["summary"]["confirmed"], 0)
+        pending = self._read_json("pending_observations.json")
+        self.assertEqual(pending["observations"]["087"]["price"], 4990)
+        self.assertEqual(pending["observations"]["087"]["count"], 1)
+        self.assertEqual(self._read_json("proposed_updates.json")["count"], 0)
+
+    def test_pinned_price_rise_single_observation_still_waits_1of2(self):
+        resp = json_resp(search_ok([cand(111, self.GOOD_NAME, 5990, rocket=True)]))
+        code, out, _transport = self._run(
+            "2027-01-02", [resp], "--apply", "--out", str(self.out_path), "--codes", "087"
+        )
+        self.assertEqual(code, 0)
+        self.assertFalse(self.out_path.exists())
+        self.assertIn("[대기 1/2] #087", out)
+        report = self._read_json("diff_report.json")
+        self.assertEqual(report["records"][0]["status"], "pending_1of2")
+        self.assertEqual(report["summary"]["applied"], 0)
+
+    # ---- 같은 가격이어도 빠른배송·품절·리뷰가 바뀌면 2회 연속 일치 규칙 --------------
+    def test_same_price_but_rocket_change_still_needs_two_observations(self):
+        resp = json_resp(search_ok([cand(111, self.GOOD_NAME, 5490, rocket=False)]))
+        code, out, _t = self._run(
+            "2027-01-02", [resp], "--apply", "--out", str(self.out_path), "--codes", "087"
+        )
+        self.assertEqual(code, 0)
+        self.assertFalse(self.out_path.exists())
+        self.assertNotIn("[동일가 확인]", out)
+        self.assertEqual(self._read_json("diff_report.json")["records"][0]["status"], "pending_1of2")
+        pending = self._read_json("pending_observations.json")
+        self.assertEqual(pending["observations"]["087"]["rocket"], False)
+        # 두 번째 관측에서야 검증 통과 → 반영
+        code, out, _t = self._run(
+            "2027-01-02", [resp], "--apply", "--out", str(self.out_path), "--codes", "087"
+        )
+        self.assertEqual(code, 0)
+        self.assertIn("[검증통과 2/2] #087", out)
+        report = self._read_json("diff_report.json")
+        rec = report["records"][0]
+        self.assertEqual(rec["status"], "proposal_applied")
+        self.assertEqual(rec["change_type"], "updated_other")
+        self.assertEqual(rec["observation_count"], 2)
+        out_data, _ = sp.load_data_js(self.out_path)
+        self.assertEqual(out_data["products"][0]["rocket"], 0)
+        self.assertEqual(out_data["products"][0]["price"], 5490)
+
+    def test_same_price_but_soldout_change_still_needs_two_observations(self):
+        resp = json_resp(search_ok([cand(111, self.GOOD_NAME, 5490, rocket=True, isSoldOut=True)]))
+        code, out, _t = self._run(
+            "2027-01-02", [resp], "--apply", "--out", str(self.out_path), "--codes", "087"
+        )
+        self.assertEqual(code, 0)
+        self.assertFalse(self.out_path.exists())
+        self.assertNotIn("[동일가 확인]", out)
+        rec = self._read_json("diff_report.json")["records"][0]
+        self.assertEqual(rec["status"], "pending_1of2")
+        self.assertEqual(self._read_json("pending_observations.json")["observations"]["087"]["soldout"], 1)
+
+    def test_same_price_but_reviews_change_still_needs_two_observations(self):
+        resp = json_resp(search_ok([cand(111, self.GOOD_NAME, 5490, rocket=True, productReviewCount=80000)]))
+        code, out, _t = self._run(
+            "2027-01-02", [resp], "--apply", "--out", str(self.out_path), "--codes", "087"
+        )
+        self.assertEqual(code, 0)
+        self.assertFalse(self.out_path.exists())
+        self.assertNotIn("[동일가 확인]", out)
+        rec = self._read_json("diff_report.json")["records"][0]
+        self.assertEqual(rec["status"], "pending_1of2")
+        self.assertEqual(self._read_json("pending_observations.json")["observations"]["087"]["reviews"], 80000)
+
+    # ---- 핀이 없을 때(이름 유사도 매칭)는 같은 가격이어도 2회 규칙 → 다음 실행부터 즉시 ----------
+    def test_fuzzy_same_price_first_observation_waits_then_pinned_second_run_is_instant(self):
+        report_dir = self.dir / "reports_fuzzy"
+        code, out, _t = self._run(
+            "2027-01-02", [self._same_price_resp()], "--apply", "--out", str(self.out_path), "--codes", "087",
+            report_dir=report_dir,
+        )
+        self.assertEqual(code, 0)
+        self.assertFalse(self.out_path.exists())  # 이름 유사도 매칭 1회는 아직 반영 안 함
+        self.assertIn("[대기 1/2] #087", out)
+        self.assertEqual(self._read_json("diff_report.json", report_dir)["records"][0]["status"], "pending_1of2")
+        # 첫 관측으로 productId를 학습해 핀 고정
+        self.assertEqual(self._read_json("coupang_product_map.json", report_dir)["products"]["087"]["productId"], "111")
+        # 두 번째 실행: 이제 핀 일치(product_id) → 1회 확인으로 기준일 즉시 갱신
+        code, out, _t = self._run(
+            "2027-01-02", [self._same_price_resp()], "--apply", "--out", str(self.out_path), "--codes", "087",
+            report_dir=report_dir,
+        )
+        self.assertEqual(code, 0)
+        self.assertIn("[동일가 확인] #087", out)
+        report = self._read_json("diff_report.json", report_dir)
+        rec = report["records"][0]
+        self.assertEqual(rec["status"], "proposal_applied")
+        self.assertEqual(rec["change_type"], "unchanged")
+        self.assertEqual(rec["observation_count"], 1)
+        out_data, _ = sp.load_data_js(self.out_path)
+        self.assertEqual(out_data["products"][0]["date"], "2027-01-02")
+        self.assertEqual(self._read_json("pending_observations.json", report_dir)["count"], 0)
+
+    # ---- 다팩 차단(스펙 충돌)은 핀이 있어도 유지 ----------------------------------
+    def test_pinned_multipack_missing_quantity_is_still_blocked(self):
+        # 사이트 상품명은 '1.2L × 2개'(2개 다팩)인데 후보 API 상품명에는 수량이 없는 단품 → 차단
+        unit_name = "퐁퐁 베이킹소다 주방세제 깔끔한 민트향 리필형 1.2L"
+        resp = json_resp(search_ok([cand(111, unit_name, 5490, rocket=True)]))
+        code, out, _t = self._run(
+            "2027-01-02", [resp], "--apply", "--out", str(self.out_path), "--codes", "087"
+        )
+        self.assertEqual(code, 0)
+        self.assertFalse(self.out_path.exists())
+        self.assertNotIn("[동일가 확인]", out)
+        report = self._read_json("diff_report.json")
+        rec = report["records"][0]
+        self.assertEqual(rec["status"], "unmatched")
+        self.assertEqual(rec["reason_code"], "spec_conflict")
+        self.assertEqual(report["summary"]["applied"], 0)
+        self.assertEqual(report["summary"]["price_same"], 0)
+        self.assertEqual(self._read_json("pending_observations.json")["count"], 0)
+        self.assertEqual(self._read_json("proposed_updates.json")["count"], 0)
+        self.assertEqual(self.data_path.read_text(encoding="utf-8"), sp.dump_data_js(make_data([self.product])))
+
+    # ---- 이미 동일가 1/2로 대기 중이던 건 → 다음 관측에서 자연스럽게 즉시 갱신 ----------
+    def test_pending_same_price_1of2_is_refreshed_immediately_on_next_observation(self):
+        sp.save_pending(
+            self.report_dir / sp.PENDING_NAME,
+            {
+                "087": {
+                    "price": 5490, "rocket": True, "soldout": None, "reviews": None,
+                    "productId": "111", "productName": self.GOOD_NAME,
+                    "observedAt": "2027-01-01", "firstSeenAt": "2027-01-01", "count": 1,
+                    "matchMethod": "product_id",
+                }
+            },
+            "2027-01-01",
+        )
+        code, out, _t = self._run(
+            "2027-01-02", [self._same_price_resp()],
+            "--apply", "--out", str(self.out_path), "--codes", "087",
+        )
+        self.assertEqual(code, 0)
+        self.assertIn("[동일가 확인] #087", out)
+        out_data, _ = sp.load_data_js(self.out_path)
+        self.assertEqual(out_data["products"][0]["date"], "2027-01-02")
+        self.assertEqual(out_data["products"][0]["price"], 5490)
+        self.assertEqual(self._read_json("pending_observations.json")["count"], 0)
+        rec = self._read_json("diff_report.json")["records"][0]
+        self.assertEqual(rec["status"], "proposal_applied")
+        self.assertEqual(rec["observation_count"], 1)
+
+    def test_pending_changed_price_is_discarded_when_same_price_state_reconfirmed(self):
+        # 직전에 4990원 하락 관측이 1회 대기 중이었는데, 오늘 5490원(현재가 그대로)이 다시 확인됨
+        sp.save_pending(
+            self.report_dir / sp.PENDING_NAME,
+            {
+                "087": {
+                    "price": 4990, "rocket": True, "soldout": None, "reviews": None,
+                    "productId": "111", "productName": self.GOOD_NAME,
+                    "observedAt": "2027-01-01", "firstSeenAt": "2027-01-01", "count": 1,
+                    "matchMethod": "product_id",
+                }
+            },
+            "2027-01-01",
+        )
+        code, out, _t = self._run(
+            "2027-01-02", [self._same_price_resp()],
+            "--apply", "--out", str(self.out_path), "--codes", "087",
+        )
+        self.assertEqual(code, 0)
+        self.assertEqual(self._read_json("pending_observations.json")["count"], 0)
+        out_data, _ = sp.load_data_js(self.out_path)
+        self.assertEqual(out_data["products"][0]["price"], 5490)
+        self.assertEqual(out_data["products"][0]["date"], "2027-01-02")
+        proposals = self._read_json("proposed_updates.json")
+        self.assertEqual(proposals["appliedCount"], 1)
+        self.assertEqual(proposals["proposals"][0]["proposed"]["price"], 5490)  # 4990 제안은 폐기
+
+
+# ===========================================================================
 # 10d. data.js → data/products.json 미러링(P0-3)
 # ===========================================================================
 class TestProductsJsonMirror(unittest.TestCase):
@@ -2795,6 +3115,30 @@ class TestStageWorktreeChanges(unittest.TestCase):
             self.assertNotIn("?? ", status)  # untracked 없음
             self.assertIn("M  tracked.txt", status)
             self.assertIn("A  data/products.json", status)
+
+
+class TestProductMapIntegrity(unittest.TestCase):
+    """reports/coupang_product_map.json —— 시드(2027-01-02) 이후 항상 지켜야 하는 불변식."""
+
+    def test_repo_map_pins_are_numeric_unique_and_known_codes(self):
+        path = HERE / "reports" / sp.MAP_NAME
+        self.assertTrue(path.exists(), f"{path} 없음")
+        obj = json.loads(path.read_text(encoding="utf-8"))
+        products = obj["products"]
+        self.assertEqual(obj["productCount"], len(products))
+        pids = [str(e["productId"]) for e in products.values()]
+        self.assertTrue(all(pid.isdigit() for pid in pids), "productId는 숫자형만")
+        self.assertEqual(len(pids), len(set(pids)), "productId 중복 금지")
+        for code, e in products.items():
+            self.assertTrue(str(code) == code and code.isdigit(), f"code 형식: {code!r}")
+            self.assertTrue(str(e.get("productName") or "").strip(), f"#{code} productName 비어 있음")
+            self.assertRegex(str(e.get("matchedAt") or ""), r"^\d{4}-\d{2}-\d{2}$", f"#{code} matchedAt 형식")
+        # data.js 에 있는 상품 코드만 핀으로 등록된다
+        data, _ = sp.load_data_js(HERE.parent.parent / "data.js")
+        known = {str(p["code"]) for p in data["products"]}
+        self.assertEqual(set(products) - known, set())
+        # 2027-01-02 시드 후 1,037종 전부 핀 등록(커버리지 100%)
+        self.assertEqual(set(known) - set(products), set())
 
 
 if __name__ == "__main__":
