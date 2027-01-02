@@ -2,7 +2,7 @@
   "schema": "harupick.category",
   "version": 1,
   "site": "https://altteulmarket.github.io",
-  "updatedAt": "2027-01-02",
+  "updatedAt": "2027-01-03",
   "category": {
     "id": "digital",
     "label": "디지털·PC·주변기기",
@@ -111,7 +111,7 @@
       "link": "https://link.coupang.com/a/jGtuv3op9E",
       "img": "img/keyboard.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/keyboard.jpg",
-      "updatedAt": "2027-01-02",
+      "updatedAt": "2027-01-03",
       "tags": [
         "한글 자판",
         "풀배열",
@@ -119,7 +119,7 @@
       ],
       "band": null,
       "search": "AULA 독거미 한글 유선 기계식 키보드 F108 세이야축 라이트 그레이 빠른배송",
-      "meta": "리뷰 4,708개 · 풀배열 108키 · 빠른배송 · 1/2 기준",
+      "meta": "리뷰 4,708개 · 풀배열 108키 · 빠른배송 · 1/3 기준",
       "imgAlt": "AULA 독거미 한글 유선 기계식 키보드",
       "badges": [
         {
@@ -168,7 +168,7 @@
       "link": "https://link.coupang.com/a/jGw8hebODc",
       "img": "img/laptopstand-jabatap.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/laptopstand-jabatap.jpg",
-      "updatedAt": "2027-01-02",
+      "updatedAt": "2027-01-03",
       "tags": [
         "빠른배송",
         "360도 회전",
@@ -176,7 +176,7 @@
       ],
       "band": "low",
       "search": "자바탭 360도 회전 노트북 메탈 쿨링홀 태블릿 거치대",
-      "meta": "리뷰 733개 · 360도 회전 · 메탈 · 빠른배송 · 1/2 기준",
+      "meta": "리뷰 733개 · 360도 회전 · 메탈 · 빠른배송 · 1/3 기준",
       "imgAlt": "자바탭 360도 회전 노트북 메탈 거치대",
       "badges": [
         {
@@ -474,14 +474,14 @@
       "link": "https://link.coupang.com/a/jH9F5hl4KW",
       "img": "img/microsd-sandisk-256.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/microsd-sandisk-256.jpg",
-      "updatedAt": "2027-01-02",
+      "updatedAt": "2027-01-03",
       "tags": [
         "microSD",
         "256GB"
       ],
       "band": "mid",
       "search": "샌디스크 microSD 256GB",
-      "meta": "리뷰 3,907개 · 1/2 기준",
+      "meta": "리뷰 3,907개 · 1/3 기준",
       "imgAlt": "샌디스크 microSD 256GB",
       "badges": [
         {
@@ -638,14 +638,14 @@
       "link": "https://link.coupang.com/a/jIb4op6uSP",
       "img": "img/cable-belkin-usbc-2m.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/cable-belkin-usbc-2m.jpg",
-      "updatedAt": "2027-01-02",
+      "updatedAt": "2027-01-03",
       "tags": [
         "USB-C 케이블",
         "2개"
       ],
       "band": "low",
       "search": "벨킨 USB-C 케이블 2m 2개",
-      "meta": "리뷰 1,432개 · 빠른배송 · 1/2 기준",
+      "meta": "리뷰 1,432개 · 빠른배송 · 1/3 기준",
       "imgAlt": "벨킨 USB-C 케이블 2m 2개",
       "badges": [
         {
@@ -864,7 +864,7 @@
       "link": "https://link.coupang.com/a/jJEJLq47J6",
       "img": "img/speaker-pleigo-bs15.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/speaker-pleigo-bs15.jpg",
-      "updatedAt": "2027-01-02",
+      "updatedAt": "2027-01-03",
       "tags": [
         "빠른배송",
         "LED 패브릭",
@@ -872,7 +872,7 @@
       ],
       "band": "low",
       "search": "PLEIGO LED 패브릭 블루투스 스피커 BS15 블랙",
-      "meta": "리뷰 5,222개 · 빠른배송 · 1/2 기준",
+      "meta": "리뷰 5,222개 · 빠른배송 · 1/3 기준",
       "imgAlt": "PLEIGO LED 패브릭 블루투스 스피커 BS15",
       "badges": [
         {
@@ -920,7 +920,7 @@
       "link": "https://link.coupang.com/a/jJEKumTBWC",
       "img": "img/watch-galaxy8-l330n.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/watch-galaxy8-l330n.jpg",
-      "updatedAt": "2027-01-02",
+      "updatedAt": "2027-01-03",
       "tags": [
         "빠른배송",
         "44mm",
@@ -928,7 +928,7 @@
       ],
       "band": "high",
       "search": "삼성전자 갤럭시워치 8 SM-L330N 실버 44mm 블루투스",
-      "meta": "리뷰 9,543개 · 44mm · 블루투스 · 빠른배송 · 1/2 기준",
+      "meta": "리뷰 9,543개 · 44mm · 블루투스 · 빠른배송 · 1/3 기준",
       "imgAlt": "삼성전자 갤럭시워치 8 SM-L330N",
       "badges": [
         {
@@ -977,7 +977,7 @@
       "link": "https://link.coupang.com/a/jK6veTJEey",
       "img": "img/mouse-homeplanet-hp01.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/mouse-homeplanet-hp01.jpg",
-      "updatedAt": "2027-01-02",
+      "updatedAt": "2027-01-03",
       "tags": [
         "빠른배송",
         "저소음",
@@ -986,7 +986,7 @@
       ],
       "band": "low",
       "search": "홈플래닛 저소음 조약돌 슬림 무선마우스 HP-01 블랙",
-      "meta": "일시품절 · 리뷰 26,642개 · HP-01 · 블랙 · 저소음 · 빠른배송 · 1/2 기준",
+      "meta": "일시품절 · 리뷰 26,642개 · HP-01 · 블랙 · 저소음 · 빠른배송 · 1/3 기준",
       "imgAlt": "홈플래닛 조약돌 슬림 무선마우스 HP-01",
       "badges": [
         {
@@ -1026,8 +1026,8 @@
       "kind": "ad",
       "name": "로지텍 무선키보드 마우스 세트, MK235, 혼합색상, 일반형",
       "brand": "로지텍",
-      "price": 24400,
-      "priceText": "24,400원",
+      "price": 26800,
+      "priceText": "26,800원",
       "unitPrice": "MK235 · 키보드+마우스",
       "reviews": 13301,
       "fit": "키보드·마우스를 한 번에 맞추는 무선 세트",
@@ -1036,7 +1036,7 @@
       "link": "https://link.coupang.com/a/jK6wahsKTQ",
       "img": "img/keyboardset-logitech-mk235.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/keyboardset-logitech-mk235.jpg",
-      "updatedAt": "2026-12-27",
+      "updatedAt": "2027-01-03",
       "tags": [
         "빠른배송",
         "키보드+마우스",
@@ -1044,7 +1044,7 @@
       ],
       "band": "mid",
       "search": "로지텍 무선키보드 마우스 세트 MK235",
-      "meta": "리뷰 13,301개 · MK235 · 키보드+마우스 세트 · 빠른배송 · 12/27 기준",
+      "meta": "리뷰 13,301개 · MK235 · 키보드+마우스 세트 · 빠른배송 · 1/3 기준",
       "imgAlt": "로지텍 무선키보드 마우스 세트 MK235",
       "badges": [
         {
@@ -1094,7 +1094,7 @@
       "link": "https://link.coupang.com/a/jK6w8l7mea",
       "img": "img/mouse-logitech-g304.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/mouse-logitech-g304.jpg",
-      "updatedAt": "2027-01-02",
+      "updatedAt": "2027-01-03",
       "tags": [
         "빠른배송",
         "LIGHTSPEED",
@@ -1103,7 +1103,7 @@
       ],
       "band": "mid",
       "search": "로지텍 G304 LIGHTSPEED 게이밍 무선 마우스 피트 세트",
-      "meta": "리뷰 6,094개 · M-R0071 · 블랙 · 피트 세트 · 빠른배송 · 1/2 기준",
+      "meta": "리뷰 6,094개 · M-R0071 · 블랙 · 피트 세트 · 빠른배송 · 1/3 기준",
       "imgAlt": "로지텍 G304 LIGHTSPEED 무선 마우스",
       "badges": [
         {
@@ -1152,7 +1152,7 @@
       "link": "https://link.coupang.com/a/jK6xYafZCu",
       "img": "img/hdd-wd-elements-2tb.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/hdd-wd-elements-2tb.jpg",
-      "updatedAt": "2027-01-02",
+      "updatedAt": "2027-01-03",
       "tags": [
         "빠른배송",
         "2TB",
@@ -1160,7 +1160,7 @@
       ],
       "band": "high",
       "search": "WD Elements Portable 휴대용 외장하드 파우치 2TB 블랙",
-      "meta": "리뷰 10,590개 · 2TB · 블랙 · 파우치 포함 · 빠른배송 · 1/2 기준",
+      "meta": "리뷰 10,590개 · 2TB · 블랙 · 파우치 포함 · 빠른배송 · 1/3 기준",
       "imgAlt": "WD Elements Portable 외장하드 2TB",
       "badges": [
         {
@@ -1264,7 +1264,7 @@
       "link": "https://link.coupang.com/a/jK6AOrN7BY",
       "img": "img/webcam-homeplanet-hcam01q.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/webcam-homeplanet-hcam01q.jpg",
-      "updatedAt": "2027-01-02",
+      "updatedAt": "2027-01-03",
       "tags": [
         "빠른배송",
         "HD",
@@ -1272,7 +1272,7 @@
       ],
       "band": "mid",
       "search": "홈플래닛 방송용 수업용 HD 웹캠 화상카메라 HCAM01Q",
-      "meta": "리뷰 11,234개 · HCAM01Q · 마이크 내장 · 빠른배송 · 1/2 기준",
+      "meta": "리뷰 11,234개 · HCAM01Q · 마이크 내장 · 빠른배송 · 1/3 기준",
       "imgAlt": "홈플래닛 HD 웹캠 HCAM01Q",
       "badges": [
         {
@@ -1320,7 +1320,7 @@
       "link": "https://link.coupang.com/a/jK6BFa8L7I",
       "img": "img/headset-qcy-h2-pro.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/headset-qcy-h2-pro.jpg",
-      "updatedAt": "2027-01-02",
+      "updatedAt": "2027-01-03",
       "tags": [
         "빠른배송",
         "블루투스",
@@ -1328,7 +1328,7 @@
       ],
       "band": "mid",
       "search": "QCY H2 PRO 블루투스 헤드셋 QCY-H2APP PRO 블랙",
-      "meta": "리뷰 5,942개 · QCY-H2APP PRO · 블랙 · 빠른배송 · 1/2 기준",
+      "meta": "리뷰 5,942개 · QCY-H2APP PRO · 블랙 · 빠른배송 · 1/3 기준",
       "imgAlt": "QCY H2 PRO 블루투스 헤드셋",
       "badges": [
         {
@@ -1377,7 +1377,7 @@
       "link": "https://link.coupang.com/a/jK6CG82ndc",
       "img": "img/keyboard-pleigo-kb10.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/keyboard-pleigo-kb10.jpg",
-      "updatedAt": "2027-01-02",
+      "updatedAt": "2027-01-03",
       "tags": [
         "빠른배송",
         "블루투스",
@@ -1386,7 +1386,7 @@
       ],
       "band": "low",
       "search": "PLEIGO 무선 저소음 휴대용 슬림 블루투스 키보드 KB10",
-      "meta": "리뷰 3,449개 · KB10 · 블랙 · 저소음 · 빠른배송 · 1/2 기준",
+      "meta": "리뷰 3,449개 · KB10 · 블랙 · 저소음 · 빠른배송 · 1/3 기준",
       "imgAlt": "PLEIGO 슬림 블루투스 키보드 KB10",
       "badges": [
         {
@@ -1435,7 +1435,7 @@
       "link": "https://link.coupang.com/a/jK6DvxRK0G",
       "img": "img/laptopstand-reto-lcs-s01.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/laptopstand-reto-lcs-s01.jpg",
-      "updatedAt": "2027-01-02",
+      "updatedAt": "2027-01-03",
       "tags": [
         "빠른배송",
         "듀얼쿨러",
@@ -1443,7 +1443,7 @@
       ],
       "band": "low",
       "search": "레토 메탈 듀얼쿨러 노트북 거치대 LCS-S01 블랙",
-      "meta": "리뷰 14,694개 · LCS-S01 · 블랙 · 듀얼쿨러 · 빠른배송 · 1/2 기준",
+      "meta": "리뷰 14,694개 · LCS-S01 · 블랙 · 듀얼쿨러 · 빠른배송 · 1/3 기준",
       "imgAlt": "레토 메탈 듀얼쿨러 노트북 거치대 LCS-S01",
       "badges": [
         {
@@ -2257,7 +2257,7 @@
       "link": "https://link.coupang.com/a/jLaIgEfCHA",
       "img": "img/hub-iptime-h8005.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/hub-iptime-h8005.jpg",
-      "updatedAt": "2027-01-02",
+      "updatedAt": "2027-01-03",
       "tags": [
         "빠른배송",
         "5포트",
@@ -2265,7 +2265,7 @@
       ],
       "band": "low",
       "search": "ipTIME 5포트 스위칭 허브 H8005",
-      "meta": "리뷰 3,521개 · 1/2 기준",
+      "meta": "리뷰 3,521개 · 1/3 기준",
       "imgAlt": "ipTIME 5포트 스위칭 허브, H8005, 1개",
       "badges": [
         {
@@ -2794,7 +2794,7 @@
       "link": "https://link.coupang.com/a/jLe4KDzkUS",
       "img": "img/charger-ellago-gw2-stand.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/charger-ellago-gw2-stand.jpg",
-      "updatedAt": "2027-01-02",
+      "updatedAt": "2027-01-03",
       "tags": [
         "빠른배송",
         "충전거치대",
@@ -2803,7 +2803,7 @@
       ],
       "band": "low",
       "search": "엘라고 GW2 갤럭시워치 충전거치대 블랙",
-      "meta": "리뷰 1,926개 · 1개 · 1개당 11,000원 · 빠른배송 · 1/2 기준",
+      "meta": "리뷰 1,926개 · 1개 · 1개당 11,000원 · 빠른배송 · 1/3 기준",
       "imgAlt": "엘라고 GW2 충전거치대",
       "badges": [
         {
@@ -2852,7 +2852,7 @@
       "link": "https://link.coupang.com/a/jLe5BbpofA",
       "img": "img/hdd-seagate-onetouch-1tb.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/hdd-seagate-onetouch-1tb.jpg",
-      "updatedAt": "2027-01-02",
+      "updatedAt": "2027-01-03",
       "tags": [
         "빠른배송",
         "외장하드",
@@ -2861,7 +2861,7 @@
       ],
       "band": "high",
       "search": "씨게이트 One Touch 외장하드 1TB STKY1000400",
-      "meta": "리뷰 17,783개 · 1TB · 블랙 · 빠른배송 · 1/2 기준",
+      "meta": "리뷰 17,783개 · 1TB · 블랙 · 빠른배송 · 1/3 기준",
       "imgAlt": "씨게이트 One Touch 외장하드 1TB",
       "badges": [
         {
@@ -2972,7 +2972,7 @@
       "link": "https://link.coupang.com/a/jLe7IqTRa8",
       "img": "img/earbuds-akro-probuds-silver.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/earbuds-akro-probuds-silver.jpg",
-      "updatedAt": "2027-01-02",
+      "updatedAt": "2027-01-03",
       "tags": [
         "빠른배송",
         "무선이어폰",
@@ -2981,7 +2981,7 @@
       ],
       "band": "mid",
       "search": "아크로 프로버즈 블루투스 무선 이어폰 실버",
-      "meta": "리뷰 5,965개 · 1개 · 실버 · 빠른배송 · 1/2 기준",
+      "meta": "리뷰 5,965개 · 1개 · 실버 · 빠른배송 · 1/3 기준",
       "imgAlt": "아크로 프로버즈 무선 이어폰",
       "badges": [
         {
@@ -3032,7 +3032,7 @@
       "link": "https://link.coupang.com/a/jLe93spucS",
       "img": "img/monitorarm-camelmount-fmav2.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/monitorarm-camelmount-fmav2.jpg",
-      "updatedAt": "2027-01-02",
+      "updatedAt": "2027-01-03",
       "tags": [
         "빠른배송",
         "모니터암",
@@ -3041,7 +3041,7 @@
       ],
       "band": "mid",
       "search": "카멜마운트 상하 듀얼 모니터암 FMAV2",
-      "meta": "리뷰 1,264개 · 1개 · 1개당 33,440원 · 빠른배송 · 1/2 기준",
+      "meta": "리뷰 1,264개 · 1개 · 1개당 33,440원 · 빠른배송 · 1/3 기준",
       "imgAlt": "카멜마운트 FMAV2 모니터암",
       "badges": [
         {
@@ -3565,17 +3565,17 @@
       "kind": "ad",
       "name": "제이비엘 휴대용 캠핑 무선 블루투스 스피커, 퍼플, FLIP7",
       "brand": "JBL",
-      "price": 119410,
-      "priceText": "119,410원",
+      "price": 124200,
+      "priceText": "124,200원",
       "unitPrice": "FLIP7 · 퍼플 · 1개",
       "reviews": 1049,
       "fit": "캠핑·물가에서 들고 다니는 휴대 스피커 퍼플",
       "pros": "캠핑·물가에서 들고 다니는 퍼플 블루투스 스피커 FLIP7이에요",
-      "con": "단점: 119,410원으로 가격대가 높고 소형 스피커보다 부피가 큼 · 패스: 5만원대를 원하면",
+      "con": "단점: 124,200원으로 가격대가 높고 소형 스피커보다 부피가 큼 · 패스: 5만원대를 원하면",
       "link": "https://link.coupang.com/a/jLgwFyoUs8",
       "img": "img/speaker-jbl-flip7-purple.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/speaker-jbl-flip7-purple.jpg",
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2027-01-03",
       "tags": [
         "빠른배송",
         "블루투스스피커",
@@ -3584,7 +3584,7 @@
       ],
       "band": "high",
       "search": "JBL FLIP7 휴대용 캠핑 무선 블루투스 스피커 퍼플",
-      "meta": "리뷰 1,049개 · FLIP7 · 퍼플 · 1개 · 빠른배송 · 12/25 기준",
+      "meta": "리뷰 1,049개 · FLIP7 · 퍼플 · 1개 · 빠른배송 · 1/3 기준",
       "imgAlt": "JBL FLIP7 블루투스 스피커 퍼플",
       "badges": [
         {
@@ -3636,7 +3636,7 @@
       "link": "https://link.coupang.com/a/jLhZxfXusS",
       "img": "img/hdd-wd-mypassport-2tb-blue.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/hdd-wd-mypassport-2tb-blue.jpg",
-      "updatedAt": "2027-01-02",
+      "updatedAt": "2027-01-03",
       "tags": [
         "빠른배송",
         "외장하드",
@@ -3646,7 +3646,7 @@
       ],
       "band": "high",
       "search": "WD My Passport 휴대용 외장하드 2TB 블루",
-      "meta": "리뷰 9,081개 · 2TB · 1개 · 1/2 기준",
+      "meta": "리뷰 9,081개 · 2TB · 1개 · 1/3 기준",
       "imgAlt": "WD My Passport 2TB 외장하드",
       "badges": [
         {
@@ -3951,7 +3951,7 @@
       "link": "https://link.coupang.com/a/jLh3PMn2aq",
       "img": "img/cable-itslife-pd-ctype-short-2.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/cable-itslife-pd-ctype-short-2.jpg",
-      "updatedAt": "2027-01-02",
+      "updatedAt": "2027-01-03",
       "tags": [
         "빠른배송",
         "C타입",
@@ -3961,7 +3961,7 @@
       ],
       "band": "low",
       "search": "이츠라이프 메탈 PD C타입 숏 고속 데이터 케이블 2개",
-      "meta": "리뷰 2,474개 · 2개 · 1개당 4,625원 · 빠른배송 · 1/2 기준",
+      "meta": "리뷰 2,474개 · 2개 · 1개당 4,625원 · 빠른배송 · 1/3 기준",
       "imgAlt": "이츠라이프 PD C타입 숏 케이블",
       "badges": [
         {
@@ -4014,7 +4014,7 @@
       "link": "https://link.coupang.com/a/jLh4JHCdcO",
       "img": "img/keyboard-inote-bluetooth-k608rb.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/keyboard-inote-bluetooth-k608rb.jpg",
-      "updatedAt": "2027-01-02",
+      "updatedAt": "2027-01-03",
       "tags": [
         "빠른배송",
         "무선키보드",
@@ -4024,7 +4024,7 @@
       ],
       "band": "mid",
       "search": "아이노트 멀티커넥트 무선 블루투스 키보드 K608RB 화이트",
-      "meta": "리뷰 1,919개 · 1개 · K608RB · 빠른배송 · 1/2 기준",
+      "meta": "리뷰 1,919개 · 1개 · K608RB · 빠른배송 · 1/3 기준",
       "imgAlt": "아이노트 무선 블루투스 키보드",
       "badges": [
         {
@@ -4140,7 +4140,7 @@
       "link": "https://link.coupang.com/a/jM2mKTpsl2",
       "img": "img/speaker-creative-pebble2-mf1680.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/speaker-creative-pebble2-mf1680.jpg",
-      "updatedAt": "2027-01-02",
+      "updatedAt": "2027-01-03",
       "tags": [
         "빠른배송",
         "크리에이티브",
@@ -4150,7 +4150,7 @@
       ],
       "band": "low",
       "search": "크리에이티브 PEBBLE 2.0 스피커 MF1680",
-      "meta": "리뷰 5,742개 · MF1680 · 블랙 · 2채널 · 빠른배송 · 1/2 기준",
+      "meta": "리뷰 5,742개 · MF1680 · 블랙 · 2채널 · 빠른배송 · 1/3 기준",
       "imgAlt": "크리에이티브 PEBBLE 2.0 스피커",
       "badges": [
         {
@@ -4329,7 +4329,7 @@
       "link": "https://link.coupang.com/a/jM2ow9TGY8",
       "img": "img/usbhub-boco-4port-qg220.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/usbhub-boco-4port-qg220.jpg",
-      "updatedAt": "2027-01-02",
+      "updatedAt": "2027-01-03",
       "tags": [
         "빠른배송",
         "보코",
@@ -4339,7 +4339,7 @@
       ],
       "band": "mid",
       "search": "보코 4포트 USB 멀티탭 2구 QG-220 2m",
-      "meta": "리뷰 1,257개 · 4포트 · 2m · 화이트 · 빠른배송 · 1/2 기준",
+      "meta": "리뷰 1,257개 · 4포트 · 2m · 화이트 · 빠른배송 · 1/3 기준",
       "imgAlt": "보코 4포트 USB 멀티탭 QG-220",
       "badges": [
         {
@@ -4392,7 +4392,7 @@
       "link": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=6011227725&itemId=19848126302&vendorItemId=70778258892&traceid=V0-113-38d0e1f44bf0cf88&pt=0&slot=5",
       "img": "img/logitech-g102ic-lightsync-mouse.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/logitech-g102ic-lightsync-mouse.jpg",
-      "updatedAt": "2027-01-02",
+      "updatedAt": "2027-01-03",
       "tags": [
         "빠른배송",
         "로지텍",
@@ -4402,7 +4402,7 @@
       ],
       "band": "mid",
       "search": "로지텍 G102IC 2세대 LIGHTSYNC 게이밍 유선마우스",
-      "meta": "빠른배송 · 1/2 기준",
+      "meta": "빠른배송 · 1/3 기준",
       "imgAlt": "로지텍 G102IC 2세대 LIGHTSYNC 게이밍 유선마우스",
       "badges": [
         {
@@ -4455,7 +4455,7 @@
       "link": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=9181600036&itemId=11261660591&vendorItemId=78538629946&traceid=V0-113-28a52f0c6517720c&pt=0&slot=73",
       "img": "img/tp-link-bluetooth-54-nano-usb-adapter.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/tp-link-bluetooth-54-nano-usb-adapter.jpg",
-      "updatedAt": "2027-01-02",
+      "updatedAt": "2027-01-03",
       "tags": [
         "빠른배송",
         "티피링크",
@@ -4465,7 +4465,7 @@
       ],
       "band": "low",
       "search": "티피링크 블루투스 5.4 나노 USB 어댑터",
-      "meta": "빠른배송 · 1/2 기준",
+      "meta": "빠른배송 · 1/3 기준",
       "imgAlt": "티피링크 블루투스 5.4 나노 USB 어댑터",
       "badges": [
         {

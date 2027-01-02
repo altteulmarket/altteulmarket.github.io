@@ -2,7 +2,7 @@
   "schema": "harupick.category",
   "version": 1,
   "site": "https://altteulmarket.github.io",
-  "updatedAt": "2027-01-02",
+  "updatedAt": "2027-01-03",
   "category": {
     "id": "health",
     "label": "건강·영양제·마사지",
@@ -72,7 +72,7 @@
       "link": "https://link.coupang.com/a/jGw3ncP6Ye",
       "img": "img/massager-zepa.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/massager-zepa.jpg",
-      "updatedAt": "2027-01-02",
+      "updatedAt": "2027-01-03",
       "tags": [
         "빠른배송",
         "목·어깨·허리",
@@ -80,7 +80,7 @@
       ],
       "band": "mid",
       "search": "제스파 플러스 목어깨 등 허리 마사지기 ZP187 안마기 효도선물",
-      "meta": "리뷰 18,491개 · 옵션 3종 · 빠른배송 · 가격 변동 가능 · 1/2 기준",
+      "meta": "리뷰 18,491개 · 옵션 3종 · 빠른배송 · 가격 변동 가능 · 1/3 기준",
       "imgAlt": "제스파 플러스 목어깨 등 허리 마사지기",
       "badges": [
         {
@@ -251,7 +251,7 @@
       "link": "https://link.coupang.com/a/jH1Xlbqgmq",
       "img": "img/heater-lzen-lzhb100.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/heater-lzen-lzhb100.jpg",
-      "updatedAt": "2027-01-02",
+      "updatedAt": "2027-01-03",
       "tags": [
         "빠른배송",
         "충전식 온수팩",
@@ -259,7 +259,7 @@
       ],
       "band": "mid",
       "search": "르젠 충전식 온수 찜질기 LZHB-100 GRAY 온수팩 찜질기 어깨 허리 복부",
-      "meta": "리뷰 5,265개 · 450W 충전식 · 10분 충전·2시간 사용 · 빠른배송 · 1/2 기준",
+      "meta": "리뷰 5,265개 · 450W 충전식 · 10분 충전·2시간 사용 · 빠른배송 · 1/3 기준",
       "imgAlt": "르젠 충전식 온수 찜질기 LZHB-100",
       "badges": [
         {
@@ -1124,7 +1124,7 @@
       "link": "https://link.coupang.com/a/jLbkVVqOhE",
       "img": "img/toothbrushsterilizer-homeplanet-uvc.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/toothbrushsterilizer-homeplanet-uvc.jpg",
-      "updatedAt": "2027-01-01",
+      "updatedAt": "2027-01-03",
       "tags": [
         "빠른배송",
         "UVC-LED",
@@ -1132,7 +1132,7 @@
       ],
       "band": "low",
       "search": "홈플래닛 UVC-LED 충전식 휴대용 칫솔살균기 MR-UVC01",
-      "meta": "리뷰 3,760개 · 빠른배송 · 1/1 기준",
+      "meta": "리뷰 3,760개 · 빠른배송 · 1/3 기준",
       "imgAlt": "홈플래닛 UVC-LED 충전식 휴대용 칫솔살균기 (자석 탈착 벽걸이 거치대 포함), MR-UVC01",
       "badges": [
         {
@@ -1298,7 +1298,7 @@
       "link": "https://link.coupang.com/a/jLdv70f70e",
       "img": "img/toothbrushsterilizer-oa-purepro.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/toothbrushsterilizer-oa-purepro.jpg",
-      "updatedAt": "2027-01-02",
+      "updatedAt": "2027-01-03",
       "tags": [
         "빠른배송",
         "칫솔살균기",
@@ -1307,7 +1307,7 @@
       ],
       "band": "mid",
       "search": "오아 클린이퓨어 PRO 휴대용 UV 칫솔 소독 살균기",
-      "meta": "리뷰 1,483개 · OTS-004CB · 클라우디블루 · 빠른배송 · 1/2 기준",
+      "meta": "리뷰 1,483개 · OTS-004CB · 클라우디블루 · 빠른배송 · 1/3 기준",
       "imgAlt": "오아 클린이퓨어 PRO 휴대용 칫솔살균기",
       "badges": [
         {
@@ -1349,8 +1349,8 @@
       "kind": "ad",
       "name": "세라밴드 탄성저항 밴드 2M, 그린, 1개",
       "brand": "세라밴드",
-      "price": 10600,
-      "priceText": "10,600원",
+      "price": 9900,
+      "priceText": "9,900원",
       "unitPrice": "그린 · 2m · 1개",
       "reviews": 35292,
       "fit": "재활·근력 운동에 쓰는 탄성저항 밴드 2m",
@@ -1359,7 +1359,7 @@
       "link": "https://link.coupang.com/a/jLiJyWHP8C",
       "img": "img/resistanceband-theraband-green-2m.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/resistanceband-theraband-green-2m.jpg",
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2027-01-03",
       "tags": [
         "빠른배송",
         "세라밴드",
@@ -1368,7 +1368,7 @@
       ],
       "band": "low",
       "search": "세라밴드 탄성저항 밴드 2M 그린",
-      "meta": "리뷰 35,292개 · 그린 · 2m · 1개 · 빠른배송 · 12/25 기준",
+      "meta": "리뷰 35,292개 · 그린 · 2m · 1개 · 빠른배송 · 1/3 기준",
       "imgAlt": "세라밴드 탄성저항 밴드 그린 2m",
       "badges": [
         {
@@ -1978,7 +1978,7 @@
       "link": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=9572321950&itemId=28571335105&vendorItemId=95515698293&traceid=V0-153-6c414ae26207db5b&requestid=20270102130508899246952282&token=31850C%7CMIXED&pt=0&slot=6",
       "img": "img/pulio-calf-massager-v3.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/pulio-calf-massager-v3.jpg",
-      "updatedAt": "2027-01-02",
+      "updatedAt": "2027-01-03",
       "tags": [
         "빠른배송",
         "풀리오",
@@ -1988,7 +1988,7 @@
       ],
       "band": "high",
       "search": "풀리오 종아리 마사지기 V3",
-      "meta": "V3 · 빠른배송 · 1/2 기준",
+      "meta": "V3 · 빠른배송 · 1/3 기준",
       "imgAlt": "풀리오 종아리 마사지기 V3",
       "badges": [
         {
@@ -2039,7 +2039,7 @@
       "link": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=8003122120&itemId=22296287805&vendorItemId=96390866645&traceid=V0-153-ee020d409aea7dd8&requestid=20270102130511063092094403&token=31850C%7CMIXED&pt=0&slot=4",
       "img": "img/cozima-cozyskinny-calf-air-massager.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/cozima-cozyskinny-calf-air-massager.jpg",
-      "updatedAt": "2027-01-02",
+      "updatedAt": "2027-01-03",
       "tags": [
         "코지마",
         "종아리마사지기",
@@ -2049,7 +2049,7 @@
       ],
       "band": "high",
       "search": "코지마 코지스키니 종아리 공기압 마사지기",
-      "meta": "무료배송 · 1/2 기준",
+      "meta": "무료배송 · 1/3 기준",
       "imgAlt": "코지마 코지스키니 종아리 공기압 마사지기",
       "badges": [
         {
@@ -2100,7 +2100,7 @@
       "link": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=6835764155&itemId=16240260364&vendorItemId=81013826385&traceid=V0-153-a7548aba3f51f1cf&clickBeacon=b5bd1990-0661-11f2-af61-0b6cd8c171b9%7E3&requestid=20270102130513181298504790&token=31850C%7CMIXED&pt=1&slot=1",
       "img": "img/cozima-runnable-3d-wireless-neck-massager.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/cozima-runnable-3d-wireless-neck-massager.jpg",
-      "updatedAt": "2027-01-02",
+      "updatedAt": "2027-01-03",
       "tags": [
         "코지마",
         "목어깨마사지기",
@@ -2110,7 +2110,7 @@
       ],
       "band": "high",
       "search": "코지마 러너블 3D 무선 목 어깨 마사지기 CMN-130WL",
-      "meta": "무료배송 · CMN-130WL · 1/2 기준",
+      "meta": "무료배송 · CMN-130WL · 1/3 기준",
       "imgAlt": "코지마 러너블 3D 무선 목 어깨 마사지기, CMN-130WL, 단일 색상",
       "badges": [
         {

@@ -2,7 +2,7 @@
   "schema": "harupick.category",
   "version": 1,
   "site": "https://altteulmarket.github.io",
-  "updatedAt": "2027-01-02",
+  "updatedAt": "2027-01-03",
   "category": {
     "id": "daily_clean",
     "label": "생필품·청소·세탁",
@@ -552,14 +552,14 @@
       "link": "https://link.coupang.com/a/jIcstOFA5J",
       "img": "img/steamiron-tefal-dt2026.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/steamiron-tefal-dt2026.jpg",
-      "updatedAt": "2027-01-02",
+      "updatedAt": "2027-01-03",
       "tags": [
         "핸디형",
         "스팀다리미"
       ],
       "band": "mid",
       "search": "테팔 핸디형 스팀다리미 퓨어 팝 DT2026K0",
-      "meta": "리뷰 899개 · 1/2 기준",
+      "meta": "리뷰 899개 · 1/3 기준",
       "imgAlt": "테팔 핸디형 스팀다리미 퓨어 팝 DT2026K0",
       "badges": [
         {
@@ -679,7 +679,7 @@
       "link": "https://link.coupang.com/a/jGw2t6Okwe",
       "img": "img/detergent-touch.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/detergent-touch.jpg",
-      "updatedAt": "2027-01-02",
+      "updatedAt": "2027-01-03",
       "tags": [
         "빠른배송",
         "실내건조",
@@ -687,7 +687,7 @@
       ],
       "band": "low",
       "search": "터치 라이트 고농축 실내건조 세탁세제 에이프릴 2.5L 4개 대용량 빨래세제",
-      "meta": "리뷰 2,318개 · 2.5L×4개(총 10L) · 빠른배송 · 1/2 기준",
+      "meta": "리뷰 2,318개 · 2.5L×4개(총 10L) · 빠른배송 · 1/3 기준",
       "imgAlt": "터치 라이트 고농축 실내건조 세탁세제",
       "badges": [
         {
@@ -811,7 +811,7 @@
       "link": "https://link.coupang.com/a/jGKNhWaOoC",
       "img": "img/softener-downy.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/softener-downy.jpg",
-      "updatedAt": "2027-01-02",
+      "updatedAt": "2027-01-03",
       "tags": [
         "빠른배송",
         "4.1L 대용량",
@@ -819,7 +819,7 @@
       ],
       "band": "mid",
       "search": "다우니 초고농축 호텔 컬렉션 섬유유연제 미스티크 리필 4.1L 대용량",
-      "meta": "리뷰 60,835개 · 4.1L · 빠른배송 · 가격 변동 가능 · 1/2 기준",
+      "meta": "리뷰 60,835개 · 4.1L · 빠른배송 · 가격 변동 가능 · 1/3 기준",
       "imgAlt": "다우니 초고농축 호텔 컬렉션 섬유유연제 미스티크 리필",
       "badges": [
         {
@@ -2480,8 +2480,8 @@
       "kind": "ad",
       "name": "백화상점 클위너 붓으로 바르는 곰팡이제거제, 1개, 300g",
       "brand": "백화상점",
-      "price": 19900,
-      "priceText": "19,900원",
+      "price": 24900,
+      "priceText": "24,900원",
       "unitPrice": "300g · 1개",
       "reviews": 7363,
       "fit": "붓으로 발라 창틀·실리콘 곰팡이에 쓰는 젤",
@@ -2490,7 +2490,7 @@
       "link": "https://link.coupang.com/a/jK8lmBgAKG",
       "img": "img/moldremover-baekhwa-brush-300.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/moldremover-baekhwa-brush-300.jpg",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-03",
       "tags": [
         "빠른배송",
         "붓형 곰팡이제거제",
@@ -2498,7 +2498,7 @@
       ],
       "band": "low",
       "search": "백화상점 클위너 붓으로 바르는 곰팡이제거제 300g",
-      "meta": "리뷰 7,363개 · 300g · 1개 · 12/31 기준",
+      "meta": "리뷰 7,363개 · 300g · 1개 · 빠른배송 · 1/3 기준",
       "imgAlt": "백화상점 클위너 붓으로 바르는 곰팡이제거제, 1개, 300g",
       "badges": [
         {
@@ -4997,7 +4997,7 @@
       "link": "https://link.coupang.com/a/jLjwZuhuqO",
       "img": "img/dryrack-panmulsan-stainless-foldable.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/dryrack-panmulsan-stainless-foldable.jpg",
-      "updatedAt": "2027-01-02",
+      "updatedAt": "2027-01-03",
       "tags": [
         "빠른배송",
         "빨래건조대",
@@ -5006,7 +5006,7 @@
       ],
       "band": "low",
       "search": "팬물산 스텐 접이식 빨래건조대 화이트",
-      "meta": "리뷰 3,304개 · 스텐 · 화이트 · 빠른배송 · 1/2 기준",
+      "meta": "리뷰 3,304개 · 스텐 · 화이트 · 빠른배송 · 1/3 기준",
       "imgAlt": "팬물산 스텐 접이식 빨래건조대",
       "badges": [
         {
@@ -6378,7 +6378,7 @@
       "link": "https://link.coupang.com/a/jM3fn6bpXU",
       "img": "img/detergent-acts-powergel-floral-14l.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/detergent-acts-powergel-floral-14l.jpg",
-      "updatedAt": "2027-01-02",
+      "updatedAt": "2027-01-03",
       "tags": [
         "빠른배송",
         "액츠",
@@ -6388,7 +6388,7 @@
       ],
       "band": "mid",
       "search": "액츠 파워젤 액상세제 플로럴향 14L",
-      "meta": "리뷰 35,451개 · 14L · 100ml당 약 192원 · 빠른배송 · 1/2 기준",
+      "meta": "리뷰 35,451개 · 14L · 100ml당 약 192원 · 빠른배송 · 1/3 기준",
       "imgAlt": "액츠 파워젤 액상세제 플로럴향 14L",
       "badges": [
         {
@@ -7007,8 +7007,8 @@
       "kind": "ad",
       "name": "퍼실 딥클린 초미세세탁 라벤더젤 맥스 드럼용 액체세제 리필",
       "brand": "퍼실",
-      "price": 10700,
-      "priceText": "10,700원",
+      "price": 19900,
+      "priceText": "19,900원",
       "unitPrice": "",
       "reviews": 0,
       "fit": "드럼 세탁기용 라벤더향 액체세제 리필",
@@ -7017,7 +7017,7 @@
       "link": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=9354349642&itemId=27972548084&vendorItemId=94930448028&traceid=V0-143-1cf30c2492450ec3&pt=0&slot=23",
       "img": "img/persil-deepclean-lavender-gel-max-drum-refill.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/persil-deepclean-lavender-gel-max-drum-refill.jpg",
-      "updatedAt": "2026-12-30",
+      "updatedAt": "2027-01-03",
       "tags": [
         "빠른배송",
         "퍼실",
@@ -7027,7 +7027,7 @@
       ],
       "band": "low",
       "search": "퍼실 딥클린 초미세세탁 라벤더젤 맥스 드럼용 액체세제 리필",
-      "meta": "빠른배송 · 12/30 기준",
+      "meta": "빠른배송 · 1/3 기준",
       "imgAlt": "퍼실 딥클린 초미세세탁 라벤더젤 맥스 드럼용 액체세제 리필",
       "badges": [
         {
@@ -7080,7 +7080,7 @@
       "link": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=2311796549&itemId=3845453054&vendorItemId=71830261583&traceid=V0-113-ef056d7cadc97c23&pt=0&slot=88",
       "img": "img/comet-magic-block-medium-100.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/comet-magic-block-medium-100.jpg",
-      "updatedAt": "2027-01-02",
+      "updatedAt": "2027-01-03",
       "tags": [
         "빠른배송",
         "코멧",
@@ -7090,7 +7090,7 @@
       ],
       "band": "low",
       "search": "코멧 매직블럭 중형 100개",
-      "meta": "빠른배송 · 1/2 기준",
+      "meta": "빠른배송 · 1/3 기준",
       "imgAlt": "코멧 매직블럭 중형 100개",
       "badges": [
         {
@@ -7143,7 +7143,7 @@
       "link": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=7755865565&itemId=20903368185&vendorItemId=87970386676&traceid=V0-113-6d3d39f4a5c57593&pt=0&slot=33",
       "img": "img/comet-home-color-catcher-sheet-200.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/comet-home-color-catcher-sheet-200.jpg",
-      "updatedAt": "2027-01-02",
+      "updatedAt": "2027-01-03",
       "tags": [
         "빠른배송",
         "코멧",
@@ -7153,7 +7153,7 @@
       ],
       "band": "low",
       "search": "코멧 홈 이염방지 세탁시트 200매",
-      "meta": "빠른배송 · 1/2 기준",
+      "meta": "빠른배송 · 1/3 기준",
       "imgAlt": "코멧 홈 이염방지 세탁시트 200매",
       "badges": [
         {

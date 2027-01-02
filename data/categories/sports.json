@@ -2,7 +2,7 @@
   "schema": "harupick.category",
   "version": 1,
   "site": "https://altteulmarket.github.io",
-  "updatedAt": "2027-01-02",
+  "updatedAt": "2027-01-03",
   "category": {
     "id": "sports",
     "label": "스포츠·홈트",
@@ -1157,8 +1157,8 @@
       "kind": "ad",
       "name": "제로투히어로 카모 팔꿈치보호대 EXCLUSIVE 좌우세트, 1세트, 블랙 카모",
       "brand": "제로투히어로",
-      "price": 14940,
-      "priceText": "14,940원",
+      "price": 22900,
+      "priceText": "22,900원",
       "unitPrice": "1세트 · 좌우",
       "reviews": 2691,
       "fit": "데드리프트·벤치 때 팔꿈치 받치는 보호대 세트",
@@ -1167,7 +1167,7 @@
       "link": "https://link.coupang.com/a/jLfhjjSvsa",
       "img": "img/elbowpad-zerotohero-camo.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/elbowpad-zerotohero-camo.jpg",
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2027-01-03",
       "tags": [
         "빠른배송",
         "팔꿈치보호대",
@@ -1176,7 +1176,7 @@
       ],
       "band": "low",
       "search": "제로투히어로 카모 팔꿈치보호대 좌우세트",
-      "meta": "리뷰 2,691개 · 1세트 · 좌우 · 빠른배송 · 12/25 기준",
+      "meta": "리뷰 2,691개 · 1세트 · 좌우 · 빠른배송 · 1/3 기준",
       "imgAlt": "제로투히어로 팔꿈치보호대",
       "badges": [
         {
@@ -1776,7 +1776,7 @@
       "link": "https://link.coupang.com/a/jLihlrhSiO",
       "img": "img/elbowpad-zerotohero-type2-grey.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/elbowpad-zerotohero-type2-grey.jpg",
-      "updatedAt": "2027-01-02",
+      "updatedAt": "2027-01-03",
       "tags": [
         "빠른배송",
         "팔꿈치보호대",
@@ -1786,7 +1786,7 @@
       ],
       "band": "low",
       "search": "제로투히어로 헬스 팔꿈치보호대 세트 Type2 GREY",
-      "meta": "리뷰 1,538개 · 1세트 · GREY · 빠른배송 · 1/2 기준",
+      "meta": "리뷰 1,538개 · 1세트 · GREY · 빠른배송 · 1/3 기준",
       "imgAlt": "제로투히어로 팔꿈치보호대",
       "badges": [
         {
@@ -1902,7 +1902,7 @@
       "link": "https://link.coupang.com/a/jLinqWShen",
       "img": "img/inlineskate-wheelus-ace2-combo.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/inlineskate-wheelus-ace2-combo.jpg",
-      "updatedAt": "2027-01-02",
+      "updatedAt": "2027-01-03",
       "tags": [
         "빠른배송",
         "인라인스케이트",
@@ -1912,7 +1912,7 @@
       ],
       "band": "high",
       "search": "휠러스 아동용 에이스2 인라인스케이트 콤보 세트 블랙",
-      "meta": "리뷰 1,598개 · 1세트 · 콤보 · 빠른배송 · 1/2 기준",
+      "meta": "리뷰 1,598개 · 1세트 · 콤보 · 빠른배송 · 1/3 기준",
       "imgAlt": "휠러스 에이스2 인라인스케이트",
       "badges": [
         {
@@ -1965,7 +1965,7 @@
       "link": "https://link.coupang.com/a/jM1zuAsBz2",
       "img": "img/socks-nike-crew-sx7664-3.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/socks-nike-crew-sx7664-3.jpg",
-      "updatedAt": "2027-01-02",
+      "updatedAt": "2027-01-03",
       "tags": [
         "빠른배송",
         "나이키",
@@ -1975,7 +1975,7 @@
       ],
       "band": "low",
       "search": "나이키 장목 양말 SX7664-100 3켤레",
-      "meta": "리뷰 27,930개 · 3켤레 · 1켤레당 약 4,233원 · 1/2 기준",
+      "meta": "리뷰 27,930개 · 3켤레 · 1켤레당 약 4,233원 · 1/3 기준",
       "imgAlt": "나이키 장목 양말 3켤레",
       "badges": [
         {
@@ -2218,7 +2218,7 @@
       "link": "https://link.coupang.com/a/jM1Ez036c0",
       "img": "img/sneakers-lecaf-torino-le4r001.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/sneakers-lecaf-torino-le4r001.jpg",
-      "updatedAt": "2027-01-02",
+      "updatedAt": "2027-01-03",
       "tags": [
         "빠른배송",
         "르까프",
@@ -2228,7 +2228,7 @@
       ],
       "band": "mid",
       "search": "르까프 토리노 런닝화 LE4R001",
-      "meta": "리뷰 1,975개 · LE4R001 · 1켤레 · 빠른배송 · 1/2 기준",
+      "meta": "리뷰 1,975개 · LE4R001 · 1켤레 · 빠른배송 · 1/3 기준",
       "imgAlt": "르까프 토리노 런닝화",
       "badges": [
         {
@@ -2281,7 +2281,7 @@
       "link": "https://link.coupang.com/a/jM2A8vcVC8",
       "img": "img/yogashirt-nokjok-amber-short.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/yogashirt-nokjok-amber-short.jpg",
-      "updatedAt": "2027-01-02",
+      "updatedAt": "2027-01-03",
       "tags": [
         "빠른배송",
         "녹족",
@@ -2291,7 +2291,7 @@
       ],
       "band": "low",
       "search": "녹족 여성용 엠버 요가 필라테스 반팔 티셔츠",
-      "meta": "리뷰 1,531개 · 반팔 · 1개 · 빠른배송 · 1/2 기준",
+      "meta": "리뷰 1,531개 · 반팔 · 1개 · 빠른배송 · 1/3 기준",
       "imgAlt": "녹족 엠버 요가 반팔 티셔츠",
       "badges": [
         {

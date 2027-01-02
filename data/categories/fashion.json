@@ -2,7 +2,7 @@
   "schema": "harupick.category",
   "version": 1,
   "site": "https://altteulmarket.github.io",
-  "updatedAt": "2027-01-02",
+  "updatedAt": "2027-01-03",
   "category": {
     "id": "fashion",
     "label": "패션·잡화",
@@ -74,7 +74,7 @@
       "link": "https://link.coupang.com/a/jGw81NxxJs",
       "img": "img/socks-duballo.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/socks-duballo.jpg",
-      "updatedAt": "2027-01-02",
+      "updatedAt": "2027-01-03",
       "tags": [
         "빠른배송",
         "10켤레",
@@ -82,7 +82,7 @@
       ],
       "band": "low",
       "search": "두발로 남성용 2중 파일 등산 양말 10켤레 겨울 양말",
-      "meta": "리뷰 18,059개 · 10켤레 세트 · 빠른배송 · 1/2 기준",
+      "meta": "리뷰 18,059개 · 10켤레 세트 · 빠른배송 · 1/3 기준",
       "imgAlt": "두발로 남성용 2중 파일 등산 양말 10켤레",
       "badges": [
         {
@@ -262,7 +262,7 @@
       "link": "https://link.coupang.com/a/jGKKRZaZVc",
       "img": "img/vest-topboy.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/vest-topboy.jpg",
-      "updatedAt": "2027-01-02",
+      "updatedAt": "2027-01-03",
       "tags": [
         "무료배송",
         "초경량",
@@ -270,7 +270,7 @@
       ],
       "band": "mid",
       "search": "TOPBOY 남녀공용 초경량 U넥 패딩조끼 경량 베스트 TC010 겨울 이너 조끼 빅사이즈",
-      "meta": "리뷰 10,257개 · 남녀공용 S~4XL · 무료배송 · 1/2 기준",
+      "meta": "리뷰 10,257개 · 남녀공용 S~4XL · 무료배송 · 1/3 기준",
       "imgAlt": "TOPBOY 남녀공용 초경량 U넥 패딩조끼",
       "badges": [
         {
@@ -328,7 +328,7 @@
       "link": "https://link.coupang.com/a/jH1R3rQ2TI",
       "img": "img/inner-armodes-ar34.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/inner-armodes-ar34.jpg",
-      "updatedAt": "2027-01-02",
+      "updatedAt": "2027-01-03",
       "tags": [
         "빠른배송",
         "3매",
@@ -336,7 +336,7 @@
       ],
       "band": "low",
       "search": "아르메데스 3매 남성용 히트 기모 발열내의 상의 AR-34 겨울 내복",
-      "meta": "리뷰 446개 · 3매 · 기모 · 빠른배송 · 1/2 기준",
+      "meta": "리뷰 446개 · 3매 · 기모 · 빠른배송 · 1/3 기준",
       "imgAlt": "아르메데스 3매 남성용 히트 기모 발열내의 상의 AR-34",
       "badges": [
         {
@@ -383,7 +383,7 @@
       "link": "https://link.coupang.com/a/jH1Z5OkC2S",
       "img": "img/muffler-withers.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/muffler-withers.jpg",
-      "updatedAt": "2027-01-02",
+      "updatedAt": "2027-01-03",
       "tags": [
         "빠른배송",
         "2종 세트",
@@ -391,7 +391,7 @@
       ],
       "band": "low",
       "search": "위더스 플레인 체크 머플러 2종 세트 겨울 목도리",
-      "meta": "리뷰 746개 · 2종 세트 · 빠른배송 · 1/2 기준",
+      "meta": "리뷰 746개 · 2종 세트 · 빠른배송 · 1/3 기준",
       "imgAlt": "위더스 플레인 체크 머플러 2종 세트",
       "badges": [
         {
@@ -435,17 +435,17 @@
       "kind": "ad",
       "name": "수스다 베이직 파시미나 소프트 머플러",
       "brand": "수스다",
-      "price": 5400,
-      "priceText": "5,400원",
+      "price": 4900,
+      "priceText": "4,900원",
       "unitPrice": "1개",
       "reviews": 2884,
       "fit": "가볍게 두르기 좋은 파시미나 베이직 머플러",
-      "pros": "5,400원으로 가볍게 두르는 파시미나 머플러, 2,800여 후기로 검증됐어요",
+      "pros": "4,900원으로 가볍게 두르는 파시미나 머플러, 2,800여 후기로 검증됐어요",
       "con": "단점: 얇은 소재라 한겨울 방한은 부족할 수 있음 · 패스: 두꺼운 기모 머플러를 찾으면",
       "link": "https://link.coupang.com/a/jJExGNyHTM",
       "img": "img/muffler-susda.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/muffler-susda.jpg",
-      "updatedAt": "2026-12-27",
+      "updatedAt": "2027-01-03",
       "tags": [
         "빠른배송",
         "파시미나",
@@ -453,7 +453,7 @@
       ],
       "band": "low",
       "search": "수스다 베이직 파시미나 소프트 머플러",
-      "meta": "리뷰 2,884개 · 빠른배송 · 12/27 기준",
+      "meta": "리뷰 2,884개 · 빠른배송 · 1/3 기준",
       "imgAlt": "수스다 베이직 파시미나 소프트 머플러",
       "badges": [
         {
@@ -500,7 +500,7 @@
       "link": "https://link.coupang.com/a/jJEyrtzQXY",
       "img": "img/neckwarmer-incon.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/neckwarmer-incon.jpg",
-      "updatedAt": "2027-01-02",
+      "updatedAt": "2027-01-03",
       "tags": [
         "빠른배송",
         "이중 후드",
@@ -508,7 +508,7 @@
       ],
       "band": "low",
       "search": "인콘트로 이중 후드 넥 워머 블랙",
-      "meta": "리뷰 2,441개 · 빠른배송 · 1/2 기준",
+      "meta": "리뷰 2,441개 · 빠른배송 · 1/3 기준",
       "imgAlt": "인콘트로 이중 후드 넥 워머",
       "badges": [
         {
@@ -556,7 +556,7 @@
       "link": "https://link.coupang.com/a/jJEzc4Whum",
       "img": "img/gloves-zeco-zmg1605.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/gloves-zeco-zmg1605.jpg",
-      "updatedAt": "2027-01-02",
+      "updatedAt": "2027-01-03",
       "tags": [
         "빠른배송",
         "터치 겸용",
@@ -564,7 +564,7 @@
       ],
       "band": "low",
       "search": "제코 파워터치 방한 장갑 ZMG1605 네이비",
-      "meta": "리뷰 1,397개 · 1켤레 · 빠른배송 · 1/2 기준",
+      "meta": "리뷰 1,397개 · 1켤레 · 빠른배송 · 1/3 기준",
       "imgAlt": "제코 파워터치 방한 장갑 ZMG1605",
       "badges": [
         {
@@ -1872,7 +1872,7 @@
       "link": "https://link.coupang.com/a/jM1nZ2j1ps",
       "img": "img/sneakers-lemouton-mate-merino.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/sneakers-lemouton-mate-merino.jpg",
-      "updatedAt": "2027-01-02",
+      "updatedAt": "2027-01-03",
       "tags": [
         "빠른배송",
         "르무통",
@@ -1882,7 +1882,7 @@
       ],
       "band": "high",
       "search": "르무통 메이트 메리노울 운동화",
-      "meta": "리뷰 27,249개 · 메리노울 · 1켤레 · 빠른배송 · 1/2 기준",
+      "meta": "리뷰 27,249개 · 메리노울 · 1켤레 · 빠른배송 · 1/3 기준",
       "imgAlt": "르무통 메이트 메리노울 운동화",
       "badges": [
         {
@@ -1998,7 +1998,7 @@
       "link": "https://link.coupang.com/a/jM1pop3xCK",
       "img": "img/sneakers-snrd-running-sn192.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/sneakers-snrd-running-sn192.jpg",
-      "updatedAt": "2027-01-02",
+      "updatedAt": "2027-01-03",
       "tags": [
         "빠른배송",
         "SNRD",
@@ -2008,7 +2008,7 @@
       ],
       "band": "low",
       "search": "SNRD 런닝화 SN192",
-      "meta": "리뷰 19,373개 · SN192 · 1켤레 · 빠른배송 · 1/2 기준",
+      "meta": "리뷰 19,373개 · SN192 · 1켤레 · 빠른배송 · 1/3 기준",
       "imgAlt": "SNRD 런닝화 SN192",
       "badges": [
         {
@@ -2187,7 +2187,7 @@
       "link": "https://link.coupang.com/a/jM2zFz8BFc",
       "img": "img/clog-crocs-bayaband-navy-205089.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/clog-crocs-bayaband-navy-205089.jpg",
-      "updatedAt": "2027-01-02",
+      "updatedAt": "2027-01-03",
       "tags": [
         "빠른배송",
         "크록스",
@@ -2197,7 +2197,7 @@
       ],
       "band": "mid",
       "search": "크록스 바야밴드 클로그 네이비페퍼 205089",
-      "meta": "리뷰 17,540개 · 205089 · 네이비페퍼 · 1/2 기준",
+      "meta": "리뷰 17,540개 · 205089 · 네이비페퍼 · 1/3 기준",
       "imgAlt": "크록스 바야밴드 클로그 네이비페퍼",
       "badges": [
         {

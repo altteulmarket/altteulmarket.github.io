@@ -2,7 +2,7 @@
   "schema": "harupick.category",
   "version": 1,
   "site": "https://altteulmarket.github.io",
-  "updatedAt": "2027-01-02",
+  "updatedAt": "2027-01-03",
   "category": {
     "id": "food",
     "label": "식품·생수·간편식",
@@ -338,7 +338,7 @@
       "link": "https://link.coupang.com/a/jGKNZ64ks8",
       "img": "img/cupbap-ottogi.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/cupbap-ottogi.jpg",
-      "updatedAt": "2027-01-02",
+      "updatedAt": "2027-01-03",
       "tags": [
         "빠른배송",
         "10종 세트",
@@ -346,7 +346,7 @@
       ],
       "band": "mid",
       "search": "오뚜기 컵밥 계란국 포함 인기 10종 세트 2.6kg 간편식 비상식량",
-      "meta": "리뷰 3,206개 · 10종 1세트 · 2.6kg · 빠른배송 · 1/2 기준",
+      "meta": "리뷰 3,206개 · 10종 1세트 · 2.6kg · 빠른배송 · 1/3 기준",
       "imgAlt": "오뚜기 컵밥 계란국 포함 인기 10종 세트",
       "badges": [
         {
@@ -3619,7 +3619,7 @@
       "link": "https://link.coupang.com/a/jLdLI00UeW",
       "img": "img/mealkit-freshi-millefeuille-966.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/mealkit-freshi-millefeuille-966.jpg",
-      "updatedAt": "2027-01-02",
+      "updatedAt": "2027-01-03",
       "tags": [
         "빠른배송",
         "밀키트",
@@ -3628,7 +3628,7 @@
       ],
       "band": "low",
       "search": "프레시지 더큰 밀푀유 나베 밀키트 2인분",
-      "meta": "리뷰 31,494개 · 2인분 966g · 100g당 약 2,564원 · 빠른배송 · 1/2 기준",
+      "meta": "리뷰 31,494개 · 2인분 966g · 100g당 약 2,564원 · 빠른배송 · 1/3 기준",
       "imgAlt": "프레시지 밀푀유 나베 밀키트",
       "badges": [
         {
@@ -3680,7 +3680,7 @@
       "link": "https://link.coupang.com/a/jLdMzd4rAG",
       "img": "img/tteokguk-pulmuone-rice-15.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/tteokguk-pulmuone-rice-15.jpg",
-      "updatedAt": "2027-01-02",
+      "updatedAt": "2027-01-03",
       "tags": [
         "빠른배송",
         "떡국떡",
@@ -3689,7 +3689,7 @@
       ],
       "band": "low",
       "search": "풀무원 순쌀 떡국떡 1.5kg",
-      "meta": "리뷰 28,596개 · 1.5kg · 100g당 약 424원 · 빠른배송 · 1/2 기준",
+      "meta": "리뷰 28,596개 · 1.5kg · 100g당 약 424원 · 빠른배송 · 1/3 기준",
       "imgAlt": "풀무원 순쌀 떡국떡 1.5kg",
       "badges": [
         {
@@ -4235,7 +4235,7 @@
       "link": "https://link.coupang.com/a/jLdYd7Z6Zg",
       "img": "img/hotsauce-tabasco-350.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/hotsauce-tabasco-350.jpg",
-      "updatedAt": "2027-01-02",
+      "updatedAt": "2027-01-03",
       "tags": [
         "빠른배송",
         "타바스코",
@@ -4244,7 +4244,7 @@
       ],
       "band": "low",
       "search": "타바스코 핫소스 350ml",
-      "meta": "리뷰 41,845개 · 350ml · 100ml당 약 2,774원 · 빠른배송 · 1/2 기준",
+      "meta": "리뷰 41,845개 · 350ml · 100ml당 약 2,774원 · 빠른배송 · 1/3 기준",
       "imgAlt": "타바스코 핫소스 350ml",
       "badges": [
         {
@@ -6960,7 +6960,7 @@
       "link": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=487322&itemId=231349355&vendorItemId=3564734354&traceid=V0-113-f290b8409ae3d82e&pt=0&slot=36",
       "img": "img/haepyo-soybean-oil.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/haepyo-soybean-oil.jpg",
-      "updatedAt": "2027-01-02",
+      "updatedAt": "2027-01-03",
       "tags": [
         "빠른배송",
         "해표",
@@ -6970,7 +6970,7 @@
       ],
       "band": "low",
       "search": "해표 콩기름 식용유",
-      "meta": "빠른배송 · 1/2 기준",
+      "meta": "빠른배송 · 1/3 기준",
       "imgAlt": "해표 콩기름 식용유",
       "badges": [
         {
@@ -7013,17 +7013,17 @@
       "kind": "ad",
       "name": "곰곰 맥반석 구운란",
       "brand": "곰곰",
-      "price": 10980,
-      "priceText": "10,980원",
+      "price": 10900,
+      "priceText": "10,900원",
       "unitPrice": "",
       "reviews": 0,
       "fit": "껍질 까서 간편하게 먹는 맥반석 구운란",
-      "pros": "껍질을 까서 간편하게 먹는 맥반석 구운란, 10,980원이에요",
+      "pros": "껍질을 까서 간편하게 먹는 맥반석 구운란, 10,900원이에요",
       "con": "단점: 개수·중량 표기가 없어 1개당 가격을 알기 어려움 · 패스: 생란을 삶아 먹으면",
       "link": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=1354181605&itemId=2382768229&vendorItemId=70378249265&traceid=V0-113-e7ba97ac615c407c&pt=0&slot=22",
       "img": "img/gomgom-baked-egg.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/gomgom-baked-egg.jpg",
-      "updatedAt": "2026-12-30",
+      "updatedAt": "2027-01-03",
       "tags": [
         "빠른배송",
         "곰곰",
@@ -7033,7 +7033,7 @@
       ],
       "band": "low",
       "search": "곰곰 맥반석 구운란",
-      "meta": "빠른배송 · 12/30 기준",
+      "meta": "빠른배송 · 1/3 기준",
       "imgAlt": "곰곰 맥반석 구운란",
       "badges": [
         {
@@ -7086,7 +7086,7 @@
       "link": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=9030867126&itemId=26489389779&vendorItemId=93471007313&traceid=V0-153-779d68169f005ca0&clickBeacon=a96f3a60-0661-11f2-93cf-77a47b3c6c8f%7E3&requestid=20270102130452586292369572&token=31850C%7CMIXED&pt=1&slot=1",
       "img": "img/tuppul-hanwoo-1plusplus-special-cut-1kg.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/tuppul-hanwoo-1plusplus-special-cut-1kg.jpg",
-      "updatedAt": "2027-01-02",
+      "updatedAt": "2027-01-03",
       "tags": [
         "한우 1++",
         "특수부위",
@@ -7096,7 +7096,7 @@
       ],
       "band": "high",
       "search": "투뿔 1++ 특수부위 한우선물세트 구이용 1kg 한우",
-      "meta": "무료배송 · 1kg · 1/2 기준",
+      "meta": "무료배송 · 1kg · 1/3 기준",
       "imgAlt": "투뿔 1++ 특수부위 한우선물세트 구이용 1kg, 1개",
       "badges": [
         {
@@ -7149,7 +7149,7 @@
       "link": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=9285306064&itemId=27494969812&vendorItemId=94460074387&traceid=V0-153-4d024c92e5801c0a&clickBeacon=a96f3a60-0661-11f2-8409-8d09ff71b10f%7E3&requestid=20270102130452586292369572&token=31850C%7CMIXED&pt=1&slot=2",
       "img": "img/tuppul-hanwoo-1plusplus-grilling-12kg.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/tuppul-hanwoo-1plusplus-grilling-12kg.jpg",
-      "updatedAt": "2027-01-02",
+      "updatedAt": "2027-01-03",
       "tags": [
         "한우 1++",
         "구이용 1.2kg",
@@ -7158,7 +7158,7 @@
       ],
       "band": "high",
       "search": "투뿔 한우선물세트 1++ 구이용 1.2kg 한우",
-      "meta": "무료배송 · 1.2kg · 1/2 기준",
+      "meta": "무료배송 · 1.2kg · 1/3 기준",
       "imgAlt": "투뿔 한우선물세트 1++ 구이용 1.2kg, 1개",
       "badges": [
         {
@@ -7210,7 +7210,7 @@
       "link": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=8442625773&itemId=24421295227&vendorItemId=91435685438&traceid=V0-153-1d56e20cb8e1e051&clickBeacon=a96f3a60-0661-11f2-88a9-9d7e59206d63%7E3&requestid=20270102130452586292369572&token=31850C%7CMIXED&pt=1&slot=4",
       "img": "img/nh-ansim-hanwoo-1plusplus-grilling-gift.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/nh-ansim-hanwoo-1plusplus-grilling-gift.jpg",
-      "updatedAt": "2027-01-02",
+      "updatedAt": "2027-01-03",
       "tags": [
         "농협안심한우",
         "한우 1++",
@@ -7219,7 +7219,7 @@
       ],
       "band": "high",
       "search": "농협안심한우 1++등급 신선구이 한우 선물 세트 냉장 프리미엄",
-      "meta": "무료배송 · 1세트 · 1/2 기준",
+      "meta": "무료배송 · 1세트 · 1/3 기준",
       "imgAlt": "농협안심한우 1++등급 신선구이 한우 선물 세트 냉장 프리미엄, 1세트",
       "badges": [
         {
@@ -7334,7 +7334,7 @@
       "link": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=7634755305&itemId=25100130443&vendorItemId=92103372846&traceid=V0-153-13d7e1196869e76f&clickBeacon=d0981990-0661-11f2-a521-36d895007912%7E3&requestid=20270102130558235194204808&token=31850C%7CMIXED&pt=1&slot=3",
       "img": "img/gaeseongsangin-nokyoung-hongsam-stick-1l-2set.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/gaeseongsangin-nokyoung-hongsam-stick-1l-2set.jpg",
-      "updatedAt": "2027-01-02",
+      "updatedAt": "2027-01-03",
       "tags": [
         "빠른배송",
         "개성상인",
@@ -7344,7 +7344,7 @@
       ],
       "band": "high",
       "search": "개성상인 녹용 홍삼 스틱 쇼핑백 1L 2세트",
-      "meta": "1L×2세트 · 쇼핑백 포함 · 빠른배송 · 1/2 기준",
+      "meta": "1L×2세트 · 쇼핑백 포함 · 빠른배송 · 1/3 기준",
       "imgAlt": "개성상인 녹용 홍삼 스틱 + 쇼핑백, 1L, 2세트",
       "badges": [
         {

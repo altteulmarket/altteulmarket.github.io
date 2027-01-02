@@ -2,7 +2,7 @@
   "schema": "harupick.category",
   "version": 1,
   "site": "https://altteulmarket.github.io",
-  "updatedAt": "2027-01-02",
+  "updatedAt": "2027-01-03",
   "category": {
     "id": "kitchen",
     "label": "주방·조리·식기",
@@ -148,14 +148,14 @@
       "link": "https://link.coupang.com/a/jBC1s9XNT2",
       "img": "img/airfryer.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/airfryer.jpg",
-      "updatedAt": "2027-01-02",
+      "updatedAt": "2027-01-03",
       "tags": [
         "1∼2인 가구",
         "대용량"
       ],
       "band": "mid",
       "search": "OYEAH 저소음 에어프라이어 5.0L 시각화 대용량 블랙 자취 주방",
-      "meta": "리뷰 6,152개 · 5.0L · 블랙 · 시각화 도어 · 빠른배송 · 1/2 기준",
+      "meta": "리뷰 6,152개 · 5.0L · 블랙 · 시각화 도어 · 빠른배송 · 1/3 기준",
       "imgAlt": "OYEAH 에어프라이어",
       "badges": [
         {
@@ -393,8 +393,8 @@
       "kind": "ad",
       "name": "닌자 프로페셔널 초퍼 핸드블렌더 NJ1001KR",
       "brand": "닌자",
-      "price": 52170,
-      "priceText": "52,170원",
+      "price": 50400,
+      "priceText": "50,400원",
       "unitPrice": "",
       "reviews": 14159,
       "fit": "칼 없이 마늘·양파를 다지는 500ml 초퍼",
@@ -403,7 +403,7 @@
       "link": "https://link.coupang.com/a/jGFHkvsgN2",
       "img": "img/chopper-ninja.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/chopper-ninja.jpg",
-      "updatedAt": "2027-01-02",
+      "updatedAt": "2027-01-03",
       "tags": [
         "1인용",
         "500ml",
@@ -412,7 +412,7 @@
       ],
       "band": "mid",
       "search": "닌자 프로페셔널 초퍼 핸드블렌더 NJ1001KR 마늘 양파 다지기 500ml 빠른배송",
-      "meta": "리뷰 14,159개 · 500ml · 200W · 4.8점 · 빠른배송 · 1/2 기준",
+      "meta": "리뷰 14,159개 · 500ml · 200W · 4.8점 · 빠른배송 · 1/3 기준",
       "imgAlt": "닌자 프로페셔널 초퍼 핸드블렌더",
       "badges": [
         {
@@ -580,7 +580,7 @@
       "link": "https://link.coupang.com/a/jGIEYuHwYu",
       "img": "img/scale-homeplanet-1kg.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/scale-homeplanet-1kg.jpg",
-      "updatedAt": "2027-01-02",
+      "updatedAt": "2027-01-03",
       "tags": [
         "최대 1kg",
         "스테인레스",
@@ -589,7 +589,7 @@
       ],
       "band": "low",
       "search": "홈플래닛 스테인레스 디지털 백라이팅 주방저울 1kg 베이킹 다이어트 계량",
-      "meta": "리뷰 44,959개 · 최대 1kg · 스테인레스 · 빠른배송 · 1/2 기준",
+      "meta": "리뷰 44,959개 · 최대 1kg · 스테인레스 · 빠른배송 · 1/3 기준",
       "imgAlt": "홈플래닛 스테인레스 디지털 주방저울 1kg",
       "badges": [
         {
@@ -931,14 +931,14 @@
       "link": "https://link.coupang.com/a/jIb9hpf3sG",
       "img": "img/tumbler-stanley-quencher-887.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/tumbler-stanley-quencher-887.jpg",
-      "updatedAt": "2027-01-02",
+      "updatedAt": "2027-01-03",
       "tags": [
         "텀블러",
         "대용량"
       ],
       "band": "mid",
       "search": "스탠리 퀜처 텀블러 887ml",
-      "meta": "리뷰 51,582개 · 빠른배송 · 1/2 기준",
+      "meta": "리뷰 51,582개 · 빠른배송 · 1/3 기준",
       "imgAlt": "스탠리 퀜처 텀블러 887ml",
       "badges": [
         {
@@ -1053,7 +1053,7 @@
       "link": "https://link.coupang.com/a/jK6bvRMZau",
       "img": "img/ricecooker-cuckoo-6in-cr0685gwm.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/ricecooker-cuckoo-6in-cr0685gwm.jpg",
-      "updatedAt": "2027-01-02",
+      "updatedAt": "2027-01-03",
       "tags": [
         "빠른배송",
         "6인용",
@@ -1061,7 +1061,7 @@
       ],
       "band": "high",
       "search": "쿠쿠 전기밥솥 6인용 CR-0685GWM 그레이스화이트 빠른배송",
-      "meta": "리뷰 3,241개 · 6인용 · CR-0685GWM · 빠른배송 · 1/2 기준",
+      "meta": "리뷰 3,241개 · 6인용 · CR-0685GWM · 빠른배송 · 1/3 기준",
       "imgAlt": "쿠쿠 전기밥솥 6인용 CR-0685GWM",
       "badges": [
         {
@@ -1101,8 +1101,8 @@
       "kind": "ad",
       "name": "필립스 블렌더 3000 시리즈, HR2041/01",
       "brand": "필립스",
-      "price": 35280,
-      "priceText": "35,280원",
+      "price": 34530,
+      "priceText": "34,530원",
       "unitPrice": "3000 시리즈 · HR2041/01",
       "reviews": 10403,
       "fit": "스무디·주스·반죽을 한 대로 하는 입문 블렌더",
@@ -1111,7 +1111,7 @@
       "link": "https://link.coupang.com/a/jK6ceECUnI",
       "img": "img/blender-philips-3000-hr2041.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/blender-philips-3000-hr2041.jpg",
-      "updatedAt": "2026-12-27",
+      "updatedAt": "2027-01-03",
       "tags": [
         "빠른배송",
         "3000 시리즈",
@@ -1119,7 +1119,7 @@
       ],
       "band": "mid",
       "search": "필립스 블렌더 3000 시리즈 HR2041/01 주방가전 빠른배송",
-      "meta": "리뷰 10,403개 · 3000 시리즈 · HR2041/01 · 빠른배송 · 12/27 기준",
+      "meta": "리뷰 10,403개 · 3000 시리즈 · HR2041/01 · 빠른배송 · 1/3 기준",
       "imgAlt": "필립스 블렌더 3000 시리즈",
       "badges": [
         {
@@ -1170,7 +1170,7 @@
       "link": "https://link.coupang.com/a/jK6dpMDJPU",
       "img": "img/eggcooker-bear-7gu-2tier.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/eggcooker-bear-7gu-2tier.jpg",
-      "updatedAt": "2027-01-02",
+      "updatedAt": "2027-01-03",
       "tags": [
         "빠른배송",
         "2단",
@@ -1179,7 +1179,7 @@
       ],
       "band": "mid",
       "search": "Bear 올스텐 다용도 7구 계란찜기 2단 에그쿠커",
-      "meta": "리뷰 10,843개 · 2단 7구 · 스테인리스 · 빠른배송 · 1/2 기준",
+      "meta": "리뷰 10,843개 · 2단 7구 · 스테인리스 · 빠른배송 · 1/3 기준",
       "imgAlt": "Bear 올스텐 7구 계란찜기 2단",
       "badges": [
         {
@@ -1231,7 +1231,7 @@
       "link": "https://link.coupang.com/a/jK6efUJrZ6",
       "img": "img/cuttingboard-angelcook-double.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/cuttingboard-angelcook-double.jpg",
-      "updatedAt": "2027-01-02",
+      "updatedAt": "2027-01-03",
       "tags": [
         "빠른배송",
         "양면",
@@ -1239,7 +1239,7 @@
       ],
       "band": "mid",
       "search": "엔젤쿡 다용도 양면 스텐 도마 스테인리스",
-      "meta": "리뷰 8,736개 · 양면 스테인리스 · 1개 · 빠른배송 · 1/2 기준",
+      "meta": "리뷰 8,736개 · 양면 스테인리스 · 1개 · 빠른배송 · 1/3 기준",
       "imgAlt": "엔젤쿡 양면 스텐 도마",
       "badges": [
         {
@@ -1287,7 +1287,7 @@
       "link": "https://link.coupang.com/a/jK6fGDvZGm",
       "img": "img/fryingpan-locknlock-hardlight-30.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/fryingpan-locknlock-hardlight-30.jpg",
-      "updatedAt": "2027-01-02",
+      "updatedAt": "2027-01-03",
       "tags": [
         "빠른배송",
         "30cm",
@@ -1295,7 +1295,7 @@
       ],
       "band": "mid",
       "search": "락앤락 하드앤라이트 프라이팬 30cm 1개",
-      "meta": "리뷰 44,287개 · 30cm · 1개 · 빠른배송 · 1/2 기준",
+      "meta": "리뷰 44,287개 · 30cm · 1개 · 빠른배송 · 1/3 기준",
       "imgAlt": "락앤락 하드앤라이트 프라이팬 30cm",
       "badges": [
         {
@@ -1446,17 +1446,17 @@
       "kind": "ad",
       "name": "클리나 원터치 텀블러, 블랙, 500ml, 1개",
       "brand": "클리나",
-      "price": 16070,
-      "priceText": "16,070원",
+      "price": 9900,
+      "priceText": "9,900원",
       "unitPrice": "500ml · 1개",
       "reviews": 28192,
       "fit": "카페·출근길에 들고 다니는 500ml 텀블러",
-      "pros": "16,070원 500ml 원터치 텀블러, 카페·출근길에 들고 다니기 좋아요",
+      "pros": "9,900원 500ml 원터치 텀블러, 카페·출근길에 들고 다니기 좋아요",
       "con": "단점: 500ml 1개라 물을 자주 채워야 하고 원터치 뚜껑 부품 세척이 필요 · 패스: 크고 오래 마시는 텀블러를 원하면",
       "link": "https://link.coupang.com/a/jK6in4Moay",
       "img": "img/tumbler-cleana-onetouch-500.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/tumbler-cleana-onetouch-500.jpg",
-      "updatedAt": "2027-01-01",
+      "updatedAt": "2027-01-03",
       "tags": [
         "빠른배송",
         "500ml",
@@ -1464,7 +1464,7 @@
       ],
       "band": "low",
       "search": "클리나 원터치 텀블러 블랙 500ml 1개",
-      "meta": "리뷰 28,192개 · 500ml · 블랙 · 빠른배송 · 1/1 기준",
+      "meta": "리뷰 28,192개 · 500ml · 블랙 · 1/3 기준",
       "imgAlt": "클리나 원터치 텀블러 500ml",
       "badges": [
         {
@@ -1569,7 +1569,7 @@
       "link": "https://link.coupang.com/a/jK6ktBchzw",
       "img": "img/microwave-magicchef-memgw20u.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/microwave-magicchef-memgw20u.jpg",
-      "updatedAt": "2027-01-02",
+      "updatedAt": "2027-01-03",
       "tags": [
         "빠른배송",
         "20L",
@@ -1577,7 +1577,7 @@
       ],
       "band": "high",
       "search": "매직쉐프 디지털 전자레인지 다이얼 버튼 20L MEM-GW20U",
-      "meta": "리뷰 1,399개 · 20L · 다이얼&버튼 · 빠른배송 · 1/2 기준",
+      "meta": "리뷰 1,399개 · 20L · 다이얼&버튼 · 빠른배송 · 1/3 기준",
       "imgAlt": "매직쉐프 디지털 전자레인지 20L",
       "badges": [
         {
@@ -1627,7 +1627,7 @@
       "link": "https://link.coupang.com/a/jK6mtvn9RA",
       "img": "img/airfryer-zilec-oven-18l.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/airfryer-zilec-oven-18l.jpg",
-      "updatedAt": "2027-01-02",
+      "updatedAt": "2027-01-03",
       "tags": [
         "빠른배송",
         "18L",
@@ -1635,7 +1635,7 @@
       ],
       "band": "mid",
       "search": "자일렉 오븐 에어프라이어 18L ZL-23AF",
-      "meta": "리뷰 3,316개 · 18L · 오븐형 · 빠른배송 · 1/2 기준",
+      "meta": "리뷰 3,316개 · 18L · 오븐형 · 빠른배송 · 1/3 기준",
       "imgAlt": "자일렉 오븐 에어프라이어 18L",
       "badges": [
         {
@@ -3831,7 +3831,7 @@
       "link": "https://link.coupang.com/a/jLda72oCJg",
       "img": "img/mug-stanley-togo-354.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/mug-stanley-togo-354.jpg",
-      "updatedAt": "2027-01-02",
+      "updatedAt": "2027-01-03",
       "tags": [
         "빠른배송",
         "텀블러",
@@ -3840,7 +3840,7 @@
       ],
       "band": "mid",
       "search": "스탠리 카페 투고 트래블 머그 샴페인 354ml",
-      "meta": "리뷰 7,565개 · 354ml · 샴페인 · 1개 · 빠른배송 · 1/2 기준",
+      "meta": "리뷰 7,565개 · 354ml · 샴페인 · 1개 · 빠른배송 · 1/3 기준",
       "imgAlt": "스탠리 카페 투고 트래블 머그 354ml",
       "badges": [
         {
@@ -3953,7 +3953,7 @@
       "link": "https://link.coupang.com/a/jLdcLcMKeO",
       "img": "img/lunchbox-thermos-tklf1200.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/lunchbox-thermos-tklf1200.jpg",
-      "updatedAt": "2027-01-02",
+      "updatedAt": "2027-01-03",
       "tags": [
         "빠른배송",
         "보온도시락",
@@ -3962,7 +3962,7 @@
       ],
       "band": "mid",
       "search": "써모스 보온도시락 TKLF-1200F 피치핑크",
-      "meta": "리뷰 3,727개 · TKLF-1200F · 피치핑크 · 1개 · 빠른배송 · 1/2 기준",
+      "meta": "리뷰 3,727개 · TKLF-1200F · 피치핑크 · 1개 · 빠른배송 · 1/3 기준",
       "imgAlt": "써모스 보온도시락 TKLF-1200F",
       "badges": [
         {
@@ -4187,17 +4187,17 @@
       "kind": "ad",
       "name": "피크닉 도시락 보온가방, 딥그린, 1개",
       "brand": "피크닉",
-      "price": 9630,
-      "priceText": "9,630원",
-      "unitPrice": "1개 · 1개당 9,630원",
+      "price": 9540,
+      "priceText": "9,540원",
+      "unitPrice": "1개 · 1개당 9,540원",
       "reviews": 5353,
       "fit": "도시락을 따뜻하게 들고 다니는 보온가방",
-      "pros": "9,630원 도시락 보온가방, 점심을 따뜻하게 들고 다니기 좋아요",
+      "pros": "9,540원 도시락 보온가방, 점심을 따뜻하게 들고 다니기 좋아요",
       "con": "단점: 보온 시간이 길지 않아 오래 들고 다니면 식음 · 패스: 대용량 쿨러백을 원하면",
       "link": "https://link.coupang.com/a/jLeCBWrJZc",
       "img": "img/lunchbag-picnic-warm-green.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/lunchbag-picnic-warm-green.jpg",
-      "updatedAt": "2027-01-02",
+      "updatedAt": "2027-01-03",
       "tags": [
         "빠른배송",
         "도시락가방",
@@ -4206,7 +4206,7 @@
       ],
       "band": "low",
       "search": "피크닉 도시락 보온가방 딥그린",
-      "meta": "리뷰 5,353개 · 1개 · 1개당 9,630원 · 빠른배송 · 1/2 기준",
+      "meta": "리뷰 5,353개 · 1개 · 1개당 9,540원 · 빠른배송 · 1/3 기준",
       "imgAlt": "피크닉 도시락 보온가방",
       "badges": [
         {
@@ -4615,7 +4615,7 @@
       "link": "https://link.coupang.com/a/jLeJ66JWMf",
       "img": "img/griddle-sisaem-castiron-40.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/griddle-sisaem-castiron-40.jpg",
-      "updatedAt": "2027-01-02",
+      "updatedAt": "2027-01-03",
       "tags": [
         "빠른배송",
         "그리들팬",
@@ -4624,7 +4624,7 @@
       ],
       "band": "mid",
       "search": "시샘 인덕션 통주물 그리들 팬 40cm 전용가방 세트",
-      "meta": "리뷰 4,356개 · 40cm · 1세트 · 빠른배송 · 1/2 기준",
+      "meta": "리뷰 4,356개 · 40cm · 1세트 · 빠른배송 · 1/3 기준",
       "imgAlt": "시샘 통주물 그리들 팬",
       "badges": [
         {
@@ -4853,7 +4853,7 @@
       "link": "https://link.coupang.com/a/jLe1tXWp3c",
       "img": "img/mug-oslo-outback-v2-420.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/mug-oslo-outback-v2-420.jpg",
-      "updatedAt": "2027-01-02",
+      "updatedAt": "2027-01-03",
       "tags": [
         "빠른배송",
         "머그컵",
@@ -4862,7 +4862,7 @@
       ],
       "band": "low",
       "search": "오슬로 아웃백 머그 V2 420ml 블랙",
-      "meta": "리뷰 4,681개 · 420ml · 1개 · 1/2 기준",
+      "meta": "리뷰 4,681개 · 420ml · 1개 · 1/3 기준",
       "imgAlt": "오슬로 아웃백 머그 V2",
       "badges": [
         {
@@ -4912,7 +4912,7 @@
       "link": "https://link.coupang.com/a/jLe2ilgEw0",
       "img": "img/dishrack-jbj-comode-1tier.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/dishrack-jbj-comode-1tier.jpg",
-      "updatedAt": "2027-01-02",
+      "updatedAt": "2027-01-03",
       "tags": [
         "빠른배송",
         "식기건조대",
@@ -4921,7 +4921,7 @@
       ],
       "band": "mid",
       "search": "제이비제이 국산 코모드 식기건조대 1단",
-      "meta": "리뷰 1,396개 · 1단 · 1개 · 빠른배송 · 1/2 기준",
+      "meta": "리뷰 1,396개 · 1단 · 1개 · 빠른배송 · 1/3 기준",
       "imgAlt": "제이비제이 코모드 식기건조대",
       "badges": [
         {
@@ -6711,8 +6711,8 @@
       "kind": "ad",
       "name": "아띠홈 밀프렙 1단 도시락",
       "brand": "아띠홈",
-      "price": 14500,
-      "priceText": "14,500원",
+      "price": 14900,
+      "priceText": "14,900원",
       "unitPrice": "",
       "reviews": 0,
       "fit": "1단으로 간단히 담는 밀프렙 도시락통",
@@ -6721,7 +6721,7 @@
       "link": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=8106610010&itemId=24258328882&vendorItemId=91275067815&traceid=V0-143-e6fd11546743ccc1&pt=0&slot=22",
       "img": "img/attihome-mealprep-1tier-lunchbox.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/attihome-mealprep-1tier-lunchbox.jpg",
-      "updatedAt": "2026-12-30",
+      "updatedAt": "2027-01-03",
       "tags": [
         "빠른배송",
         "아띠홈",
@@ -6731,7 +6731,7 @@
       ],
       "band": "low",
       "search": "아띠홈 밀프렙 1단 도시락",
-      "meta": "빠른배송 · 12/30 기준",
+      "meta": "빠른배송 · 1/3 기준",
       "imgAlt": "아띠홈 밀프렙 1단 도시락",
       "badges": [
         {
@@ -6784,7 +6784,7 @@
       "link": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=8304729560&itemId=23958478288&vendorItemId=90979979724&traceid=V0-113-4fdc122230146cbc&pt=0&slot=8",
       "img": "img/comet-kitchen-paperfoil.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/comet-kitchen-paperfoil.jpg",
-      "updatedAt": "2027-01-02",
+      "updatedAt": "2027-01-03",
       "tags": [
         "빠른배송",
         "코멧",
@@ -6794,7 +6794,7 @@
       ],
       "band": "low",
       "search": "코멧 키친 잘라쓰는 종이호일",
-      "meta": "빠른배송 · 1/2 기준",
+      "meta": "빠른배송 · 1/3 기준",
       "imgAlt": "코멧 키친 잘라쓰는 종이호일",
       "badges": [
         {

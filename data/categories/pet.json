@@ -2,7 +2,7 @@
   "schema": "harupick.category",
   "version": 1,
   "site": "https://altteulmarket.github.io",
-  "updatedAt": "2027-01-02",
+  "updatedAt": "2027-01-03",
   "category": {
     "id": "pet",
     "label": "반려동물",
@@ -283,7 +283,7 @@
       "link": "https://link.coupang.com/a/jK9SKyFGG4",
       "img": "img/catcan-sajo-loveit-160x24.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/catcan-sajo-loveit-160x24.jpg",
-      "updatedAt": "2027-01-02",
+      "updatedAt": "2027-01-03",
       "tags": [
         "빠른배송",
         "고양이 캔",
@@ -292,7 +292,7 @@
       ],
       "band": "low",
       "search": "사조 러브잇 고양이 레드라벨 간식캔 160g 24개",
-      "meta": "리뷰 46,158개 · 160g × 24개 (10g당 약 58원) · 1/2 기준",
+      "meta": "리뷰 46,158개 · 160g × 24개 (10g당 약 58원) · 1/3 기준",
       "imgAlt": "사조 러브잇 고양이 간식캔 160g 24개",
       "badges": [
         {
@@ -698,17 +698,17 @@
       "kind": "ad",
       "name": "슈퍼츄 강아지 일킬로그램 가득담은 껌, 혼합맛(오리/우유), 1kg, 1개",
       "brand": "슈퍼츄",
-      "price": 22690,
-      "priceText": "22,690원",
-      "unitPrice": "1kg · 오리/우유 혼합맛 (100g당 약 2,269원)",
+      "price": 19500,
+      "priceText": "19,500원",
+      "unitPrice": "1kg · 오리/우유 혼합맛 (100g당 약 1,950원)",
       "reviews": 31906,
       "fit": "오리·우유 맛 강아지 껌 1kg 대용량",
-      "pros": "100g당 2,269원으로 오리·우유 맛 강아지 껌 1kg, 3만 후기로 검증됐어요",
+      "pros": "100g당 1,950원으로 오리·우유 맛 강아지 껌 1kg, 3만 후기로 검증됐어요",
       "con": "단점: 1kg 대용량이라 소형견엔 오래 걸림 · 패스: 소용량·개별 포장을 원하면",
       "link": "https://link.coupang.com/a/jK9Y1L2mpU",
       "img": "img/doggum-superchew-1kg.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/doggum-superchew-1kg.jpg",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-03",
       "tags": [
         "빠른배송",
         "강아지 껌",
@@ -717,7 +717,7 @@
       ],
       "band": "low",
       "search": "슈퍼츄 강아지 일킬로그램 가득담은 껌 1kg",
-      "meta": "리뷰 31,906개 · 1kg · 오리/우유 혼합맛 (10g당 약 227원) · 빠른배송 · 12/31 기준",
+      "meta": "리뷰 31,906개 · 1kg · 오리/우유 혼합맛 (10g당 약 195원) · 1/3 기준",
       "imgAlt": "슈퍼츄 강아지 껌 1kg",
       "badges": [
         {
@@ -2419,7 +2419,7 @@
       "link": "https://link.coupang.com/a/jLgcHZYMwu",
       "img": "img/dogfood-naturalcore-eco2-7.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/dogfood-naturalcore-eco2-7.jpg",
-      "updatedAt": "2027-01-02",
+      "updatedAt": "2027-01-03",
       "tags": [
         "빠른배송",
         "강아지사료",
@@ -2428,7 +2428,7 @@
       ],
       "band": "mid",
       "search": "네츄럴코어 전연령 강아지 에코2 하이포알러제닉 오리 7kg",
-      "meta": "리뷰 5,084개 · 7kg · 1개 · 100g당 약 829원 · 1/2 기준",
+      "meta": "리뷰 5,084개 · 7kg · 1개 · 100g당 약 829원 · 1/3 기준",
       "imgAlt": "네츄럴코어 에코2 오리 강아지 사료 7kg",
       "badges": [
         {
@@ -3861,7 +3861,7 @@
       "link": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=7851681717&itemId=21402794915&vendorItemId=70683664182&traceid=V0-113-2ff5a06dbf994c88&pt=0&slot=6",
       "img": "img/drblank-dog-shampoo-baby-powder.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/drblank-dog-shampoo-baby-powder.jpg",
-      "updatedAt": "2027-01-02",
+      "updatedAt": "2027-01-03",
       "tags": [
         "빠른배송",
         "닥터블랭크",
@@ -3871,7 +3871,7 @@
       ],
       "band": "low",
       "search": "닥터블랭크 저자극 강아지 샴푸 베이비파우더향",
-      "meta": "빠른배송 · 1/2 기준",
+      "meta": "빠른배송 · 1/3 기준",
       "imgAlt": "닥터블랭크 저자극 강아지 샴푸 베이비파우더향",
       "badges": [
         {
