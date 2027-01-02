@@ -4,7 +4,7 @@
   "currency": "KRW",
   "site": "https://altteulmarket.github.io",
   "source": "index.html",
-  "updatedAt": "2027-01-02T13:49:41+09:00",
+  "updatedAt": "2027-01-02T15:42:19+09:00",
   "dates": [
     "2026-12-23",
     "2026-12-24",
@@ -7515,6 +7515,286 @@
       "yogashirt-nokjok-amber-short": {
         "price": 9900,
         "reviews": 1531
+      },
+      "comet-magic-block-medium-100": {
+        "price": 6000,
+        "reviews": 0
+      },
+      "comet-home-color-catcher-sheet-200": {
+        "price": 8990,
+        "reviews": 0
+      },
+      "haepyo-soybean-oil": {
+        "price": 10790,
+        "reviews": 0
+      },
+      "comet-kitchen-paperfoil": {
+        "price": 4990,
+        "reviews": 0
+      },
+      "jeilbas-showerhose-pvc": {
+        "price": 7490,
+        "reviews": 0
+      },
+      "comet-home-basic-stand-hanger": {
+        "price": 12090,
+        "reviews": 0
+      },
+      "homeplanet-silent-wallclock-300": {
+        "price": 5790,
+        "reviews": 0
+      },
+      "unix-ceramic-plate-hair-irons": {
+        "price": 22500,
+        "reviews": 0
+      },
+      "tp-link-bluetooth-54-nano-usb-adapter": {
+        "price": 7900,
+        "reviews": 0
+      },
+      "monitorarm-camel-ca1": {
+        "price": 29000,
+        "reviews": 4855
+      },
+      "monitorstand-imhome-simplec": {
+        "price": 9990,
+        "reviews": 2544
+      },
+      "deskmat-yast-leather-wide": {
+        "price": 9700,
+        "reviews": 15807
+      },
+      "deskorganizer-modernhouse-porta": {
+        "price": 7460,
+        "reviews": 18422
+      },
+      "bookend-sysmax-42300": {
+        "price": 18070,
+        "reviews": 13351
+      },
+      "calculator-casio-js40b": {
+        "price": 42930,
+        "reviews": 1457
+      },
+      "chair-chairfocus-aladdin-al360": {
+        "price": 65900,
+        "reviews": 2378
+      },
+      "lamp-reto-lls01-desk": {
+        "price": 29900,
+        "reviews": 4073
+      },
+      "shelf-monsterrack-4tier": {
+        "price": 92160,
+        "reviews": 1166
+      },
+      "bedpad-dejari-quilted": {
+        "price": 13900,
+        "reviews": 32679
+      },
+      "topper-theriks-9zone-12cm": {
+        "price": 125100,
+        "reviews": 16528
+      },
+      "bookshelf-comet-3tier": {
+        "price": 19580,
+        "reviews": 32695
+      },
+      "bedpad-amante-fleece": {
+        "price": 27920,
+        "reviews": 4210
+      },
+      "kimchi-jongga-sliced-750": {
+        "price": 14500,
+        "reviews": 106138
+      },
+      "kneebrace-zamst-jkband-2": {
+        "price": 34540,
+        "reviews": 18322
+      },
+      "handmassager-medinis-mvp7780": {
+        "price": 89000,
+        "reviews": 7674
+      },
+      "crossbag-bubblelady-sb020": {
+        "price": 6500,
+        "reviews": 6900
+      },
+      "torch-kovea-master-kgt2211": {
+        "price": 9990,
+        "reviews": 1299
+      },
+      "airmat-loticamp-selfinflate": {
+        "price": 64900,
+        "reviews": 1018
+      },
+      "hipass-tipass-tl720c": {
+        "price": 39210,
+        "reviews": 8276
+      },
+      "bathmat-dailylike-otter": {
+        "price": 12160,
+        "reviews": 5294
+      },
+      "bathmat-compoliving-90x150-sky": {
+        "price": 23570,
+        "reviews": 1260
+      },
+      "bedpad-bordrae-quilted-snow": {
+        "price": 23120,
+        "reviews": 5754
+      },
+      "pillowcover-miloandgaebi-dino": {
+        "price": 43610,
+        "reviews": 2030
+      },
+      "mattress-sensemom-signature9": {
+        "price": 125130,
+        "reviews": 2940
+      },
+      "shelf-harukkom-open-2tier-white": {
+        "price": 55050,
+        "reviews": 1296
+      },
+      "paint-noroo-pantone-egret-4l": {
+        "price": 47710,
+        "reviews": 16143
+      },
+      "bedpad-dejari-snug-yellow": {
+        "price": 25660,
+        "reviews": 2224
+      },
+      "dryingrack-itemtalk-blanket": {
+        "price": 25860,
+        "reviews": 2405
+      },
+      "keyboard-cox-ck420-mech": {
+        "price": 31580,
+        "reviews": 18159
+      },
+      "keyboard-logitech-k120": {
+        "price": 12900,
+        "reviews": 16861
+      },
+      "clipper-joas-jc5000": {
+        "price": 35900,
+        "reviews": 4050
+      },
+      "iron-shinil-sei-gy58a": {
+        "price": 39800,
+        "reviews": 1660
+      },
+      "tumbler-oslo-outback-350": {
+        "price": 21370,
+        "reviews": 14983
+      },
+      "fryingpan-locknlock-rosegold-28": {
+        "price": 21800,
+        "reviews": 14105
+      },
+      "facemask-9fx-cool": {
+        "price": 14310,
+        "reviews": 8264
+      },
+      "gloves-adidas-velcro": {
+        "price": 13320,
+        "reviews": 7429
+      },
+      "joycon-hssw506-orange-lime": {
+        "price": 24900,
+        "reviews": 4898
+      },
+      "speaker-ashton-at1000k": {
+        "price": 69000,
+        "reviews": 1606
+      },
+      "paintbynumber-playerbout-retro": {
+        "price": 14400,
+        "reviews": 4409
+      },
+      "steeringcover-todd-silicon-black": {
+        "price": 12000,
+        "reviews": 6855
+      },
+      "backpack-nike-brasilia-mini": {
+        "price": 20500,
+        "reviews": 3339
+      },
+      "umbrella-simplebasic-auto-long": {
+        "price": 9900,
+        "reviews": 15095
+      },
+      "hairtie-cheonsasonyeo-elastic": {
+        "price": 4410,
+        "reviews": 6854
+      },
+      "socks-dubalro-golji-mid-10": {
+        "price": 10900,
+        "reviews": 6579
+      },
+      "neckwarmer-tightend-hoodie": {
+        "price": 9900,
+        "reviews": 6221
+      },
+      "lintremover-blauwpungt-blplr101": {
+        "price": 18500,
+        "reviews": 1873
+      },
+      "ricecooker-calobowl-cream": {
+        "price": 45500,
+        "reviews": 2630
+      },
+      "hairstyler-yesbeauty-yb3000": {
+        "price": 34000,
+        "reviews": 1253
+      },
+      "shaverhead-philips-sh50": {
+        "price": 30610,
+        "reviews": 3339
+      },
+      "lipbalm-vaseline-grapefruit": {
+        "price": 6200,
+        "reviews": 35797
+      },
+      "tennisball-head-champ-12": {
+        "price": 49300,
+        "reviews": 2391
+      },
+      "helmet-tourap-urban": {
+        "price": 35910,
+        "reviews": 3234
+      },
+      "kickboard-sdspeed-adult": {
+        "price": 69700,
+        "reviews": 1627
+      },
+      "keyboard-logitech-k270": {
+        "price": 28250,
+        "reviews": 2206
+      },
+      "pan-altenbach-hexa-30": {
+        "price": 38000,
+        "reviews": 9366
+      },
+      "pot-cookin-greenwood-24": {
+        "price": 19900,
+        "reviews": 5305
+      },
+      "vacuum-chaison-platinum9": {
+        "price": 163000,
+        "reviews": 1512
+      },
+      "carbonmat-caboni-largeking": {
+        "price": 227920,
+        "reviews": 1053
+      },
+      "toothbrush-bitvae-d2": {
+        "price": 38900,
+        "reviews": 1364
+      },
+      "dogfood-willopet-senior-3": {
+        "price": 13900,
+        "reviews": 12343
       }
     }
   },
