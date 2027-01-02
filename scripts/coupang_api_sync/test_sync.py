@@ -1040,9 +1040,9 @@ class TestKeywordLimit(unittest.TestCase):
     def test_all_1000_reference_products_keyword_within_limit(self):
         data, _ = sp.load_data_js(sp.REFERENCE_DATA_PATH)
         products = data["products"]
-        self.assertEqual(len(products), 1020)
+        self.assertEqual(len(products), 1037)
         kws = [sp.build_search_keyword(p) for p in products]
-        self.assertEqual(len(kws), 1020)
+        self.assertEqual(len(kws), 1037)
         self.assertEqual(sum(1 for k in kws if not k.strip()), 0, "빈 키워드 존재")
         over = [(p["code"], len(k)) for p, k in zip(products, kws) if len(k) > 50]
         self.assertEqual(over, [], "50자 초과 상품 존재")
@@ -1961,7 +1961,7 @@ class TestDryRunEnvAndReferenceData(unittest.TestCase):
         self.assertTrue(sp.REFERENCE_DATA_PATH.exists())
         data, text = sp.load_data_js(sp.REFERENCE_DATA_PATH)
         self.assertEqual(sp.dump_data_js(data), text)  # 재직렬화해도 바이트 동일
-        self.assertEqual(len(data["products"]), 1020)
+        self.assertEqual(len(data["products"]), 1037)
         self.assertTrue(all(p["link"].startswith("https://link.coupang.com/") for p in data["products"]))
         self.assertNotIn("로켓", text)
         self.assertEqual(sp.resolve_data_path(None), sp.REFERENCE_DATA_PATH.resolve())
@@ -2054,7 +2054,7 @@ class TestDryRunEnvAndReferenceData(unittest.TestCase):
         self.assertIn("[반영] #087", out2)
 
         out_data, out_text = sp.load_data_js(out_path)
-        self.assertEqual(len(out_data["products"]), 1020)
+        self.assertEqual(len(out_data["products"]), 1037)
         newp = next(p for p in out_data["products"] if p["code"] == "087")
         self.assertEqual(newp["price"], 4990)
         self.assertEqual(newp["date"], "2026-12-31")

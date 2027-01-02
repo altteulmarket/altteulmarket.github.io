@@ -3047,7 +3047,7 @@ html[data-font="lg"] .drop-tag { font-size: 12px; height: 23px; }
               <span class="mtool-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 11l8-7 8 7v8.5a1 1 0 0 1-1 1h-4.5V14h-5v6.5H5a1 1 0 0 1-1-1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span>
               <b>홈</b>
             </span>
-            <small id="menuHomeSub">전체 상품 1,020종</small>
+            <small id="menuHomeSub">전체 상품 1,037종</small>
           </button>
           <button type="button" class="menu-tool" data-nav="wish">
             <span class="mtool-top">
@@ -3083,7 +3083,7 @@ html[data-font="lg"] .drop-tag { font-size: 12px; height: 23px; }
         </div>
         <div class="mt-cats" id="menuCats" role="group" aria-label="어떤 종류? 카테고리"></div>
         <div class="mt-conds" id="menuQuickFilters" role="group" aria-label="어떤 조건?"></div>
-        <button type="button" class="mt-cta" id="menuFilterApply"><span id="menuFilterApplyTxt">1,020개 상품 보기</span><span class="mt-go" aria-hidden="true">→</span></button>
+        <button type="button" class="mt-cta" id="menuFilterApply"><span id="menuFilterApplyTxt">1,037개 상품 보기</span><span class="mt-go" aria-hidden="true">→</span></button>
       </section>
       <section class="mn-block" aria-labelledby="mnPrefTitle">
         <div class="menu-sect"><h3 id="mnPrefTitle">보기 설정</h3></div>
@@ -3809,7 +3809,7 @@ window.hpTrack = window.hpTrack || function (name, params) {
   function pcClean(v) { return String(v == null ? '' : v).replace(/\s+/g, ' ').trim(); }
   /* v4.0.15 — 카드·리스트 어디서도 장점·단점 문장을 중간에서 자르지 않고 data.js 원문 그대로 끝까지 보여 준다 */
   function pcListHTML(p, cls) {
-    /* v4.0.20 — '진짜 장점' pros(1,020종) 우선, 없으면 기존 fit 폴백 */
+    /* v4.0.20 — '진짜 장점' pros(1,037종) 우선, 없으면 기존 fit 폴백 */
     var fit = pcClean(p && (p.pros || p.fit)), con = pcClean(p && p.con);
     if (!fit && !con) return '';
     var h = '<span class="pc-list' + (cls ? ' ' + cls : '') + '">';
@@ -5334,7 +5334,8 @@ window.hpTrack = window.hpTrack || function (name, params) {
         res.price[p.code] = { badge: p.price === minP, delta: p.price - minP };
       });
       var maxR = Math.max.apply(null, live.map(function (p) { return p.reviews || 0; }));
-      live.forEach(function (p) { res.review[p.code] = { badge: (p.reviews || 0) === maxR }; });
+      /* v4.0.28 — 리뷰 0(정보 없음) 상품에는 '후기 1위' 배지를 붙이지 않는다 */
+      if (maxR > 0) live.forEach(function (p) { res.review[p.code] = { badge: (p.reviews || 0) === maxR }; });
       var groups = {};
       live.forEach(function (p) {
         var ub = unitBasis(p.unit);
@@ -5358,7 +5359,7 @@ window.hpTrack = window.hpTrack || function (name, params) {
     if (pw.length) parts.push('가격은 ' + pw.map(function (p) { return '#' + p.code; }).join('·') + josaForCode(pw[pw.length - 1].code, '가', '이') + ' 가장 싸고');
     var uw = live.filter(function (p) { return m.unit[p.code] && m.unit[p.code].badge; });
     if (uw.length) parts.push('단가는 ' + uw.map(function (p) { return '#' + p.code; }).join('·') + josaForCode(uw[uw.length - 1].code, '가', '이') + ' 가장 낮고');
-    var rw = live.filter(function (p) { return m.review[p.code] && m.review[p.code].badge; });
+    var rw = live.filter(function (p) { return (p.reviews || 0) > 0 && m.review[p.code] && m.review[p.code].badge; });
     if (rw.length) parts.push('후기는 ' + rw.map(function (p) { return '#' + p.code; }).join('·') + josaForCode(rw[rw.length - 1].code, '가', '이') + ' 가장 많아요');
     var s = esc(parts.join(', '));
     var oos = items.length - live.length;
@@ -5399,6 +5400,8 @@ window.hpTrack = window.hpTrack || function (name, params) {
       label: '후기',
       html: items.map(function (p) {
         if (p.soldout) return '<span class="mx-muted">일시품절</span>';
+        /* v4.0.28 — 리뷰 0(정보 없음)은 숫자 대신 안내 문구 */
+        if (!(p.reviews > 0)) return '<span class="mx-muted">리뷰 정보 준비 중</span>';
         var w = m.review[p.code];
         var out = '<span class="mx-rev">' + fmt(p.reviews) + '개</span>';
         if (w && w.badge) out += '<span class="mx-win">후기 1위</span>';
@@ -5699,7 +5702,7 @@ window.hpTrack = window.hpTrack || function (name, params) {
         dropTagHTML(p) +
       '</div>' +
       '<div class="t-foot">' +
-        '<span class="t-rev">후기 ' + cardReviews(p.reviews) + '</span>' +
+        '<span class="t-rev">' + (p.reviews > 0 ? '후기 ' + cardReviews(p.reviews) : '리뷰 준비 중') + '</span>' +
         '<a class="t-buy" href="' + esc(p.link || '#') + '" target="_blank" rel="noopener noreferrer sponsored" aria-label="' + esc(p.name) + ' 쿠팡에서 현재가 보기">현재가 보기</a>' +
       '</div>' +
     '</article>';
@@ -5729,7 +5732,7 @@ window.hpTrack = window.hpTrack || function (name, params) {
         dropTagHTML(p) +
       '</button>' +
       '<div class="c-foot">' +
-        '<span class="c-meta">후기 ' + cardReviews(p.reviews) + '<span class="c-date"> · ' + mdOf(p.date) + '</span></span>' +
+        '<span class="c-meta">' + (p.reviews > 0 ? '후기 ' + cardReviews(p.reviews) : '리뷰 준비 중') + '<span class="c-date"> · ' + mdOf(p.date) + '</span></span>' +
         '<a class="c-buy" href="' + esc(link) + '" target="_blank" rel="noopener noreferrer sponsored" aria-label="' + esc(p.name) + ' 쿠팡에서 현재가 보기">현재가 보기</a>' +
       '</div>' +
     '</article>';
@@ -6054,7 +6057,7 @@ window.hpTrack = window.hpTrack || function (name, params) {
         '<span class="d-code">#' + esc(p.code) + '</span><span class="d-sep">·</span>' +
         '<span>' + esc(cat.short || cat.label) + '</span><span class="d-sep">·</span>' +
         '<span>' + fullDate(p.date) + ' 확인</span><span class="d-sep">·</span>' +
-        '<span>후기 ' + fmt(p.reviews) + '</span>' +
+        (p.reviews > 0 ? '<span>후기 ' + fmt(p.reviews) + '</span>' : '<span>리뷰 정보 준비 중</span>') +
         (p.soldout ? '<span class="d-out">일시품절</span>' : '') +
       '</div>' +
       '<h2 class="d-title" id="dTitle">' + esc(prettyName(p.name)) + '</h2>' +

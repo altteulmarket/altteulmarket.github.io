@@ -2,9 +2,9 @@
   "schema": "harupick.catalog-index",
   "version": 1,
   "site": "https://altteulmarket.github.io",
-  "updatedAt": "2026-12-31",
+  "updatedAt": "2027-01-02",
   "counts": {
-    "products": 1020,
+    "products": 1037,
     "info": 4,
     "categories": 14
   },
@@ -28,7 +28,7 @@
       "label": "식품·생수·간편식",
       "num": "03",
       "sub": "생수·즉석밥·견과·컵밥·닭가슴살을 단위가격으로 비교",
-      "count": 115
+      "count": 120
     },
     {
       "id": "kitchen",
@@ -49,7 +49,7 @@
       "label": "생활·계절가전",
       "num": "06",
       "sub": "난방·가습·공기청정·제습 계절가전과 보풀제거기·이발기·블렌더 생활가전",
-      "count": 80
+      "count": 89
     },
     {
       "id": "beauty",
@@ -98,7 +98,7 @@
       "label": "건강·영양제·마사지",
       "num": "13",
       "sub": "마사지기·찜질기·혈압계·유산균 홈케어",
-      "count": 32
+      "count": 35
     },
     {
       "id": "info",
@@ -18131,6 +18131,310 @@
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/tamsa-cat-tofu-litter-15mm.jpg",
       "checkedDate": "2026-12-30"
+    },
+    {
+      "id": "tuppul-hanwoo-1plusplus-special-cut-1kg",
+      "title": "투뿔 1++ 특수부위 한우선물세트 구이용 1kg, 1개",
+      "price": 93300,
+      "reviews": 0,
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "sit": [
+        "parents",
+        "studio"
+      ],
+      "con": "단점: 빠른배송이 아닌 일반배송이라 받는 날짜를 확인해야 함 · 패스: 빠른배송 한우를 찾으면",
+      "coupangUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=9030867126&itemId=26489389779&vendorItemId=93471007313&traceid=V0-153-779d68169f005ca0&clickBeacon=a96f3a60-0661-11f2-93cf-77a47b3c6c8f%7E3&requestid=20270102130452586292369572&token=31850C%7CMIXED&pt=1&slot=1",
+      "tossUrl": null,
+      "thumb": "https://altteulmarket.github.io/img/tuppul-hanwoo-1plusplus-special-cut-1kg.jpg",
+      "checkedDate": "2027-01-02"
+    },
+    {
+      "id": "tuppul-hanwoo-1plusplus-grilling-12kg",
+      "title": "투뿔 한우선물세트 1++ 구이용 1.2kg, 1개",
+      "price": 99700,
+      "reviews": 0,
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "sit": [
+        "parents",
+        "studio"
+      ],
+      "con": "단점: 빠른배송이 아닌 일반배송이라 받는 날짜를 확인해야 함 · 패스: 빠른배송 한우를 찾으면",
+      "coupangUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=9285306064&itemId=27494969812&vendorItemId=94460074387&traceid=V0-153-4d024c92e5801c0a&clickBeacon=a96f3a60-0661-11f2-8409-8d09ff71b10f%7E3&requestid=20270102130452586292369572&token=31850C%7CMIXED&pt=1&slot=2",
+      "tossUrl": null,
+      "thumb": "https://altteulmarket.github.io/img/tuppul-hanwoo-1plusplus-grilling-12kg.jpg",
+      "checkedDate": "2027-01-02"
+    },
+    {
+      "id": "nh-ansim-hanwoo-1plusplus-grilling-gift",
+      "title": "농협안심한우 1++등급 신선구이 한우 선물 세트 냉장 프리미엄, 1세트",
+      "price": 208900,
+      "reviews": 0,
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "sit": [
+        "parents",
+        "studio"
+      ],
+      "con": "단점: 제품명에 중량·구성 표기가 없어 100g당 가격은 확인해야 함 · 패스: 실속 가격대 한우를 찾으면",
+      "coupangUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=8442625773&itemId=24421295227&vendorItemId=91435685438&traceid=V0-153-1d56e20cb8e1e051&clickBeacon=a96f3a60-0661-11f2-88a9-9d7e59206d63%7E3&requestid=20270102130452586292369572&token=31850C%7CMIXED&pt=1&slot=4",
+      "tossUrl": null,
+      "thumb": "https://altteulmarket.github.io/img/nh-ansim-hanwoo-1plusplus-grilling-gift.jpg",
+      "checkedDate": "2027-01-02"
+    },
+    {
+      "id": "cuckoo-4layer-slim-dishwasher-6p",
+      "title": "쿠쿠 4중 입체 세척 더슬림 식기세척기 6인용",
+      "price": 376880,
+      "reviews": 0,
+      "cat": "appliance",
+      "catLabel": "생활·계절가전",
+      "kind": "ad",
+      "sit": [
+        "parents"
+      ],
+      "con": "단점: 설치 형태(빌트인·스탠드)와 급수·전원 조건은 제품명에 없어 확인이 필요함 · 패스: 3인용 소형 식기세척기를 찾으면",
+      "coupangUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=8844314186&itemId=25778647594&vendorItemId=92766608375&traceid=V0-153-914955bb8e7ae644&requestid=20270102130500576274436527&token=31850C%7CMIXED&pt=0&slot=1",
+      "tossUrl": null,
+      "thumb": "https://altteulmarket.github.io/img/cuckoo-4layer-slim-dishwasher-6p.jpg",
+      "checkedDate": "2027-01-02"
+    },
+    {
+      "id": "cuckoo-marshmallow-dishwasher-3p",
+      "title": "쿠쿠 마시멜로 식기세척기 3인용",
+      "price": 264000,
+      "reviews": 0,
+      "cat": "appliance",
+      "catLabel": "생활·계절가전",
+      "kind": "ad",
+      "sit": [
+        "studio"
+      ],
+      "con": "단점: 3인용이라 4인 이상 식기엔 부족할 수 있음 · 패스: 6인용 대용량 식기세척기를 찾으면",
+      "coupangUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=8670873654&itemId=25170937291&vendorItemId=92168228453&traceid=V0-153-10531194236040f9&requestid=20270102130500576274436527&token=31850C%7CMIXED&pt=0&slot=7",
+      "tossUrl": null,
+      "thumb": "https://altteulmarket.github.io/img/cuckoo-marshmallow-dishwasher-3p.jpg",
+      "checkedDate": "2027-01-02"
+    },
+    {
+      "id": "samsung-bespoke-countertop-dishwasher-6p",
+      "title": "삼성전자 Bespoke 카운터탑 식기세척기 6인용",
+      "price": 537240,
+      "reviews": 0,
+      "cat": "appliance",
+      "catLabel": "생활·계절가전",
+      "kind": "ad",
+      "sit": [
+        "parents",
+        "studio"
+      ],
+      "con": "단점: 옵션에 따라 537,240원·615,000원으로 가격이 달라 주문 전 확인이 필요함 · 패스: 빌트인 대용량 식기세척기를 찾으면",
+      "coupangUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=8982193574&itemId=26298845248&vendorItemId=93276664024&traceid=V0-153-e46cfbfed46305ec&requestid=20270102130458648009230549&token=31850C%7CMIXED&pt=0&slot=6",
+      "tossUrl": null,
+      "thumb": "https://altteulmarket.github.io/img/samsung-bespoke-countertop-dishwasher-6p.jpg",
+      "checkedDate": "2027-01-02"
+    },
+    {
+      "id": "pulio-calf-massager-v3",
+      "title": "풀리오 종아리 마사지기 V3",
+      "price": 113990,
+      "reviews": 0,
+      "cat": "health",
+      "catLabel": "건강·영양제·마사지",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "desk"
+      ],
+      "con": "단점: 제품명에 무선 여부·사용 시간 등 상세 스펙 표기가 없어 확인이 필요함 · 패스: 목·어깨 마사지기를 찾으면",
+      "coupangUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=9572321950&itemId=28571335105&vendorItemId=95515698293&traceid=V0-153-6c414ae26207db5b&requestid=20270102130508899246952282&token=31850C%7CMIXED&pt=0&slot=6",
+      "tossUrl": null,
+      "thumb": "https://altteulmarket.github.io/img/pulio-calf-massager-v3.jpg",
+      "checkedDate": "2027-01-02"
+    },
+    {
+      "id": "cozima-cozyskinny-calf-air-massager",
+      "title": "코지마 코지스키니 종아리 공기압 마사지기",
+      "price": 130820,
+      "reviews": 0,
+      "cat": "health",
+      "catLabel": "건강·영양제·마사지",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "parents"
+      ],
+      "con": "단점: 빠른배송이 아닌 일반배송이라 받는 날짜를 확인해야 함 · 패스: 빠른배송 마사지기를 찾으면",
+      "coupangUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=8003122120&itemId=22296287805&vendorItemId=96390866645&traceid=V0-153-ee020d409aea7dd8&requestid=20270102130511063092094403&token=31850C%7CMIXED&pt=0&slot=4",
+      "tossUrl": null,
+      "thumb": "https://altteulmarket.github.io/img/cozima-cozyskinny-calf-air-massager.jpg",
+      "checkedDate": "2027-01-02"
+    },
+    {
+      "id": "cozima-runnable-3d-wireless-neck-massager",
+      "title": "코지마 러너블 3D 무선 목 어깨 마사지기, CMN-130WL, 단일 색상",
+      "price": 98000,
+      "reviews": 0,
+      "cat": "health",
+      "catLabel": "건강·영양제·마사지",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "desk"
+      ],
+      "con": "단점: 단일 색상만 있고, 배터리 사용 시간은 상품 페이지 확인이 필요함 · 패스: 빠른배송 마사지기를 찾으면",
+      "coupangUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=6835764155&itemId=16240260364&vendorItemId=81013826385&traceid=V0-153-a7548aba3f51f1cf&clickBeacon=b5bd1990-0661-11f2-af61-0b6cd8c171b9%7E3&requestid=20270102130513181298504790&token=31850C%7CMIXED&pt=1&slot=1",
+      "tossUrl": null,
+      "thumb": "https://altteulmarket.github.io/img/cozima-runnable-3d-wireless-neck-massager.jpg",
+      "checkedDate": "2027-01-02"
+    },
+    {
+      "id": "navien-carbon-pad-sleep-mat-eme500-sp",
+      "title": "나비엔 카본 패드타입 숙면매트 EME500-SP, 라이트그레이, 싱글 (950 x 1800 mm)",
+      "price": 217000,
+      "reviews": 0,
+      "cat": "appliance",
+      "catLabel": "생활·계절가전",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "parents"
+      ],
+      "con": "단점: 싱글 크기라 더블 침대엔 EME500-DP 더블(1450×1800mm, 219,000원) 옵션 확인이 필요함 · 패스: 전기장판·전기요를 찾으면",
+      "coupangUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=7581885292&itemId=20016034404&vendorItemId=95916143125&traceid=V0-153-485d4ede2d4b2450&clickBeacon=b6f4d640-0661-11f2-b267-c333e87a7fdf%7E3&requestid=20270102130515213145438559&token=31850C%7CMIXED&pt=1&slot=1",
+      "tossUrl": null,
+      "thumb": "https://altteulmarket.github.io/img/navien-carbon-pad-sleep-mat-eme500-sp.jpg",
+      "checkedDate": "2027-01-02"
+    },
+    {
+      "id": "navien-dc-carbon-mat-eme510-qp",
+      "title": "나비엔 온열 전기 숙면 DC 카본매트 EME510-QP",
+      "price": 230000,
+      "reviews": 0,
+      "cat": "appliance",
+      "catLabel": "생활·계절가전",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "parents"
+      ],
+      "con": "단점: EME510-SP 옵션은 218,000원으로 이름과 가격이 달라 모델명 확인이 필요함 · 패스: 빠른배송 카본매트를 찾으면",
+      "coupangUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=8399513884&itemId=24279716886&vendorItemId=93109524995&traceid=V0-153-21632965605ab20e&requestid=20270102130515213145438559&token=31850C%7CMIXED&pt=0&slot=7",
+      "tossUrl": null,
+      "thumb": "https://altteulmarket.github.io/img/navien-dc-carbon-mat-eme510-qp.jpg",
+      "checkedDate": "2027-01-02"
+    },
+    {
+      "id": "navien-carbon-mat-eme521",
+      "title": "나비엔 카본매트 EME521",
+      "price": 253890,
+      "reviews": 0,
+      "cat": "appliance",
+      "catLabel": "생활·계절가전",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "parents"
+      ],
+      "con": "단점: 제품명에 싱글·더블 등 사이즈 표기가 없어 침대 크기 확인이 필요함 · 패스: 전기요·전기장판을 찾으면",
+      "coupangUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=7643294504&itemId=20315987100&vendorItemId=94323544522&traceid=V0-153-ba84a7e375ef01e9&requestid=20270102130517223109418649&token=31850C%7CMIXED&pt=0&slot=8",
+      "tossUrl": null,
+      "thumb": "https://altteulmarket.github.io/img/navien-carbon-mat-eme521.jpg",
+      "checkedDate": "2027-01-02"
+    },
+    {
+      "id": "winix-tower-edge-air-purifier-43",
+      "title": "위닉스 타워 엣지 공기청정기 43㎡",
+      "price": 171400,
+      "reviews": 0,
+      "cat": "appliance",
+      "catLabel": "생활·계절가전",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "parents"
+      ],
+      "con": "단점: 옵션별 171,400원·171,450원 가격대가 있고, 43㎡ 기준이라 더 넓은 집엔 부족할 수 있음 · 패스: 넓은 거실용 공기청정기를 찾으면",
+      "coupangUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=7802134472&itemId=21133263743&vendorItemId=90149292980&traceid=V0-153-741e60eb85dfd873&requestid=20270102130519314298506607&token=31850C%7CMIXED&pt=0&slot=4",
+      "tossUrl": null,
+      "thumb": "https://altteulmarket.github.io/img/winix-tower-edge-air-purifier-43.jpg",
+      "checkedDate": "2027-01-02"
+    },
+    {
+      "id": "xiaomi-air-purifier-4-compact-48",
+      "title": "샤오미 스마트 공기청정기4 컴팩트 48㎡",
+      "price": 115990,
+      "reviews": 0,
+      "cat": "appliance",
+      "catLabel": "생활·계절가전",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "desk"
+      ],
+      "con": "단점: 컴팩트 모델이라 48㎡보다 넓은 공간엔 다른 모델 확인이 필요함 · 패스: 더 넓은 공간용 모델을 찾으면",
+      "coupangUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=7496025056&itemId=19611759123&vendorItemId=86694699389&traceid=V0-153-9f2ec20d49b209cd&requestid=20270102130521424009236784&token=31850C%7CMIXED&pt=0&slot=1",
+      "tossUrl": null,
+      "thumb": "https://altteulmarket.github.io/img/xiaomi-air-purifier-4-compact-48.jpg",
+      "checkedDate": "2027-01-02"
+    },
+    {
+      "id": "xiaomi-air-purifier-4-lite-43",
+      "title": "샤오미 스마트 공기청정기4 라이트 43㎡",
+      "price": 158000,
+      "reviews": 0,
+      "cat": "appliance",
+      "catLabel": "생활·계절가전",
+      "kind": "ad",
+      "sit": [
+        "studio",
+        "desk"
+      ],
+      "con": "단점: 라이트 모델이라 43㎡ 기준이고 더 넓은 공간엔 상위 모델 확인이 필요함 · 패스: 48㎡ 이상 넓은 공간이면",
+      "coupangUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=7136722508&itemId=17909012135&vendorItemId=85071713218&traceid=V0-153-dd68e6812c09ee23&requestid=20270102130521424009236784&token=31850C%7CMIXED&pt=0&slot=2",
+      "tossUrl": null,
+      "thumb": "https://altteulmarket.github.io/img/xiaomi-air-purifier-4-lite-43.jpg",
+      "checkedDate": "2027-01-02"
+    },
+    {
+      "id": "soonsufood-hongsamjeong-everyday-365-stick",
+      "title": "순수식품 홍삼정진액 에브리데이 365 스틱",
+      "price": 27810,
+      "reviews": 0,
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "sit": [
+        "parents",
+        "studio"
+      ],
+      "con": "단점: 정관장이 아닌 순수식품 브랜드이고, 옵션별 27,810원·46,880원으로 가격이 다름 · 패스: 정관장 브랜드를 찾으면",
+      "coupangUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=2359354854&itemId=27367044743&vendorItemId=91744060175&traceid=V0-153-dde6383f7d0b8a51&requestid=20270102130602226194205870&token=31850C%7CGM&pt=0&slot=1",
+      "tossUrl": null,
+      "thumb": "https://altteulmarket.github.io/img/soonsufood-hongsamjeong-everyday-365-stick.jpg",
+      "checkedDate": "2027-01-02"
+    },
+    {
+      "id": "gaeseongsangin-nokyoung-hongsam-stick-1l-2set",
+      "title": "개성상인 녹용 홍삼 스틱 + 쇼핑백, 1L, 2세트",
+      "price": 110400,
+      "reviews": 0,
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "sit": [
+        "parents",
+        "studio"
+      ],
+      "con": "단점: 정관장이 아닌 개성상인 브랜드이고, 1포당 용량은 표기돼 있지 않음 · 패스: 정관장 홍삼 선물세트를 찾으면",
+      "coupangUrl": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=7634755305&itemId=25100130443&vendorItemId=92103372846&traceid=V0-153-13d7e1196869e76f&clickBeacon=d0981990-0661-11f2-a521-36d895007912%7E3&requestid=20270102130558235194204808&token=31850C%7CMIXED&pt=1&slot=3",
+      "tossUrl": null,
+      "thumb": "https://altteulmarket.github.io/img/gaeseongsangin-nokyoung-hongsam-stick-1l-2set.jpg",
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "info-heating",

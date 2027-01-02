@@ -5,11 +5,11 @@
   "site": "https://altteulmarket.github.io",
   "source": "data/products.json",
   "generatedAt": "2026-12-25T14:31:38+09:00",
-  "updatedAt": "2026-12-31",
+  "updatedAt": "2027-01-02",
   "counts": {
-    "products": 1020,
+    "products": 1037,
     "info": 4,
-    "total": 1024,
+    "total": 1041,
     "categories": 14
   },
   "copy": {
@@ -60,7 +60,7 @@
         "무게·보관 — 생수 2L×24개는 약 48kg, 들기·보관 부담 확인.",
         "소비 속도 — 견과 100봉·유산균 200포를 매일 같은 페이스로 먹을 수 있는지."
       ],
-      "count": 115
+      "count": 120
     },
     {
       "id": "kitchen",
@@ -105,7 +105,7 @@
         "전원·배터리 방식 — 무선 구강세정기·유무선 스타일러처럼 충전·코드 방식을 먼저 확인.",
         "관리·소모품 — 가습기 물통 비움, 보풀제거기 칼날, 구강세정기 노즐 등 교체 주기를 확인."
       ],
-      "count": 80
+      "count": 89
     },
     {
       "id": "beauty",
@@ -199,7 +199,7 @@
         "옵션·용량 — 마사지기 옵션 3종 가격 차이, 락토핏 200포는 매일 1포 200일 분량.",
         "유지 비용 — 매일 사용·복용할 수 있는지, 소량 체험분이 필요한지 먼저 따져 보세요."
       ],
-      "count": 32
+      "count": 35
     },
     {
       "id": "info",
@@ -61864,6 +61864,1065 @@
       "code": "1020",
       "productId": "7657506775",
       "itemId": "20391690814"
+    },
+    {
+      "id": "tuppul-hanwoo-1plusplus-special-cut-1kg",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "투뿔 1++ 특수부위 한우선물세트 구이용 1kg, 1개",
+      "brand": "투뿔",
+      "price": 93300,
+      "priceText": "93,300원",
+      "unitPrice": "100g당 9,330원 (1kg)",
+      "reviews": 0,
+      "fit": "1++ 등급 특수부위만 담은 구이용 한우 1kg 선물세트",
+      "pros": "1++ 등급 특수부위를 구이용으로 1kg 담아 100g당 9,330원으로 계산돼요",
+      "con": "단점: 빠른배송이 아닌 일반배송이라 받는 날짜를 확인해야 함 · 패스: 빠른배송 한우를 찾으면",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=9030867126&itemId=26489389779&vendorItemId=93471007313&traceid=V0-153-779d68169f005ca0&clickBeacon=a96f3a60-0661-11f2-93cf-77a47b3c6c8f%7E3&requestid=20270102130452586292369572&token=31850C%7CMIXED&pt=1&slot=1",
+      "img": "img/tuppul-hanwoo-1plusplus-special-cut-1kg.jpg",
+      "imgUrl": "https://altteulmarket.github.io/img/tuppul-hanwoo-1plusplus-special-cut-1kg.jpg",
+      "updatedAt": "2027-01-02",
+      "tags": [
+        "한우 1++",
+        "특수부위",
+        "구이용 1kg",
+        "한우선물세트",
+        "명절 선물"
+      ],
+      "band": "high",
+      "search": "투뿔 1++ 특수부위 한우선물세트 구이용 1kg 한우",
+      "meta": "무료배송 · 1kg · 1/2 기준",
+      "imgAlt": "투뿔 1++ 특수부위 한우선물세트 구이용 1kg, 1개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 현재가 확인",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=9030867126&itemId=26489389779&vendorItemId=93471007313&traceid=V0-153-779d68169f005ca0&clickBeacon=a96f3a60-0661-11f2-93cf-77a47b3c6c8f%7E3&requestid=20270102130452586292369572&token=31850C%7CMIXED&pt=1&slot=1",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "parents",
+        "studio"
+      ],
+      "code": "1021",
+      "productId": "9030867126",
+      "itemId": "26489389779"
+    },
+    {
+      "id": "tuppul-hanwoo-1plusplus-grilling-12kg",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "투뿔 한우선물세트 1++ 구이용 1.2kg, 1개",
+      "brand": "투뿔",
+      "price": 99700,
+      "priceText": "99,700원",
+      "unitPrice": "100g당 약 8,308원 (1.2kg)",
+      "reviews": 0,
+      "fit": "1++ 구이용 한우 1.2kg 선물세트",
+      "pros": "1++ 등급 구이용 한우를 1.2kg 담아 100g당 약 8,308원으로 계산돼요",
+      "con": "단점: 빠른배송이 아닌 일반배송이라 받는 날짜를 확인해야 함 · 패스: 빠른배송 한우를 찾으면",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=9285306064&itemId=27494969812&vendorItemId=94460074387&traceid=V0-153-4d024c92e5801c0a&clickBeacon=a96f3a60-0661-11f2-8409-8d09ff71b10f%7E3&requestid=20270102130452586292369572&token=31850C%7CMIXED&pt=1&slot=2",
+      "img": "img/tuppul-hanwoo-1plusplus-grilling-12kg.jpg",
+      "imgUrl": "https://altteulmarket.github.io/img/tuppul-hanwoo-1plusplus-grilling-12kg.jpg",
+      "updatedAt": "2027-01-02",
+      "tags": [
+        "한우 1++",
+        "구이용 1.2kg",
+        "한우선물세트",
+        "명절 선물"
+      ],
+      "band": "high",
+      "search": "투뿔 한우선물세트 1++ 구이용 1.2kg 한우",
+      "meta": "무료배송 · 1.2kg · 1/2 기준",
+      "imgAlt": "투뿔 한우선물세트 1++ 구이용 1.2kg, 1개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 현재가 확인",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=9285306064&itemId=27494969812&vendorItemId=94460074387&traceid=V0-153-4d024c92e5801c0a&clickBeacon=a96f3a60-0661-11f2-8409-8d09ff71b10f%7E3&requestid=20270102130452586292369572&token=31850C%7CMIXED&pt=1&slot=2",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "parents",
+        "studio"
+      ],
+      "code": "1022",
+      "productId": "9285306064",
+      "itemId": "27494969812"
+    },
+    {
+      "id": "nh-ansim-hanwoo-1plusplus-grilling-gift",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "농협안심한우 1++등급 신선구이 한우 선물 세트 냉장 프리미엄, 1세트",
+      "brand": "농협안심한우",
+      "price": 208900,
+      "priceText": "208,900원",
+      "unitPrice": "",
+      "reviews": 0,
+      "fit": "농협안심한우 1++ 등급 냉장 구이용 선물세트",
+      "pros": "농협안심한우 1++ 등급 신선구이를 냉장 선물세트로 받아요",
+      "con": "단점: 제품명에 중량·구성 표기가 없어 100g당 가격은 확인해야 함 · 패스: 실속 가격대 한우를 찾으면",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=8442625773&itemId=24421295227&vendorItemId=91435685438&traceid=V0-153-1d56e20cb8e1e051&clickBeacon=a96f3a60-0661-11f2-88a9-9d7e59206d63%7E3&requestid=20270102130452586292369572&token=31850C%7CMIXED&pt=1&slot=4",
+      "img": "img/nh-ansim-hanwoo-1plusplus-grilling-gift.jpg",
+      "imgUrl": "https://altteulmarket.github.io/img/nh-ansim-hanwoo-1plusplus-grilling-gift.jpg",
+      "updatedAt": "2027-01-02",
+      "tags": [
+        "농협안심한우",
+        "한우 1++",
+        "냉장 선물세트",
+        "신선구이"
+      ],
+      "band": "high",
+      "search": "농협안심한우 1++등급 신선구이 한우 선물 세트 냉장 프리미엄",
+      "meta": "무료배송 · 1세트 · 1/2 기준",
+      "imgAlt": "농협안심한우 1++등급 신선구이 한우 선물 세트 냉장 프리미엄, 1세트",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 현재가 확인",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=8442625773&itemId=24421295227&vendorItemId=91435685438&traceid=V0-153-1d56e20cb8e1e051&clickBeacon=a96f3a60-0661-11f2-88a9-9d7e59206d63%7E3&requestid=20270102130452586292369572&token=31850C%7CMIXED&pt=1&slot=4",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "parents",
+        "studio"
+      ],
+      "code": "1023",
+      "productId": "8442625773",
+      "itemId": "24421295227"
+    },
+    {
+      "id": "cuckoo-4layer-slim-dishwasher-6p",
+      "cat": "appliance",
+      "catLabel": "생활·계절가전",
+      "kind": "ad",
+      "name": "쿠쿠 4중 입체 세척 더슬림 식기세척기 6인용",
+      "brand": "쿠쿠",
+      "price": 376880,
+      "priceText": "376,880원",
+      "unitPrice": "",
+      "reviews": 0,
+      "fit": "6인용 식기까지 한 번에 씻는 슬림형 식기세척기",
+      "pros": "4중 입체 세척 방식으로 6인용 식기를 한 번에 씻는 쿠쿠 더슬림 식기세척기예요",
+      "con": "단점: 설치 형태(빌트인·스탠드)와 급수·전원 조건은 제품명에 없어 확인이 필요함 · 패스: 3인용 소형 식기세척기를 찾으면",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=8844314186&itemId=25778647594&vendorItemId=92766608375&traceid=V0-153-914955bb8e7ae644&requestid=20270102130500576274436527&token=31850C%7CMIXED&pt=0&slot=1",
+      "img": "img/cuckoo-4layer-slim-dishwasher-6p.jpg",
+      "imgUrl": "https://altteulmarket.github.io/img/cuckoo-4layer-slim-dishwasher-6p.jpg",
+      "updatedAt": "2027-01-02",
+      "tags": [
+        "빠른배송",
+        "쿠쿠",
+        "식기세척기",
+        "6인용",
+        "더슬림"
+      ],
+      "band": "high",
+      "search": "쿠쿠 4중 입체 세척 더슬림 식기세척기 6인용",
+      "meta": "빠른배송 · 6인용 · 1/2 기준",
+      "imgAlt": "쿠쿠 4중 입체 세척 더슬림 식기세척기 6인용",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 현재가 확인",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=8844314186&itemId=25778647594&vendorItemId=92766608375&traceid=V0-153-914955bb8e7ae644&requestid=20270102130500576274436527&token=31850C%7CMIXED&pt=0&slot=1",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "parents"
+      ],
+      "code": "1024",
+      "productId": "8844314186",
+      "itemId": "25778647594"
+    },
+    {
+      "id": "cuckoo-marshmallow-dishwasher-3p",
+      "cat": "appliance",
+      "catLabel": "생활·계절가전",
+      "kind": "ad",
+      "name": "쿠쿠 마시멜로 식기세척기 3인용",
+      "brand": "쿠쿠",
+      "price": 264000,
+      "priceText": "264,000원",
+      "unitPrice": "",
+      "reviews": 0,
+      "fit": "1~3인 가구에 맞춘 3인용 식기세척기",
+      "pros": "3인용 식기 규모에 맞춘 쿠쿠 마시멜로 식기세척기예요",
+      "con": "단점: 3인용이라 4인 이상 식기엔 부족할 수 있음 · 패스: 6인용 대용량 식기세척기를 찾으면",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=8670873654&itemId=25170937291&vendorItemId=92168228453&traceid=V0-153-10531194236040f9&requestid=20270102130500576274436527&token=31850C%7CMIXED&pt=0&slot=7",
+      "img": "img/cuckoo-marshmallow-dishwasher-3p.jpg",
+      "imgUrl": "https://altteulmarket.github.io/img/cuckoo-marshmallow-dishwasher-3p.jpg",
+      "updatedAt": "2027-01-02",
+      "tags": [
+        "빠른배송",
+        "쿠쿠",
+        "식기세척기",
+        "3인용",
+        "마시멜로"
+      ],
+      "band": "high",
+      "search": "쿠쿠 마시멜로 식기세척기 3인용",
+      "meta": "빠른배송 · 3인용 · 1/2 기준",
+      "imgAlt": "쿠쿠 마시멜로 식기세척기 3인용",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 현재가 확인",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=8670873654&itemId=25170937291&vendorItemId=92168228453&traceid=V0-153-10531194236040f9&requestid=20270102130500576274436527&token=31850C%7CMIXED&pt=0&slot=7",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio"
+      ],
+      "code": "1025",
+      "productId": "8670873654",
+      "itemId": "25170937291"
+    },
+    {
+      "id": "samsung-bespoke-countertop-dishwasher-6p",
+      "cat": "appliance",
+      "catLabel": "생활·계절가전",
+      "kind": "ad",
+      "name": "삼성전자 Bespoke 카운터탑 식기세척기 6인용",
+      "brand": "삼성전자",
+      "price": 537240,
+      "priceText": "537,240원",
+      "unitPrice": "",
+      "reviews": 0,
+      "fit": "주방 상판에 올려 쓰는 카운터탑 6인용 식기세척기",
+      "pros": "주방 상판에 올려 두고 쓰는 카운터탑형 삼성전자 Bespoke 6인용 식기세척기예요",
+      "con": "단점: 옵션에 따라 537,240원·615,000원으로 가격이 달라 주문 전 확인이 필요함 · 패스: 빌트인 대용량 식기세척기를 찾으면",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=8982193574&itemId=26298845248&vendorItemId=93276664024&traceid=V0-153-e46cfbfed46305ec&requestid=20270102130458648009230549&token=31850C%7CMIXED&pt=0&slot=6",
+      "img": "img/samsung-bespoke-countertop-dishwasher-6p.jpg",
+      "imgUrl": "https://altteulmarket.github.io/img/samsung-bespoke-countertop-dishwasher-6p.jpg",
+      "updatedAt": "2027-01-02",
+      "tags": [
+        "빠른배송",
+        "삼성전자",
+        "Bespoke",
+        "식기세척기",
+        "6인용"
+      ],
+      "band": "high",
+      "search": "삼성전자 Bespoke 카운터탑 식기세척기 6인용",
+      "meta": "빠른배송 · 무료배송 · 6인용 · 옵션 2종 · 1/2 기준",
+      "imgAlt": "삼성전자 Bespoke 카운터탑 식기세척기 6인용",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 현재가 확인",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=8982193574&itemId=26298845248&vendorItemId=93276664024&traceid=V0-153-e46cfbfed46305ec&requestid=20270102130458648009230549&token=31850C%7CMIXED&pt=0&slot=6",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "parents",
+        "studio"
+      ],
+      "code": "1026",
+      "productId": "8982193574",
+      "itemId": "26298845248"
+    },
+    {
+      "id": "pulio-calf-massager-v3",
+      "cat": "health",
+      "catLabel": "건강·영양제·마사지",
+      "kind": "ad",
+      "name": "풀리오 종아리 마사지기 V3",
+      "brand": "풀리오",
+      "price": 113990,
+      "priceText": "113,990원",
+      "unitPrice": "",
+      "reviews": 0,
+      "fit": "종아리를 마사지해 주는 풀리오 V3 마사지기",
+      "pros": "종아리를 마사지해 주는 풀리오 종아리 마사지기의 V3 모델이에요",
+      "con": "단점: 제품명에 무선 여부·사용 시간 등 상세 스펙 표기가 없어 확인이 필요함 · 패스: 목·어깨 마사지기를 찾으면",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=9572321950&itemId=28571335105&vendorItemId=95515698293&traceid=V0-153-6c414ae26207db5b&requestid=20270102130508899246952282&token=31850C%7CMIXED&pt=0&slot=6",
+      "img": "img/pulio-calf-massager-v3.jpg",
+      "imgUrl": "https://altteulmarket.github.io/img/pulio-calf-massager-v3.jpg",
+      "updatedAt": "2027-01-02",
+      "tags": [
+        "빠른배송",
+        "풀리오",
+        "종아리마사지기",
+        "V3",
+        "마사지기"
+      ],
+      "band": "high",
+      "search": "풀리오 종아리 마사지기 V3",
+      "meta": "빠른배송 · V3 · 1/2 기준",
+      "imgAlt": "풀리오 종아리 마사지기 V3",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 현재가 확인",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=9572321950&itemId=28571335105&vendorItemId=95515698293&traceid=V0-153-6c414ae26207db5b&requestid=20270102130508899246952282&token=31850C%7CMIXED&pt=0&slot=6",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "code": "1027",
+      "productId": "9572321950",
+      "itemId": "28571335105"
+    },
+    {
+      "id": "cozima-cozyskinny-calf-air-massager",
+      "cat": "health",
+      "catLabel": "건강·영양제·마사지",
+      "kind": "ad",
+      "name": "코지마 코지스키니 종아리 공기압 마사지기",
+      "brand": "코지마",
+      "price": 130820,
+      "priceText": "130,820원",
+      "unitPrice": "",
+      "reviews": 0,
+      "fit": "공기압으로 종아리를 눌러 주는 마사지기",
+      "pros": "공기압 방식으로 종아리를 감싸 눌러 주는 코지마 코지스키니 마사지기예요",
+      "con": "단점: 빠른배송이 아닌 일반배송이라 받는 날짜를 확인해야 함 · 패스: 빠른배송 마사지기를 찾으면",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=8003122120&itemId=22296287805&vendorItemId=96390866645&traceid=V0-153-ee020d409aea7dd8&requestid=20270102130511063092094403&token=31850C%7CMIXED&pt=0&slot=4",
+      "img": "img/cozima-cozyskinny-calf-air-massager.jpg",
+      "imgUrl": "https://altteulmarket.github.io/img/cozima-cozyskinny-calf-air-massager.jpg",
+      "updatedAt": "2027-01-02",
+      "tags": [
+        "코지마",
+        "종아리마사지기",
+        "공기압",
+        "마사지기",
+        "코지스키니"
+      ],
+      "band": "high",
+      "search": "코지마 코지스키니 종아리 공기압 마사지기",
+      "meta": "무료배송 · 1/2 기준",
+      "imgAlt": "코지마 코지스키니 종아리 공기압 마사지기",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 현재가 확인",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=8003122120&itemId=22296287805&vendorItemId=96390866645&traceid=V0-153-ee020d409aea7dd8&requestid=20270102130511063092094403&token=31850C%7CMIXED&pt=0&slot=4",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "1028",
+      "productId": "8003122120",
+      "itemId": "22296287805"
+    },
+    {
+      "id": "cozima-runnable-3d-wireless-neck-massager",
+      "cat": "health",
+      "catLabel": "건강·영양제·마사지",
+      "kind": "ad",
+      "name": "코지마 러너블 3D 무선 목 어깨 마사지기, CMN-130WL, 단일 색상",
+      "brand": "코지마",
+      "price": 98000,
+      "priceText": "98,000원",
+      "unitPrice": "",
+      "reviews": 0,
+      "fit": "목·어깨를 3D로 마사지하는 무선 마사지기",
+      "pros": "3D 마사지에 무선이라 목·어깨에 걸쳐 쓰기 편한 코지마 러너블 CMN-130WL이에요",
+      "con": "단점: 단일 색상만 있고, 배터리 사용 시간은 상품 페이지 확인이 필요함 · 패스: 빠른배송 마사지기를 찾으면",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=6835764155&itemId=16240260364&vendorItemId=81013826385&traceid=V0-153-a7548aba3f51f1cf&clickBeacon=b5bd1990-0661-11f2-af61-0b6cd8c171b9%7E3&requestid=20270102130513181298504790&token=31850C%7CMIXED&pt=1&slot=1",
+      "img": "img/cozima-runnable-3d-wireless-neck-massager.jpg",
+      "imgUrl": "https://altteulmarket.github.io/img/cozima-runnable-3d-wireless-neck-massager.jpg",
+      "updatedAt": "2027-01-02",
+      "tags": [
+        "코지마",
+        "목어깨마사지기",
+        "3D",
+        "무선",
+        "CMN-130WL"
+      ],
+      "band": "high",
+      "search": "코지마 러너블 3D 무선 목 어깨 마사지기 CMN-130WL",
+      "meta": "무료배송 · CMN-130WL · 1/2 기준",
+      "imgAlt": "코지마 러너블 3D 무선 목 어깨 마사지기, CMN-130WL, 단일 색상",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 현재가 확인",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=6835764155&itemId=16240260364&vendorItemId=81013826385&traceid=V0-153-a7548aba3f51f1cf&clickBeacon=b5bd1990-0661-11f2-af61-0b6cd8c171b9%7E3&requestid=20270102130513181298504790&token=31850C%7CMIXED&pt=1&slot=1",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "code": "1029",
+      "productId": "6835764155",
+      "itemId": "16240260364"
+    },
+    {
+      "id": "navien-carbon-pad-sleep-mat-eme500-sp",
+      "cat": "appliance",
+      "catLabel": "생활·계절가전",
+      "kind": "ad",
+      "name": "나비엔 카본 패드타입 숙면매트 EME500-SP, 라이트그레이, 싱글 (950 x 1800 mm)",
+      "brand": "나비엔",
+      "price": 217000,
+      "priceText": "217,000원",
+      "unitPrice": "",
+      "reviews": 0,
+      "fit": "싱글 침대에 까는 카본 패드형 숙면매트",
+      "pros": "카본 패드타입으로 나온 나비엔 숙면매트, 싱글(950×1800mm) 크기예요",
+      "con": "단점: 싱글 크기라 더블 침대엔 EME500-DP 더블(1450×1800mm, 219,000원) 옵션 확인이 필요함 · 패스: 전기장판·전기요를 찾으면",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=7581885292&itemId=20016034404&vendorItemId=95916143125&traceid=V0-153-485d4ede2d4b2450&clickBeacon=b6f4d640-0661-11f2-b267-c333e87a7fdf%7E3&requestid=20270102130515213145438559&token=31850C%7CMIXED&pt=1&slot=1",
+      "img": "img/navien-carbon-pad-sleep-mat-eme500-sp.jpg",
+      "imgUrl": "https://altteulmarket.github.io/img/navien-carbon-pad-sleep-mat-eme500-sp.jpg",
+      "updatedAt": "2027-01-02",
+      "tags": [
+        "빠른배송",
+        "나비엔",
+        "카본매트",
+        "숙면매트",
+        "싱글"
+      ],
+      "band": "high",
+      "search": "나비엔 카본 패드타입 숙면매트 EME500-SP 싱글",
+      "meta": "빠른배송 · 싱글 950×1800mm · 옵션 2종 · 1/2 기준",
+      "imgAlt": "나비엔 카본 패드타입 숙면매트 EME500-SP, 라이트그레이, 싱글 (950 x 1800 mm)",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 현재가 확인",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=7581885292&itemId=20016034404&vendorItemId=95916143125&traceid=V0-153-485d4ede2d4b2450&clickBeacon=b6f4d640-0661-11f2-b267-c333e87a7fdf%7E3&requestid=20270102130515213145438559&token=31850C%7CMIXED&pt=1&slot=1",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "1030",
+      "productId": "7581885292",
+      "itemId": "20016034404"
+    },
+    {
+      "id": "navien-dc-carbon-mat-eme510-qp",
+      "cat": "appliance",
+      "catLabel": "생활·계절가전",
+      "kind": "ad",
+      "name": "나비엔 온열 전기 숙면 DC 카본매트 EME510-QP",
+      "brand": "나비엔",
+      "price": 230000,
+      "priceText": "230,000원",
+      "unitPrice": "",
+      "reviews": 0,
+      "fit": "DC 방식 온열 전기 카본매트",
+      "pros": "DC 방식 온열 전기 숙면 카본매트 EME510-QP 모델이에요",
+      "con": "단점: EME510-SP 옵션은 218,000원으로 이름과 가격이 달라 모델명 확인이 필요함 · 패스: 빠른배송 카본매트를 찾으면",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=8399513884&itemId=24279716886&vendorItemId=93109524995&traceid=V0-153-21632965605ab20e&requestid=20270102130515213145438559&token=31850C%7CMIXED&pt=0&slot=7",
+      "img": "img/navien-dc-carbon-mat-eme510-qp.jpg",
+      "imgUrl": "https://altteulmarket.github.io/img/navien-dc-carbon-mat-eme510-qp.jpg",
+      "updatedAt": "2027-01-02",
+      "tags": [
+        "나비엔",
+        "카본매트",
+        "DC",
+        "EME510-QP",
+        "숙면매트"
+      ],
+      "band": "high",
+      "search": "나비엔 온열 전기 숙면 DC 카본매트 EME510-QP",
+      "meta": "무료배송 · EME510-QP · 옵션 2종 · 1/2 기준",
+      "imgAlt": "나비엔 온열 전기 숙면 DC 카본매트 EME510-QP",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 현재가 확인",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=8399513884&itemId=24279716886&vendorItemId=93109524995&traceid=V0-153-21632965605ab20e&requestid=20270102130515213145438559&token=31850C%7CMIXED&pt=0&slot=7",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "1031",
+      "productId": "8399513884",
+      "itemId": "24279716886"
+    },
+    {
+      "id": "navien-carbon-mat-eme521",
+      "cat": "appliance",
+      "catLabel": "생활·계절가전",
+      "kind": "ad",
+      "name": "나비엔 카본매트 EME521",
+      "brand": "나비엔",
+      "price": 253890,
+      "priceText": "253,890원",
+      "unitPrice": "",
+      "reviews": 0,
+      "fit": "겨울 침대에 까는 나비엔 카본매트 EME521",
+      "pros": "겨울 침대에 까는 나비엔 카본매트 EME521 모델이에요",
+      "con": "단점: 제품명에 싱글·더블 등 사이즈 표기가 없어 침대 크기 확인이 필요함 · 패스: 전기요·전기장판을 찾으면",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=7643294504&itemId=20315987100&vendorItemId=94323544522&traceid=V0-153-ba84a7e375ef01e9&requestid=20270102130517223109418649&token=31850C%7CMIXED&pt=0&slot=8",
+      "img": "img/navien-carbon-mat-eme521.jpg",
+      "imgUrl": "https://altteulmarket.github.io/img/navien-carbon-mat-eme521.jpg",
+      "updatedAt": "2027-01-02",
+      "tags": [
+        "빠른배송",
+        "나비엔",
+        "카본매트",
+        "EME521",
+        "전기매트"
+      ],
+      "band": "high",
+      "search": "나비엔 카본매트 EME521",
+      "meta": "빠른배송 · EME521 · 1/2 기준",
+      "imgAlt": "나비엔 카본매트 EME521",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 현재가 확인",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=7643294504&itemId=20315987100&vendorItemId=94323544522&traceid=V0-153-ba84a7e375ef01e9&requestid=20270102130517223109418649&token=31850C%7CMIXED&pt=0&slot=8",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "1032",
+      "productId": "7643294504",
+      "itemId": "20315987100"
+    },
+    {
+      "id": "winix-tower-edge-air-purifier-43",
+      "cat": "appliance",
+      "catLabel": "생활·계절가전",
+      "kind": "ad",
+      "name": "위닉스 타워 엣지 공기청정기 43㎡",
+      "brand": "위닉스",
+      "price": 171400,
+      "priceText": "171,400원",
+      "unitPrice": "",
+      "reviews": 0,
+      "fit": "43㎡ 공간에 맞춘 위닉스 타워형 공기청정기",
+      "pros": "43㎡ 사용 면적에 맞춘 위닉스 타워 엣지 공기청정기예요",
+      "con": "단점: 옵션별 171,400원·171,450원 가격대가 있고, 43㎡ 기준이라 더 넓은 집엔 부족할 수 있음 · 패스: 넓은 거실용 공기청정기를 찾으면",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=7802134472&itemId=21133263743&vendorItemId=90149292980&traceid=V0-153-741e60eb85dfd873&requestid=20270102130519314298506607&token=31850C%7CMIXED&pt=0&slot=4",
+      "img": "img/winix-tower-edge-air-purifier-43.jpg",
+      "imgUrl": "https://altteulmarket.github.io/img/winix-tower-edge-air-purifier-43.jpg",
+      "updatedAt": "2027-01-02",
+      "tags": [
+        "빠른배송",
+        "위닉스",
+        "공기청정기",
+        "43㎡",
+        "타워 엣지"
+      ],
+      "band": "high",
+      "search": "위닉스 타워 엣지 공기청정기 43㎡",
+      "meta": "빠른배송 · 43㎡ · 옵션 2종 · 1/2 기준",
+      "imgAlt": "위닉스 타워 엣지 공기청정기 43㎡",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 현재가 확인",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=7802134472&itemId=21133263743&vendorItemId=90149292980&traceid=V0-153-741e60eb85dfd873&requestid=20270102130519314298506607&token=31850C%7CMIXED&pt=0&slot=4",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "parents"
+      ],
+      "code": "1033",
+      "productId": "7802134472",
+      "itemId": "21133263743"
+    },
+    {
+      "id": "xiaomi-air-purifier-4-compact-48",
+      "cat": "appliance",
+      "catLabel": "생활·계절가전",
+      "kind": "ad",
+      "name": "샤오미 스마트 공기청정기4 컴팩트 48㎡",
+      "brand": "샤오미",
+      "price": 115990,
+      "priceText": "115,990원",
+      "unitPrice": "",
+      "reviews": 0,
+      "fit": "48㎡ 공간용 샤오미 스마트 공기청정기4 컴팩트",
+      "pros": "48㎡ 사용 면적의 샤오미 스마트 공기청정기 4 컴팩트 모델이에요",
+      "con": "단점: 컴팩트 모델이라 48㎡보다 넓은 공간엔 다른 모델 확인이 필요함 · 패스: 더 넓은 공간용 모델을 찾으면",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=7496025056&itemId=19611759123&vendorItemId=86694699389&traceid=V0-153-9f2ec20d49b209cd&requestid=20270102130521424009236784&token=31850C%7CMIXED&pt=0&slot=1",
+      "img": "img/xiaomi-air-purifier-4-compact-48.jpg",
+      "imgUrl": "https://altteulmarket.github.io/img/xiaomi-air-purifier-4-compact-48.jpg",
+      "updatedAt": "2027-01-02",
+      "tags": [
+        "빠른배송",
+        "샤오미",
+        "공기청정기",
+        "48㎡",
+        "컴팩트"
+      ],
+      "band": "high",
+      "search": "샤오미 스마트 공기청정기4 컴팩트 48㎡",
+      "meta": "빠른배송 · 48㎡ · 1/2 기준",
+      "imgAlt": "샤오미 스마트 공기청정기4 컴팩트 48㎡",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 현재가 확인",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=7496025056&itemId=19611759123&vendorItemId=86694699389&traceid=V0-153-9f2ec20d49b209cd&requestid=20270102130521424009236784&token=31850C%7CMIXED&pt=0&slot=1",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "code": "1034",
+      "productId": "7496025056",
+      "itemId": "19611759123"
+    },
+    {
+      "id": "xiaomi-air-purifier-4-lite-43",
+      "cat": "appliance",
+      "catLabel": "생활·계절가전",
+      "kind": "ad",
+      "name": "샤오미 스마트 공기청정기4 라이트 43㎡",
+      "brand": "샤오미",
+      "price": 158000,
+      "priceText": "158,000원",
+      "unitPrice": "",
+      "reviews": 0,
+      "fit": "43㎡ 공간용 샤오미 스마트 공기청정기4 라이트",
+      "pros": "43㎡ 사용 면적의 샤오미 스마트 공기청정기 4 라이트 모델이에요",
+      "con": "단점: 라이트 모델이라 43㎡ 기준이고 더 넓은 공간엔 상위 모델 확인이 필요함 · 패스: 48㎡ 이상 넓은 공간이면",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=7136722508&itemId=17909012135&vendorItemId=85071713218&traceid=V0-153-dd68e6812c09ee23&requestid=20270102130521424009236784&token=31850C%7CMIXED&pt=0&slot=2",
+      "img": "img/xiaomi-air-purifier-4-lite-43.jpg",
+      "imgUrl": "https://altteulmarket.github.io/img/xiaomi-air-purifier-4-lite-43.jpg",
+      "updatedAt": "2027-01-02",
+      "tags": [
+        "빠른배송",
+        "샤오미",
+        "공기청정기",
+        "43㎡",
+        "라이트"
+      ],
+      "band": "high",
+      "search": "샤오미 스마트 공기청정기4 라이트 43㎡",
+      "meta": "빠른배송 · 43㎡ · 1/2 기준",
+      "imgAlt": "샤오미 스마트 공기청정기4 라이트 43㎡",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 현재가 확인",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=7136722508&itemId=17909012135&vendorItemId=85071713218&traceid=V0-153-dd68e6812c09ee23&requestid=20270102130521424009236784&token=31850C%7CMIXED&pt=0&slot=2",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "space"
+      ],
+      "situations": [
+        "studio",
+        "desk"
+      ],
+      "code": "1035",
+      "productId": "7136722508",
+      "itemId": "17909012135"
+    },
+    {
+      "id": "soonsufood-hongsamjeong-everyday-365-stick",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "순수식품 홍삼정진액 에브리데이 365 스틱",
+      "brand": "순수식품",
+      "price": 27810,
+      "priceText": "27,810원",
+      "unitPrice": "",
+      "reviews": 0,
+      "fit": "매일 한 포씩 챙기는 홍삼정 진액 스틱",
+      "pros": "스틱에 담긴 홍삼정 진액이라 하루 한 포씩 간편하게 챙겨 먹을 수 있어요",
+      "con": "단점: 정관장이 아닌 순수식품 브랜드이고, 옵션별 27,810원·46,880원으로 가격이 다름 · 패스: 정관장 브랜드를 찾으면",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=2359354854&itemId=27367044743&vendorItemId=91744060175&traceid=V0-153-dde6383f7d0b8a51&requestid=20270102130602226194205870&token=31850C%7CGM&pt=0&slot=1",
+      "img": "img/soonsufood-hongsamjeong-everyday-365-stick.jpg",
+      "imgUrl": "https://altteulmarket.github.io/img/soonsufood-hongsamjeong-everyday-365-stick.jpg",
+      "updatedAt": "2027-01-02",
+      "tags": [
+        "빠른배송",
+        "순수식품",
+        "홍삼정진액",
+        "홍삼스틱",
+        "365스틱"
+      ],
+      "band": "mid",
+      "search": "순수식품 홍삼정진액 에브리데이 365 스틱 홍삼 스틱 진액",
+      "meta": "빠른배송 · 옵션 2종 · 1/2 기준",
+      "imgAlt": "순수식품 홍삼정진액 에브리데이 365 스틱",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 현재가 확인",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=2359354854&itemId=27367044743&vendorItemId=91744060175&traceid=V0-153-dde6383f7d0b8a51&requestid=20270102130602226194205870&token=31850C%7CGM&pt=0&slot=1",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "parents",
+        "studio"
+      ],
+      "code": "1036",
+      "productId": "2359354854",
+      "itemId": "27367044743"
+    },
+    {
+      "id": "gaeseongsangin-nokyoung-hongsam-stick-1l-2set",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "개성상인 녹용 홍삼 스틱 + 쇼핑백, 1L, 2세트",
+      "brand": "개성상인",
+      "price": 110400,
+      "priceText": "110,400원",
+      "unitPrice": "100ml당 5,520원 (1L×2세트)",
+      "reviews": 0,
+      "fit": "녹용·홍삼 스틱 1L 두 세트에 쇼핑백까지",
+      "pros": "녹용·홍삼 스틱 1L 2세트에 쇼핑백까지 포함돼 선물하기 좋고, 2L 기준 100ml당 5,520원이에요",
+      "con": "단점: 정관장이 아닌 개성상인 브랜드이고, 1포당 용량은 표기돼 있지 않음 · 패스: 정관장 홍삼 선물세트를 찾으면",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=7634755305&itemId=25100130443&vendorItemId=92103372846&traceid=V0-153-13d7e1196869e76f&clickBeacon=d0981990-0661-11f2-a521-36d895007912%7E3&requestid=20270102130558235194204808&token=31850C%7CMIXED&pt=1&slot=3",
+      "img": "img/gaeseongsangin-nokyoung-hongsam-stick-1l-2set.jpg",
+      "imgUrl": "https://altteulmarket.github.io/img/gaeseongsangin-nokyoung-hongsam-stick-1l-2set.jpg",
+      "updatedAt": "2027-01-02",
+      "tags": [
+        "빠른배송",
+        "개성상인",
+        "녹용홍삼",
+        "홍삼스틱",
+        "선물세트"
+      ],
+      "band": "high",
+      "search": "개성상인 녹용 홍삼 스틱 쇼핑백 1L 2세트",
+      "meta": "빠른배송 · 1L×2세트 · 쇼핑백 포함 · 1/2 기준",
+      "imgAlt": "개성상인 녹용 홍삼 스틱 + 쇼핑백, 1L, 2세트",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 현재가 확인",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=7634755305&itemId=25100130443&vendorItemId=92103372846&traceid=V0-153-13d7e1196869e76f&clickBeacon=d0981990-0661-11f2-a521-36d895007912%7E3&requestid=20270102130558235194204808&token=31850C%7CMIXED&pt=1&slot=3",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "parents",
+        "studio"
+      ],
+      "code": "1037",
+      "productId": "7634755305",
+      "itemId": "25100130443"
     }
   ],
   "info": [

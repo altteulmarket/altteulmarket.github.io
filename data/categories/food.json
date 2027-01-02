@@ -14,9 +14,9 @@
       "무게·보관 — 생수 2L×24개는 약 48kg, 들기·보관 부담 확인.",
       "소비 속도 — 견과 100봉·유산균 200포를 매일 같은 페이스로 먹을 수 있는지."
     ],
-    "count": 115
+    "count": 120
   },
-  "count": 115,
+  "count": 120,
   "order": [
     "water-suksu",
     "rice-hetbahn",
@@ -132,7 +132,12 @@
     "apple-ugly-hwasagwa-3kg-2",
     "ottogi-xo-gyoja-shrimp-redcrab",
     "haepyo-soybean-oil",
-    "gomgom-baked-egg"
+    "gomgom-baked-egg",
+    "tuppul-hanwoo-1plusplus-special-cut-1kg",
+    "tuppul-hanwoo-1plusplus-grilling-12kg",
+    "nh-ansim-hanwoo-1plusplus-grilling-gift",
+    "soonsufood-hongsamjeong-everyday-365-stick",
+    "gaeseongsangin-nokyoung-hongsam-stick-1l-2set"
   ],
   "items": [
     {
@@ -7133,6 +7138,317 @@
       "code": "1006",
       "productId": "1354181605",
       "itemId": "2382768229"
+    },
+    {
+      "id": "tuppul-hanwoo-1plusplus-special-cut-1kg",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "투뿔 1++ 특수부위 한우선물세트 구이용 1kg, 1개",
+      "brand": "투뿔",
+      "price": 93300,
+      "priceText": "93,300원",
+      "unitPrice": "100g당 9,330원 (1kg)",
+      "reviews": 0,
+      "fit": "1++ 등급 특수부위만 담은 구이용 한우 1kg 선물세트",
+      "pros": "1++ 등급 특수부위를 구이용으로 1kg 담아 100g당 9,330원으로 계산돼요",
+      "con": "단점: 빠른배송이 아닌 일반배송이라 받는 날짜를 확인해야 함 · 패스: 빠른배송 한우를 찾으면",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=9030867126&itemId=26489389779&vendorItemId=93471007313&traceid=V0-153-779d68169f005ca0&clickBeacon=a96f3a60-0661-11f2-93cf-77a47b3c6c8f%7E3&requestid=20270102130452586292369572&token=31850C%7CMIXED&pt=1&slot=1",
+      "img": "img/tuppul-hanwoo-1plusplus-special-cut-1kg.jpg",
+      "imgUrl": "https://altteulmarket.github.io/img/tuppul-hanwoo-1plusplus-special-cut-1kg.jpg",
+      "updatedAt": "2027-01-02",
+      "tags": [
+        "한우 1++",
+        "특수부위",
+        "구이용 1kg",
+        "한우선물세트",
+        "명절 선물"
+      ],
+      "band": "high",
+      "search": "투뿔 1++ 특수부위 한우선물세트 구이용 1kg 한우",
+      "meta": "무료배송 · 1kg · 1/2 기준",
+      "imgAlt": "투뿔 1++ 특수부위 한우선물세트 구이용 1kg, 1개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 현재가 확인",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=9030867126&itemId=26489389779&vendorItemId=93471007313&traceid=V0-153-779d68169f005ca0&clickBeacon=a96f3a60-0661-11f2-93cf-77a47b3c6c8f%7E3&requestid=20270102130452586292369572&token=31850C%7CMIXED&pt=1&slot=1",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "parents",
+        "studio"
+      ],
+      "code": "1021",
+      "productId": "9030867126",
+      "itemId": "26489389779"
+    },
+    {
+      "id": "tuppul-hanwoo-1plusplus-grilling-12kg",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "투뿔 한우선물세트 1++ 구이용 1.2kg, 1개",
+      "brand": "투뿔",
+      "price": 99700,
+      "priceText": "99,700원",
+      "unitPrice": "100g당 약 8,308원 (1.2kg)",
+      "reviews": 0,
+      "fit": "1++ 구이용 한우 1.2kg 선물세트",
+      "pros": "1++ 등급 구이용 한우를 1.2kg 담아 100g당 약 8,308원으로 계산돼요",
+      "con": "단점: 빠른배송이 아닌 일반배송이라 받는 날짜를 확인해야 함 · 패스: 빠른배송 한우를 찾으면",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=9285306064&itemId=27494969812&vendorItemId=94460074387&traceid=V0-153-4d024c92e5801c0a&clickBeacon=a96f3a60-0661-11f2-8409-8d09ff71b10f%7E3&requestid=20270102130452586292369572&token=31850C%7CMIXED&pt=1&slot=2",
+      "img": "img/tuppul-hanwoo-1plusplus-grilling-12kg.jpg",
+      "imgUrl": "https://altteulmarket.github.io/img/tuppul-hanwoo-1plusplus-grilling-12kg.jpg",
+      "updatedAt": "2027-01-02",
+      "tags": [
+        "한우 1++",
+        "구이용 1.2kg",
+        "한우선물세트",
+        "명절 선물"
+      ],
+      "band": "high",
+      "search": "투뿔 한우선물세트 1++ 구이용 1.2kg 한우",
+      "meta": "무료배송 · 1.2kg · 1/2 기준",
+      "imgAlt": "투뿔 한우선물세트 1++ 구이용 1.2kg, 1개",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 현재가 확인",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=9285306064&itemId=27494969812&vendorItemId=94460074387&traceid=V0-153-4d024c92e5801c0a&clickBeacon=a96f3a60-0661-11f2-8409-8d09ff71b10f%7E3&requestid=20270102130452586292369572&token=31850C%7CMIXED&pt=1&slot=2",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "parents",
+        "studio"
+      ],
+      "code": "1022",
+      "productId": "9285306064",
+      "itemId": "27494969812"
+    },
+    {
+      "id": "nh-ansim-hanwoo-1plusplus-grilling-gift",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "농협안심한우 1++등급 신선구이 한우 선물 세트 냉장 프리미엄, 1세트",
+      "brand": "농협안심한우",
+      "price": 208900,
+      "priceText": "208,900원",
+      "unitPrice": "",
+      "reviews": 0,
+      "fit": "농협안심한우 1++ 등급 냉장 구이용 선물세트",
+      "pros": "농협안심한우 1++ 등급 신선구이를 냉장 선물세트로 받아요",
+      "con": "단점: 제품명에 중량·구성 표기가 없어 100g당 가격은 확인해야 함 · 패스: 실속 가격대 한우를 찾으면",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=8442625773&itemId=24421295227&vendorItemId=91435685438&traceid=V0-153-1d56e20cb8e1e051&clickBeacon=a96f3a60-0661-11f2-88a9-9d7e59206d63%7E3&requestid=20270102130452586292369572&token=31850C%7CMIXED&pt=1&slot=4",
+      "img": "img/nh-ansim-hanwoo-1plusplus-grilling-gift.jpg",
+      "imgUrl": "https://altteulmarket.github.io/img/nh-ansim-hanwoo-1plusplus-grilling-gift.jpg",
+      "updatedAt": "2027-01-02",
+      "tags": [
+        "농협안심한우",
+        "한우 1++",
+        "냉장 선물세트",
+        "신선구이"
+      ],
+      "band": "high",
+      "search": "농협안심한우 1++등급 신선구이 한우 선물 세트 냉장 프리미엄",
+      "meta": "무료배송 · 1세트 · 1/2 기준",
+      "imgAlt": "농협안심한우 1++등급 신선구이 한우 선물 세트 냉장 프리미엄, 1세트",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 현재가 확인",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=8442625773&itemId=24421295227&vendorItemId=91435685438&traceid=V0-153-1d56e20cb8e1e051&clickBeacon=a96f3a60-0661-11f2-88a9-9d7e59206d63%7E3&requestid=20270102130452586292369572&token=31850C%7CMIXED&pt=1&slot=4",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "parents",
+        "studio"
+      ],
+      "code": "1023",
+      "productId": "8442625773",
+      "itemId": "24421295227"
+    },
+    {
+      "id": "soonsufood-hongsamjeong-everyday-365-stick",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "순수식품 홍삼정진액 에브리데이 365 스틱",
+      "brand": "순수식품",
+      "price": 27810,
+      "priceText": "27,810원",
+      "unitPrice": "",
+      "reviews": 0,
+      "fit": "매일 한 포씩 챙기는 홍삼정 진액 스틱",
+      "pros": "스틱에 담긴 홍삼정 진액이라 하루 한 포씩 간편하게 챙겨 먹을 수 있어요",
+      "con": "단점: 정관장이 아닌 순수식품 브랜드이고, 옵션별 27,810원·46,880원으로 가격이 다름 · 패스: 정관장 브랜드를 찾으면",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=2359354854&itemId=27367044743&vendorItemId=91744060175&traceid=V0-153-dde6383f7d0b8a51&requestid=20270102130602226194205870&token=31850C%7CGM&pt=0&slot=1",
+      "img": "img/soonsufood-hongsamjeong-everyday-365-stick.jpg",
+      "imgUrl": "https://altteulmarket.github.io/img/soonsufood-hongsamjeong-everyday-365-stick.jpg",
+      "updatedAt": "2027-01-02",
+      "tags": [
+        "빠른배송",
+        "순수식품",
+        "홍삼정진액",
+        "홍삼스틱",
+        "365스틱"
+      ],
+      "band": "mid",
+      "search": "순수식품 홍삼정진액 에브리데이 365 스틱 홍삼 스틱 진액",
+      "meta": "빠른배송 · 옵션 2종 · 1/2 기준",
+      "imgAlt": "순수식품 홍삼정진액 에브리데이 365 스틱",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 현재가 확인",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=2359354854&itemId=27367044743&vendorItemId=91744060175&traceid=V0-153-dde6383f7d0b8a51&requestid=20270102130602226194205870&token=31850C%7CGM&pt=0&slot=1",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "parents",
+        "studio"
+      ],
+      "code": "1036",
+      "productId": "2359354854",
+      "itemId": "27367044743"
+    },
+    {
+      "id": "gaeseongsangin-nokyoung-hongsam-stick-1l-2set",
+      "cat": "food",
+      "catLabel": "식품·생수·간편식",
+      "kind": "ad",
+      "name": "개성상인 녹용 홍삼 스틱 + 쇼핑백, 1L, 2세트",
+      "brand": "개성상인",
+      "price": 110400,
+      "priceText": "110,400원",
+      "unitPrice": "100ml당 5,520원 (1L×2세트)",
+      "reviews": 0,
+      "fit": "녹용·홍삼 스틱 1L 두 세트에 쇼핑백까지",
+      "pros": "녹용·홍삼 스틱 1L 2세트에 쇼핑백까지 포함돼 선물하기 좋고, 2L 기준 100ml당 5,520원이에요",
+      "con": "단점: 정관장이 아닌 개성상인 브랜드이고, 1포당 용량은 표기돼 있지 않음 · 패스: 정관장 홍삼 선물세트를 찾으면",
+      "link": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=7634755305&itemId=25100130443&vendorItemId=92103372846&traceid=V0-153-13d7e1196869e76f&clickBeacon=d0981990-0661-11f2-a521-36d895007912%7E3&requestid=20270102130558235194204808&token=31850C%7CMIXED&pt=1&slot=3",
+      "img": "img/gaeseongsangin-nokyoung-hongsam-stick-1l-2set.jpg",
+      "imgUrl": "https://altteulmarket.github.io/img/gaeseongsangin-nokyoung-hongsam-stick-1l-2set.jpg",
+      "updatedAt": "2027-01-02",
+      "tags": [
+        "빠른배송",
+        "개성상인",
+        "녹용홍삼",
+        "홍삼스틱",
+        "선물세트"
+      ],
+      "band": "high",
+      "search": "개성상인 녹용 홍삼 스틱 쇼핑백 1L 2세트",
+      "meta": "빠른배송 · 1L×2세트 · 쇼핑백 포함 · 1/2 기준",
+      "imgAlt": "개성상인 녹용 홍삼 스틱 + 쇼핑백, 1L, 2세트",
+      "badges": [
+        {
+          "class": "ad-tag",
+          "text": "광고"
+        }
+      ],
+      "buttons": [
+        {
+          "class": "btn primary",
+          "text": "쿠팡에서 현재가 확인",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9494671&pageKey=7634755305&itemId=25100130443&vendorItemId=92103372846&traceid=V0-153-13d7e1196869e76f&clickBeacon=d0981990-0661-11f2-a521-36d895007912%7E3&requestid=20270102130558235194204808&token=31850C%7CMIXED&pt=1&slot=3",
+          "rel": "sponsored noopener noreferrer"
+        }
+      ],
+      "tagStyles": [
+        "tag blue",
+        "tag",
+        "tag",
+        "tag",
+        "tag"
+      ],
+      "priceClass": "",
+      "detailPage": false,
+      "passTags": [
+        "consumables"
+      ],
+      "situations": [
+        "parents",
+        "studio"
+      ],
+      "code": "1037",
+      "productId": "7634755305",
+      "itemId": "25100130443"
     }
   ]
 }
