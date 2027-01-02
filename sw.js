@@ -1,7 +1,7 @@
 /* ============================================================================
  * 알뜰마켓 v4.0 Service Worker
  * ----------------------------------------------------------------------------
- * - index.html(화면 이동) · data.js(가격 데이터): Network-first
+ * - index.html(화면 이동) · data.js·data-lite.js(가격 데이터) · data/chunks/*: Network-first
  *     → 온라인일 때는 항상 서버에서 새로 받아 가격이 묻지 않게 한다.
  *     → 오프라인이고 캐시에 남은 사본이 있으면 그것으로, 없으면 offline.html.
  * - img/ 상품 사진: Cache-first
@@ -13,7 +13,7 @@
  * 이전 버전 캐시가 activate 단계에서 자동으로 지워진다.
  * ========================================================================== */
 
-var CACHE_VERSION = 'altteul-v4.0.26';
+var CACHE_VERSION = 'altteul-v4.0.27';
 var CACHE_PREFIX = 'am-';
 var CACHE_SHELL = CACHE_PREFIX + 'shell-' + CACHE_VERSION;   // 오프라인 껍데기·정적 자산
 var CACHE_IMG = CACHE_PREFIX + 'img-' + CACHE_VERSION;       // 상품 사진 (Cache-first)
@@ -169,9 +169,9 @@ self.addEventListener('fetch', function (event) {
 
   var path = url.pathname;
 
-  /* 2) data.js(가격) · index.html 직접 요청 → Network-first */
-  if (/\/data\.js$/i.test(path) || /\/index\.html$/i.test(path) ||
-      path === '/' || /\/$/.test(path)) {
+  /* 2) data.js·data-lite.js(가격) · data/chunks/* · index.html 직접 요청 → Network-first */
+  if (/\/data\.js$/i.test(path) || /\/data-lite\.js$/i.test(path) || /\/data\/chunks\//i.test(path) ||
+      /\/index\.html$/i.test(path) || path === '/' || /\/$/.test(path)) {
     event.respondWith(networkFirst(request, CACHE_RUNTIME));
     return;
   }

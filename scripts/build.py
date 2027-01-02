@@ -304,7 +304,8 @@ def save_manifest(root: Path, manifest: dict) -> None:
 # v26.5 속도: --fast / --assets-only — 내용 해시 지문으로 자산만 바뀐 경우를 자동 감지
 # ---------------------------------------------------------------------------
 FAST_FINGERPRINT_FILES = ("data/products.json", "data/product-codes.json", "data/price-history.json",
-                          "data/catalog-index.json", "index.html", "all/index.html")
+                          "data/catalog-index.json", "index.html", "all/index.html",
+                          "data.js", "data-lite.js")
 
 
 def fast_inputs_fingerprint(root: Path) -> dict:
@@ -5003,6 +5004,143 @@ def count_guide_detail_links(texts) -> int:
 
 V4_INDEX_MARKER = 'name="generator" content="altteulmarket-v40"'
 
+# ---------------------------------------------------------------------------
+# v4.0.27 — 첫 로드 경량 부트스트랩(data-lite.js) · 코드 구간 조각(data/chunks/chunk-NN.js)
+#   · 원본 data.js 는 스키마·경로를 그대로 둔다(쿠팡 Open API 동기화·검증 100% 호환).
+#   · data-lite.js = meta + categories + catGuides + 오늘의 TOP 10 후보 풀(카테고리별 점수 상위 12종).
+#     홈 첫 화면은 이 작은 파일로 즉시 그리고, 전체 카탈로그 data.js 는 첫 화면 뒤 비동기로 받는다.
+#   · data/chunks/chunk-NN.js = 코드 100종 구간별 상세 조각 → ?code= 착지 모달이 필요한 조각만 먼저 받는다.
+#   · 두 파생 파일은 매 빌드마다 data.js 에서 다시 만든다 → 가격 동기화 뒤 build.py 가 돌면 항상 최신.
+# ---------------------------------------------------------------------------
+HOME_DATA_JS_PATH = "data.js"
+HOME_LITE_JS_PATH = "data-lite.js"
+HOME_CHUNK_DIR = "data/chunks"
+HOME_CHUNK_SPAN = 100
+HOME_LITE_POOL_PER_CAT = 12
+HOME_TOP10_EXCLUDE_FALLBACK = ("001", "002", "009", "013", "024", "085", "086", "089", "090", "136", "319", "713")
+
+
+def load_home_data(root: Path) -> dict:
+    """data.js(`window.SAENGPILPUM_DATA = {...};`) 원문을 읽기만 한다 — 쓰지 않는다(쿠팡 동기화 소유)."""
+    path = root / HOME_DATA_JS_PATH
+    if not path.is_file():
+        return {}
+    text = path.read_text(encoding="utf-8")
+    prefix = "window.SAENGPILPUM_DATA = "
+    if not text.startswith(prefix):
+        return {}
+    body = text[len(prefix):].strip()
+    if body.endswith(";"):
+        body = body[:-1]
+    try:
+        obj = json.loads(body)
+    except json.JSONDecodeError:
+        return {}
+    return obj if isinstance(obj, dict) else {}
+
+
+def _home_lite_unit_is_unit(unit) -> bool:
+    """홈 JS topScore 의 `unitLine(p)` 참/거짓과 같은 조건(단위가격 '당' 표기 · 전기세 제외)."""
+    s = str(unit or "")
+    if "전기세" in s:
+        return False
+    return "당" in s
+
+
+def home_lite_top_score(p: dict) -> float:
+    """홈 JS topScore(p) 와 같은 식 — 첫 화면 TOP 10 후보 풀을 전체 data.js 와 똑같이 고르기 위한 것."""
+    rev = p.get("reviews")
+    if not isinstance(rev, (int, float)) or isinstance(rev, bool) or rev < 0:
+        rev = 0
+    sc = math.log(rev + 1) * 10.0
+    if p.get("rocket"):
+        sc += 8
+    if _home_lite_unit_is_unit(p.get("unit")):
+        sc += 6
+    if p.get("fit"):
+        sc += 4
+    meta = p.get("meta")
+    if isinstance(meta, str) and len(meta.split(" · ")) >= 4:
+        sc += 3
+    if p.get("con"):
+        sc += 2
+    price = p.get("price")
+    if isinstance(price, (int, float)) and not isinstance(price, bool) and 10000 <= price <= 80000:
+        sc += 2
+    return sc
+
+
+def home_lite_pool(data: dict) -> list[dict]:
+    """홈 buildTopPool 과 같은 후보: 카테고리별 점수 상위 12종(실사진·판매중·제외코드 제외)."""
+    meta = data.get("meta") or {}
+    ph = {str(c) for c in (meta.get("placeholderCodes") or [])}
+    ex_list = meta.get("top10ExcludeCodes")
+    if not isinstance(ex_list, list) or not ex_list:
+        ex_list = list(HOME_TOP10_EXCLUDE_FALLBACK)
+    ex = {str(c) for c in ex_list}
+    by_cat: dict[str, list[dict]] = {}
+    for p in data.get("products") or []:
+        if not isinstance(p, dict):
+            continue
+        if p.get("soldout") or p.get("ph"):
+            continue
+        img = str(p.get("img") or "")
+        if not img or "placeholder" in img:
+            continue
+        code = str(p.get("code") or "")
+        if not code or code in ph or code in ex:
+            continue
+        by_cat.setdefault(str(p.get("cat") or ""), []).append(p)
+    picked_codes: set[str] = set()
+    for arr in by_cat.values():
+        arr.sort(key=lambda q: (-home_lite_top_score(q), str(q.get("code") or "")))
+        for q in arr[:HOME_LITE_POOL_PER_CAT]:
+            picked_codes.add(str(q.get("code")))
+    return [p for p in (data.get("products") or []) if isinstance(p, dict) and str(p.get("code") or "") in picked_codes]
+
+
+def home_lite_updates(root: Path) -> tuple[dict[Path, str], list[Path]]:
+    """data-lite.js(첫 화면용 부트스트랩) · data/chunks/chunk-NN.js(코드 100종 구간 조각)를 data.js 에서 파생한다."""
+    data = load_home_data(root)
+    if not data or not isinstance(data.get("products"), list) or not data["products"]:
+        return {}, []
+    meta = data.get("meta") or {}
+    lite = {
+        "meta": meta,
+        "categories": data.get("categories") or [],
+        "catGuides": data.get("catGuides") or {},
+        "products": home_lite_pool(data),
+    }
+    updates: dict[Path, str] = {
+        root / HOME_LITE_JS_PATH: "window.SAENGPILPUM_LITE = "
+        + json.dumps(lite, ensure_ascii=False, separators=(",", ":")) + ";\n",
+    }
+    chunks: dict[int, list[dict]] = {}
+    for p in data["products"]:
+        if not isinstance(p, dict):
+            continue
+        try:
+            n = int(str(p.get("code") or ""))
+        except ValueError:
+            continue
+        if n < 1:
+            continue
+        chunks.setdefault((n - 1) // HOME_CHUNK_SPAN + 1, []).append(p)
+    for k in sorted(chunks):
+        key = f"{k:02d}"
+        updates[root / HOME_CHUNK_DIR / f"chunk-{key}.js"] = (
+            "window.SAENGPILPUM_CHUNKS = window.SAENGPILPUM_CHUNKS || {};\n"
+            f'window.SAENGPILPUM_CHUNKS["{key}"] = '
+            + json.dumps(chunks[k], ensure_ascii=False, separators=(",", ":")) + ";\n"
+        )
+    chunk_dir = root / HOME_CHUNK_DIR
+    stale: list[Path] = []
+    if chunk_dir.is_dir():
+        for f in sorted(chunk_dir.glob("chunk-*.js")):
+            if f not in updates:
+                stale.append(f)
+    return updates, stale
+
 
 def is_v4_index(html_text: str) -> bool:
     """v4.0 알뜰마켓 홈(정적 앱)인지 판별.
@@ -5106,6 +5244,23 @@ def build(root: Path = ROOT, check: bool = False) -> int:
         changed.append(str(f.relative_to(root)))
         if not check:
             f.write_text(new, encoding="utf-8")
+
+    # v4.0.27: 홈 첫 로드 경량 부트스트랩(data-lite.js) · 코드 구간 조각(data/chunks/chunk-NN.js) — data.js 에서 파생(멱등)
+    lite_updates, stale_chunks = home_lite_updates(root)
+    for f, new in lite_updates.items():
+        old = f.read_text(encoding="utf-8") if f.is_file() else None
+        if old != new:
+            changed.append(str(f.relative_to(root)))
+            if not check:
+                f.parent.mkdir(parents=True, exist_ok=True)
+                f.write_text(new, encoding="utf-8")
+    for f in stale_chunks:
+        changed.append(str(f.relative_to(root)) + " (stale)")
+        if not check:
+            try:
+                f.unlink()
+            except OSError:
+                pass
 
     counts = compute_counts(data)
     detail = detail_ids(root, data)
@@ -5287,6 +5442,21 @@ def build_incremental(root: Path = ROOT, full: bool = False) -> int:
     for f, new in compute_aff_track_updates(root).items():
         changed.append(str(f.relative_to(root)))
         f.write_text(new, encoding="utf-8")
+
+    # v4.0.27: 홈 첫 로드 경량 부트스트랩(data-lite.js) · 코드 구간 조각(data/chunks/chunk-NN.js) — data.js 에서 파생(멱등)
+    lite_updates, stale_chunks = home_lite_updates(root)
+    for f, new in lite_updates.items():
+        old = f.read_text(encoding="utf-8") if f.is_file() else None
+        if old != new:
+            changed.append(str(f.relative_to(root)))
+            f.parent.mkdir(parents=True, exist_ok=True)
+            f.write_text(new, encoding="utf-8")
+    for f in stale_chunks:
+        changed.append(str(f.relative_to(root)) + " (stale)")
+        try:
+            f.unlink()
+        except OSError:
+            pass
 
     save_manifest(root, {
         "version": MANIFEST_VERSION,
