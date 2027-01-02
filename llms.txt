@@ -67,6 +67,25 @@
 - [10만 원 안팎 데스크테리어·재택근무 세팅: 모니터암·스크린바·마우스·장패드 조합](https://altteulmarket.github.io/?guide=desk-setup-under-100k) — 작성 2026-12-23 · 11분
 - [자취·원룸 가성비 필수템 8종 — 방별로 고르고 총액으로 확인](https://altteulmarket.github.io/?guide=studio-essentials) — 작성 2026-12-23 · 5분
 
+### 꿀팁노트 개별 정적 페이지 직링크 (16편)
+
+- [핫팩 4종 비교: 포켓형·붙이는·발난로, 개당 163~439원](https://altteulmarket.github.io/guide/hotpack.html)
+- [두루마리 휴지 4종 비교: 10m당 단가로 길이를 비교하세요](https://altteulmarket.github.io/guide/toilet-paper.html)
+- [키친타올 4종 비교: 1m당 19~81원, 겹수·총 롤 수 보기](https://altteulmarket.github.io/guide/kitchen-towel.html)
+- [섬유유연제 4종 비교: 100ml당 127~1,027원, 실내건조·리필 구분](https://altteulmarket.github.io/guide/fabric-softener.html)
+- [주방세제 4종 비교: 100ml당 148~229원, 리필·용기 구분](https://altteulmarket.github.io/guide/dish-soap.html)
+- [무선청소기 7종 비교: 최대모드 7~15분, 최소모드 29~80분](https://altteulmarket.github.io/guide/kca-wireless-vacuum.html)
+- [캡슐형 세탁세제 8종: 1회 세탁비 157원~950원, 최대 6배 차이](https://altteulmarket.github.io/guide/kca-capsule-detergent.html)
+- [탄소전기매트 10종: 최대 표면 39~64℃, 발열속도 12~49분 차이](https://altteulmarket.github.io/guide/kca-carbon-mat.html)
+- [제습기 9종: 1일 제습량 12.2~21.1ℓ, 표시와 실측 차이부터 확인](https://altteulmarket.github.io/guide/kca-dehumidifier.html)
+- [공기청정기 호환필터 20종: 정품의 30~56%, 성능 기준 충족은 4종·8종](https://altteulmarket.github.io/guide/kca-airpurifier-filter.html)
+- [원룸·자취 소형 청소기 비교: 유선 MC607B vs 무선 WL05 vs 미홀 M22](https://altteulmarket.github.io/guide/vacuum-comparison.html)
+- [겨울 난방·보온 가전 전기세 비교: 전기요·전기방석 vs 히터 (총 6종)](https://altteulmarket.github.io/guide/winter-heating-cost.html)
+- [2027 설날 효도·실용 선물 가성비 비교: 3만 원 이하부터 5만 원 이상까지 10종](https://altteulmarket.github.io/guide/seollal-gifts-2027.html)
+- [자취·원룸 소형 주방가전 비교: 에어프라이어·전자레인지·밥솥·초퍼·토스터기·저울 6종](https://altteulmarket.github.io/guide/kitchen-appliances.html)
+- [10만 원 안팎 데스크테리어·재택근무 세팅: 모니터암·스크린바·마우스·장패드 조합](https://altteulmarket.github.io/guide/desk-setup-under-100k.html)
+- [자취·원룸 가성비 필수템 8종 — 방별로 고르고 총액으로 확인](https://altteulmarket.github.io/guide/studio-essentials.html)
+
 ## 추천 비교 (63쌍)
 
 - [화장지 비교: 크리넥스 화장지 vs 코디 화장지](https://altteulmarket.github.io/?tab=compare&pair=113-290) — 결론: 리뷰 좋은 건 A · 가성비·가격 좋은 건 B

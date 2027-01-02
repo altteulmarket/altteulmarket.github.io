@@ -1144,8 +1144,8 @@ def check_site(rep: Report, data: dict):
     for _gone in ('jjs0114-pick.tistory.com', '구글 블로거', '티스토리', 'href="https://jjs0114-pick.blogspot.com/"'):
         if _gone in index_text:
             rep.err(f"footer_copy: paused blog channel still linked in index.html: {_gone}")
-    for _need in ('유튜브 · 스레드', 'href="https://www.threads.com/@harupick_note"',
-                  'href="https://www.youtube.com/@harupick_note"'):
+    for _need in ('유튜브 · 스레드', 'href="https://www.threads.com/@altteulmarket_note"',
+                  'href="https://www.youtube.com/@altteulmarket"'):
         if _need not in index_text:
             rep.err(f"footer_copy: v26.13 channel copy/link missing in index.html: {_need}")
     rep.ok("footer_copy: 공개 페이지 '익명 운영' 0 · 구버전 '리틀리 · 유튜브·블로그' 0 · 구 채널 문구 '리틀리 · 유튜브 쇼츠 · 스레드' 0 · '유튜브 · 블로그' 0 · 신 채널 문구 '유튜브 · 스레드' + Threads/YouTube 링크 · 중단 블로그 링크 0 · copyright '© 2027 알뜰마켓' (index/all/drops/p/guide/vs/en/zh)")
@@ -4206,7 +4206,7 @@ def check_v2613(rep: Report, data: dict):
         rep.err(f"v2613_sitemap: parse error: {e}")
 
     # 5) Threads 링크 · '유튜브 · 스레드'
-    if 'href="https://www.threads.com/@harupick_note"' not in idx:
+    if 'href="https://www.threads.com/@altteulmarket_note"' not in idx:
         rep.err("v2613_threads: Threads link missing in index.html")
     rep.ok("v26.13: #136 40만원대·12/27 401,630 기록 · GA4 affiliate_click 143장(검색 착지 search_landing·제안 검색 search) · "
            "/vs/ 404 0·65쌍·'맞대결 N / 65'·JSON-LD 65 · sitemap 149 · Threads 링크·'유튜브 · 스레드'")

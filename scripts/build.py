@@ -3764,6 +3764,65 @@ def compute_extra_page_updates(data: dict, root: Path) -> dict[Path, str]:
     return updates
 
 
+# v4.0.29: 해외 버전(/en/·/zh/) '갱신일' 표기를 data/products.json 의 updatedAt(최신 확인일)으로
+#   매 빌드마다 동기화한다(멱등). 앵커된 '갱신일 자리'만 치환하므로 상품별 확인일(Dec 26/27),
+#   AliExpress 가격 기준일(Dec 23)·환율 값(₩1,340 / ₩190)·과거 날짜 주석은 그대로 둔다.
+_EN_MONTHS = ("Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec")
+
+
+def i18n_date_tokens(iso: str) -> dict[str, str]:
+    """updatedAt(YYYY-MM-DD) → ISO·점 표기·영어 표기."""
+    m = re.match(r"^(\d{4})-(\d{2})-(\d{2})$", iso or "")
+    if not m:
+        raise BuildError(f"i18n date sync: invalid updatedAt: {iso!r}")
+    y, mo, d = int(m.group(1)), int(m.group(2)), int(m.group(3))
+    if not (1 <= mo <= 12 and 1 <= d <= 31):
+        raise BuildError(f"i18n date sync: invalid updatedAt: {iso!r}")
+    return {"iso": iso, "dot": f"{y:04d}.{mo:02d}.{d:02d}", "en": f"{_EN_MONTHS[mo - 1]} {d}, {y}"}
+
+
+def apply_i18n_date_sync(src: str, lang: str, tok: dict[str, str]) -> str:
+    """언어별 '갱신일 자리'만 정확히 치환한다(멱등 · 다른 날짜 문맥 보존)."""
+    if lang == "en":
+        rules = (
+            (r"(?<=Updated )[A-Z][a-z]{2} \d{1,2}, \d{4}", tok["en"]),
+            (r"(?<=≈ \$1 \()[A-Z][a-z]{2} \d{1,2}, \d{4}(?=\))", tok["en"]),
+            (r"(?<=\(Updated )\d{4}-\d{2}-\d{2}(?= · Altteul Market)", tok["iso"]),
+            (r"(?<=· updated )\d{4}-\d{2}-\d{2}(?=</span>)", tok["iso"]),
+            (r'(?<=<span class="hero-kicker">)\d{4}\.\d{2}\.\d{2}(?=</span>)', tok["dot"]),
+        )
+    elif lang == "zh":
+        rules = (
+            (r"(?<=更新于 )\d{4}-\d{2}-\d{2}", tok["iso"]),
+            (r"(?<=¥1 ≈ ₩190 换算（)\d{4}-\d{2}-\d{2}(?=）)", tok["iso"]),
+            (r'(?<=<span class="hero-kicker">)\d{4}\.\d{2}\.\d{2}(?=</span>)', tok["dot"]),
+        )
+    else:
+        raise BuildError(f"i18n date sync: unsupported lang {lang!r}")
+    out = src
+    for pat, repl in rules:
+        out = re.sub(pat, lambda _m, r=repl: r, out)
+    return out
+
+
+def compute_i18n_date_updates(data: dict, root: Path) -> dict[Path, str]:
+    """v4.0.29: /en/index.html·/zh/index.html 갱신일을 products.json updatedAt 으로 동기화(멱등)."""
+    iso = str(data.get("updatedAt") or "").strip()[:10]
+    if not re.match(r"^\d{4}-\d{2}-\d{2}$", iso):
+        return {}
+    tok = i18n_date_tokens(iso)
+    updates: dict[Path, str] = {}
+    for lang, rel in (("en", "en/index.html"), ("zh", "zh/index.html")):
+        f = root / rel
+        if not f.is_file():
+            continue
+        src = f.read_text(encoding="utf-8")
+        new = apply_i18n_date_sync(src, lang, tok)
+        if new != src:
+            updates[f] = new
+    return updates
+
+
 def render_index(html: str, data: dict, root: Path, shelf_cache: dict | None = None, jsonld: str | None = None,
                  bundle: dict | None = None) -> str:
     counts = compute_counts(data)
@@ -5239,6 +5298,12 @@ def build(root: Path = ROOT, check: bool = False) -> int:
         if not check:
             f.write_text(new, encoding="utf-8")
 
+    # v4.0.29: /en/·/zh/ 갱신일 표기 → products.json updatedAt 동기화(멱등 · GA4 주입보다 먼저)
+    for f, new in compute_i18n_date_updates(data, root).items():
+        changed.append(str(f.relative_to(root)))
+        if not check:
+            f.write_text(new, encoding="utf-8")
+
     # v26.13: GA4 affiliate_click 위임 스니펫 — 앞선 갱신이 끝난 파일을 다시 읽어 /p/·/vs/·/guide/·en·zh 138장에 주입(멱등)
     for f, new in compute_aff_track_updates(root).items():
         changed.append(str(f.relative_to(root)))
@@ -5435,6 +5500,11 @@ def build_incremental(root: Path = ROOT, full: bool = False) -> int:
 
     # v26.15: /drops/ 오늘 내린 상품 + /vs/ 오늘의 맞대결 카드 — price-history·hero_pool 최신값으로 동기화(멱등)
     for f, new in list(compute_drops_page_updates(data, root).items()) + list(compute_vs_index_updates(data, root).items()):
+        changed.append(str(f.relative_to(root)))
+        f.write_text(new, encoding="utf-8")
+
+    # v4.0.29: /en/·/zh/ 갱신일 표기 → products.json updatedAt 동기화(멱등 · GA4 주입보다 먼저)
+    for f, new in compute_i18n_date_updates(data, root).items():
         changed.append(str(f.relative_to(root)))
         f.write_text(new, encoding="utf-8")
 
