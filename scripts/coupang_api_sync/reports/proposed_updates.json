@@ -1,10 +1,10 @@
 {
   "version": 1,
   "updatedAt": "2027-01-02",
-  "count": 476,
+  "count": 477,
   "readyCount": 0,
   "heldCount": 105,
-  "appliedCount": 371,
+  "appliedCount": 372,
   "proposals": [
     {
       "code": "001",
@@ -91,15 +91,15 @@
       "id": "dehumidifier-duplex",
       "name": "듀플렉스 제습기 11L, D11",
       "status": "applied",
-      "change_type": "price_down",
+      "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2027-01-01",
+      "first_observed_date": "2027-01-02",
       "confirmed_date": "2027-01-02",
       "product_id": "8104066792",
       "match_method": "product_id",
       "current": {
-        "price": 148000,
-        "date": "2027-01-01",
+        "price": 143320,
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 2212
@@ -119,11 +119,11 @@
         "productId": "8104066792",
         "productName": "듀플렉스 제습기 11L"
       },
-      "price_diff": -4680,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-02T01:51:34+09:00",
+      "applied_at": "2027-01-02T17:47:15+09:00",
       "applied_date": "2027-01-02"
     },
     {
@@ -211,16 +211,16 @@
       "id": "heater-seh",
       "name": "신일 전기 석영관 히터 SEH-W800S 화이트",
       "status": "applied",
-      "change_type": "price_down",
+      "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2027-01-01",
+      "first_observed_date": "2027-01-02",
       "confirmed_date": "2027-01-02",
       "product_id": "7790267623",
       "match_method": "product_id",
       "current": {
-        "price": 19900,
-        "date": "2026-12-26",
-        "rocket": 0,
+        "price": 19460,
+        "date": "2027-01-02",
+        "rocket": 1,
         "soldout": 0,
         "reviews": 10597
       },
@@ -237,13 +237,13 @@
         "soldout": null,
         "reviews": null,
         "productId": "7790267623",
-        "productName": "신일 전기 석영관 히터, SEH-W800S, 화이트"
+        "productName": "신일 전기 석영관 히터"
       },
-      "price_diff": -440,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-02T01:51:34+09:00",
+      "applied_at": "2027-01-02T17:47:15+09:00",
       "applied_date": "2027-01-02"
     },
     {
@@ -253,37 +253,37 @@
       "status": "applied",
       "change_type": "price_down",
       "verified": 2,
-      "first_observed_date": "2027-01-01",
+      "first_observed_date": "2027-01-02",
       "confirmed_date": "2027-01-02",
       "product_id": "6774858421",
       "match_method": "product_id",
       "current": {
-        "price": 37740,
-        "date": "2027-01-01",
-        "rocket": 1,
-        "soldout": 0,
-        "reviews": 2322
-      },
-      "proposed": {
         "price": 37720,
         "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 2322
       },
+      "proposed": {
+        "price": 37710,
+        "date": "2027-01-02",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 2322
+      },
       "observation": {
-        "price": 37720,
+        "price": 37710,
         "rocket": true,
         "soldout": null,
         "reviews": null,
         "productId": "6774858421",
-        "productName": "에어보나 판넬식 접이식 파티션 히터, AB-992PH, 혼합색상"
+        "productName": "에어보나 판넬식 접이식 파티션 히터"
       },
-      "price_diff": -20,
+      "price_diff": -10,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-02T01:51:34+09:00",
+      "applied_at": "2027-01-02T17:47:15+09:00",
       "applied_date": "2027-01-02"
     },
     {
@@ -14933,13 +14933,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2027-01-01",
+      "first_observed_date": "2027-01-02",
       "confirmed_date": "2027-01-02",
       "product_id": "42151113",
       "match_method": "product_id",
       "current": {
         "price": 44800,
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 1186
@@ -14963,7 +14963,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-02T01:51:34+09:00",
+      "applied_at": "2027-01-02T17:47:15+09:00",
       "applied_date": "2027-01-02"
     },
     {
@@ -15091,10 +15091,10 @@
       "id": "cuttingboard-komex-color-green",
       "name": "코멕스 업소용 컬러 위생도마, 녹색, 1개",
       "status": "applied",
-      "change_type": "unchanged",
+      "change_type": "price_up",
       "verified": 2,
-      "first_observed_date": "2027-01-01",
-      "confirmed_date": "2027-01-01",
+      "first_observed_date": "2027-01-02",
+      "confirmed_date": "2027-01-02",
       "product_id": "8816496194",
       "match_method": "product_id",
       "current": {
@@ -15105,26 +15105,26 @@
         "reviews": 8789
       },
       "proposed": {
-        "price": 12440,
-        "date": "2027-01-01",
+        "price": 17000,
+        "date": "2027-01-02",
         "rocket": 0,
         "soldout": 0,
         "reviews": 8789
       },
       "observation": {
-        "price": 12440,
+        "price": 17000,
         "rocket": false,
         "soldout": null,
         "reviews": null,
         "productId": "8816496194",
         "productName": "코멕스 업소용 컬러 위생도마"
       },
-      "price_diff": 0,
+      "price_diff": 4560,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T17:57:30+09:00",
-      "applied_date": "2027-01-01"
+      "applied_at": "2027-01-02T17:47:15+09:00",
+      "applied_date": "2027-01-02"
     },
     {
       "code": "673",
@@ -15211,10 +15211,10 @@
       "id": "pot-cookin-wood-ceramic-20",
       "name": "쿠킨 인덕션 우드 세라믹 편수 냄비, 20cm, 그린, 1개",
       "status": "applied",
-      "change_type": "unchanged",
+      "change_type": "price_down",
       "verified": 2,
-      "first_observed_date": "2027-01-01",
-      "confirmed_date": "2027-01-01",
+      "first_observed_date": "2027-01-02",
+      "confirmed_date": "2027-01-02",
       "product_id": "6847585107",
       "match_method": "product_id",
       "current": {
@@ -15225,26 +15225,26 @@
         "reviews": 1996
       },
       "proposed": {
-        "price": 17900,
-        "date": "2027-01-01",
+        "price": 15900,
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 1996
       },
       "observation": {
-        "price": 17900,
+        "price": 15900,
         "rocket": true,
         "soldout": null,
         "reviews": null,
         "productId": "6847585107",
         "productName": "쿠킨 인덕션 우드 세라믹 편수 냄비"
       },
-      "price_diff": 0,
+      "price_diff": -2000,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T17:57:30+09:00",
-      "applied_date": "2027-01-01"
+      "applied_at": "2027-01-02T17:47:15+09:00",
+      "applied_date": "2027-01-02"
     },
     {
       "code": "680",
@@ -15453,13 +15453,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2027-01-01",
+      "first_observed_date": "2027-01-02",
       "confirmed_date": "2027-01-02",
       "product_id": "6713579162",
       "match_method": "product_id",
       "current": {
         "price": 19250,
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 3084
@@ -15483,7 +15483,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-02T01:51:34+09:00",
+      "applied_at": "2027-01-02T17:47:15+09:00",
       "applied_date": "2027-01-02"
     },
     {
@@ -15493,13 +15493,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2027-01-01",
+      "first_observed_date": "2027-01-02",
       "confirmed_date": "2027-01-02",
       "product_id": "5065431750",
       "match_method": "product_id",
       "current": {
         "price": 27620,
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 2454
@@ -15523,7 +15523,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-02T01:51:34+09:00",
+      "applied_at": "2027-01-02T17:47:15+09:00",
       "applied_date": "2027-01-02"
     },
     {
@@ -15973,13 +15973,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2027-01-01",
+      "first_observed_date": "2027-01-02",
       "confirmed_date": "2027-01-02",
       "product_id": "8405025558",
       "match_method": "product_id",
       "current": {
         "price": 19800,
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 3442
@@ -16003,7 +16003,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-02T01:51:34+09:00",
+      "applied_at": "2027-01-02T17:47:15+09:00",
       "applied_date": "2027-01-02"
     },
     {
@@ -16053,13 +16053,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2027-01-01",
+      "first_observed_date": "2027-01-02",
       "confirmed_date": "2027-01-02",
       "product_id": "7970107901",
       "match_method": "product_id",
       "current": {
         "price": 20310,
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 2570
@@ -16083,7 +16083,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-02T01:51:34+09:00",
+      "applied_at": "2027-01-02T17:47:15+09:00",
       "applied_date": "2027-01-02"
     },
     {
@@ -16173,13 +16173,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2027-01-01",
+      "first_observed_date": "2027-01-02",
       "confirmed_date": "2027-01-02",
       "product_id": "196821795",
       "match_method": "product_id",
       "current": {
         "price": 26400,
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 1700
@@ -16203,7 +16203,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-02T01:51:34+09:00",
+      "applied_at": "2027-01-02T17:47:15+09:00",
       "applied_date": "2027-01-02"
     },
     {
@@ -16331,39 +16331,39 @@
       "id": "oven-mydear-conventional-35l",
       "name": "마이디어 컨벤셔널 오븐 35L 고객직접설치, PT3540(LA)",
       "status": "applied",
-      "change_type": "price_up",
+      "change_type": "price_down",
       "verified": 2,
-      "first_observed_date": "2027-01-01",
+      "first_observed_date": "2027-01-02",
       "confirmed_date": "2027-01-02",
       "product_id": "6511908960",
       "match_method": "product_id",
       "current": {
-        "price": 61110,
-        "date": "2027-01-01",
-        "rocket": 1,
-        "soldout": 0,
-        "reviews": 4304
-      },
-      "proposed": {
         "price": 67900,
         "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 4304
       },
+      "proposed": {
+        "price": 61110,
+        "date": "2027-01-02",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 4304
+      },
       "observation": {
-        "price": 67900,
+        "price": 61110,
         "rocket": true,
         "soldout": null,
         "reviews": null,
         "productId": "6511908960",
         "productName": "마이디어 컨벤셔널 오븐 35L 고객직접설치"
       },
-      "price_diff": 6790,
+      "price_diff": -6790,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-02T01:51:34+09:00",
+      "applied_at": "2027-01-02T17:47:15+09:00",
       "applied_date": "2027-01-02"
     },
     {
@@ -16373,13 +16373,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2027-01-01",
+      "first_observed_date": "2027-01-02",
       "confirmed_date": "2027-01-02",
       "product_id": "6136644207",
       "match_method": "product_id",
       "current": {
         "price": 104940,
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 3480
@@ -16403,7 +16403,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-02T01:51:34+09:00",
+      "applied_at": "2027-01-02T17:47:15+09:00",
       "applied_date": "2027-01-02"
     },
     {
@@ -16573,13 +16573,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2027-01-01",
+      "first_observed_date": "2027-01-02",
       "confirmed_date": "2027-01-02",
       "product_id": "7972093411",
       "match_method": "product_id",
       "current": {
         "price": 9110,
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 3136
@@ -16603,7 +16603,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-02T01:51:34+09:00",
+      "applied_at": "2027-01-02T17:47:15+09:00",
       "applied_date": "2027-01-02"
     },
     {
@@ -16684,6 +16684,46 @@
       "reason_code": null,
       "applied": true,
       "applied_at": "2027-01-02T11:49:51+09:00",
+      "applied_date": "2027-01-02"
+    },
+    {
+      "code": "846",
+      "id": "basket-isopum-damda-foldable-pink",
+      "name": "이소품 담다 접이식 바스켓, 핑크, 1개",
+      "status": "applied",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2027-01-02",
+      "confirmed_date": "2027-01-02",
+      "product_id": "1310053378",
+      "match_method": "product_id",
+      "current": {
+        "price": 16300,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 1713
+      },
+      "proposed": {
+        "price": 10940,
+        "date": "2027-01-02",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 1713
+      },
+      "observation": {
+        "price": 10940,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "1310053378",
+        "productName": "이소품 담다 접이식 바스켓"
+      },
+      "price_diff": -5360,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2027-01-02T17:47:15+09:00",
       "applied_date": "2027-01-02"
     },
     {
@@ -16893,13 +16933,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2027-01-01",
+      "first_observed_date": "2027-01-02",
       "confirmed_date": "2027-01-02",
       "product_id": "7077720988",
       "match_method": "product_id",
       "current": {
         "price": 23900,
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 6199
@@ -16917,13 +16957,13 @@
         "soldout": null,
         "reviews": null,
         "productId": "7077720988",
-        "productName": "아망떼 뉴데이즈 먼지없는 무소음 침대패드, 화이트"
+        "productName": "아망떼 뉴데이즈 먼지없는 무소음 침대패드"
       },
       "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-02T01:51:34+09:00",
+      "applied_at": "2027-01-02T17:47:15+09:00",
       "applied_date": "2027-01-02"
     },
     {
@@ -17133,13 +17173,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2027-01-01",
+      "first_observed_date": "2027-01-02",
       "confirmed_date": "2027-01-02",
       "product_id": "1414547072",
       "match_method": "product_id",
       "current": {
         "price": 21740,
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 1672
@@ -17163,7 +17203,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-02T01:51:34+09:00",
+      "applied_at": "2027-01-02T17:47:15+09:00",
       "applied_date": "2027-01-02"
     },
     {
@@ -17213,13 +17253,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2027-01-01",
+      "first_observed_date": "2027-01-02",
       "confirmed_date": "2027-01-02",
       "product_id": "25860539",
       "match_method": "product_id",
       "current": {
         "price": 25120,
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 12171
@@ -17243,7 +17283,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-02T01:51:34+09:00",
+      "applied_at": "2027-01-02T17:47:15+09:00",
       "applied_date": "2027-01-02"
     },
     {
@@ -17291,22 +17331,22 @@
       "id": "insole-northbike-memoryfoam-2pair",
       "name": "노스바이크 메모리폼 깔창 NCSI-001 2족",
       "status": "applied",
-      "change_type": "price_up",
+      "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2027-01-01",
-      "confirmed_date": "2027-01-01",
+      "first_observed_date": "2027-01-02",
+      "confirmed_date": "2027-01-02",
       "product_id": "335175250",
       "match_method": "product_id",
       "current": {
-        "price": 8580,
-        "date": "2026-12-25",
+        "price": 10090,
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 13368
       },
       "proposed": {
         "price": 10090,
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 13368
@@ -17319,12 +17359,12 @@
         "productId": "335175250",
         "productName": "노스바이크 메모리폼 깔창 NCSI-001 2족"
       },
-      "price_diff": 1510,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T09:45:33+09:00",
-      "applied_date": "2027-01-01"
+      "applied_at": "2027-01-02T17:47:15+09:00",
+      "applied_date": "2027-01-02"
     },
     {
       "code": "886",

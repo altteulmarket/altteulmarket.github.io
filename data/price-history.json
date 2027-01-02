@@ -4,7 +4,7 @@
   "currency": "KRW",
   "site": "https://altteulmarket.github.io",
   "source": "index.html",
-  "updatedAt": "2027-01-02T15:42:19+09:00",
+  "updatedAt": "2027-01-02T17:47:15+09:00",
   "dates": [
     "2026-12-23",
     "2026-12-24",
@@ -6809,7 +6809,7 @@
         "reviews": 10597
       },
       "heater-ab992ph": {
-        "price": 37720,
+        "price": 37710,
         "reviews": 2322
       },
       "doorlock-evernet-en250n": {
@@ -6841,7 +6841,7 @@
         "reviews": 1700
       },
       "oven-mydear-conventional-35l": {
-        "price": 67900,
+        "price": 61110,
         "reviews": 4304
       },
       "toothbrush-philips-sonicare-3100-hx4039": {
@@ -7795,6 +7795,22 @@
       "dogfood-willopet-senior-3": {
         "price": 13900,
         "reviews": 12343
+      },
+      "cuttingboard-komex-color-green": {
+        "price": 17000,
+        "reviews": 8789
+      },
+      "pot-cookin-wood-ceramic-20": {
+        "price": 15900,
+        "reviews": 1996
+      },
+      "basket-isopum-damda-foldable-pink": {
+        "price": 10940,
+        "reviews": 1713
+      },
+      "insole-northbike-memoryfoam-2pair": {
+        "price": 10090,
+        "reviews": 13368
       }
     }
   },
