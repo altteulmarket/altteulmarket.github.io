@@ -3427,9 +3427,10 @@ def check_v255(rep: Report, data: dict):
 
     # 2) 토리 QA: 캡슐 총 그램수 병기 · 키친타월 총 m 병기
     by_id = {p["id"]: p for p in data["products"]}
+    # 2027-01-02: #667·#599·#668은 API 실옵션 전환(단품/기본 옵션)으로 총 캡슐 수가 이름에 없어
+    # unitPrice를 "쿠팡 기본 옵션 기준"으로 정직하게 바꿨다 → 캡슐 수 고정 검사 대상에서 제외.
     for pid in ("capsule-starbucks-veranda-6", "capsule-dolcegusto-starbucks-12x4",
-                "capsule-dolcegusto-starbucks-espresso-3", "capsule-dolcegusto-lungo-30-2",
-                "capsule-dolcegusto-lungo-decaf-5", "capsule-illy-classico-2"):
+                "capsule-dolcegusto-lungo-decaf-5"):
         up = by_id.get(pid, {}).get("unitPrice") or ""
         if not re.search(r"\d+(\.\d+)?g×\d+캡슐\(\d+g\)", up) or "10g당" not in up:
             rep.err(f"v255_qa: capsule unitPrice must carry total grams: {pid} -> {up!r}")

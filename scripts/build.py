@@ -2227,22 +2227,22 @@ HERO_FIT_SHORT = {
     "monitorstand-imhome-simplec": "9천 원대 심플 · 모니터 아래 공간 살리기",  # B · 아임홈리빙 심플C 모니터 받침대
     "heater-homeplanet-ptc-tower-dq2133r": "리모컨 타워형 · 침실 보조 난방",  # A · 홈플래닛 온풍기
     "heater-haanheeh-p5000m": "4만 원대 타워형 · 책상 옆 집중 난방",  # B · 한경희생활과학 온풍기
-    "tissue-kleenex-deco": "48롤 3겹 · 인기 브랜드 대용량",  # A · 크리넥스 화장지
+    "tissue-kleenex-deco": "옵션 롤 수·길이 확인 필요 · 좁은 보관 자리면 확인",  # A · 크리넥스 화장지
     "toiletroll-codi-lavender-30-3": "90롤 대용량 · 오래 사지 않기",  # B · 코디 화장지
     "rice-hetbahn": "1,100원대 잡곡밥 · 쟁여 두는 비상식량",  # A · 햇반 현미·흑미·보리 잡곡밥 210g × 2
     "rice-ottogi-white-210x36": "흰밥 36개 · 밥 짓기 귀찮은 날",  # B · 오뚜기 즉석밥
     "softener-pigeon-pinkrose-refill": "12.6L 리필 · 빨래 잦은 집에 넉넉",  # A · 피죤 섬유유연제
     "softener-snuggle-huggablecotton-4l": "허거블 코튼향 4L · 향 좋아하는 집",  # B · 스너글 섬유유연제
     "milk-lacfree-mini-125-144": "락토프리 125ml · 우유가 부담될 때",  # A · 소화가잘되는우유
-    "milk-mtgt-lowfat-190-144": "저지방 190ml · 매일 한 팩씩 가볍게",  # B · 맛있는우유GT
+    "milk-mtgt-lowfat-190-144": "지방 뺀 담백한 맛 호불호 · 용량 옵션 확인 필요",  # B · 맛있는우유GT
     "hairdye-miseenscene-hellobubble-4": "거품형 4개 · 혼자서도 간편하게",  # A · 미쟝센 염색제
-    "haircolor-rien-heukmo-2": "새치 커버 24회분 · 자연스럽게 덮기",  # B · 리엔 염색제
+    "haircolor-rien-heukmo-2": "크림형이라 거품처럼 빠르게 바르기 번거로움 · 색상 옵션 확인",  # B · 리엔 염색제
     "diffuser-kundal-hinoki-4": "500ml 4개 · 집 전체 같은 향으로",  # A · 쿤달 디퓨저
     "diffuser-ascent-greenairy-8": "200ml 8개 · 방·화장실 나눠 두기",  # B · 에이센트 디퓨저
     "capsule-dolcegusto-starbucks-12x4": "48캡슐 · 스타벅스 하우스 블렌드",  # A · 스타벅스 캡슐커피
-    "capsule-dolcegusto-lungo-30-2": "60캡슐 · 두고두고 뽑아 마시기",  # B · 돌체구스토 캡슐커피
+    "capsule-dolcegusto-lungo-30-2": "돌체구스토 전용 · 다른 캡슐머신엔 안 맞음",  # B · 돌체구스토 캡슐커피
     "milk-namyang-gt-900x4": "9천 원 안쪽 · 900ml 4개 매일 우유",  # A · 남양유업 우유
-    "milk-mamiseoul-lowfat-900x4": "저지방 900ml 4개 · 8천 원대 실속",  # B · 맛있는우유GT
+    "milk-mamiseoul-lowfat-900x4": "지방 뺀 담백한 맛 호불호 · 냉장 보관이라 빨리 마셔야 함",  # B · 맛있는우유GT
     "dishsoap-trio-antibac-10": "1kg 10개 · 설거지 많은 집·매장용",  # A · 트리오 주방세제
     "dishsoap-pril-wildberry-5": "베이킹소다 5개 · 향 있는 세제 찾을 때",  # B · 프릴 주방세제
     "catpuree-goodbalance-12x120": "짜먹는 120개 · 기호 좋은 냥이용",  # A · 굿밸런스 고양이 짜먹는 간식 플러스
@@ -2255,8 +2255,8 @@ HERO_FIT_SHORT = {
     "capsule-dolcegusto-lungo-decaf-5": "디카페인 80캡슐 · 카페인 부담 적게",  # B · 돌체구스토 캡슐커피
     "detergent-acts-indoor-3": "실내건조 8.1L · 실내 빨래 냄새 줄이기",  # A · 액츠 퍼펙트 실내건조 액상세제 일반용
     "detergent-atosafe-dustmite-25l-4": "10L 대용량 · 침구 세탁 자주 할 때",  # B · 아토세이프 집먼지 진드기 세탁 액상세제 본품
-    "capsule-dolcegusto-starbucks-espresso-3": "36캡슐 · 진한 에스프레소 한 잔",  # A · 돌체구스토 캡슐커피
-    "capsule-illy-classico-2": "42캡슐 · 부드러운 클래식 맛",  # B · 일리 캡슐커피
+    "capsule-dolcegusto-starbucks-espresso-3": "돌체구스토 전용 · 다른 머신엔 안 맞음",  # A · 돌체구스토 캡슐커피
+    "capsule-illy-classico-2": "일리 전용 머신 호환 확인 필요",  # B · 일리 캡슐커피
     "diffuser-veca-aqua-2": "2개 선물세트 · 1만 원 아래 방향",  # A · 뷰카 디퓨저
     "diffuser-cocodor-refill-soap-200-5": "200ml 5개 · 화장실·현관 저렴 리필",  # B · 코코도르 디퓨저
     "catcan-sajo-loveit-160x24": "160g 24캔 · 사료 위에 토핑으로",  # A · 사조 러브잇 고양이 레드라벨 간식캔
@@ -2272,9 +2272,9 @@ HERO_FIT_SHORT = {
     "softener-downy-indoor-freshclean-5": "실내건조 5L · 2만 원대 향",  # A · 다우니 섬유유연제
     "softener-pigeon-indoor-mysticrain-refill-2": "실내건조 4.6L · 1만 원대 실속",  # B · 피죤 섬유유연제
     "kitchentowel-comet-150": "48롤 대용량 · 오래 쓰는 주방",  # A · 코멧 키친타월
-    "kitchentowel-kleenex-master-5": "3롤 5팩 · 도톰한 흡수력",  # B · 크리넥스 키친타월
+    "kitchentowel-kleenex-master-5": "롤 수 옵션 확인 필요 · 보관 공간 차지",  # B · 크리넥스 키친타월
     "kitchentowel-kodi-ukp-6x20": "6롤 20팩 · 기름 흡수 좋은 타월",  # A · 코디 기름먹는 천연펄프 키친타올
-    "kitchentowel-monariza-natureblanc-96": "150매 96개 · 한 박스 대용량",  # B · 모나리자 네이처블랑 에어볼 키친타올
+    "kitchentowel-monariza-natureblanc-96": "24롤 박스 · 낱개 소량 구매는 옵션 확인",  # B · 모나리자 네이처블랑 에어볼 키친타올
     "tumbler-stanley-quencher-887": "887ml 대용량 · 책상·차에서 오래",  # A · 스탠리 텀블러
     "tumbler-locknlock-metro-mint-475-2": "475ml 2개 · 밀폐 머그로 출근",  # B · 락앤락 텀블러
     "catsnack-temptations-mixup-75x5": "3가지 맛 5봉 · 좋아하는 맛 골라",  # A · 템테이션 고양이 믹스업 스낵
@@ -3628,6 +3628,15 @@ def compute_vs_price_updates(data: dict, root: Path) -> dict[Path, str]:
             continue
         src = f.read_text(encoding="utf-8")
         new = apply_vs_price_sync(src, pa, pb)
+        # 2027-01-02 v4.0.33: 상품명이 바뀐 상품(API 실옵션 전환)의 /vs/ JSON-LD Product.name 동기화
+        for _p in (pa, pb):
+            _pid = str(_p.get("id") or "")
+            _nm = str(_p.get("name") or "")
+            if _pid and _nm:
+                pat_vs_nm = re.compile(
+                    r'("name":\s*")[^"]*(",\s*"brand":\s*\{[^{}]*\},\s*"sku":\s*"' + re.escape(_pid) + r'")'
+                )
+                new = pat_vs_nm.sub(lambda m, nm=_nm: m.group(1) + json.dumps(nm, ensure_ascii=False)[1:-1] + m.group(2), new, count=1)
         if new != src:
             updates[f] = new
     return updates
@@ -3640,6 +3649,12 @@ def compute_guide_offer_updates(data: dict, root: Path) -> dict[Path, str]:
         p["link"]: int(p["price"])
         for p in data["products"]
         if isinstance(p.get("link"), str) and isinstance(p.get("price"), int) and not isinstance(p.get("price"), bool)
+    }
+    # 2027-01-02 v4.0.33: API 실옵션 전환으로 상품명이 바뀐 가이드 JSON-LD about.name도 함께 동기화
+    link_name = {
+        p["link"]: str(p.get("name") or "")
+        for p in data["products"]
+        if isinstance(p.get("link"), str) and p.get("name")
     }
     gdir = root / "guide"
     if not gdir.is_dir():
@@ -3679,6 +3694,18 @@ def compute_guide_offer_updates(data: dict, root: Path) -> dict[Path, str]:
                     new2, n = pat.subn(lambda mm, pr=price: mm.group(1) + str(pr) + mm.group(2), new)
                     if n:
                         new = new2
+                        changed_any = True
+                want_name = link_name.get(link)
+                old_name = item.get("name")
+                if want_name and old_name and old_name != want_name:
+                    pat_n = re.compile(r'("name":\s*"' + re.escape(str(old_name)) + r'",\s*"url":\s*"' + re.escape(str(link)) + r'")')
+                    safe_name = json.dumps(want_name, ensure_ascii=False)[1:-1]
+                    new3, n3 = pat_n.subn(
+                        lambda mm, nm=safe_name, lk=str(link): '"name": "' + nm + '", "url": "' + lk + '"',
+                        new, count=1,
+                    )
+                    if n3:
+                        new = new3
                         changed_any = True
             if changed_any:
                 break
@@ -4643,6 +4670,16 @@ def apply_p_index_sync(src: str, data: dict) -> str:
         return head + body + tail
 
     out = P_PCARD_RE.sub(card, src)
+
+    # 2027-01-02 v4.0.33: 상품명이 바뀐 상품의 JSON-LD ListItem name 동기화(/p/{id}.html url 뒤 name)
+    for _pid, _q in by_id.items():
+        _nm = str(_q.get("name") or "")
+        if not _nm:
+            continue
+        pat_pi_nm = re.compile(
+            r'("url":\s*"https://altteulmarket\.github\.io/p/' + re.escape(_pid) + r'\.html",\s*"name":\s*")[^"]*("\s*\})'
+        )
+        out = pat_pi_nm.sub(lambda m, nm=_nm: m.group(1) + json.dumps(nm, ensure_ascii=False)[1:-1] + m.group(2), out, count=1)
 
     ids = [m.group(2) for m in P_PCARD_RE.finditer(out)]
     dates = sorted(by_id[i].get("updatedAt") for i in ids if by_id.get(i) and by_id[i].get("updatedAt"))

@@ -1645,14 +1645,14 @@
     },
     {
       "id": "chicken-hatsal",
-      "title": "햇살닭 소스 통살 닭가슴살 맛보기 10종, 100g × 50개",
-      "price": 65900,
+      "title": "햇살닭 소스 통살 닭가슴살 맛보기 10종",
+      "price": 16900,
       "reviews": 15607,
       "cat": "food",
       "catLabel": "식품·생수·간편식",
       "kind": "ad",
       "sit": [],
-      "con": "단점: 50팩 대용량 일괄 지출·냉동 보관 필요 · 패스: 소량 맛보기 원할 시",
+      "con": "단점: 냉동 보관이 필요하고 옵션 구성에 따라 일괄 지출이 큼 · 패스: 소량 맛보기 원할 시",
       "coupangUrl": "https://link.coupang.com/a/jGKOWk6MJE",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/chicken-hatsal.jpg",
@@ -1826,8 +1826,8 @@
     },
     {
       "id": "sleepingbag-vinson",
-      "title": "빈슨메시프 레아 머미형 캠핑 침낭, 그린, 4개",
-      "price": 70200,
+      "title": "빈슨메시프 레아 머미형 캠핑 침낭",
+      "price": 34740,
       "reviews": 7189,
       "cat": "outdoor",
       "catLabel": "차량·캠핑·아웃도어",
@@ -1835,11 +1835,11 @@
       "sit": [
         "camping"
       ],
-      "con": "단점: 4개 묶음이라 1개만 필요해도 4개 구매 · 패스: 1인 캠핑·계절별 침낭을 따로 고르려면",
+      "con": "단점: 계절과 체형에 맞는 온도·사이즈를 확인하고 골라야 함 · 패스: 1인 캠핑·계절별 침낭을 따로 고르려면",
       "coupangUrl": "https://link.coupang.com/a/jJEvmJyZTE",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/sleepingbag-vinson.jpg",
-      "checkedDate": "2026-12-27"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "firewood-comet",
@@ -1860,8 +1860,8 @@
     },
     {
       "id": "coolbag-apdm",
-      "title": "에이피디엠 심플스타일 보냉백, 레드, 3개",
-      "price": 17040,
+      "title": "에이피디엠 심플스타일 보냉백",
+      "price": 6110,
       "reviews": 5266,
       "cat": "outdoor",
       "catLabel": "차량·캠핑·아웃도어",
@@ -1870,11 +1870,11 @@
         "camping",
         "studio"
       ],
-      "con": "단점: 3개 묶음이라 1개만 필요하면 남음 · 패스: 보냉 시간이 긴 쿨러백이 필요하면",
+      "con": "단점: 장시간 보냉이 필요하면 쿨러백이 나을 수 있음 · 패스: 보냉 시간이 긴 쿨러백이 필요하면",
       "coupangUrl": "https://link.coupang.com/a/jJEwVrFzyu",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/coolbag-apdm.jpg",
-      "checkedDate": "2026-12-27"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "muffler-susda",
@@ -1983,8 +1983,8 @@
     },
     {
       "id": "tissue-kleenex-deco",
-      "title": "크리넥스 3겹 천연펄프 데코앤소프트 와이드 고급 롤 화장지, 33m, 24개입, 2개",
-      "price": 36480,
+      "title": "크리넥스 3겹 데코 앤 소프트 화장지",
+      "price": 12150,
       "reviews": 335619,
       "cat": "daily_clean",
       "catLabel": "생필품·청소·세탁",
@@ -1992,11 +1992,11 @@
       "sit": [
         "studio"
       ],
-      "con": "단점: 48롤이라 보관 공간을 많이 차지함 · 패스: 좁은 화장실·보관 자리가 없으면",
+      "con": "단점: 옵션에 따라 롤 수가 달라 보관 공간을 확인해야 함 · 패스: 좁은 화장실·보관 자리가 없으면",
       "coupangUrl": "https://link.coupang.com/a/jJEEonmncG",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/tissue-kleenex-deco.jpg",
-      "checkedDate": "2026-12-27"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "kitchentowel-comet-150",
@@ -2017,8 +2017,8 @@
     },
     {
       "id": "drain-punklin-2l",
-      "title": "펑크린 배수구세정제, 2L, 6개",
-      "price": 21420,
+      "title": "펑크린 배수구세정제",
+      "price": 7720,
       "reviews": 113627,
       "cat": "daily_clean",
       "catLabel": "생필품·청소·세탁",
@@ -2026,16 +2026,16 @@
       "sit": [
         "studio"
       ],
-      "con": "단점: 2L 6개라 무겁고 자극적인 냄새·고무장갑이 필요함 · 패스: 향이 순한 소량 제품을 찾으면",
+      "con": "단점: 자극적인 냄새가 나고 고무장갑이 필요함 · 패스: 향이 순한 소량 제품을 찾으면",
       "coupangUrl": "https://link.coupang.com/a/jJEFUgyffw",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/drain-punklin-2l.jpg",
-      "checkedDate": "2026-12-27"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "ramen-ottogi-jin",
-      "title": "오뚜기 진라면 매운맛 120g, 75개",
-      "price": 45500,
+      "title": "오뚜기 진라면 매운맛 120g",
+      "price": 24300,
       "reviews": 595235,
       "cat": "food",
       "catLabel": "식품·생수·간편식",
@@ -2044,16 +2044,16 @@
         "studio",
         "camping"
       ],
-      "con": "단점: 75개 대용량이라 보관 공간과 소비 기간이 길어짐 · 패스: 다양한 라면을 섞어 먹고 싶으면",
+      "con": "단점: 매운맛이라 순한 라면을 찾는 사람에게는 자극적임 · 패스: 다양한 라면을 섞어 먹고 싶으면",
       "coupangUrl": "https://link.coupang.com/a/jJEGCobwUS",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/ramen-ottogi-jin.jpg",
-      "checkedDate": "2026-12-27"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "barleytea-haneul-15l",
-      "title": "하늘보리, 1.5L, 72개",
-      "price": 89400,
+      "title": "하늘보리",
+      "price": 15000,
       "reviews": 326790,
       "cat": "food",
       "catLabel": "식품·생수·간편식",
@@ -2062,11 +2062,11 @@
         "studio",
         "parents"
       ],
-      "con": "단점: 72병이면 약 108L로 무겁고 보관 공간이 필요 · 패스: 소량씩 자주 사고 싶으면",
+      "con": "단점: 개봉 후에는 냉장 보관하고 빨리 마셔야 함 · 패스: 소량씩 자주 사고 싶으면",
       "coupangUrl": "https://link.coupang.com/a/jJEHnNT5Vs",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/barleytea-haneul-15l.jpg",
-      "checkedDate": "2026-12-27"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "milk-seoul-23l",
@@ -2207,8 +2207,8 @@
     },
     {
       "id": "container-neoflam-komodo-8x600",
-      "title": "네오플램 코모도 내열유리 직사각 밀폐용기, 8개, 600ml",
-      "price": 36200,
+      "title": "네오플램 코모도 내열유리 직사각 밀폐용기",
+      "price": 29750,
       "reviews": 2969,
       "cat": "kitchen",
       "catLabel": "주방·조리·식기",
@@ -2216,26 +2216,26 @@
       "sit": [
         "studio"
       ],
-      "con": "단점: 내열유리 8개라 부피·무게가 꽤 나감 · 패스: 몇 개만 필요하거나 가벼운 플라스틱을 원하면",
+      "con": "단점: 내열유리라 부피·무게가 꽤 나감 · 패스: 가벼운 플라스틱 용기를 원하면",
       "coupangUrl": "https://link.coupang.com/a/jK6gqIBe2u",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/container-neoflam-komodo-8x600.jpg",
-      "checkedDate": "2026-12-27"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "bowl-portmeirion-accent-set",
-      "title": "포트메리온 악센트 볼 세트, 1개, 접시 1p + 미니볼 4p, 혼합색상",
-      "price": 36900,
+      "title": "포트메리온 악센트 볼 세트",
+      "price": 34970,
       "reviews": 13518,
       "cat": "kitchen",
       "catLabel": "주방·조리·식기",
       "kind": "ad",
       "sit": [],
-      "con": "단점: 미니볼 4p라 성인 밥그릇으론 작음 · 패스: 밥공기까지 포함한 홈세트가 필요하면",
+      "con": "단점: 구성과 크기를 확인하고 밥그릇이 필요하면 추가해야 함 · 패스: 밥공기까지 포함한 홈세트가 필요하면",
       "coupangUrl": "https://link.coupang.com/a/jK6hvGxZpQ",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/bowl-portmeirion-accent-set.jpg",
-      "checkedDate": "2026-12-27"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "tumbler-cleana-onetouch-500",
@@ -5209,8 +5209,8 @@
     },
     {
       "id": "hotpack-happydays-pocket-100",
-      "title": "해피데이 포켓형 핫팩 100g, 100개",
-      "price": 36150,
+      "title": "해피데이 포켓형 핫팩 100g, 30개",
+      "price": 10780,
       "reviews": 89391,
       "cat": "daily_clean",
       "catLabel": "생필품·청소·세탁",
@@ -5218,11 +5218,11 @@
       "sit": [
         "studio"
       ],
-      "con": "단점: 100개 대용량이라 보관 공간이 있고 한 번 개봉하면 계속 발열함 · 패스: 소량·붙이는 핫팩을 찾으면",
+      "con": "단점: 한 번 개봉하면 계속 발열해 남은 개수는 보관에 신경 써야 함 · 패스: 소량·붙이는 핫팩을 찾으면",
       "coupangUrl": "https://link.coupang.com/a/jK8ObnqnkW",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/hotpack-happydays-pocket-100.jpg",
-      "checkedDate": "2026-12-31"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "hotpack-haruon-sticker-18",
@@ -10051,8 +10051,8 @@
     },
     {
       "id": "palette-romand-betterdan-5",
-      "title": "롬앤 베러 댄 아이팔레트, 13오드브리즈가든, 5개",
-      "price": 65500,
+      "title": "롬앤 베러 댄 팔레트",
+      "price": 28500,
       "reviews": 21197,
       "cat": "beauty",
       "catLabel": "뷰티·헤어·바디",
@@ -10061,11 +10061,11 @@
         "studio",
         "desk"
       ],
-      "con": "단점: 5개 묶음이라 보관 공간이 필요함 · 패스: 1개만 필요하면",
+      "con": "단점: 색상 옵션이 취향에 맞는지 확인해야 함 · 패스: 다른 컬러를 섞고 싶으면",
       "coupangUrl": "https://link.coupang.com/a/jLd8i2cy9k",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/palette-romand-betterdan-5.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "highlighter-imeme-multistik",
@@ -10105,8 +10105,8 @@
     },
     {
       "id": "tonerpad-picam-lacto-60-3",
-      "title": "피캄 베리어 사이클 락토P 토너 패드 160ml, 60매입, 3개",
-      "price": 30080,
+      "title": "피캄 베리어 사이클 락토P 토너 패드 160ml",
+      "price": 35230,
       "reviews": 10826,
       "cat": "beauty",
       "catLabel": "뷰티·헤어·바디",
@@ -10115,16 +10115,16 @@
         "studio",
         "desk"
       ],
-      "con": "단점: 3개 묶음이라 다 열기 전까지 보관 공간이 필요함 · 패스: 1개를 원하면",
+      "con": "단점: 패드가 마르지 않게 뚜껑을 꼭 닫아 보관해야 함 · 패스: 토너만 필요하면",
       "coupangUrl": "https://link.coupang.com/a/jLeaVXOg1I",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/tonerpad-picam-lacto-60-3.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "patch-mefactory-spot-125-4",
-      "title": "미팩토리 티 안 나는 스팟패치 11.2g, 125개입, 4개",
-      "price": 28620,
+      "title": "미팩토리 티 안 나는 스팟패치 11.2g, 125개입, 1개",
+      "price": 8900,
       "reviews": 5707,
       "cat": "beauty",
       "catLabel": "뷰티·헤어·바디",
@@ -10133,11 +10133,11 @@
         "studio",
         "desk"
       ],
-      "con": "단점: 500매 대량이라 보관 공간이 필요함 · 패스: 1팩만 필요하면",
+      "con": "단점: 한 팩에 125매라 다 쓰기 전에 보관에 신경 써야 함 · 패스: 소량 패치를 원하면",
       "coupangUrl": "https://link.coupang.com/a/jLecAI8vQa",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/patch-mefactory-spot-125-4.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "gel-bringgreen-aloe-300-2",
@@ -10159,8 +10159,8 @@
     },
     {
       "id": "shampoo-kundal-babypowder-718-15",
-      "title": "쿤달 허니 앤드 마카다미아 네이처 샴푸 베이비파우더향, 718ml, 15개",
-      "price": 159750,
+      "title": "쿤달 허니 앤 마카다미아 네이처 샴푸 베이비파우더향",
+      "price": 14890,
       "reviews": 107285,
       "cat": "beauty",
       "catLabel": "뷰티·헤어·바디",
@@ -10169,16 +10169,16 @@
         "studio",
         "parents"
       ],
-      "con": "단점: 15개 대량이라 욕실·창고에 보관 공간이 필요함 · 패스: 1~2개만 필요하면",
+      "con": "단점: 베이비파우더향이라 향 호불호가 갈릴 수 있음 · 패스: 무향 샴푸를 원하면",
       "coupangUrl": "https://link.coupang.com/a/jLeei7X81s",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/shampoo-kundal-babypowder-718-15.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "haircolor-loreal-duo-63-6",
-      "title": "로레알파리 엑셀랑스 듀오크림 염색약, 6.3호 골드 브라운, 6개",
-      "price": 61390,
+      "title": "로레알파리 엑셀랑스 듀오크림 염색약",
+      "price": 12420,
       "reviews": 67994,
       "cat": "beauty",
       "catLabel": "뷰티·헤어·바디",
@@ -10187,16 +10187,16 @@
         "studio",
         "parents"
       ],
-      "con": "단점: 6.3호 한 색상 6개라 결과가 마음에 안 들면 남음 · 패스: 1~2개만 필요하면",
+      "con": "단점: 색상 옵션을 확인해야 함 · 패스: 한 색을 여러 개 쟁여 두려면",
       "coupangUrl": "https://link.coupang.com/a/jLefemU2PQ",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/haircolor-loreal-duo-63-6.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "hairspray-ardorpo-280-2",
-      "title": "LG생활건강 아르도포 헤어 스프레이, 280ml, 2개",
-      "price": 6650,
+      "title": "아르드포 헤어 스프레이",
+      "price": 13960,
       "reviews": 6878,
       "cat": "beauty",
       "catLabel": "뷰티·헤어·바디",
@@ -10209,12 +10209,12 @@
       "coupangUrl": "https://link.coupang.com/a/jLef5uBId2",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/hairspray-ardorpo-280-2.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "footwash-onbody-cottonfoot-40",
-      "title": "온더바디 코튼풋 발을씻자 풋샴푸 레몬민트향, 1개입, 40개, 385ml",
-      "price": 157200,
+      "title": "온더바디 코튼풋 발을씻자 풋샴푸 레몬민트향",
+      "price": 9480,
       "reviews": 75858,
       "cat": "beauty",
       "catLabel": "뷰티·헤어·바디",
@@ -10223,11 +10223,11 @@
         "studio",
         "parents"
       ],
-      "con": "단점: 40개 대량이라 보관 공간이 많이 필요함 · 패스: 1~2개만 필요하면",
+      "con": "단점: 레몬민트향이라 향 호불호가 있을 수 있음 · 패스: 무향 풋샴푸를 원하면",
       "coupangUrl": "https://link.coupang.com/a/jLegVusKrc",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/footwash-onbody-cottonfoot-40.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "handwash-ikekkut-portable-5",
@@ -10303,8 +10303,8 @@
     },
     {
       "id": "sunserum-nivea-perfect-90-3",
-      "title": "니베아 프로텍트 앤 라이트 필 퍼펙트 선 세럼, 90ml, 3개",
-      "price": 23460,
+      "title": "니베아 프로텍트 앤 라이트 필 퍼펙트 선 세럼",
+      "price": 18340,
       "reviews": 6878,
       "cat": "beauty",
       "catLabel": "뷰티·헤어·바디",
@@ -10313,16 +10313,16 @@
         "studio",
         "camping"
       ],
-      "con": "단점: 90ml 3개라 휴대하기엔 큼 · 패스: 휴대용 소용량을 원하면",
+      "con": "단점: 휴대용 소용량보다 부피가 있음 · 패스: 휴대용 소용량을 원하면",
       "coupangUrl": "https://link.coupang.com/a/jLelAI0rWC",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/sunserum-nivea-perfect-90-3.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "sunstick-nutseline-cica-20-2",
-      "title": "넛세린 시카 넛 워터풀 카밍 선스틱 SPF50+ PA++++, 20g, 2개",
-      "price": 24840,
+      "title": "넛세린 시카 넛 워터풀 카밍 선스틱 SPF50+ PA++++",
+      "price": 13890,
       "reviews": 6246,
       "cat": "beauty",
       "catLabel": "뷰티·헤어·바디",
@@ -10331,16 +10331,16 @@
         "studio",
         "camping"
       ],
-      "con": "단점: 20g 2개라 다 쓰면 다시 사야 함 · 패스: 대용량 선크림을 원하면",
+      "con": "단점: 스틱형이라 대용량 선크림보다 금방 닳음 · 패스: 대용량 선크림을 원하면",
       "coupangUrl": "https://link.coupang.com/a/jLemwQew5A",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/sunstick-nutseline-cica-20-2.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "lotion-purederm-aqua-500-5",
-      "title": "퓨어덤 옴므 아쿠아 올인원 로션, 500ml, 5개",
-      "price": 68320,
+      "title": "퓨어덤 옴므 아쿠아 올인원 로션",
+      "price": 28000,
       "reviews": 32935,
       "cat": "beauty",
       "catLabel": "뷰티·헤어·바디",
@@ -10349,11 +10349,11 @@
         "studio",
         "desk"
       ],
-      "con": "단점: 500ml 5개라 보관 공간이 필요함 · 패스: 1개만 필요하면",
+      "con": "단점: 올인원 하나로 끝내려면 피부에 맞는지 먼저 확인해야 함 · 패스: 토너·로션을 따로 쓰고 싶으면",
       "coupangUrl": "https://link.coupang.com/a/jLenqSAJbg",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/lotion-purederm-aqua-500-5.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "lipbalm-grafen-triplip",
@@ -10375,8 +10375,8 @@
     },
     {
       "id": "catfood-harim-thereal-1kg-4",
-      "title": "하림펫푸드 어덜트 더리얼 캣 그레인프리 크런치 건식사료, 참치, 1kg, 4개",
-      "price": 84840,
+      "title": "하림펫푸드 어덜트 더리얼 캣 그레인프리 크런치 건식사료",
+      "price": 27890,
       "reviews": 28565,
       "cat": "pet",
       "catLabel": "반려동물",
@@ -10385,16 +10385,16 @@
         "studio",
         "parents"
       ],
-      "con": "단점: 4kg 대량이라 보관 공간이 필요하고 참치 향이 강함 · 패스: 소용량·오리 맛을 원하면",
+      "con": "단점: 옵션에 따라 맛과 중량이 달라 확인이 필요함 · 패스: 소용량 사료를 원하면",
       "coupangUrl": "https://link.coupang.com/a/jLesf1FF7c",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/catfood-harim-thereal-1kg-4.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "catpouch-wiskas-junior-80-72",
-      "title": "위스카스 주니어 고양이 주식파우치, 고등어, 80g, 72개",
-      "price": 54040,
+      "title": "위스카스 주니어 고양이 주식 파우치",
+      "price": 17020,
       "reviews": 15048,
       "cat": "pet",
       "catLabel": "반려동물",
@@ -10403,11 +10403,11 @@
         "studio",
         "parents"
       ],
-      "con": "단점: 72봉 대량이라 보관 공간이 필요함 · 패스: 12봉 소량을 원하면",
+      "con": "단점: 습식이라 개봉 후에는 바로 급여해야 함 · 패스: 건식 사료를 원하면",
       "coupangUrl": "https://link.coupang.com/a/jLes5RA3Xg",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/catpouch-wiskas-junior-80-72.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "cattreat-partymix-original-170-4",
@@ -10447,8 +10447,8 @@
     },
     {
       "id": "dogtreat-chamjoeun-sausage-180-6",
-      "title": "참좋은간식 강아지 하얀소시지 20p, 180g, 6개, 치킨치즈",
-      "price": 8610,
+      "title": "참좋은간식 강아지 하얀소시지 20p",
+      "price": 5540,
       "reviews": 16631,
       "cat": "pet",
       "catLabel": "반려동물",
@@ -10457,16 +10457,16 @@
         "studio",
         "parents"
       ],
-      "con": "단점: 6개 묶음이라 냉장 보관 공간이 필요함 · 패스: 1개만 필요하면",
+      "con": "단점: 개봉 후 냉장 보관이 필요함 · 패스: 다른 간식을 원하면",
       "coupangUrl": "https://link.coupang.com/a/jLevHyhtAa",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/dogtreat-chamjoeun-sausage-180-6.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "dogdental-karies-cheese-250-2",
-      "title": "카리에스 강아지 먹는 치약껌, 치즈, 250g, 2개",
-      "price": 9160,
+      "title": "카리에스 강아지 먹는 치약껌",
+      "price": 9040,
       "reviews": 10606,
       "cat": "pet",
       "catLabel": "반려동물",
@@ -10475,11 +10475,11 @@
         "studio",
         "parents"
       ],
-      "con": "단점: 치즈 향이 강해 편식하는 강아지는 안 먹을 수 있음 · 패스: 저칼로리 껌을 원하면",
+      "con": "단점: 향·맛 옵션을 확인하고 편식하는 강아지는 안 먹을 수 있음 · 패스: 저칼로리 껌을 원하면",
       "coupangUrl": "https://link.coupang.com/a/jLewtbxWlE",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/dogdental-karies-cheese-250-2.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "dogfood-mokuchon-pet9-18",
@@ -10519,8 +10519,8 @@
     },
     {
       "id": "dogtag-dingdong-led-3p-10",
-      "title": "딩동펫 반려견 LED 라이트 인식표 클립형 3p, 오렌지 + 핑크 + 화이트, 10세트",
-      "price": 37050,
+      "title": "딩동펫 반려견 LED 라이트 인식표 클립형 3p",
+      "price": 3900,
       "reviews": 7169,
       "cat": "pet",
       "catLabel": "반려동물",
@@ -10529,16 +10529,16 @@
         "studio",
         "camping"
       ],
-      "con": "단점: 10세트 대량이라 한 마리만 키우면 남음 · 패스: 1세트만 필요하면",
+      "con": "단점: 3p 한 세트라 여러 마리면 추가 구매가 필요함 · 패스: 인식표를 하나만 원하면",
       "coupangUrl": "https://link.coupang.com/a/jLezeYP1cy",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/dogtag-dingdong-led-3p-10.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "petbowl-purmi-luna-2",
-      "title": "푸르미 루나 레인보우 반려동물 물병식기, 아이보리, 2개",
-      "price": 19660,
+      "title": "푸르미 루나 레인보우 반려동물 물병식기",
+      "price": 12210,
       "reviews": 4505,
       "cat": "pet",
       "catLabel": "반려동물",
@@ -10547,16 +10547,16 @@
         "studio",
         "camping"
       ],
-      "con": "단점: 2개 묶음이라 한 마리면 하나는 남음 · 패스: 1개만 필요하면",
+      "con": "단점: 색상·사이즈 옵션을 확인해야 함 · 패스: 다른 사이즈를 원하면",
       "coupangUrl": "https://link.coupang.com/a/jLez5l3jKm",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/petbowl-purmi-luna-2.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "capsule-dolcegusto-lungo-30-2",
-      "title": "돌체구스토 룽고 캡슐커피, 6.5g, 30개입, 2개",
-      "price": 31720,
+      "title": "돌체구스토 룽고 캡슐커피",
+      "price": 17950,
       "reviews": 29248,
       "cat": "kitchen",
       "catLabel": "주방·조리·식기",
@@ -10569,12 +10569,12 @@
       "coupangUrl": "https://link.coupang.com/a/jLeA0HaxVY",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/capsule-dolcegusto-lungo-30-2.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "teapot-samadoyo-standfilter-700-3",
-      "title": "사마도요 스탠필터 티포트 S045, 혼합색상, 700ml, 3개",
-      "price": 42000,
+      "title": "사마도요 내열유리 티포트 S045",
+      "price": 15530,
       "reviews": 3786,
       "cat": "kitchen",
       "catLabel": "주방·조리·식기",
@@ -10583,11 +10583,11 @@
         "studio",
         "parents"
       ],
-      "con": "단점: 3개 묶음이라 한 가구엔 남음 · 패스: 1개만 필요하면",
+      "con": "단점: 유리라 깨지지 않게 조심해야 함 · 패스: 전자레인지용 티포트를 원하면",
       "coupangUrl": "https://link.coupang.com/a/jLeBMNkitM",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/teapot-samadoyo-standfilter-700-3.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "lunchbag-picnic-warm-green",
@@ -10609,8 +10609,8 @@
     },
     {
       "id": "container-locknlock-clear-mint-6",
-      "title": "락앤락 더 클리어 직사각 밀폐용기 민트, 6개, 160ml",
-      "price": 15360,
+      "title": "락앤락 더클리어 직사각 밀폐용기 민트",
+      "price": 11520,
       "reviews": 1264,
       "cat": "kitchen",
       "catLabel": "주방·조리·식기",
@@ -10619,16 +10619,16 @@
         "studio",
         "parents"
       ],
-      "con": "단점: 160ml 소용량 6개라 국 같은 액체는 금방 차고 흘리기 쉬움 · 패스: 500ml 이상을 원하면",
+      "con": "단점: 작은 용량이라 국 같은 액체는 금방 차고 흘리기 쉬움 · 패스: 500ml 이상을 원하면",
       "coupangUrl": "https://link.coupang.com/a/jLeDstncrs",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/container-locknlock-clear-mint-6.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "rollbag-program-small-20",
-      "title": "프로그 크린 롤백 소형 17cm x 25cm, 소(S), 500개입, 20개",
-      "price": 91140,
+      "title": "프로그 크린 롤백 소형 17cm x 25cm",
+      "price": 4870,
       "reviews": 31321,
       "cat": "kitchen",
       "catLabel": "주방·조리·식기",
@@ -10637,11 +10637,11 @@
         "studio",
         "parents"
       ],
-      "con": "단점: 20개 대량이라 보관 공간이 필요함 · 패스: 1~3개만 필요하면",
+      "con": "단점: 한 롤을 다 쓰면 리필 구매가 필요함 · 패스: 대형 사이즈를 원하면",
       "coupangUrl": "https://link.coupang.com/a/jLeEkNd1gG",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/rollbag-program-small-20.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "foil-daehan-20m-5",
@@ -10663,8 +10663,8 @@
     },
     {
       "id": "scoop-zeus-10-2",
-      "title": "제우스 아이스크림 스쿱 10호, 아이보리, 2개",
-      "price": 14500,
+      "title": "제우스 아이스크림 스쿱 10호",
+      "price": 9010,
       "reviews": 2709,
       "cat": "kitchen",
       "catLabel": "주방·조리·식기",
@@ -10673,11 +10673,11 @@
         "studio",
         "parents"
       ],
-      "con": "단점: 2개 묶음이라 하나는 남음 · 패스: 1개만 필요하면",
+      "con": "단점: 스쿱 크기(10호)가 원하는 양과 맞는지 확인해야 함 · 패스: 작은 스쿱을 원하면",
       "coupangUrl": "https://link.coupang.com/a/jLeHqYzFO8",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/scoop-zeus-10-2.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "mat-coverfactory-clear-90",
@@ -10736,8 +10736,8 @@
     },
     {
       "id": "ricebowl-locknlock-baro-8",
-      "title": "락앤락 바로한끼 도자기 밥용기 아이보리, 8개, 355ml",
-      "price": 36920,
+      "title": "락앤락 바로한끼 도자기 밥용기 아이보리",
+      "price": 29400,
       "reviews": 1112,
       "cat": "kitchen",
       "catLabel": "주방·조리·식기",
@@ -10746,16 +10746,16 @@
         "studio",
         "desk"
       ],
-      "con": "단점: 도자기라 깨지면 남은 세트가 아쉬움 · 패스: 2~4개만 필요하면",
+      "con": "단점: 도자기라 깨지면 아쉬움 · 패스: 가벼운 플라스틱 밥용기를 원하면",
       "coupangUrl": "https://link.coupang.com/a/jLeK0BjSoe",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/ricebowl-locknlock-baro-8.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "tray-cozytable-pastel-6",
-      "title": "코지테이블 제로웨이스트 파스텔 트레이, 민트, 6개",
-      "price": 16200,
+      "title": "코지테이블 제로웨이스트 파스텔 트레이",
+      "price": 4250,
       "reviews": 4599,
       "cat": "kitchen",
       "catLabel": "주방·조리·식기",
@@ -10764,16 +10764,16 @@
         "studio",
         "desk"
       ],
-      "con": "단점: 6개 묶음이라 1인 가구엔 남을 수 있음 · 패스: 1~2개만 필요하면",
+      "con": "단점: 크기가 수납할 소품과 맞는지 확인해야 함 · 패스: 큰 수납 트레이를 원하면",
       "coupangUrl": "https://link.coupang.com/a/jLeLXusm1Q",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/tray-cozytable-pastel-6.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "spoonset-willive-steel-2",
-      "title": "윌리브 국산 304스텐 띠 수저, 호랑이, 숟가락+젓가락, 2세트",
-      "price": 14960,
+      "title": "윌리브 국산 304스텐 띠 수저",
+      "price": 12450,
       "reviews": 4435,
       "cat": "kitchen",
       "catLabel": "주방·조리·식기",
@@ -10782,11 +10782,11 @@
         "studio",
         "parents"
       ],
-      "con": "단점: 2세트 묶음이라 1인 가구엔 남음 · 패스: 1세트만 필요하면",
+      "con": "단점: 문양·옵션을 확인해야 함 · 패스: 가벼운 플라스틱 수저를 원하면",
       "coupangUrl": "https://link.coupang.com/a/jLeVjqm6ua",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/spoonset-willive-steel-2.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "mug-oslo-outback-v2-420",
@@ -10933,8 +10933,8 @@
     },
     {
       "id": "deskmat-kwaecheong-cnc-60x90-3",
-      "title": "쾌청 책상 데스크 식탁 테이블 매트 CNC 엣지, 투명, 60cm x 90cm x 3mm, 3개",
-      "price": 36550,
+      "title": "쾌청 책상 데스크 식탁 테이블 매트 CNC 엣지",
+      "price": 16270,
       "reviews": 5804,
       "cat": "desk_office",
       "catLabel": "사무·문구·책상템",
@@ -10942,11 +10942,11 @@
       "sit": [
         "desk"
       ],
-      "con": "단점: 3개 묶음이라 보관할 곳이 필요함 · 패스: 1개만 필요하면",
+      "con": "단점: 사이즈 옵션을 확인하고 보관할 곳이 필요함 · 패스: 작은 매트를 원하면",
       "coupangUrl": "https://link.coupang.com/a/jLfcXVHgPY",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/deskmat-kwaecheong-cnc-60x90-3.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "box-postoffice-2ho-5",
@@ -10968,8 +10968,8 @@
     },
     {
       "id": "notebook-popofancy-english-20",
-      "title": "포포팬시 룰루랄라 초등 영어 노트, 그린, 20개",
-      "price": 16200,
+      "title": "포포팬시 룰루랄라 초등학생 영어노트",
+      "price": 9700,
       "reviews": 2752,
       "cat": "desk_office",
       "catLabel": "사무·문구·책상템",
@@ -10977,16 +10977,16 @@
       "sit": [
         "desk"
       ],
-      "con": "단점: 20개 묶음이라 1인용으로는 많음 · 패스: 2~4개만 필요하면",
+      "con": "단점: 색상 옵션을 확인해야 함 · 패스: 수학노트를 원하면",
       "coupangUrl": "https://link.coupang.com/a/jLfelhhrEG",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/notebook-popofancy-english-20.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "ink-parker-quink-57-2",
-      "title": "파카 병잉크 큉크 57ml, 블루블랙, 2개",
-      "price": 19220,
+      "title": "파카 큉크 병잉크 57ml",
+      "price": 16000,
       "reviews": 2918,
       "cat": "desk_office",
       "catLabel": "사무·문구·책상템",
@@ -10998,7 +10998,7 @@
       "coupangUrl": "https://link.coupang.com/a/jLfe9dPxCu",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/ink-parker-quink-57-2.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "pen-monami-tripis-36",
@@ -11054,8 +11054,8 @@
     },
     {
       "id": "belt-zerotohero-leather-pink",
-      "title": "제로투히어로 리프팅 프리미엄 레더 벨트, 3개, PINK",
-      "price": 190750,
+      "title": "제로투히어로 리프팅 프리미엄 레더 벨트",
+      "price": 61900,
       "reviews": 3273,
       "cat": "sports",
       "catLabel": "스포츠·홈트",
@@ -11063,16 +11063,16 @@
       "sit": [
         "studio"
       ],
-      "con": "단점: 헬스 입문자에겐 가격대가 높고 3개 묶음이라 남음 · 패스: 1개만 필요하면",
+      "con": "단점: 헬스 입문자에겐 가격대가 높음 · 패스: 입문용 가성비 벨트를 원하면",
       "coupangUrl": "https://link.coupang.com/a/jLfhXolAGW",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/belt-zerotohero-leather-pink.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "kneepad-zamst-jk2-2",
-      "title": "잠스트 스포츠 무릎보호대 JK-2, 2개, 블랙",
-      "price": 88740,
+      "title": "잠스트 스포츠 무릎보호대 JK-2",
+      "price": 53000,
       "reviews": 1343,
       "cat": "sports",
       "catLabel": "스포츠·홈트",
@@ -11081,16 +11081,16 @@
         "camping",
         "studio"
       ],
-      "con": "단점: 2개 묶음이라 1개만 필요하면 부담 · 패스: 1개만 필요하면",
+      "con": "단점: 착용감이 맞는지 사이즈를 확인해야 함 · 패스: 가벼운 보호대를 원하면",
       "coupangUrl": "https://link.coupang.com/a/jLfj3MbR2i",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/kneepad-zamst-jk2-2.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "brushhead-philips-c2-4p-2",
-      "title": "필립스 C2 옵티멀 칫솔모 화이트 4p, HX9024/14, 2개",
-      "price": 58710,
+      "title": "필립스 C2 옵티멀 케어 칫솔모 화이트",
+      "price": 43610,
       "reviews": 8183,
       "cat": "appliance",
       "catLabel": "생활·계절가전",
@@ -11102,7 +11102,7 @@
       "coupangUrl": "https://link.coupang.com/a/jLfkMaqxdQ",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/brushhead-philips-c2-4p-2.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "doorlock-evernet-en250n",
@@ -11159,7 +11159,7 @@
     },
     {
       "id": "candle-cocodor-tealight-50",
-      "title": "코코도르 티라이트, 안티타바코, 10g, 50개",
+      "title": "코코도르 티라이트",
       "price": 9810,
       "reviews": 17243,
       "cat": "living_interior",
@@ -11169,11 +11169,11 @@
         "studio",
         "parents"
       ],
-      "con": "단점: 50개 대량이라 화재 주의와 보관 공간이 필요함 · 패스: 디퓨저를 원하면",
+      "con": "단점: 화재 주의와 보관 공간이 필요함 · 패스: 디퓨저를 원하면",
       "coupangUrl": "https://link.coupang.com/a/jLfnB8lenc",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/candle-cocodor-tealight-50.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "balloon-lifegraphy-stick-200",
@@ -11195,8 +11195,8 @@
     },
     {
       "id": "sinker-triple-drop-3",
-      "title": "트리플 물방울형 야광봉돌, 10개입, 3개",
-      "price": 12100,
+      "title": "트리플 물방울형 야광봉돌",
+      "price": 8400,
       "reviews": 4830,
       "cat": "outdoor",
       "catLabel": "차량·캠핑·아웃도어",
@@ -11204,16 +11204,16 @@
       "sit": [
         "camping"
       ],
-      "con": "단점: 30개 대량이라 자주 안 쓰면 남음 · 패스: 소량 5개입을 원하면",
+      "con": "단점: 사이즈와 개수 옵션을 확인해야 함 · 패스: 소량입을 원하면",
       "coupangUrl": "https://link.coupang.com/a/jLfpa7rG2e",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/sinker-triple-drop-3.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "snack-mongshel-cacao-2",
-      "title": "몽쉘 생크림케이크 카카오, 204g, 2개",
-      "price": 3600,
+      "title": "몽쉘 생크림 케이크 카카오",
+      "price": 5200,
       "reviews": 47719,
       "cat": "food",
       "catLabel": "식품·생수·간편식",
@@ -11226,12 +11226,12 @@
       "coupangUrl": "https://link.coupang.com/a/jLfqbbXfmC",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/snack-mongshel-cacao-2.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "sugar-beksul-white-5kg-5",
-      "title": "백설 하얀설탕, 5kg, 5개",
-      "price": 38770,
+      "title": "백설 하얀설탕",
+      "price": 26820,
       "reviews": 218737,
       "cat": "food",
       "catLabel": "식품·생수·간편식",
@@ -11240,16 +11240,16 @@
         "studio",
         "parents"
       ],
-      "con": "단점: 25kg 대용량이라 보관 공간이 넉넉해야 함 · 패스: 1봉만 필요하면",
+      "con": "단점: 큰 포장이라 보관 공간이 넉넉해야 함 · 패스: 소용량을 원하면",
       "coupangUrl": "https://link.coupang.com/a/jLfqTz3gzI",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/sugar-beksul-white-5kg-5.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "cupramen-ottogi-jinmild-75",
-      "title": "오뚜기 진라면 순한맛 컵 65g, 75개",
-      "price": 45270,
+      "title": "진라면 순한맛 컵 65g",
+      "price": 19300,
       "reviews": 126744,
       "cat": "food",
       "catLabel": "식품·생수·간편식",
@@ -11258,16 +11258,16 @@
         "studio",
         "desk"
       ],
-      "con": "단점: 75개 대용량이라 보관 공간이 필요 · 패스: 20~30개 소량을 원하면",
+      "con": "단점: 컵면이라 짠맛이 부담될 수 있음 · 패스: 매운맛을 원하면",
       "coupangUrl": "https://link.coupang.com/a/jLfrxrHh5U",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/cupramen-ottogi-jinmild-75.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "oystersauce-chungjungone-500x20",
-      "title": "청정원 프리미엄 굴소스, 500g, 20개",
-      "price": 71290,
+      "title": "청정원 프리미엄 굴소스",
+      "price": 4340,
       "reviews": 145945,
       "cat": "food",
       "catLabel": "식품·생수·간편식",
@@ -11276,16 +11276,16 @@
         "studio",
         "parents"
       ],
-      "con": "단점: 20개라 1인 가구엔 오래 걸림 · 패스: 1~2개만 필요하면",
+      "con": "단점: 용량과 유통기한을 확인해야 함 · 패스: 소용량을 원하면",
       "coupangUrl": "https://link.coupang.com/a/jLfsmlqUgK",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/oystersauce-chungjungone-500x20.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "ramen-ottogi-snack-200",
-      "title": "오뚜기 스낵면 108g, 200개",
-      "price": 104000,
+      "title": "오뚜기 스낵면 108g",
+      "price": 21380,
       "reviews": 128473,
       "cat": "food",
       "catLabel": "식품·생수·간편식",
@@ -11294,16 +11294,16 @@
         "studio",
         "camping"
       ],
-      "con": "단점: 200개 대용량이라 보관 상자가 필요 · 패스: 20~40개 묶음을 원하면",
+      "con": "단점: 국물형이라 나트륨이 높을 수 있음 · 패스: 다른 라면을 원하면",
       "coupangUrl": "https://link.coupang.com/a/jLfsWYowPk",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/ramen-ottogi-snack-200.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "soysauce-sempio-jinf3-20",
-      "title": "샘표 진간장 금F3, 500ml, 20개",
-      "price": 44300,
+      "title": "샘표 진간장 금 F3",
+      "price": 4610,
       "reviews": 122359,
       "cat": "food",
       "catLabel": "식품·생수·간편식",
@@ -11312,11 +11312,11 @@
         "studio",
         "parents"
       ],
-      "con": "단점: 20병이라 보관 공간이 큼 · 패스: 1병 소량을 원하면",
+      "con": "단점: 한 병을 오래 쓰면 맛이 변할 수 있어 보관에 주의해야 함 · 패스: 소용량 간장을 원하면",
       "coupangUrl": "https://link.coupang.com/a/jLftB37mnY",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/soysauce-sempio-jinf3-20.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "chilisauce-heyfong-sriracha-15",
@@ -11338,8 +11338,8 @@
     },
     {
       "id": "snack-mongshel-original-64",
-      "title": "몽쉘 오리지널 생크림 케이크 6p, 204g, 64개",
-      "price": 130210,
+      "title": "몽쉘 오리지널 생크림케이크 6p",
+      "price": 22300,
       "reviews": 77544,
       "cat": "food",
       "catLabel": "식품·생수·간편식",
@@ -11348,16 +11348,16 @@
         "studio",
         "parents"
       ],
-      "con": "단점: 64박스라 가족이나 사무실이 아니면 남음 · 패스: 2~4박스만 필요하면",
+      "con": "단점: 6p 한 박스라 가족이나 사무실이 아니면 남을 수 있음 · 패스: 여러 박스가 필요하면",
       "coupangUrl": "https://link.coupang.com/a/jLfvcCtkjc",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/snack-mongshel-original-64.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "milk-mamiseoul-lowfat-900x4",
-      "title": "맛있는우유GT 고소한 저지방우유, 900ml, 4개",
-      "price": 8480,
+      "title": "맛있는우유GT 고소한 저지방우유",
+      "price": 5280,
       "reviews": 75783,
       "cat": "food",
       "catLabel": "식품·생수·간편식",
@@ -11370,12 +11370,12 @@
       "coupangUrl": "https://link.coupang.com/a/jLfvR6wvn2",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/milk-mamiseoul-lowfat-900x4.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "pineapple-delmonte-800x6",
-      "title": "델몬트 파인애플, 800g, 6개",
-      "price": 58680,
+      "title": "델몬트 파인애플",
+      "price": 5680,
       "reviews": 68923,
       "cat": "food",
       "catLabel": "식품·생수·간편식",
@@ -11384,16 +11384,16 @@
         "studio",
         "parents"
       ],
-      "con": "단점: 6개라 후숙과 보관을 챙겨야 함 · 패스: 1~2개만 필요하면",
+      "con": "단점: 후숙과 보관을 챙겨야 함 · 패스: 컵·조각 파인애플을 원하면",
       "coupangUrl": "https://link.coupang.com/a/jLfwPntf9o",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/pineapple-delmonte-800x6.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "snack-lotte-buttercoconut-6",
-      "title": "롯데웰푸드 빠다코코낫, 100g, 6개",
-      "price": 5300,
+      "title": "롯데제과 빠다코코낫",
+      "price": 8870,
       "reviews": 48203,
       "cat": "food",
       "catLabel": "식품·생수·간편식",
@@ -11402,16 +11402,16 @@
         "studio",
         "desk"
       ],
-      "con": "단점: 6봉이라 간식으로 금방 떨어짐 · 패스: 20봉 이상 대용량을 원하면",
+      "con": "단점: 한 봉이 금방 떨어지니 대용량 옵션을 확인해야 함 · 패스: 20봉 이상 대용량을 원하면",
       "coupangUrl": "https://link.coupang.com/a/jLfxxUBkES",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/snack-lotte-buttercoconut-6.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "capsule-nespresso-starbucks-house-15",
-      "title": "스타벅스 네스프레소 하우스블렌드 커피, 5.2g, 10개입, 15개",
-      "price": 89950,
+      "title": "스타벅스 네스프레소 하우스블렌드 커피",
+      "price": 31690,
       "reviews": 60764,
       "cat": "food",
       "catLabel": "식품·생수·간편식",
@@ -11420,11 +11420,11 @@
         "studio",
         "desk"
       ],
-      "con": "단점: 150캡슐 대량이라 유통기한을 확인해야 함 · 패스: 1~2박스를 원하면",
+      "con": "단점: 네스프레소 호환이라 다른 머신을 확인해야 함 · 패스: 돌체구스토 캡슐을 원하면",
       "coupangUrl": "https://link.coupang.com/a/jLfyc3Ocgu",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/capsule-nespresso-starbucks-house-15.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "salmon-dongwon-smoked-140",
@@ -11446,8 +11446,8 @@
     },
     {
       "id": "peanutbutter-supernuts-crunch-5",
-      "title": "슈퍼너츠 100% 땅콩버터 크런치, 460g, 5개",
-      "price": 62000,
+      "title": "슈퍼너츠 100% 땅콩버터 크런치",
+      "price": 39200,
       "reviews": 40546,
       "cat": "food",
       "catLabel": "식품·생수·간편식",
@@ -11456,11 +11456,11 @@
         "studio",
         "parents"
       ],
-      "con": "단점: 5통 2.3kg이라 유통기한 안에 다 먹어야 함 · 패스: 1통만 필요하면",
+      "con": "단점: 유통기한 안에 먹어야 하고 개봉 후 빨리 소비해야 함 · 패스: 소량을 원하면",
       "coupangUrl": "https://link.coupang.com/a/jLfA7m7YxE",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/peanutbutter-supernuts-crunch-5.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "almond-baf-corn-15",
@@ -11482,8 +11482,8 @@
     },
     {
       "id": "noodle-pulmuone-jjolmyeon-5",
-      "title": "풀무원 새콤달콤 생쫄면 4인, 920g, 5개",
-      "price": 38700,
+      "title": "풀무원 새콤달콤 생쫄면 4인",
+      "price": 8480,
       "reviews": 28800,
       "cat": "food",
       "catLabel": "식품·생수·간편식",
@@ -11492,16 +11492,16 @@
         "studio",
         "parents"
       ],
-      "con": "단점: 20인분 대용량이라 냉장 보관이 필요 · 패스: 1~2봉만 필요하면",
+      "con": "단점: 냉장 보관이 필요하고 양념·면을 함께 준비해야 함 · 패스: 1~2인분을 원하면",
       "coupangUrl": "https://link.coupang.com/a/jLfEbPLOmW",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/noodle-pulmuone-jjolmyeon-5.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "vinegar-ottogi-brewed-5",
-      "title": "오뚜기 양조 식초, 1.5L, 5개",
-      "price": 9580,
+      "title": "오뚜기 양조 식초",
+      "price": 14300,
       "reviews": 36654,
       "cat": "food",
       "catLabel": "식품·생수·간편식",
@@ -11510,11 +11510,11 @@
         "studio",
         "parents"
       ],
-      "con": "단점: 7.5L 대용량이라 1인 가구엔 오래 걸림 · 패스: 1병만 필요하면",
+      "con": "단점: 용량이 커 1인 가구엔 오래 걸림 · 패스: 소용량 식초를 원하면",
       "coupangUrl": "https://link.coupang.com/a/jLfEXbibUO",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/vinegar-ottogi-brewed-5.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "eyeliner-lilybyred-star-2",
@@ -11554,8 +11554,8 @@
     },
     {
       "id": "peelinggel-paulmedison-pantella-3",
-      "title": "폴메디슨 판텔라 필링 젤, 155ml, 3개",
-      "price": 15600,
+      "title": "폴메디슨 판텔라 필링 젤",
+      "price": 11000,
       "reviews": 16637,
       "cat": "beauty",
       "catLabel": "뷰티·헤어·바디",
@@ -11564,16 +11564,16 @@
         "studio",
         "parents"
       ],
-      "con": "단점: 3개라 자주 쓰지 않으면 오래 걸림 · 패스: 1개만 필요하면",
+      "con": "단점: 자주 쓰지 않으면 오래 남을 수 있음 · 패스: 자극 없는 필링을 원하면",
       "coupangUrl": "https://link.coupang.com/a/jLfKldWQ8a",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/peelinggel-paulmedison-pantella-3.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "suncream-ahc-masters-patch-4p",
-      "title": "AHC 마스터즈 프로 패치 + 아쿠아 리치 선크림 SPF50+ PA++++ 4p, 8g, 1개",
-      "price": 11370,
+      "title": "AHC 마스터즈 프로 패치 + 아쿠아 리치 선크림 SPF50+ PA++++ 4p, 8g, 6개",
+      "price": 69900,
       "reviews": 8803,
       "cat": "beauty",
       "catLabel": "뷰티·헤어·바디",
@@ -11582,16 +11582,16 @@
         "studio",
         "desk"
       ],
-      "con": "단점: 8g 4개 소용량이라 오래 쓰기엔 적음 · 패스: 정품 선크림을 원하면",
+      "con": "단점: 8g 4개입 소용량이라 오래 쓰기엔 적음 · 패스: 정품 선크림을 원하면",
       "coupangUrl": "https://link.coupang.com/a/jLfK1PRo0y",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/suncream-ahc-masters-patch-4p.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "menlotion-ahc-onlyformen-2",
-      "title": "AHC 온리포맨 로션, 150ml, 2개",
-      "price": 19370,
+      "title": "AHC 온리포맨 로션",
+      "price": 10430,
       "reviews": 5933,
       "cat": "beauty",
       "catLabel": "뷰티·헤어·바디",
@@ -11604,12 +11604,12 @@
       "coupangUrl": "https://link.coupang.com/a/jLfLV0fwpo",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/menlotion-ahc-onlyformen-2.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "eyeliner-bbia-lastauto-4",
-      "title": "삐아 라스트 오토 젤 아이라이너 0.3g, 03로즈브라운, 4개",
-      "price": 20160,
+      "title": "삐아 라스트 오토 젤 아이라이너 0.3g",
+      "price": 7960,
       "reviews": 30771,
       "cat": "beauty",
       "catLabel": "뷰티·헤어·바디",
@@ -11618,11 +11618,11 @@
         "studio",
         "desk"
       ],
-      "con": "단점: 로즈브라운 한 색 4개라 다른 컬러는 못 고름 · 패스: 블랙·브라운을 섞고 싶으면",
+      "con": "단점: 컬러 옵션을 확인해야 함 · 패스: 블랙·브라운을 섞고 싶으면",
       "coupangUrl": "https://link.coupang.com/a/jLfMEn7qNw",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/eyeliner-bbia-lastauto-4.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "concealer-luna-longstay-5",
@@ -11644,8 +11644,8 @@
     },
     {
       "id": "eyeshadow-romand-betterdan-3",
-      "title": "롬앤 베러 댄 아이즈 아이팔레트, M01말린애플블라썸, 3개",
-      "price": 33420,
+      "title": "롬앤 베러 댄 아이즈 아이팔레트",
+      "price": 8900,
       "reviews": 19139,
       "cat": "beauty",
       "catLabel": "뷰티·헤어·바디",
@@ -11654,16 +11654,16 @@
         "studio",
         "desk"
       ],
-      "con": "단점: M01 한 컬러 3개라 쿨톤·웜톤 취향이 갈림 · 패스: 다른 컬러를 섞고 싶으면",
+      "con": "단점: 컬러 옵션에 따라 쿨톤·웜톤 취향이 갈림 · 패스: 다른 컬러를 섞고 싶으면",
       "coupangUrl": "https://link.coupang.com/a/jLfOaayJc4",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/eyeshadow-romand-betterdan-3.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "haircolor-rien-heukmo-2",
-      "title": "리엔 흑모비책 프로폴리스 담은 크림 염색제 새치용 12회분, 자연갈색, 2개",
-      "price": 31720,
+      "title": "리엔 흑모비책 프로폴리스 담은 크림 염색제 새치용 12회분",
+      "price": 17900,
       "reviews": 20107,
       "cat": "beauty",
       "catLabel": "뷰티·헤어·바디",
@@ -11672,16 +11672,16 @@
         "studio",
         "parents"
       ],
-      "con": "단점: 자연갈색 한 색 2세트라 색 선택이 제한됨 · 패스: 여러 색을 섞고 싶으면",
+      "con": "단점: 색상 옵션을 확인해야 함 · 패스: 여러 색을 섞고 싶으면",
       "coupangUrl": "https://link.coupang.com/a/jLfPh0Vhjo",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/haircolor-rien-heukmo-2.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "peelinggel-innisfree-greenbarley-4",
-      "title": "이니스프리 청보리 마일드 필링젤, 120ml, 4개",
-      "price": 26520,
+      "title": "이니스프리 청보리 마일드 필링젤",
+      "price": 34150,
       "reviews": 13027,
       "cat": "beauty",
       "catLabel": "뷰티·헤어·바디",
@@ -11690,16 +11690,16 @@
         "studio",
         "parents"
       ],
-      "con": "단점: 4개 대용량이라 오래 쓰게 됨 · 패스: 1개만 써 보고 싶으면",
+      "con": "단점: 꾸준히 쓰지 않으면 오래 남을 수 있음 · 패스: 1개만 써 보고 싶으면",
       "coupangUrl": "https://link.coupang.com/a/jLfP8Zhec8",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/peelinggel-innisfree-greenbarley-4.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "bodylotion-offon-keepcalm-2",
-      "title": "오프온 킴 캄 앤드 모이스처 바디로션 플로럴 머스크향, 500ml, 2개",
-      "price": 44190,
+      "title": "오프온 킴 캄 앤드 모이스처 바디로션 플로럴 머스크향",
+      "price": 24300,
       "reviews": 6125,
       "cat": "beauty",
       "catLabel": "뷰티·헤어·바디",
@@ -11712,12 +11712,12 @@
       "coupangUrl": "https://link.coupang.com/a/jLfQVNQ21s",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/bodylotion-offon-keepcalm-2.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "suncream-izanox-uvpro365-4",
-      "title": "이자녹스 UV 선 프로 365 데일리 커버 SPF50+ PA+++, 70ml, 4개",
-      "price": 54920,
+      "title": "이자녹스 UV 선 프로 365 데일리 커버 SPF50+ PA+++",
+      "price": 14970,
       "reviews": 8550,
       "cat": "beauty",
       "catLabel": "뷰티·헤어·바디",
@@ -11726,16 +11726,16 @@
         "studio",
         "camping"
       ],
-      "con": "단점: 4개 대용량이라 유통기한을 확인해야 함 · 패스: 1개만 필요하면",
+      "con": "단점: 유통기한을 확인하고 개봉 후 빨리 써야 함 · 패스: 무색 선크림을 원하면",
       "coupangUrl": "https://link.coupang.com/a/jLfRHfcmke",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/suncream-izanox-uvpro365-4.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "haircolor-loreal-excellence-10",
-      "title": "로레알파리 엑셀랑스 크림 염색약 빗캡형, 5호 라이트 브라운, 10개",
-      "price": 100910,
+      "title": "로레알파리 엑셀랑스 크림 염색약 빗캡형",
+      "price": 21800,
       "reviews": 76830,
       "cat": "beauty",
       "catLabel": "뷰티·헤어·바디",
@@ -11744,16 +11744,16 @@
         "studio",
         "parents"
       ],
-      "con": "단점: 5호 한 색 10개라 다른 색은 못 고름 · 패스: 2~3개만 필요하면",
+      "con": "단점: 색상 옵션을 확인해야 함 · 패스: 거품형 염색약을 원하면",
       "coupangUrl": "https://link.coupang.com/a/jLfSIojNVQ",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/haircolor-loreal-excellence-10.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "suncream-thefaceshop-power-6",
-      "title": "더페이스샵 파워 롱래스팅 선크림 SPF50+ PA+++, 80ml, 6개",
-      "price": 88320,
+      "title": "더페이스샵 내추럴 에코 파워 롱래스팅 선크림 SPF50+ PA+++",
+      "price": 9740,
       "reviews": 17005,
       "cat": "beauty",
       "catLabel": "뷰티·헤어·바디",
@@ -11762,16 +11762,16 @@
         "studio",
         "camping"
       ],
-      "con": "단점: 6개 대용량이라 1인 가구엔 오래 걸림 · 패스: 1개만 필요하면",
+      "con": "단점: 유통기한을 확인하고 개봉 후 빨리 써야 함 · 패스: 촉촉한 선크림을 원하면",
       "coupangUrl": "https://link.coupang.com/a/jLfTqbvYey",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/suncream-thefaceshop-power-6.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "capsule-dolcegusto-starbucks-espresso-3",
-      "title": "돌체구스토 스타벅스 에스프레소 로스트 캡슐커피, 5.5g, 12개입, 3개",
-      "price": 24470,
+      "title": "돌체구스토 스타벅스 에스프레소 로스트 캡슐커피",
+      "price": 8400,
       "reviews": 24895,
       "cat": "kitchen",
       "catLabel": "주방·조리·식기",
@@ -11784,12 +11784,12 @@
       "coupangUrl": "https://link.coupang.com/a/jLfWoQ6F1E",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/capsule-dolcegusto-starbucks-espresso-3.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "capsule-illy-classico-2",
-      "title": "일리 클래식 로스트 클라시코 캡슐커피, 6.7g, 21개입, 2개",
-      "price": 25300,
+      "title": "일리 클래식 로스트 클라시코 캡슐커피",
+      "price": 24760,
       "reviews": 23099,
       "cat": "kitchen",
       "catLabel": "주방·조리·식기",
@@ -11802,12 +11802,12 @@
       "coupangUrl": "https://link.coupang.com/a/jLfXneg0iq",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/capsule-illy-classico-2.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "capsule-dolcegusto-iceamericano-2",
-      "title": "돌체구스토 아이스 아메리카노 캡슐커피, 6.3g, 12개입, 2개",
-      "price": 14230,
+      "title": "돌체구스토 아이스 아메리카노 캡슐커피",
+      "price": 7490,
       "reviews": 16106,
       "cat": "kitchen",
       "catLabel": "주방·조리·식기",
@@ -11820,12 +11820,12 @@
       "coupangUrl": "https://link.coupang.com/a/jLfX97Q0g8",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/capsule-dolcegusto-iceamericano-2.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "capsule-kanu-bolddark-2",
-      "title": "카누 볼드 다크 로스트 네스프레소 호환 캡슐 커피, 5.7g, 10개입, 2개",
-      "price": 11250,
+      "title": "카누 볼드 다크 로스트 네스프레소 호환 캡슐 커피",
+      "price": 31040,
       "reviews": 5034,
       "cat": "kitchen",
       "catLabel": "주방·조리·식기",
@@ -11838,7 +11838,7 @@
       "coupangUrl": "https://link.coupang.com/a/jLfYXUfk2S",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/capsule-kanu-bolddark-2.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "cuttingboard-komex-color-green",
@@ -11914,8 +11914,8 @@
     },
     {
       "id": "foodcontainer-locknlock-classic-2",
-      "title": "락앤락 클래식 직사각 밀폐찬통 HPL815D, 2개, 1.1L",
-      "price": 5660,
+      "title": "락앤락 클래식 직사각 밀폐찬통 HPL815D",
+      "price": 7800,
       "reviews": 2754,
       "cat": "kitchen",
       "catLabel": "주방·조리·식기",
@@ -11924,11 +11924,11 @@
         "studio",
         "parents"
       ],
-      "con": "단점: 2개라 반찬 종류가 많으면 추가 구매 필요 · 패스: 4개 이상 세트를 원하면",
+      "con": "단점: 사이즈가 반찬 종류·양과 맞는지 확인해야 함 · 패스: 4개 이상 세트를 원하면",
       "coupangUrl": "https://link.coupang.com/a/jLf3acYOs0",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/foodcontainer-locknlock-classic-2.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "pot-cookin-wood-ceramic-20",
@@ -11968,8 +11968,8 @@
     },
     {
       "id": "kimchicontainer-easyfree-hwangto-12",
-      "title": "이지앤프리 황토누름독 스마트 김치통 + 누름이, 2.6L, 12개",
-      "price": 66000,
+      "title": "이지앤프리 황토누름독 스마트 김치통",
+      "price": 6610,
       "reviews": 1458,
       "cat": "kitchen",
       "catLabel": "주방·조리·식기",
@@ -11978,15 +11978,15 @@
         "parents",
         "studio"
       ],
-      "con": "단점: 12개 대용량이라 김치를 많이 담그는 집에 맞음 · 패스: 1~2개를 원하면",
+      "con": "단점: 김치를 많이 담그는 집에 맞고 보관 공간을 확인해야 함 · 패스: 1~2개를 원하면",
       "coupangUrl": "https://link.coupang.com/a/jLf5RuF0cm",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/kimchicontainer-easyfree-hwangto-12.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "catfood-cattizen-alllife-5x2",
-      "title": "캣티즌 전연령 고양이 올라이프 건식사료, 닭, 5kg, 2개",
+      "title": "캣티즌 전연령 고양이 올라이프 건식사료",
       "price": 23900,
       "reviews": 9873,
       "cat": "pet",
@@ -11996,11 +11996,11 @@
         "studio",
         "parents"
       ],
-      "con": "단점: 10kg 대용량이라 한 마리 가구엔 보관이 오래 걸림 · 패스: 1~2kg 소용량을 원하면",
+      "con": "단점: 포장이 커서 한 마리 가구엔 보관이 오래 걸림 · 패스: 1~2kg 소용량을 원하면",
       "coupangUrl": "https://link.coupang.com/a/jLf6B7CFHw",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/catfood-cattizen-alllife-5x2.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "catfood-naturalbalance-ultra-68",
@@ -12022,8 +12022,8 @@
     },
     {
       "id": "catsnack-sheba-melty-4",
-      "title": "쉬바 고양이 멜티 파우치 간식 20p, 혼합맛(가다랑어와연어/시푸드믹스), 240g, 4개",
-      "price": 32300,
+      "title": "쉬바 멜티 고양이 파우치 20p",
+      "price": 8500,
       "reviews": 21254,
       "cat": "pet",
       "catLabel": "반려동물",
@@ -12032,16 +12032,16 @@
         "studio",
         "parents"
       ],
-      "con": "단점: 80포 대용량이라 냉장 보관과 유통기한을 챙겨야 함 · 패스: 소포장을 원하면",
+      "con": "단점: 습식이라 개봉 후 냉장 보관과 유통기한을 챙겨야 함 · 패스: 소포장을 원하면",
       "coupangUrl": "https://link.coupang.com/a/jLf8wvz9pI",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/catsnack-sheba-melty-4.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "catsnack-healthymeo-salmon-2",
-      "title": "헬씨미요 고양이 간식, 연어, 50g, 2개",
-      "price": 6370,
+      "title": "헬씨 미요 고양이 간식",
+      "price": 9360,
       "reviews": 9473,
       "cat": "pet",
       "catLabel": "반려동물",
@@ -12050,16 +12050,16 @@
         "studio",
         "parents"
       ],
-      "con": "단점: 100g 소용량이라 여러 마리 가구엔 금방 떨어짐 · 패스: 대용량 파우치를 원하면",
+      "con": "단점: 여러 마리 가구엔 금방 떨어짐 · 패스: 대용량 파우치를 원하면",
       "coupangUrl": "https://link.coupang.com/a/jLf9ivX44i",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/catsnack-healthymeo-salmon-2.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "dogfood-anf-soft-salmon-2",
-      "title": "ANF 전연령용 독 소프트사료, 연어, 1.2kg, 2개",
-      "price": 22300,
+      "title": "ANF 전연령용 독 소프트사료",
+      "price": 38400,
       "reviews": 8651,
       "cat": "pet",
       "catLabel": "반려동물",
@@ -12072,7 +12072,7 @@
       "coupangUrl": "https://link.coupang.com/a/jLgbQS2jlI",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/dogfood-anf-soft-salmon-2.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "dogfood-naturalcore-eco2-7",
@@ -12148,8 +12148,8 @@
     },
     {
       "id": "petsupp-cocobrown-deodorizer-12",
-      "title": "코코브라운 베이킹소다 애견탈취제 네추럴 라벤더향, 550ml, 12개",
-      "price": 45980,
+      "title": "코코브라운 베이킹소다 애견탈취제 네추럴 라벤더향, 550ml, 4개",
+      "price": 17800,
       "reviews": 5317,
       "cat": "pet",
       "catLabel": "반려동물",
@@ -12158,16 +12158,16 @@
         "studio",
         "parents"
       ],
-      "con": "단점: 12개 대용량이라 분무기 공간이 필요 · 패스: 1~2개만 필요하면",
+      "con": "단점: 분무기 공간이 필요함 · 패스: 1개만 필요하면",
       "coupangUrl": "https://link.coupang.com/a/jLggcc6way",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/petsupp-cocobrown-deodorizer-12.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "dogpad-bluepet-bosomi-160x3",
-      "title": "블루펫 보솜이 강아지 배변패드 50g, 3개, 160개입",
-      "price": 73220,
+      "title": "블루펫 보솜이 강아지 배변패드 50g",
+      "price": 25110,
       "reviews": 4002,
       "cat": "pet",
       "catLabel": "반려동물",
@@ -12176,11 +12176,11 @@
         "studio",
         "parents"
       ],
-      "con": "단점: 480매 대용량이라 보관 공간이 큼 · 패스: 50~100매만 필요하면",
+      "con": "단점: 패드 매수가 옵션마다 달라 보관 공간을 확인해야 함 · 패스: 얇고 저렴한 패드를 원하면",
       "coupangUrl": "https://link.coupang.com/a/jLggVKR58m",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/dogpad-bluepet-bosomi-160x3.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "balloon-neotex-260n-5",
@@ -12202,8 +12202,8 @@
     },
     {
       "id": "mechpencil-zebra-drafix-10",
-      "title": "제브라 드라픽스 샤프, 0.3mm, 10개",
-      "price": 23820,
+      "title": "드라픽스 샤프 300",
+      "price": 12450,
       "reviews": 2630,
       "cat": "desk_office",
       "catLabel": "사무·문구·책상템",
@@ -12212,16 +12212,16 @@
         "desk",
         "studio"
       ],
-      "con": "단점: 0.3mm 가는 심이라 필압이 세면 잘 부러짐 · 패스: 0.5mm를 원하면",
+      "con": "단점: 가는 심이라 필압이 세면 잘 부러짐 · 패스: 0.5mm를 원하면",
       "coupangUrl": "https://link.coupang.com/a/jLgj7xAYpw",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/mechpencil-zebra-drafix-10.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "notebook-popofancy-math-16",
-      "title": "포포팬시 열공 룰루랄라 수학노트, 화이트 + 블루 + 민트 + 옐로우, 16개입",
-      "price": 22110,
+      "title": "포포팬시 열공 룰루랄라 수학노트",
+      "price": 19200,
       "reviews": 2639,
       "cat": "desk_office",
       "catLabel": "사무·문구·책상템",
@@ -12230,16 +12230,16 @@
         "desk",
         "studio"
       ],
-      "con": "단점: 16개 대량이라 한 학기 안에 다 쓰기 어려움 · 패스: 4~5개만 필요하면",
+      "con": "단점: 색상 옵션을 확인해야 함 · 패스: 영어노트를 원하면",
       "coupangUrl": "https://link.coupang.com/a/jLgkSc0SpU",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/notebook-popofancy-math-16.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "bindingcover-hyundai-a4-300",
-      "title": "현대오피스페이퍼프랜드 제본표지 비닐커버, 사선흑색, A4, 300개",
-      "price": 29700,
+      "title": "현대오피스페이퍼프랜드 PP 비닐커버  제본표지 0.5mm 100p",
+      "price": 11000,
       "reviews": 3422,
       "cat": "desk_office",
       "catLabel": "사무·문구·책상템",
@@ -12248,11 +12248,11 @@
         "desk",
         "studio"
       ],
-      "con": "단점: 300매 대량이라 제본할 양이 많지 않으면 남음 · 패스: 50~100매를 원하면",
+      "con": "단점: 100매라 제본할 양이 많지 않으면 남음 · 패스: 소량을 원하면",
       "coupangUrl": "https://link.coupang.com/a/jLglDw5ON2",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/bindingcover-hyundai-a4-300.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "pen-iconix-kakao-3color",
@@ -12274,8 +12274,8 @@
     },
     {
       "id": "craft-amos-glassdeco-10",
-      "title": "아모스 글라스데코 미니썬데코 중장비 만들기 세트, 혼합색상, 10개",
-      "price": 40500,
+      "title": "아모스 글라스데코 미니썬데코 중장비 만들기 세트",
+      "price": 5210,
       "reviews": 1327,
       "cat": "desk_office",
       "catLabel": "사무·문구·책상템",
@@ -12284,16 +12284,16 @@
         "desk",
         "parents"
       ],
-      "con": "단점: 10개 세트라 한두 번 놀고 나면 남음 · 패스: 1개만 사려면",
+      "con": "단점: 한 번 놀고 나면 남을 수 있음 · 패스: 다른 디자인을 원하면",
       "coupangUrl": "https://link.coupang.com/a/jLgnxu7Xoq",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/craft-amos-glassdeco-10.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "glue-3m-scotch-multipack-10",
-      "title": "스카치 순간접착제 멀티팩 액상타입 + 젤타입 세트, 10세트",
-      "price": 79800,
+      "title": "스카치 순간접착제 멀티팩 액상타입 + 젤타입 세트",
+      "price": 9900,
       "reviews": 2922,
       "cat": "desk_office",
       "catLabel": "사무·문구·책상템",
@@ -12302,11 +12302,11 @@
         "desk",
         "studio"
       ],
-      "con": "단점: 10세트 대량이라 한 가정에선 오래 남음 · 패스: 1~2세트만 필요하면",
+      "con": "단점: 액상·젤을 덜어 쓸 때 굳지 않게 밀봉해야 함 · 패스: 한 가지 타입만 필요하면",
       "coupangUrl": "https://link.coupang.com/a/jLgokVHYPI",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/glue-3m-scotch-multipack-10.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "clay-iclay-kids-pink-50",
@@ -12364,8 +12364,8 @@
     },
     {
       "id": "budscase-nuat-galaxy-3",
-      "title": "누아트 갤럭시 프레임 락 범퍼 케이스, 갤럭시 버즈4 / 버즈4 프로 / 버즈 온, 네이비, 3개",
-      "price": 24960,
+      "title": "누아트 갤럭시 프레임 락범퍼 케이스",
+      "price": 7900,
       "reviews": 7758,
       "cat": "digital",
       "catLabel": "디지털·PC·주변기기",
@@ -12378,12 +12378,12 @@
       "coupangUrl": "https://link.coupang.com/a/jLgrywmEEe",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/budscase-nuat-galaxy-3.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "usb-muvist-wavering-32x3",
-      "title": "뮤스트 웨이브링 USB메모리 WAVERING USB 로즈골드, 32GB, 3개",
-      "price": 32280,
+      "title": "뮤스트 웨이브링 USB메모리 WAVERING USB 로즈골드",
+      "price": 7900,
       "reviews": 6462,
       "cat": "digital",
       "catLabel": "디지털·PC·주변기기",
@@ -12392,11 +12392,11 @@
         "desk",
         "studio"
       ],
-      "con": "단점: 32GB 3개라 영상 보관엔 용량이 부족 · 패스: 128GB 이상을 원하면",
+      "con": "단점: 영상 보관엔 용량이 부족 · 패스: 128GB 이상을 원하면",
       "coupangUrl": "https://link.coupang.com/a/jLgsiqgWK4",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/usb-muvist-wavering-32x3.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "watchstrap-kantam-classic-metal",
@@ -12490,8 +12490,8 @@
     },
     {
       "id": "foldingchair-jonglobal-backpack-16",
-      "title": "존글로벌 접이식 폴딩의자 + 백팩, 레몬무지개, 16개",
-      "price": 86310,
+      "title": "존글로벌 접이식 폴딩의자 + 백팩",
+      "price": 5390,
       "reviews": 3639,
       "cat": "sports",
       "catLabel": "스포츠·홈트",
@@ -12500,11 +12500,11 @@
         "camping",
         "studio"
       ],
-      "con": "단점: 16개 대량이라 동호회·단체가 아니면 남음 · 패스: 1개만 필요하면",
+      "con": "단점: 옵션 색상·구성을 확인해야 함 · 패스: 가벼운 캠핑의자를 원하면",
       "coupangUrl": "https://link.coupang.com/a/jLgyTEXw5I",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/foldingchair-jonglobal-backpack-16.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "yogamat-evafit-tpe-6mm",
@@ -12544,8 +12544,8 @@
     },
     {
       "id": "fishingline-godforce-8braid-500x2",
-      "title": "갓포스 다이니마 PE 5색 8합사 낚싯줄 500m, 혼합색상, 2개",
-      "price": 44800,
+      "title": "갓포스 다이니마 PE 5색 8합사 낚싯줄 500m",
+      "price": 47600,
       "reviews": 2055,
       "cat": "sports",
       "catLabel": "스포츠·홈트",
@@ -12554,16 +12554,16 @@
         "camping",
         "studio"
       ],
-      "con": "단점: 500m 두 릴이라 한두 개 릴엔 남음 · 패스: 150m 소용량을 원하면",
+      "con": "단점: 500m 한 릴이라 한두 번 쓰기엔 남음 · 패스: 150m 소용량을 원하면",
       "coupangUrl": "https://link.coupang.com/a/jLgBj9LEQu",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/fishingline-godforce-8braid-500x2.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "sunglasses-oklens-xg300",
-      "title": "오클랜즈 교체형 스포츠 선글라스 프레임 + 렌즈 5p 세트 XG300, 프레임(블랙 + 레드), 1개",
-      "price": 27360,
+      "title": "오클랜즈 교체형 스포츠 선글라스 프레임 + 렌즈 5p 세트 XG300",
+      "price": 25920,
       "reviews": 2437,
       "cat": "sports",
       "catLabel": "스포츠·홈트",
@@ -12576,7 +12576,7 @@
       "coupangUrl": "https://link.coupang.com/a/jLgB5ysJGK",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/sunglasses-oklens-xg300.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "goggles-oklens-q350",
@@ -12652,8 +12652,8 @@
     },
     {
       "id": "brushhead-philips-hx6014-8",
-      "title": "필립스 C1 프로리절트 칫솔모 화이트, HX6014/14, 8개",
-      "price": 39930,
+      "title": "필립스 C1 프로리절트 칫솔모 화이트",
+      "price": 21900,
       "reviews": 3191,
       "cat": "appliance",
       "catLabel": "생활·계절가전",
@@ -12662,11 +12662,11 @@
         "studio",
         "parents"
       ],
-      "con": "단점: 호환 모델을 확인해야 하고 8개라 오래 보관하게 됨 · 패스: 2~4개만 필요하면",
+      "con": "단점: 호환 모델을 확인해야 함 · 패스: C2 칫솔모를 원하면",
       "coupangUrl": "https://link.coupang.com/a/jLgJ9Vb4q4",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/brushhead-philips-hx6014-8.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "fan-nunuhana-usb-mini",
@@ -12688,8 +12688,8 @@
     },
     {
       "id": "toothbrushrefill-sistema-2p-20",
-      "title": "시스테마 음파 진동칫솔 리필 2p 랜덤 발송, SSAB-1, 20세트",
-      "price": 56320,
+      "title": "시스테마 음파 진동칫솔 리필 2p 랜덤 발송",
+      "price": 6550,
       "reviews": 2401,
       "cat": "appliance",
       "catLabel": "생활·계절가전",
@@ -12702,7 +12702,7 @@
       "coupangUrl": "https://link.coupang.com/a/jLgLTRYSs0",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/toothbrushrefill-sistema-2p-20.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "airpurifier-alwanking-a89",
@@ -12724,8 +12724,8 @@
     },
     {
       "id": "kitchentowel-comet-140-24x5",
-      "title": "코멧 키친 천연펄프 키친타올 롤형 140매 3겹, 24롤, 5개",
-      "price": 69420,
+      "title": "코멧 키친 천연펄프 키친타올 롤형 140매 3겹",
+      "price": 16680,
       "reviews": 6026,
       "cat": "daily_clean",
       "catLabel": "생필품·청소·세탁",
@@ -12734,16 +12734,16 @@
         "studio",
         "parents"
       ],
-      "con": "단점: 120롤 대용량이라 보관 공간이 큼 · 패스: 4~8롤만 필요하면",
+      "con": "단점: 롤 수 옵션을 확인하고 보관 공간을 봐야 함 · 패스: 4~8롤만 필요하면",
       "coupangUrl": "https://link.coupang.com/a/jLgOJeotEa",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/kitchentowel-comet-140-24x5.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "gloves-gibone-clean-5",
-      "title": "기본에 울트라엠보 위생 크린장갑, 100개입, 5개",
-      "price": 11760,
+      "title": "기본에 울트라엠보 위생 크린장갑",
+      "price": 13930,
       "reviews": 1620,
       "cat": "daily_clean",
       "catLabel": "생필품·청소·세탁",
@@ -12756,12 +12756,12 @@
       "coupangUrl": "https://link.coupang.com/a/jLgPIAcmzY",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/gloves-gibone-clean-5.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "straw-slidestraw-reusable-6",
-      "title": "슬라이드스트로우 재사용 빨대 롱버전 믹스, 4개, 6세트",
-      "price": 29430,
+      "title": "슬라이드스트로우 재사용 빨대 롱버전 믹스",
+      "price": 18410,
       "reviews": 2752,
       "cat": "daily_clean",
       "catLabel": "생필품·청소·세탁",
@@ -12774,12 +12774,12 @@
       "coupangUrl": "https://link.coupang.com/a/jLgQr8obEi",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/straw-slidestraw-reusable-6.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "kitchentowel-kleenex-master-5",
-      "title": "크리넥스 더 마스터 키친타월, 3롤, 5개",
-      "price": 38500,
+      "title": "크리넥스 더 마스터 키친타월",
+      "price": 8900,
       "reviews": 1971,
       "cat": "daily_clean",
       "catLabel": "생필품·청소·세탁",
@@ -12788,16 +12788,16 @@
         "studio",
         "parents"
       ],
-      "con": "단점: 15롤 대용량이라 보관 공간이 필요 · 패스: 3롤만 필요하면",
+      "con": "단점: 롤 수 옵션을 확인하고 보관 공간이 필요함 · 패스: 저렴한 대용량을 원하면",
       "coupangUrl": "https://link.coupang.com/a/jLgRcKIRcO",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/kitchentowel-kleenex-master-5.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "cupramen-nongshim-friedudon-111-96",
-      "title": "농심 튀김우동 큰사발면 111g, 96개",
-      "price": 73900,
+      "title": "농심 튀김우동 큰사발면 111g",
+      "price": 6900,
       "reviews": 47211,
       "cat": "food",
       "catLabel": "식품·생수·간편식",
@@ -12806,16 +12806,16 @@
         "studio",
         "desk"
       ],
-      "con": "단점: 96개 대량이라 보관 공간이 필요하고 큰사발이라 양이 많음 · 패스: 일반 컵·소량을 원하면",
+      "con": "단점: 큰사발이라 양이 많고 나트륨이 높음 · 패스: 일반 컵·소량을 원하면",
       "coupangUrl": "https://link.coupang.com/a/jLg5MbuTEy",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/cupramen-nongshim-friedudon-111-96.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "chili-paste-chungjungone-cho-gochujang-6",
-      "title": "청정원 순창 초고추장, 2.05kg, 6개",
-      "price": 34890,
+      "title": "청정원순창 초고추장",
+      "price": 6180,
       "reviews": 98877,
       "cat": "food",
       "catLabel": "식품·생수·간편식",
@@ -12824,16 +12824,16 @@
         "studio",
         "parents"
       ],
-      "con": "단점: 12kg 대량이라 다 쓰기 전에 굳거나 보관 공간이 필요함 · 패스: 500g~1kg 소용량을 원하면",
+      "con": "단점: 큰 용량이라 다 쓰기 전에 굳거나 보관 공간이 필요함 · 패스: 500g~1kg 소용량을 원하면",
       "coupangUrl": "https://link.coupang.com/a/jLg66h87bg",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/chili-paste-chungjungone-cho-gochujang-6.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "ssamjang-haechandle-meat-50",
-      "title": "해찬들 고기전용 쌈장, 200g, 50개",
-      "price": 79900,
+      "title": "해찬들 고기전용 쌈장",
+      "price": 7480,
       "reviews": 96773,
       "cat": "food",
       "catLabel": "식품·생수·간편식",
@@ -12843,16 +12843,16 @@
         "parents",
         "camping"
       ],
-      "con": "단점: 50개 대량이라 유통기한과 보관 공간을 확인해야 함 · 패스: 한두 통만 필요하면",
+      "con": "단점: 유통기한과 보관 공간을 확인해야 함 · 패스: 한두 통만 필요하면",
       "coupangUrl": "https://link.coupang.com/a/jLg8dYrKns",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/ssamjang-haechandle-meat-50.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "sugar-beksul-brown-5kg-2",
-      "title": "백설 갈색설탕, 5kg, 2개",
-      "price": 21000,
+      "title": "백설 갈색설탕",
+      "price": 4960,
       "reviews": 95785,
       "cat": "food",
       "catLabel": "식품·생수·간편식",
@@ -12861,16 +12861,16 @@
         "studio",
         "parents"
       ],
-      "con": "단점: 10kg 대량이라 습기와 굳음을 조심해 보관해야 함 · 패스: 1kg 소용량을 원하면",
+      "con": "단점: 습기와 굳음을 조심해 보관해야 함 · 패스: 1kg 소용량을 원하면",
       "coupangUrl": "https://link.coupang.com/a/jLg850Qoij",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/sugar-beksul-brown-5kg-2.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "noodle-ottogi-jinbibimmyun-96",
-      "title": "오뚜기 진비빔면 156g, 96개",
-      "price": 56440,
+      "title": "오뚜기 진비빔면 156g",
+      "price": 23000,
       "reviews": 88715,
       "cat": "food",
       "catLabel": "식품·생수·간편식",
@@ -12879,16 +12879,16 @@
         "studio",
         "desk"
       ],
-      "con": "단점: 96개 대량이라 보관 공간이 필요하고 비빔면은 개인 취향이 갈림 · 패스: 8~16개 소량을 원하면",
+      "con": "단점: 비빔면은 개인 취향이 갈림 · 패스: 소량을 원하면",
       "coupangUrl": "https://link.coupang.com/a/jLhavw41Wm",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/noodle-ottogi-jinbibimmyun-96.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "stock-chungjungone-chicken-2kg-6",
-      "title": "청정원 쉐프의 치킨스톡, 2kg, 6개",
-      "price": 83360,
+      "title": "청정원 쉐프의 치킨스톡",
+      "price": 15440,
       "reviews": 82846,
       "cat": "food",
       "catLabel": "식품·생수·간편식",
@@ -12897,16 +12897,16 @@
         "studio",
         "parents"
       ],
-      "con": "단점: 12kg 대량이라 업소·대가족이 아니면 남기 쉬움 · 패스: 500g 소용량을 원하면",
+      "con": "단점: 큰 용량이라 업소·대가족이 아니면 남기 쉬움 · 패스: 500g 소용량을 원하면",
       "coupangUrl": "https://link.coupang.com/a/jLhbc0Pwe4",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/stock-chungjungone-chicken-2kg-6.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "cupramen-saewootang-24",
-      "title": "새우탕 컵 67g, 24개",
-      "price": 20670,
+      "title": "새우탕 컵 67g",
+      "price": 31760,
       "reviews": 84489,
       "cat": "food",
       "catLabel": "식품·생수·간편식",
@@ -12915,16 +12915,16 @@
         "studio",
         "desk"
       ],
-      "con": "단점: 24개라 보관 공간이 필요하고 컵면 특유의 짠맛이 부담될 수 있음 · 패스: 6개 소량을 원하면",
+      "con": "단점: 컵면 특유의 짠맛이 부담될 수 있음 · 패스: 6개 소량을 원하면",
       "coupangUrl": "https://link.coupang.com/a/jLhbUNuw5k",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/cupramen-saewootang-24.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "jjajang-ottogi-jjasyullaeng-160",
-      "title": "오뚜기 짜슐랭 145g, 160개",
-      "price": 86300,
+      "title": "오뚜기짜슐랭 145g",
+      "price": 35900,
       "reviews": 67772,
       "cat": "food",
       "catLabel": "식품·생수·간편식",
@@ -12933,16 +12933,16 @@
         "studio",
         "desk"
       ],
-      "con": "단점: 160개 대량이라 보관 공간이 필요함 · 패스: 16~32개 소량을 원하면",
+      "con": "단점: 짜장이라 나트륨·당류를 확인해야 함 · 패스: 소량을 원하면",
       "coupangUrl": "https://link.coupang.com/a/jLhcEQSbE4",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/jjajang-ottogi-jjasyullaeng-160.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "cupramen-ottogi-sesame-110-20",
-      "title": "오뚜기 참깨라면 컵 110g, 20개",
-      "price": 20840,
+      "title": "오뚜기 참깨라면 컵 110g",
+      "price": 13340,
       "reviews": 70932,
       "cat": "food",
       "catLabel": "식품·생수·간편식",
@@ -12951,16 +12951,16 @@
         "studio",
         "desk"
       ],
-      "con": "단점: 20개라 보관 공간이 필요하고 참깨향 호불호가 갈림 · 패스: 5개 소량을 원하면",
+      "con": "단점: 참깨향 호불호가 갈림 · 패스: 5개 소량을 원하면",
       "coupangUrl": "https://link.coupang.com/a/jLhdtGW3WK",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/cupramen-ottogi-sesame-110-20.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "snack-lotte-custard-138-72",
-      "title": "롯데카스타드 오리지널, 138g, 72개",
-      "price": 144830,
+      "title": "롯데카스타드 오리지널",
+      "price": 4380,
       "reviews": 74435,
       "cat": "food",
       "catLabel": "식품·생수·간편식",
@@ -12969,16 +12969,16 @@
         "studio",
         "desk"
       ],
-      "con": "단점: 72개 대량이라 유통기한 안에 먹기 빠듯하고 보관 공간이 필요함 · 패스: 6~12개 소량을 원하면",
+      "con": "단점: 유통기한 안에 먹어야 하고 보관 공간이 필요함 · 패스: 여러 개 묶음을 원하면",
       "coupangUrl": "https://link.coupang.com/a/jLhecqLe1c",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/snack-lotte-custard-138-72.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "snack-orion-chocosongi-50-120",
-      "title": "오리온 초코송이, 50g, 120개",
-      "price": 83270,
+      "title": "오리온 초코송이 50g 14개입 초콜릿 비스켓 간식",
+      "price": 23900,
       "reviews": 70658,
       "cat": "food",
       "catLabel": "식품·생수·간편식",
@@ -12987,16 +12987,16 @@
         "studio",
         "desk"
       ],
-      "con": "단점: 120개 대량이라 보관 공간이 필요하고 초코가 녹기 쉬움 · 패스: 6~12개 소량을 원하면",
+      "con": "단점: 초코가 녹기 쉬워 서늘한 곳에 보관해야 함 · 패스: 낱개로 사고 싶으면",
       "coupangUrl": "https://link.coupang.com/a/jLhe51RWCG",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/snack-orion-chocosongi-50-120.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "cupramen-shinramen-big-114-32",
-      "title": "신라면 큰사발면 114g, 32개",
-      "price": 34270,
+      "title": "신라면 큰사발면 114g",
+      "price": 32490,
       "reviews": 58055,
       "cat": "food",
       "catLabel": "식품·생수·간편식",
@@ -13005,16 +13005,16 @@
         "studio",
         "desk"
       ],
-      "con": "단점: 큰사발 32개라 보관 공간이 필요하고 나트륨이 높음 · 패스: 일반 컵·소량을 원하면",
+      "con": "단점: 나트륨이 높고 큰사발이라 양이 많음 · 패스: 일반 컵·소량을 원하면",
       "coupangUrl": "https://link.coupang.com/a/jLhfYfmn7s",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/cupramen-shinramen-big-114-32.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "coffee-lucasnine-latte-50-4",
-      "title": "루카스나인 시그니처 오리지널 라떼 커피믹스, 14.9g, 50개입, 4개",
-      "price": 67560,
+      "title": "루카스나인 시그니처 오리지널 라떼 커피믹스",
+      "price": 18760,
       "reviews": 57426,
       "cat": "food",
       "catLabel": "식품·생수·간편식",
@@ -13023,11 +13023,11 @@
         "studio",
         "desk"
       ],
-      "con": "단점: 200개입 대량이라 보관 공간이 필요하고 당류가 들어 있음 · 패스: 1개만 필요하면",
+      "con": "단점: 당류가 들어 있어 당 조절이 필요하면 확인해야 함 · 패스: 블랙커피를 원하면",
       "coupangUrl": "https://link.coupang.com/a/jLhg0hMOo8",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/coffee-lucasnine-latte-50-4.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "snack-orion-freshberry-straw-10",
@@ -13049,8 +13049,8 @@
     },
     {
       "id": "tea-tgen-kombucha-pineapple-30-6",
-      "title": "티젠 파인애플 콤부차, 5g, 30개입, 6개",
-      "price": 44620,
+      "title": "티젠 파인애플 콤부차",
+      "price": 9420,
       "reviews": 51559,
       "cat": "food",
       "catLabel": "식품·생수·간편식",
@@ -13059,16 +13059,16 @@
         "studio",
         "desk"
       ],
-      "con": "단점: 180개입 대량이라 보관 공간이 필요함 · 패스: 1개만 필요하면",
+      "con": "단점: 보관 공간과 개봉 후 습기 차단을 확인해야 함 · 패스: 다른 맛을 원하면",
       "coupangUrl": "https://link.coupang.com/a/jLhiFyEzsq",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/tea-tgen-kombucha-pineapple-30-6.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "drink-narand-cider-zero-pine-90",
-      "title": "나랑드사이다 제로 파인애플, 245ml, 90개",
-      "price": 35550,
+      "title": "나랑드사이다 제로 파인애플",
+      "price": 12600,
       "reviews": 47283,
       "cat": "food",
       "catLabel": "식품·생수·간편식",
@@ -13077,16 +13077,16 @@
         "studio",
         "desk"
       ],
-      "con": "단점: 90개 대량이라 보관 공간이 필요함 · 패스: 12~24개 소량을 원하면",
+      "con": "단점: 파인애플 향 호불호가 갈릴 수 있음 · 패스: 콜라·다른 맛을 원하면",
       "coupangUrl": "https://link.coupang.com/a/jLhjxkHLCS",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/drink-narand-cider-zero-pine-90.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "milk-mtgt-lowfat-190-144",
-      "title": "맛있는우유GT 고소한 저지방 멸균우유, 190ml, 144개",
-      "price": 85740,
+      "title": "맛있는우유GT 고소한 저지방 멸균우유",
+      "price": 14290,
       "reviews": 44706,
       "cat": "food",
       "catLabel": "식품·생수·간편식",
@@ -13095,16 +13095,16 @@
         "studio",
         "desk"
       ],
-      "con": "단점: 144개 대량이라 보관 공간이 필요하고 지방이 적어 담백함이 호불호가 갈림 · 패스: 24~48개를 원하면",
+      "con": "단점: 지방이 적어 담백함이 호불호가 갈림 · 패스: 일반 우유를 원하면",
       "coupangUrl": "https://link.coupang.com/a/jLhkmt8ars",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/milk-mtgt-lowfat-190-144.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "tea-gomgom-barley-1500-72",
-      "title": "곰곰 고소한 보리차 무라벨, 72개, 1.5L",
-      "price": 62890,
+      "title": "곰곰 고소한 보리차 무라벨",
+      "price": 11990,
       "reviews": 36469,
       "cat": "food",
       "catLabel": "식품·생수·간편식",
@@ -13113,16 +13113,16 @@
         "studio",
         "parents"
       ],
-      "con": "단점: 72병 대량이라 보관 공간이 필요하고 1.5L라 들기 무거움 · 패스: 12~24병을 원하면",
+      "con": "단점: 큰 병이라 들기 무거울 수 있음 · 패스: 소용량을 원하면",
       "coupangUrl": "https://link.coupang.com/a/jLhk9VjJ7I",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/tea-gomgom-barley-1500-72.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "tomato-sweetto-stevia-1kg-4",
-      "title": "스윗토 스테비아 완숙토마토, 1kg, 4개",
-      "price": 27160,
+      "title": "스윗토 스테비아 완숙토마토",
+      "price": 19980,
       "reviews": 32339,
       "cat": "food",
       "catLabel": "식품·생수·간편식",
@@ -13131,16 +13131,16 @@
         "studio",
         "parents"
       ],
-      "con": "단점: 4kg 대량이라 금방 물러질 수 있어 냉장 보관이 필요함 · 패스: 1봉 소량을 원하면",
+      "con": "단점: 금방 물러질 수 있어 냉장 보관이 필요함 · 패스: 1봉 소량을 원하면",
       "coupangUrl": "https://link.coupang.com/a/jLhlW5fha8",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/tomato-sweetto-stevia-1kg-4.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "apple-ugly-hwasagwa-3kg-2",
-      "title": "당도선별 못난이 햇사과, 3kg(중과), 2개",
-      "price": 21960,
+      "title": "당도선별 못난이 햇사과",
+      "price": 14220,
       "reviews": 22206,
       "cat": "food",
       "catLabel": "식품·생수·간편식",
@@ -13149,16 +13149,16 @@
         "studio",
         "parents"
       ],
-      "con": "단점: 6kg 대량이라 보관 공간이 필요하고 못난이 상품이라 모양·크기가 고르지 않음 · 패스: 1.5kg 소량을 원하면",
+      "con": "단점: 못난이 상품이라 모양·크기가 고르지 않음 · 패스: 1.5kg 소량을 원하면",
       "coupangUrl": "https://link.coupang.com/a/jLhmJlZlcG",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/apple-ugly-hwasagwa-3kg-2.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "haircolor-syoss-oleo-3a-10",
-      "title": "사이오스 올레오 크림 헤어 컬러 염모제, 3A노블애쉬, 10개",
-      "price": 66500,
+      "title": "사이오스 올레오크림 새치커버 염색제",
+      "price": 7200,
       "reviews": 64301,
       "cat": "beauty",
       "catLabel": "뷰티·헤어·바디",
@@ -13167,16 +13167,16 @@
         "studio",
         "desk"
       ],
-      "con": "단점: 10개 묶음이라 다 쓰기 전에 남고 애쉬톤은 탈색 없이 잘 안 나올 수 있음 · 패스: 1개만 필요하면",
+      "con": "단점: 색상 옵션을 확인해야 함 · 패스: 거품형 염색제를 원하면",
       "coupangUrl": "https://link.coupang.com/a/jLhnyH6xcO",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/haircolor-syoss-oleo-3a-10.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "handsoap-ikekkut-refill-grape-6",
-      "title": "아이깨끗해 항균 폼 핸드솝 리필형 청포도, 450ml, 6개",
-      "price": 14790,
+      "title": "아이깨끗해 항균 폼 핸드솝 리필형 청포도",
+      "price": 12030,
       "reviews": 28306,
       "cat": "beauty",
       "catLabel": "뷰티·헤어·바디",
@@ -13185,11 +13185,11 @@
         "studio",
         "parents"
       ],
-      "con": "단점: 6개 묶음이라 보관 공간이 필요함 · 패스: 1개만 필요하면",
+      "con": "단점: 리필형이라 빈 용기에 채워 써야 함 · 패스: 1개만 필요하면",
       "coupangUrl": "https://link.coupang.com/a/jLhs7CYjPE",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/handsoap-ikekkut-refill-grape-6.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "handwash-kleenex-foam-lilac-4l-2",
@@ -13229,8 +13229,8 @@
     },
     {
       "id": "eyeliner-merge-slim-burgundy-10",
-      "title": "머지 더 퍼스트 슬림 젤 아이라이너 0.05g, GS5버건디베릴, 10개",
-      "price": 42280,
+      "title": "머지 더 퍼스트 슬림 젤 아이라이너 0.05g, GS5버건디베릴, 1개",
+      "price": 5000,
       "reviews": 34375,
       "cat": "beauty",
       "catLabel": "뷰티·헤어·바디",
@@ -13239,11 +13239,11 @@
         "studio",
         "desk"
       ],
-      "con": "단점: 10개 묶음이라 다 쓰기 전에 남을 수 있고 버건디 컬러는 데일리로 호불호가 갈림 · 패스: 1개만 필요하면",
+      "con": "단점: 버건디 컬러는 데일리로 호불호가 갈림 · 패스: 블랙 아이라이너를 원하면",
       "coupangUrl": "https://link.coupang.com/a/jLhvEDr5lQ",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/eyeliner-merge-slim-burgundy-10.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "shading-toocool-birodang-6",
@@ -13283,8 +13283,8 @@
     },
     {
       "id": "lashserum-etude-mylash-30",
-      "title": "에뛰드 NEW 마이 래쉬 세럼 속눈썹 영양제, 9g, 30개",
-      "price": 117000,
+      "title": "에뛰드 NEW 마이 래쉬 세럼 속눈썹 영양제",
+      "price": 5850,
       "reviews": 25698,
       "cat": "beauty",
       "catLabel": "뷰티·헤어·바디",
@@ -13293,11 +13293,11 @@
         "studio",
         "desk"
       ],
-      "con": "단점: 30개 대량이라 개봉 후 빨리 쓰기 어렵고 효과는 개인차가 큼 · 패스: 1개만 필요하면",
+      "con": "단점: 개봉 후 빨리 쓰고 효과는 개인차가 큼 · 패스: 1개만 필요하면",
       "coupangUrl": "https://link.coupang.com/a/jLhycTauWa",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/lashserum-etude-mylash-30.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "eyecream-ahc-premier-tightening-10",
@@ -13319,8 +13319,8 @@
     },
     {
       "id": "cleansingbalm-banila-cleanit-25-40",
-      "title": "바닐라코 클린 잇 제로 포어 클래리파잉 클렌징 밤, 25ml, 40개",
-      "price": 171000,
+      "title": "바닐라코 클린 잇 제로 포어 클래리파잉 클렌징 밤",
+      "price": 19900,
       "reviews": 14518,
       "cat": "beauty",
       "catLabel": "뷰티·헤어·바디",
@@ -13329,11 +13329,11 @@
         "studio",
         "desk"
       ],
-      "con": "단점: 40개 대량이라 보관 공간이 필요하고 미니 사이즈라 금방 떨어짐 · 패스: 100ml 정품을 원하면",
+      "con": "단점: 미니 사이즈라 금방 떨어짐 · 패스: 100ml 정품을 원하면",
       "coupangUrl": "https://link.coupang.com/a/jLhz1UrpAa",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/cleansingbalm-banila-cleanit-25-40.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "liner-toocool-smudging-5",
@@ -13355,8 +13355,8 @@
     },
     {
       "id": "gel-nail-yuki-color-2",
-      "title": "유키 컬러젤, 178호 천사의속삭임, 2개",
-      "price": 5940,
+      "title": "유키 컬러젤",
+      "price": 4020,
       "reviews": 12510,
       "cat": "beauty",
       "catLabel": "뷰티·헤어·바디",
@@ -13369,12 +13369,12 @@
       "coupangUrl": "https://link.coupang.com/a/jLhBPLl3y8",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/gel-nail-yuki-color-2.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "suncream-cellfusion-toning-50",
-      "title": "셀퓨전씨 잡티 토닝 썬스크린 SPF50+ PA++++, 50ml, 1개",
-      "price": 12000,
+      "title": "셀퓨전씨 잡티 토닝 썬스크린 SPF50+ PA++++, 50ml, 2개",
+      "price": 23400,
       "reviews": 7667,
       "cat": "beauty",
       "catLabel": "뷰티·헤어·바디",
@@ -13387,7 +13387,7 @@
       "coupangUrl": "https://link.coupang.com/a/jLhCHplSU0",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/suncream-cellfusion-toning-50.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "sunstick-kimjm-aloe-uv-20",
@@ -13427,8 +13427,8 @@
     },
     {
       "id": "catpouch-sheba-salmon-tuna-70-120",
-      "title": "쉬바 1세이상 고양이 주식 파우치, 연어+참치, 70g, 120개",
-      "price": 113800,
+      "title": "쉬바 1세 이상 고양이 주식 파우치",
+      "price": 9500,
       "reviews": 35999,
       "cat": "pet",
       "catLabel": "반려동물",
@@ -13437,11 +13437,11 @@
         "studio",
         "parents"
       ],
-      "con": "단점: 120개 대량이라 보관 공간이 필요하고 습식이라 개봉 후 바로 급여해야 함 · 패스: 12~24개를 원하면",
+      "con": "단점: 습식이라 개봉 후 바로 급여해야 함 · 패스: 건식 사료를 원하면",
       "coupangUrl": "https://link.coupang.com/a/jLhFdkkelw",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/catpouch-sheba-salmon-tuna-70-120.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "catcan-anf-fish-shrimp-95-72",
@@ -14427,8 +14427,8 @@
     },
     {
       "id": "kitchentowel-monariza-natureblanc-96",
-      "title": "모나리자 네이처블랑 에어볼 키친타올, 150매, 96개",
-      "price": 76320,
+      "title": "모나리자 네이처블랑 에어볼 키친타월 150매 4롤 6팩 (24롤), 4롤, 6개",
+      "price": 22620,
       "reviews": 11871,
       "cat": "daily_clean",
       "catLabel": "생필품·청소·세탁",
@@ -14437,16 +14437,16 @@
         "studio",
         "parents"
       ],
-      "con": "단점: 96개 대량이라 보관 공간이 꽤 필요함 · 패스: 10~20개만 필요하면",
+      "con": "단점: 24롤 묶음이라 보관 공간이 꽤 필요함 · 패스: 10~20롤만 필요하면",
       "coupangUrl": "https://link.coupang.com/a/jLiAwQfFjE",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/kitchentowel-monariza-natureblanc-96.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "foil-sama-ecook-30m-30",
-      "title": "삼아삭스호일 e 쿠킹호일, 30m, 30개",
-      "price": 125050,
+      "title": "삼아삭스호일 e 쿠킹호일",
+      "price": 27300,
       "reviews": 9697,
       "cat": "daily_clean",
       "catLabel": "생필품·청소·세탁",
@@ -14455,16 +14455,16 @@
         "studio",
         "parents"
       ],
-      "con": "단점: 30개 대량이라 보관 공간이 필요함 · 패스: 1~2개만 필요하면",
+      "con": "단점: 길이·개수 옵션을 확인하고 보관 공간이 필요함 · 패스: 주방용 호일을 원하면",
       "coupangUrl": "https://link.coupang.com/a/jLiBhSl2dM",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/foil-sama-ecook-30m-30.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "plate-lottecharm-eco-18-100-10",
-      "title": "롯데이라이프 환경을 생각하는 착한 위생접시 18cm, 100개, 10개입",
-      "price": 59850,
+      "title": "롯데이라이프 환경을 생각하는 착한 위생접시 18cm",
+      "price": 3000,
       "reviews": 5135,
       "cat": "daily_clean",
       "catLabel": "생필품·청소·세탁",
@@ -14473,11 +14473,11 @@
         "studio",
         "parents"
       ],
-      "con": "단점: 1,000매 대량이라 보관 공간이 필요함 · 패스: 100매만 필요하면",
+      "con": "단점: 한 번 쓰고 버리는 일회용이라 넉넉히 준비해야 함 · 패스: 접시를 재사용하고 싶으면",
       "coupangUrl": "https://link.coupang.com/a/jLiB4qIFOK",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/plate-lottecharm-eco-18-100-10.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "resistanceband-theraband-green-2m",
@@ -14499,8 +14499,8 @@
     },
     {
       "id": "bandage-carelive-sterile-30x3",
-      "title": "일동제약 케어리브 멸균반창고 기본형, 30개입, 3개",
-      "price": 15000,
+      "title": "일동제약 케어리브 멸균반창고 기본형, 20개입, 3개",
+      "price": 13250,
       "reviews": 45232,
       "cat": "health",
       "catLabel": "건강·영양제·마사지",
@@ -14513,7 +14513,7 @@
       "coupangUrl": "https://link.coupang.com/a/jLiRCczfr2",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/bandage-carelive-sterile-30x3.jpg",
-      "checkedDate": "2026-12-25"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "sleepband-withsleep-40-n01-5",
@@ -17541,8 +17541,8 @@
     },
     {
       "id": "cleaner-homestar-bleach-floralpine-750x6",
-      "title": "홈스타 락스와 세제 후로랄파인, 750ml, 6개",
-      "price": 18030,
+      "title": "홈스타 락스와 세제 후로랄파인",
+      "price": 15720,
       "reviews": 69813,
       "cat": "daily_clean",
       "catLabel": "생필품·청소·세탁",
@@ -17551,11 +17551,11 @@
         "studio",
         "parents"
       ],
-      "con": "단점: 6개 대용량이라 환기하며 써야 함 · 패스: 한두 개만 필요하면",
+      "con": "단점: 환기하며 써야 하고 자극이 있을 수 있음 · 패스: 향이 순한 세제를 원하면",
       "coupangUrl": "https://link.coupang.com/a/jM3d9fBKwe",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/cleaner-homestar-bleach-floralpine-750x6.jpg",
-      "checkedDate": "2027-01-01"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "detergent-acts-powergel-floral-14l",
@@ -17649,8 +17649,8 @@
     },
     {
       "id": "cleaner-homestar-bleach-herbalcitrus-750x4",
-      "title": "홈스타 락스와 세제 허벌시트러스, 750ml, 4개",
-      "price": 11810,
+      "title": "홈스타 락스와 세제 허벌시트러스",
+      "price": 5900,
       "reviews": 15708,
       "cat": "daily_clean",
       "catLabel": "생필품·청소·세탁",
@@ -17659,11 +17659,11 @@
         "studio",
         "parents"
       ],
-      "con": "단점: 4개라 보관 공간을 차지함 · 패스: 한 개만 쓰려면",
+      "con": "단점: 환기하며 써야 함 · 패스: 무향 제품을 원하면",
       "coupangUrl": "https://link.coupang.com/a/jM2ZbH5uCa",
       "tossUrl": null,
       "thumb": "https://altteulmarket.github.io/img/cleaner-homestar-bleach-herbalcitrus-750x4.jpg",
-      "checkedDate": "2027-01-01"
+      "checkedDate": "2027-01-02"
     },
     {
       "id": "softener-sharpflower-herbbouquet-lotus-55l-4",

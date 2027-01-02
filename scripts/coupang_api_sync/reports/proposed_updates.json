@@ -1,10 +1,10 @@
 {
   "version": 1,
   "updatedAt": "2027-01-02",
-  "count": 494,
+  "count": 492,
   "readyCount": 0,
   "heldCount": 104,
-  "appliedCount": 390,
+  "appliedCount": 388,
   "proposals": [
     {
       "code": "001",
@@ -2100,46 +2100,6 @@
       "reason_code": null,
       "applied": true,
       "applied_at": "2027-01-02T11:49:51+09:00",
-      "applied_date": "2027-01-02"
-    },
-    {
-      "code": "093",
-      "id": "chicken-hatsal",
-      "name": "햇살닭 소스 통살 닭가슴살 맛보기 10종, 100g × 50개",
-      "status": "applied",
-      "change_type": "unchanged",
-      "verified": 2,
-      "first_observed_date": "2027-01-02",
-      "confirmed_date": "2027-01-02",
-      "product_id": "8189859141",
-      "match_method": "product_id",
-      "current": {
-        "price": 65900,
-        "date": "2027-01-01",
-        "rocket": 0,
-        "soldout": 0,
-        "reviews": 15607
-      },
-      "proposed": {
-        "price": 65900,
-        "date": "2027-01-02",
-        "rocket": 0,
-        "soldout": 0,
-        "reviews": 15607
-      },
-      "observation": {
-        "price": 65900,
-        "rocket": false,
-        "soldout": null,
-        "reviews": null,
-        "productId": "8189859141",
-        "productName": "햇살닭 소스 통살 닭가슴살 맛보기 10종, 50개, 100g"
-      },
-      "price_diff": 0,
-      "reason": null,
-      "reason_code": null,
-      "applied": true,
-      "applied_at": "2027-01-02T13:49:41+09:00",
       "applied_date": "2027-01-02"
     },
     {
@@ -9453,46 +9413,6 @@
       "applied": false,
       "applied_at": null,
       "applied_date": null
-    },
-    {
-      "code": "299",
-      "id": "hotpack-happydays-pocket-100",
-      "name": "해피데이 포켓형 핫팩 100g, 100개",
-      "status": "applied",
-      "change_type": "price_up",
-      "verified": 2,
-      "first_observed_date": "2026-12-31",
-      "confirmed_date": "2026-12-31",
-      "product_id": "9032104227",
-      "match_method": "product_id",
-      "current": {
-        "price": 33860,
-        "date": "2026-12-25",
-        "rocket": 1,
-        "soldout": 0,
-        "reviews": 89391
-      },
-      "proposed": {
-        "price": 36150,
-        "date": "2026-12-31",
-        "rocket": 1,
-        "soldout": 0,
-        "reviews": 89391
-      },
-      "observation": {
-        "price": 36150,
-        "rocket": true,
-        "soldout": null,
-        "reviews": null,
-        "productId": "9032104227",
-        "productName": "해피데이 포켓형 핫팩 100g, 100개"
-      },
-      "price_diff": 2290,
-      "reason": null,
-      "reason_code": null,
-      "applied": true,
-      "applied_at": "2026-12-31T10:22:19+09:00",
-      "applied_date": "2026-12-31"
     },
     {
       "code": "301",

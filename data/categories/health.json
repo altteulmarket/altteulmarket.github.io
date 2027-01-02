@@ -1408,29 +1408,28 @@
       "cat": "health",
       "catLabel": "건강·영양제·마사지",
       "kind": "ad",
-      "name": "일동제약 케어리브 멸균반창고 기본형, 30개입, 3개",
+      "name": "일동제약 케어리브 멸균반창고 기본형, 20개입, 3개",
       "brand": "일동제약",
-      "price": 15000,
-      "priceText": "15,000원",
-      "unitPrice": "30개입×3 · 1개입당 167원",
+      "price": 13250,
+      "priceText": "13,250원",
+      "unitPrice": "20개입×3 · 1개입당 약 221원",
       "reviews": 45232,
-      "fit": "상처 부위 덮어 주는 멸균반창고 30개입 3통",
-      "pros": "1개입당 167원으로 멸균반창고 90매, 4만 후기로 검증됐어요",
+      "fit": "상처 부위를 덮어 줄 멸균반창고",
+      "pros": "멸균반창고 20개입 3개 구성, 4만 후기로 검증됐어요",
       "con": "단점: 기본형 한 사이즈라 큰 상처엔 작을 수 있음 · 패스: 다양한 크기를 원하면",
       "link": "https://link.coupang.com/a/jLiRCczfr2",
       "img": "img/bandage-carelive-sterile-30x3.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/bandage-carelive-sterile-30x3.jpg",
-      "updatedAt": "2026-12-25",
+      "updatedAt": "2027-01-02",
       "tags": [
         "빠른배송",
         "반창고",
-        "케어리브",
-        "30개입×3"
+        "케어리브"
       ],
       "band": "low",
-      "search": "일동제약 케어리브 멸균반창고 30개입 3개",
-      "meta": "리뷰 45,232개 · 30개입×3 · 1개입당 167원 · 빠른배송 · 12/25 기준",
-      "imgAlt": "일동제약 케어리브 멸균반창고 3통",
+      "search": "일동제약 케어리브 멸균반창고 기본형 20개입 3개",
+      "meta": "리뷰 45,232개 · 20개입×3 · 1개입당 약 221원 · 빠른배송 · 1/2 기준",
+      "imgAlt": "일동제약 케어리브 멸균반창고 기본형",
       "badges": [
         {
           "class": "ad-tag",
@@ -1447,7 +1446,6 @@
       ],
       "tagStyles": [
         "tag blue",
-        "tag",
         "tag",
         "tag"
       ],
