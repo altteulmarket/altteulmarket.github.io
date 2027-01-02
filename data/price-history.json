@@ -4,7 +4,7 @@
   "currency": "KRW",
   "site": "https://altteulmarket.github.io",
   "source": "index.html",
-  "updatedAt": "2027-01-02T17:47:15+09:00",
+  "updatedAt": "2027-01-02T19:38:30+09:00",
   "dates": [
     "2026-12-23",
     "2026-12-24",
@@ -6901,7 +6901,7 @@
         "reviews": 4356
       },
       "mug-oslo-outback-v2-420": {
-        "price": 12250,
+        "price": 15810,
         "reviews": 4681
       },
       "dishrack-jbj-comode-1tier": {
@@ -7811,6 +7811,18 @@
       "insole-northbike-memoryfoam-2pair": {
         "price": 10090,
         "reviews": 13368
+      },
+      "mask-drg-red-blemish-10-2": {
+        "price": 23000,
+        "reviews": 5435
+      },
+      "ricecooker-cuchen-brain-ih-6": {
+        "price": 174800,
+        "reviews": 3627
+      },
+      "carfilter-bullsone-carbon-8-2": {
+        "price": 19620,
+        "reviews": 6319
       }
     }
   },

@@ -3,8 +3,8 @@
   "updatedAt": "2027-01-02",
   "count": 477,
   "readyCount": 0,
-  "heldCount": 105,
-  "appliedCount": 372,
+  "heldCount": 104,
+  "appliedCount": 373,
   "proposals": [
     {
       "code": "001",
@@ -1293,13 +1293,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2027-01-01",
+      "first_observed_date": "2027-01-02",
       "confirmed_date": "2027-01-02",
       "product_id": "315060059",
       "match_method": "product_id",
       "current": {
         "price": 16520,
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 446
@@ -1323,7 +1323,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-02T03:39:49+09:00",
+      "applied_at": "2027-01-02T19:38:30+09:00",
       "applied_date": "2027-01-02"
     },
     {
@@ -2333,13 +2333,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2027-01-01",
+      "first_observed_date": "2027-01-02",
       "confirmed_date": "2027-01-02",
       "product_id": "8847516888",
       "match_method": "product_id",
       "current": {
         "price": 380900,
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 9543
@@ -2363,7 +2363,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-02T03:39:49+09:00",
+      "applied_at": "2027-01-02T19:38:30+09:00",
       "applied_date": "2027-01-02"
     },
     {
@@ -10813,7 +10813,7 @@
       "status": "held_review_required",
       "change_type": "price_up",
       "verified": 2,
-      "first_observed_date": "2027-01-01",
+      "first_observed_date": "2027-01-02",
       "confirmed_date": "2027-01-02",
       "product_id": "8486036852",
       "match_method": "product_id",
@@ -10825,22 +10825,22 @@
         "reviews": 4433
       },
       "proposed": {
-        "price": 46410,
+        "price": 45870,
         "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 4433
       },
       "observation": {
-        "price": 46410,
+        "price": 45870,
         "rocket": true,
         "soldout": null,
         "reviews": null,
         "productId": "8486036852",
         "productName": "알라딘상사 포켓몬스터 자동 비밀금고"
       },
-      "price_diff": 30630,
-      "reason": "가격 급변 가드: 15,780원 → 46,410원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "price_diff": 30090,
+      "reason": "가격 급변 가드: 15,780원 → 45,870원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
       "reason_code": "price_jump",
       "applied": false,
       "applied_at": null,
@@ -14253,13 +14253,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2027-01-01",
+      "first_observed_date": "2027-01-02",
       "confirmed_date": "2027-01-02",
       "product_id": "273882943",
       "match_method": "product_id",
       "current": {
         "price": 24870,
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 31494
@@ -14283,7 +14283,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-02T03:39:49+09:00",
+      "applied_at": "2027-01-02T19:38:30+09:00",
       "applied_date": "2027-01-02"
     },
     {
@@ -14293,13 +14293,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2027-01-01",
+      "first_observed_date": "2027-01-02",
       "confirmed_date": "2027-01-02",
       "product_id": "1278087108",
       "match_method": "product_id",
       "current": {
         "price": 6360,
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 28596
@@ -14323,7 +14323,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-02T03:39:49+09:00",
+      "applied_at": "2027-01-02T19:38:30+09:00",
       "applied_date": "2027-01-02"
     },
     {
@@ -14333,13 +14333,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2027-01-01",
+      "first_observed_date": "2027-01-02",
       "confirmed_date": "2027-01-02",
       "product_id": "177233",
       "match_method": "product_id",
       "current": {
         "price": 9710,
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 41845
@@ -14363,7 +14363,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-02T03:39:49+09:00",
+      "applied_at": "2027-01-02T19:38:30+09:00",
       "applied_date": "2027-01-02"
     },
     {
@@ -14373,13 +14373,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2027-01-01",
+      "first_observed_date": "2027-01-02",
       "confirmed_date": "2027-01-02",
       "product_id": "6850315736",
       "match_method": "product_id",
       "current": {
         "price": 12600,
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 9320
@@ -14403,7 +14403,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-02T03:39:49+09:00",
+      "applied_at": "2027-01-02T19:38:30+09:00",
       "applied_date": "2027-01-02"
     },
     {
@@ -14533,13 +14533,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2027-01-01",
+      "first_observed_date": "2027-01-02",
       "confirmed_date": "2027-01-02",
       "product_id": "8194233933",
       "match_method": "product_id",
       "current": {
         "price": 40410,
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 4356
@@ -14563,7 +14563,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-02T03:39:49+09:00",
+      "applied_at": "2027-01-02T19:38:30+09:00",
       "applied_date": "2027-01-02"
     },
     {
@@ -14571,39 +14571,39 @@
       "id": "mug-oslo-outback-v2-420",
       "name": "오슬로 아웃백 머그 V2, 블랙, 420ml, 1개",
       "status": "applied",
-      "change_type": "unchanged",
+      "change_type": "price_up",
       "verified": 2,
-      "first_observed_date": "2027-01-01",
+      "first_observed_date": "2027-01-02",
       "confirmed_date": "2027-01-02",
       "product_id": "261345648",
       "match_method": "product_id",
       "current": {
-        "price": 12250,
-        "date": "2027-01-01",
-        "rocket": 1,
-        "soldout": 0,
-        "reviews": 4681
-      },
-      "proposed": {
         "price": 12250,
         "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 4681
       },
+      "proposed": {
+        "price": 15810,
+        "date": "2027-01-02",
+        "rocket": 0,
+        "soldout": 0,
+        "reviews": 4681
+      },
       "observation": {
-        "price": 12250,
-        "rocket": true,
+        "price": 15810,
+        "rocket": false,
         "soldout": null,
         "reviews": null,
         "productId": "261345648",
         "productName": "오슬로 아웃백 머그 V2"
       },
-      "price_diff": 0,
+      "price_diff": 3560,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-02T03:39:49+09:00",
+      "applied_at": "2027-01-02T19:38:30+09:00",
       "applied_date": "2027-01-02"
     },
     {
@@ -14613,13 +14613,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2027-01-01",
+      "first_observed_date": "2027-01-02",
       "confirmed_date": "2027-01-02",
       "product_id": "4831924387",
       "match_method": "product_id",
       "current": {
         "price": 49000,
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 1396
@@ -14643,7 +14643,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-02T03:39:49+09:00",
+      "applied_at": "2027-01-02T19:38:30+09:00",
       "applied_date": "2027-01-02"
     },
     {
@@ -14653,13 +14653,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2027-01-01",
+      "first_observed_date": "2027-01-02",
       "confirmed_date": "2027-01-02",
       "product_id": "6724024507",
       "match_method": "product_id",
       "current": {
         "price": 11000,
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 1926
@@ -14677,13 +14677,13 @@
         "soldout": null,
         "reviews": null,
         "productId": "6724024507",
-        "productName": "엘라고 GW2 갤럭시워치 충전거치대, 화이트, 1개"
+        "productName": "엘라고 GW2 갤럭시워치 충전거치대"
       },
       "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-02T03:39:49+09:00",
+      "applied_at": "2027-01-02T19:38:30+09:00",
       "applied_date": "2027-01-02"
     },
     {
@@ -14693,13 +14693,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2027-01-01",
+      "first_observed_date": "2027-01-02",
       "confirmed_date": "2027-01-02",
       "product_id": "7764368375",
       "match_method": "product_id",
       "current": {
         "price": 155000,
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 17783
@@ -14723,7 +14723,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-02T03:39:49+09:00",
+      "applied_at": "2027-01-02T19:38:30+09:00",
       "applied_date": "2027-01-02"
     },
     {
@@ -14733,13 +14733,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2027-01-01",
+      "first_observed_date": "2027-01-02",
       "confirmed_date": "2027-01-02",
       "product_id": "6424263940",
       "match_method": "product_id",
       "current": {
         "price": 29300,
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 5965
@@ -14763,7 +14763,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-02T03:39:49+09:00",
+      "applied_at": "2027-01-02T19:38:30+09:00",
       "applied_date": "2027-01-02"
     },
     {
@@ -14771,15 +14771,15 @@
       "id": "monitorarm-camelmount-fmav2",
       "name": "카멜마운트 상하 듀얼 모니터암 FMAV2, 블랙, 1개",
       "status": "applied",
-      "change_type": "price_down",
+      "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2027-01-01",
+      "first_observed_date": "2027-01-02",
       "confirmed_date": "2027-01-02",
       "product_id": "6500342557",
       "match_method": "product_id",
       "current": {
-        "price": 34200,
-        "date": "2027-01-01",
+        "price": 33440,
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 1264
@@ -14799,11 +14799,11 @@
         "productId": "6500342557",
         "productName": "카멜마운트 상하 듀얼 모니터암 FMAV2"
       },
-      "price_diff": -760,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-02T03:39:49+09:00",
+      "applied_at": "2027-01-02T19:38:30+09:00",
       "applied_date": "2027-01-02"
     },
     {
@@ -14813,13 +14813,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2027-01-01",
+      "first_observed_date": "2027-01-02",
       "confirmed_date": "2027-01-02",
       "product_id": "9285126968",
       "match_method": "product_id",
       "current": {
         "price": 13400,
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 1109
@@ -14843,7 +14843,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-02T03:39:49+09:00",
+      "applied_at": "2027-01-02T19:38:30+09:00",
       "applied_date": "2027-01-02"
     },
     {
@@ -15813,8 +15813,8 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2027-01-01",
-      "confirmed_date": "2027-01-01",
+      "first_observed_date": "2027-01-02",
+      "confirmed_date": "2027-01-02",
       "product_id": "8636125362",
       "match_method": "product_id",
       "current": {
@@ -15826,7 +15826,7 @@
       },
       "proposed": {
         "price": 23000,
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 5435
@@ -15843,8 +15843,8 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T19:53:19+09:00",
-      "applied_date": "2027-01-01"
+      "applied_at": "2027-01-02T19:38:30+09:00",
+      "applied_date": "2027-01-02"
     },
     {
       "code": "782",
@@ -17613,13 +17613,13 @@
       "status": "applied",
       "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2027-01-01",
+      "first_observed_date": "2027-01-02",
       "confirmed_date": "2027-01-02",
       "product_id": "9700558167",
       "match_method": "product_id",
       "current": {
         "price": 44900,
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 1217
@@ -17643,7 +17643,7 @@
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-02T03:39:49+09:00",
+      "applied_at": "2027-01-02T19:38:30+09:00",
       "applied_date": "2027-01-02"
     },
     {
@@ -17771,22 +17771,22 @@
       "id": "ricecooker-cuchen-brain-ih-6",
       "name": "쿠첸 브레인 IH 전기압력밥솥 6인용, CRH-TWK0670W, WHITE",
       "status": "applied",
-      "change_type": "price_up",
+      "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2027-01-01",
-      "confirmed_date": "2027-01-01",
+      "first_observed_date": "2027-01-02",
+      "confirmed_date": "2027-01-02",
       "product_id": "8519963591",
       "match_method": "product_id",
       "current": {
-        "price": 162820,
-        "date": "2026-12-26",
+        "price": 174800,
+        "date": "2027-01-01",
         "rocket": 1,
         "soldout": 0,
         "reviews": 3627
       },
       "proposed": {
         "price": 174800,
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 3627
@@ -17799,12 +17799,12 @@
         "productId": "8519963591",
         "productName": "쿠첸 브레인 IH 전기압력밥솥 6인용"
       },
-      "price_diff": 11980,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-01T19:53:19+09:00",
-      "applied_date": "2027-01-01"
+      "applied_at": "2027-01-02T19:38:30+09:00",
+      "applied_date": "2027-01-02"
     },
     {
       "code": "916",
@@ -18451,15 +18451,15 @@
       "id": "duvet-matilla-dessert",
       "name": "마틸라 디저트 차렵이불",
       "status": "applied",
-      "change_type": "price_up",
+      "change_type": "unchanged",
       "verified": 2,
-      "first_observed_date": "2027-01-01",
+      "first_observed_date": "2027-01-02",
       "confirmed_date": "2027-01-02",
       "product_id": "1316647608",
       "match_method": "product_id",
       "current": {
-        "price": 34910,
-        "date": "2026-12-26",
+        "price": 36000,
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 5472
@@ -18479,22 +18479,22 @@
         "productId": "1316647608",
         "productName": "마틸라 디저트 차렵이불"
       },
-      "price_diff": 1090,
+      "price_diff": 0,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-02T03:39:49+09:00",
+      "applied_at": "2027-01-02T19:38:30+09:00",
       "applied_date": "2027-01-02"
     },
     {
       "code": "959",
       "id": "carfilter-bullsone-carbon-8-2",
       "name": "불스원 활성탄 에어컨 필터 2p, 8번, 2개",
-      "status": "held_review_required",
+      "status": "applied",
       "change_type": "price_down",
       "verified": 2,
-      "first_observed_date": "2027-01-01",
-      "confirmed_date": "2027-01-01",
+      "first_observed_date": "2027-01-02",
+      "confirmed_date": "2027-01-02",
       "product_id": "7749076910",
       "match_method": "product_id",
       "current": {
@@ -18505,26 +18505,26 @@
         "reviews": 6319
       },
       "proposed": {
-        "price": 19410,
-        "date": "2027-01-01",
+        "price": 19620,
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 6319
       },
       "observation": {
-        "price": 19410,
+        "price": 19620,
         "rocket": true,
         "soldout": null,
         "reviews": null,
         "productId": "7749076910",
         "productName": "불스원 활성탄 에어컨 필터 2p"
       },
-      "price_diff": -19410,
-      "reason": "가격 급변 가드: 38,820원 → 19,410원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
-      "reason_code": "price_jump",
-      "applied": false,
-      "applied_at": null,
-      "applied_date": null
+      "price_diff": -19200,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2027-01-02T19:38:30+09:00",
+      "applied_date": "2027-01-02"
     },
     {
       "code": "961",
@@ -18733,7 +18733,7 @@
       "status": "held_review_required",
       "change_type": "price_up",
       "verified": 2,
-      "first_observed_date": "2027-01-01",
+      "first_observed_date": "2027-01-02",
       "confirmed_date": "2027-01-02",
       "product_id": "6467835002",
       "match_method": "product_id",
@@ -18745,22 +18745,22 @@
         "reviews": 5997
       },
       "proposed": {
-        "price": 39800,
+        "price": 23140,
         "date": "2027-01-02",
-        "rocket": 0,
+        "rocket": 1,
         "soldout": 0,
         "reviews": 5997
       },
       "observation": {
-        "price": 39800,
-        "rocket": false,
+        "price": 23140,
+        "rocket": true,
         "soldout": null,
         "reviews": null,
         "productId": "6467835002",
         "productName": "하림펫푸드밥이보약 캣 하루양갱"
       },
-      "price_diff": 29000,
-      "reason": "가격 급변 가드: 10,800원 → 39,800원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "price_diff": 12340,
+      "reason": "가격 급변 가드: 10,800원 → 23,140원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
       "reason_code": "price_jump",
       "applied": false,
       "applied_at": null,
