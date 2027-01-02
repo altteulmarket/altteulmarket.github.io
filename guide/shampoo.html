@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- v20-dark:start -->
+<script>(function(){try{var de=document.documentElement,L=localStorage;var BG=["white","paper","ivory","sage","mint","sky","lavender","peach","sand","midnight","charcoal","espresso","navy","forest","xmas"];var AC=["deepblue","ink","forest","coral","burgundy","cobalt","amber","plum","teal","rose","slate","olive","indigo","terracotta","emerald","xmas","seollal","spring","summer","autumn"];var DARK={midnight:1,charcoal:1,espresso:1,navy:1,forest:1},BA={dark:"charcoal",blue:"sky"},AA={black:"ink",royal:"cobalt",violet:"plum"};var k=new Date(Date.now()+9*3600*1000),y=k.getUTCFullYear(),m=k.getUTCMonth()+1,d=k.getUTCDate();var HOL=[[2026,216,218,"seollal"],[2026,924,926,"chuseok"],[2027,206,209,"seollal"],[2027,914,916,"chuseok"],[2028,125,127,"seollal"],[2028,1002,1004,"chuseok"]];var season=(m===12&&d===25)?"xmas":(m===1&&d===1)?"newyear":null;if(!season){for(var hi=0;hi<HOL.length;hi++){var hh=HOL[hi];if(hh[0]===y&&(m*100+d)>=hh[1]&&(m*100+d)<=hh[2]){season=hh[3];break;}}}if(!season)season=(m===12||m<=2)?"winter":(m<=5)?"spring":(m<=8)?"summer":"autumn";var SB={xmas:"xmas",newyear:"ivory",seollal:"paper",chuseok:"paper",winter:"white",spring:"white",summer:"sky",autumn:"paper"};var SA={xmas:"xmas",newyear:"deepblue",seollal:"seollal",chuseok:"terracotta",winter:"deepblue",spring:"spring",summer:"summer",autumn:"autumn"};var legacyDark=localStorage.getItem("hp_theme")==="dark";var bgRaw=L.getItem("hp_bg_theme");if(bgRaw===null||bgRaw==="")bgRaw=legacyDark?"midnight":"auto";var acRaw=L.getItem("hp_accent")||"auto";var bgPref=BA[bgRaw]||bgRaw;if(bgPref!=="auto"&&BG.indexOf(bgPref)<0)bgPref="white";var bg=bgPref==="auto"?SB[season]:bgPref;var acPref=AA[acRaw]||acRaw;var ac=acPref==="auto"?SA[season]:acPref;if(AC.indexOf(ac)<0)ac="deepblue";var dark=!!DARK[bg];if(dark)de.setAttribute("data-theme","dark");else de.setAttribute("data-theme","light");de.setAttribute("data-bg-theme",bg);de.setAttribute("data-accent",ac);de.setAttribute("data-season",season);var fs=L.getItem("hp_font_scale")||"base";if(fs==="normal")fs="base";if(["base","lg","xl"].indexOf(fs)<0)fs="base";if(fs==="lg"||fs==="xl")de.classList.add("font-lg");if(fs==="xl")de.classList.add("font-xl");de.setAttribute("data-font-scale",fs);var f=function(){var tm=document.querySelector('meta[name=theme-color]');if(tm)tm.setAttribute("content",dark?"#14171D":"#FAF8F4");};if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",f);else f();}catch(e){}})();</script>
+<style id="hp-dark-guide">
+html[data-theme="dark"]{color-scheme:dark;--bg:#0E0E10;--card:#161618;--line:#2A2A30;--ink:#F5F5F7;--sub:#A1A1AA;--accent:#FF9A52;--accent-soft:#3A2414;--good:#5FBF8F;--bad:#F08A8A;}
+html[data-theme="dark"],html[data-theme="dark"] body{background:#0E0E10;color:var(--ink);}
+html[data-theme="dark"] .top-disclosure,html[data-theme="dark"] .callout{background:#2A2117;border-color:#3D3324;color:#E8C49A;}
+html[data-theme="dark"] .top-disclosure b{color:#F5D9B8;}
+html[data-theme="dark"] .toc a,html[data-theme="dark"] .table-wrap,html[data-theme="dark"] .calcbox,html[data-theme="dark"] .support,html[data-theme="dark"] footer .disclosure,html[data-theme="dark"] .related a,html[data-theme="dark"] .guide-list a,html[data-theme="dark"] .btn.ghost{background:var(--card);color:var(--ink);border-color:var(--line);}
+html[data-theme="dark"] .btn.ghost{color:#F5C79C;}
+html[data-theme="dark"] .btn.ghost:hover{background:#2A2117;}
+html[data-theme="dark"] th{background:#2A2117;color:#E8C49A;}
+html[data-theme="dark"] tr.total td{background:#1E1E22;}
+html[data-theme="dark"] .prod img{background:#1E1E22;}
+html[data-theme="dark"] .pill.good{background:#13241C;}
+html[data-theme="dark"] .pill.bad{background:#2A1717;color:var(--bad);}
+html[data-theme="dark"] .pill.tag{background:var(--accent-soft);color:#F5C79C;}
+html[data-theme="dark"] .pill.gray{background:#1E1E22;color:var(--sub);}
+html[data-theme="dark"] .calcbox code{background:#1E1E22;}
+html[data-theme="dark"] .pass,html[data-theme="dark"] .faq dd,html[data-theme="dark"] footer .disclosure strong{color:var(--sub);}
+html[data-theme="dark"] .btn.primary,html[data-theme="dark"] .support-btn{color:#1A1200;}
+/*hp-theme-ext:start*/html[data-bg-theme="white"]{--bg:#FFFFFF;--card:#FFFFFF;--line:#E6E6E2;--ink:#141414;--sub:#5F6368;}html[data-bg-theme="paper"]{--bg:#F6F3EE;--card:#FCFBF8;--line:#E4DCD0;--ink:#1B1814;--sub:#5E574C;}html[data-bg-theme="ivory"]{--bg:#FAF7EF;--card:#FFFEFA;--line:#E8E1D2;--ink:#1C1913;--sub:#605A4B;}html[data-bg-theme="sage"]{--bg:#F1F5F2;--card:#F9FBF9;--line:#DCE5DF;--ink:#131A16;--sub:#53635A;}html[data-bg-theme="mint"]{--bg:#EEF7F3;--card:#F8FCFA;--line:#D5E7DE;--ink:#111A16;--sub:#50665B;}html[data-bg-theme="sky"]{--bg:#F0F5FB;--card:#F9FBFE;--line:#D8E2EF;--ink:#10161F;--sub:#4E607A;}html[data-bg-theme="blue"]{--bg:#F0F5FB;--card:#F9FBFE;--line:#D8E2EF;--ink:#10161F;--sub:#4E607A;}html[data-bg-theme="lavender"]{--bg:#F4F2FA;--card:#FBFAFE;--line:#DFDAEF;--ink:#17141F;--sub:#59547A;}html[data-bg-theme="peach"]{--bg:#FDF3EE;--card:#FFFBF9;--line:#F0DDD3;--ink:#1F1713;--sub:#66564D;}html[data-bg-theme="sand"]{--bg:#F5F0E6;--card:#FCFAF4;--line:#E3D9C4;--ink:#1B1811;--sub:#5D5747;}html[data-bg-theme="xmas"]{--bg:#F2F7F3;--card:#FCFDFB;--line:#DCE6DE;--ink:#131A16;--sub:#53635A;}html[data-theme="dark"][data-bg-theme="midnight"]{--bg:#0E0E10;--card:#161618;--line:#2A2A30;--ink:#F5F5F7;--sub:#A1A1AA;}html[data-theme="dark"][data-bg-theme="charcoal"]{--bg:#161616;--card:#1F1F1F;--line:#333333;--ink:#F2F2F2;--sub:#A6A6A6;}html[data-theme="dark"][data-bg-theme="espresso"]{--bg:#14100C;--card:#1E1813;--line:#362C22;--ink:#F5EFE6;--sub:#B3A594;}html[data-theme="dark"][data-bg-theme="navy"]{--bg:#0B1120;--card:#121A2C;--line:#25324A;--ink:#EEF3FB;--sub:#9AAAC4;}html[data-theme="dark"][data-bg-theme="forest"]{--bg:#0D1512;--card:#14201B;--line:#29392F;--ink:#EEF6F1;--sub:#9CB3A5;}html[data-theme="light"][data-accent="deepblue"]{--accent:#1E40AF;--accent-soft:#E8EDFB;}html[data-theme="light"][data-accent="ink"]{--accent:#141414;--accent-soft:#F2F2F0;}html[data-theme="light"][data-accent="forest"]{--accent:#166534;--accent-soft:#E8F5EC;}html[data-theme="light"][data-accent="coral"]{--accent:#BE3A30;--accent-soft:#FDECEB;}html[data-theme="light"][data-accent="burgundy"]{--accent:#8A1A2B;--accent-soft:#FBEBEE;}html[data-theme="light"][data-accent="cobalt"]{--accent:#2457D6;--accent-soft:#EBF0FC;}html[data-theme="light"][data-accent="amber"]{--accent:#B45309;--accent-soft:#FBEFE2;}html[data-theme="light"][data-accent="plum"]{--accent:#6B3CC9;--accent-soft:#F2ECFC;}html[data-theme="light"][data-accent="teal"]{--accent:#0F766E;--accent-soft:#E6F5F4;}html[data-theme="light"][data-accent="rose"]{--accent:#BE2B5E;--accent-soft:#FDECF2;}html[data-theme="light"][data-accent="slate"]{--accent:#3B4A5E;--accent-soft:#EEF2F6;}html[data-theme="light"][data-accent="olive"]{--accent:#55621A;--accent-soft:#F1F4E3;}html[data-theme="light"][data-accent="indigo"]{--accent:#4338CA;--accent-soft:#EEEDFD;}html[data-theme="light"][data-accent="terracotta"]{--accent:#A8451F;--accent-soft:#FCEEE7;}html[data-theme="light"][data-accent="emerald"]{--accent:#15805A;--accent-soft:#E6F4EE;}html[data-theme="light"][data-accent="xmas"]{--accent:#B4232E;--accent-soft:#FBECEC;}html[data-theme="light"][data-accent="seollal"]{--accent:#8C1D2F;--accent-soft:#F8EEE6;}html[data-theme="light"][data-accent="spring"]{--accent:#BC3550;--accent-soft:#FDEFF1;}html[data-theme="light"][data-accent="summer"]{--accent:#2457D6;--accent-soft:#EBF0FC;}html[data-theme="light"][data-accent="autumn"]{--accent:#B45309;--accent-soft:#FBEFE2;}html[data-theme="dark"][data-accent="deepblue"]{--accent:#93B4FF;--accent-soft:rgba(30,64,175,.32);}html[data-theme="dark"][data-accent="ink"]{--accent:#F2F2F4;--accent-soft:rgba(255,255,255,.12);}html[data-theme="dark"][data-accent="forest"]{--accent:#6FD3A3;--accent-soft:rgba(22,163,74,.24);}html[data-theme="dark"][data-accent="coral"]{--accent:#FF8E82;--accent-soft:rgba(226,85,74,.24);}html[data-theme="dark"][data-accent="burgundy"]{--accent:#F08A9B;--accent-soft:rgba(155,28,49,.36);}html[data-theme="dark"][data-accent="cobalt"]{--accent:#7FA8FF;--accent-soft:rgba(36,87,214,.30);}html[data-theme="dark"][data-accent="amber"]{--accent:#F2B35C;--accent-soft:rgba(180,83,9,.30);}html[data-theme="dark"][data-accent="plum"]{--accent:#C39BFF;--accent-soft:rgba(115,67,214,.32);}html[data-theme="dark"][data-accent="teal"]{--accent:#4FD1D9;--accent-soft:rgba(15,118,110,.32);}html[data-theme="dark"][data-accent="rose"]{--accent:#FF8FB0;--accent-soft:rgba(214,51,108,.26);}html[data-theme="dark"][data-accent="slate"]{--accent:#A5B4C8;--accent-soft:rgba(71,85,105,.38);}html[data-theme="dark"][data-accent="olive"]{--accent:#B5C46A;--accent-soft:rgba(101,115,31,.34);}html[data-theme="dark"][data-accent="indigo"]{--accent:#9AA5FF;--accent-soft:rgba(67,56,202,.34);}html[data-theme="dark"][data-accent="terracotta"]{--accent:#F09A6B;--accent-soft:rgba(194,80,42,.30);}html[data-theme="dark"][data-accent="emerald"]{--accent:#4FD1A0;--accent-soft:rgba(21,128,90,.28);}html[data-theme="dark"][data-accent="xmas"]{--accent:#FF8A8A;--accent-soft:rgba(180,35,46,.26);}html[data-theme="dark"][data-accent="seollal"]{--accent:#E89AA6;--accent-soft:rgba(140,29,47,.30);}html[data-theme="dark"][data-accent="spring"]{--accent:#FF8FA3;--accent-soft:rgba(217,79,106,.24);}html[data-theme="dark"][data-accent="summer"]{--accent:#7AA2FF;--accent-soft:rgba(36,87,214,.28);}html[data-theme="dark"][data-accent="autumn"]{--accent:#F0A85A;--accent-soft:rgba(180,83,9,.26);}html[data-theme="light"][data-bg-theme] body{background:var(--bg);color:var(--ink);}html[data-theme="light"][data-bg-theme] .guide-list a,html[data-theme="light"][data-bg-theme] .support,html[data-theme="light"][data-bg-theme] footer .disclosure,html[data-theme="light"][data-bg-theme] .card,html[data-theme="light"][data-bg-theme] .toc a,html[data-theme="light"][data-bg-theme] .table-wrap,html[data-theme="light"][data-bg-theme] .calcbox,html[data-theme="light"][data-bg-theme] .related a,html[data-theme="light"][data-bg-theme] .btn.ghost{background:var(--card);}/*hp-theme-ext:end*/</style>
+<!-- v20-dark:end -->
+<meta name="color-scheme" content="light only">
+<meta name="supported-color-schemes" content="light only">
+<title>샴푸 4종 비교: 100ml당 535~1,483원, 두피·향·대용량 구분 | 알뜰마켓</title>
+<meta name="description" content="알뜰마켓 카드 기준 샴푸 4종을 100ml당 단가·향·총량으로 비교했습니다. 케라시스 퍼퓸 러블리 앤 로맨틱 980ml 15개 78,600원(100ml당 535원), 케라시스 엘레강스 앤 센슈얼 980ml 4개 22,200원(566원), 헤드앤숄더 쿨 멘솔 850ml 3개 26,080원(1,023원), 쿤달 베이비파우더 718ml 15개 159,750원(1,483원).">
+<link rel="canonical" href="https://altteulmarket.github.io/guide/shampoo.html">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="icon" type="image/png" href="/img/logo.png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="알뜰마켓">
+<meta property="og:title" content="샴푸 4종 비교: 100ml당 535~1,483원, 두피·향·대용량 구분">
+<meta property="og:description" content="샴푸 4종을 100ml당 단가로 비교. 케라시스 러블리 535원, 엘레강스 566원, 헤드앤숄더 쿨 멘솔 1,023원, 쿤달 베이비파우더 1,483원.">
+<meta property="og:url" content="https://altteulmarket.github.io/guide/shampoo.html">
+<meta property="og:image" content="https://altteulmarket.github.io/img/og-cover.png?v=5">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="알뜰마켓 - 사기 전에 단점까지 따져 고르는 가성비 비교 노트">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://altteulmarket.github.io/img/og-cover.png?v=5">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "샴푸 4종 비교: 100ml당 535~1,483원, 두피·향·대용량 구분",
+  "description": "알뜰마켓 카드 기준 샴푸 4종을 100ml당 단가·향·총량으로 비교했습니다. 케라시스 퍼퓸 러블리 앤 로맨틱 980ml 15개 78,600원(100ml당 535원), 케라시스 엘레강스 앤 센슈얼 980ml 4개 22,200원(566원), 헤드앤숄더 쿨 멘솔 850ml 3개 26,080원(1,023원), 쿤달 베이비파우더 718ml 15개 159,750원(1,483원).",
+  "image": "https://altteulmarket.github.io/img/og-cover.png?v=5",
+  "datePublished": "2027-01-02",
+  "dateModified": "2027-01-02",
+  "inLanguage": "ko-KR",
+  "author": { "@type": "Organization", "name": "알뜰마켓", "url": "https://altteulmarket.github.io/" },
+  "publisher": { "@type": "Organization", "name": "알뜰마켓", "logo": { "@type": "ImageObject", "url": "https://altteulmarket.github.io/img/logo.png" } },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://altteulmarket.github.io/guide/shampoo.html" },
+  "isPartOf": { "@type": "WebSite", "name": "알뜰마켓", "url": "https://altteulmarket.github.io/" },
+  "about": [
+    { "@type": "Product", "name": "헤드앤숄더 두피 토탈 솔루션 쿨 멘솔 샴푸, 850ml, 3개", "url": "https://link.coupang.com/a/jK8qqu33V6", "offers": { "@type": "Offer", "price": "26080", "priceCurrency": "KRW", "url": "https://link.coupang.com/a/jK8qqu33V6" } },
+    { "@type": "Product", "name": "케라시스 퍼퓸 샴푸 러블리 앤 로맨틱향, 980ml, 15개", "url": "https://link.coupang.com/a/jK9FILGGDQ", "offers": { "@type": "Offer", "price": "78600", "priceCurrency": "KRW", "url": "https://link.coupang.com/a/jK9FILGGDQ" } },
+    { "@type": "Product", "name": "케라시스 퍼퓸 샴푸 엘레강스 앤 센슈얼, 980ml, 4개", "url": "https://link.coupang.com/a/jLcfBf36gS", "offers": { "@type": "Offer", "price": "22200", "priceCurrency": "KRW", "url": "https://link.coupang.com/a/jLcfBf36gS" } },
+    { "@type": "Product", "name": "쿤달 허니 앤드 마카다미아 네이처 샴푸 베이비파우더향, 718ml, 15개", "url": "https://link.coupang.com/a/jLeei7X81s", "offers": { "@type": "Offer", "price": "159750", "priceCurrency": "KRW", "url": "https://link.coupang.com/a/jLeei7X81s" } }
+  ]
+}
+</script>
+<style>
+:root{--bg:#fff8f0;--card:#fff;--line:#f0e2d4;--ink:#222;--sub:#666;--accent:#c2410c;--accent-soft:#fff1e3;--good:#1b7f4b;--bad:#b3261e}
+*{box-sizing:border-box}
+html{color-scheme:light only;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;background:var(--bg);color:var(--ink);line-height:1.7;word-break:keep-all}
+a{color:var(--accent);font-weight:700}
+.wrap{max-width:760px;margin:0 auto;padding:20px 20px 56px}
+.top-disclosure{margin:0 0 14px;padding:10px 14px;border:1px solid #f3d2b0;border-radius:12px;background:#fff3e6;color:#8a4b12;font-size:13px;line-height:1.55}
+.top-disclosure b{color:#6b3a0d;font-weight:800}
+.crumb{font-size:13px;color:var(--sub);margin:0 0 10px}
+.crumb a{font-weight:700;text-decoration:none}
+h1{font-size:30px;line-height:1.32;margin:0 0 12px;letter-spacing:-.02em}
+h2{font-size:21px;line-height:1.4;margin:36px 0 8px;letter-spacing:-.01em}
+h3{font-size:17px;line-height:1.45;margin:0 0 6px}
+p{margin:8px 0}
+.meta{font-size:13px;color:var(--sub)}
+.lead{font-size:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;margin:14px 0}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0;padding:0;list-style:none}
+.toc a{display:inline-block;padding:6px 12px;border:1px solid var(--line);border-radius:999px;background:#fff;font-size:13px;text-decoration:none}
+.table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:14px;background:#fff;margin:12px 0}
+table{width:100%;border-collapse:collapse;font-size:14px;min-width:520px}
+th,td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{background:#fff3e6;font-size:13px;white-space:nowrap}
+tbody tr:last-child td{border-bottom:0}
+tr.total td{background:#fff8f0;font-weight:800}
+.nowrap{white-space:nowrap}
+.prod{display:flex;gap:14px;align-items:flex-start}
+.prod img{width:104px;height:104px;object-fit:cover;border-radius:14px;border:1px solid var(--line);background:#faf5ef;flex:0 0 auto}
+.prod-body{min-width:0;flex:1 1 auto}
+.price{font-size:19px;font-weight:800;letter-spacing:-.01em}
+.pills{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
+.pill{display:inline-block;padding:2px 9px;border-radius:999px;font-size:12px;font-weight:700;line-height:1.65}
+.pill.good{background:#e8f5ec;color:var(--good)}
+.pill.bad{background:#fdecea;color:var(--bad)}
+.pill.tag{background:var(--accent-soft);color:#8a4b12}
+.pill.gray{background:#f3f0ec;color:#555}
+.fit{font-size:14px;margin:6px 0 2px}
+.fit b{color:var(--good)}
+.pass{font-size:14px;color:#555;margin:2px 0}
+.pass b{color:var(--bad)} .pass b.weak{color:var(--sub)}
+.small{font-size:13px;color:var(--sub)}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:0 16px;border-radius:12px;font-size:14px;font-weight:800;text-decoration:none;line-height:1.25;text-align:center}
+.btn.primary{background:var(--accent);color:#fff}
+.btn.ghost{border:1px solid var(--line);background:#fff;color:#8a4b12}
+.btn.ghost:hover{background:#fff3e6}
+.callout{background:#fff3e6;border:1px solid #f3d2b0;border-radius:14px;padding:14px 16px;margin:14px 0;font-size:14px}
+.callout ul{margin:6px 0 0;padding-left:20px}
+.callout li{margin:4px 0}
+ul.checklist{list-style:none;padding:0;margin:10px 0 0}
+ul.checklist li{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-bottom:1px dashed var(--line)}
+ul.checklist li:last-child{border-bottom:0}
+ul.checklist input{width:19px;height:19px;margin:4px 0 0;accent-color:var(--accent);flex:0 0 auto}
+ul.checklist label{cursor:pointer}
+ul.checklist .small{display:block}
+.faq dt{font-weight:800;margin:14px 0 4px}
+.faq dd{margin:0 0 6px;color:#333}
+.support{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px;margin:28px 0 0}
+.support h2{margin:0 0 4px;font-size:17px}
+.support-btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 18px;border-radius:12px;background:var(--accent);color:#fff;text-decoration:none;font-weight:800;margin-top:8px}
+footer{margin-top:20px;font-size:13px;color:var(--sub)}
+footer .disclosure{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:0 0 12px}
+footer .disclosure strong{color:#555}
+.related{display:grid;gap:10px;margin:10px 0 0;padding:0;list-style:none}
+.related a{display:block;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:#fff;text-decoration:none}
+.related b{display:block}
+.related span{font-size:13px;color:var(--sub);font-weight:400}
+@media (max-width:480px){
+  .wrap{padding:16px 14px 44px}
+  h1{font-size:24px}
+  h2{font-size:19px}
+  h3{font-size:16px}
+  .card{padding:15px;border-radius:14px}
+  .prod{gap:10px}
+  .prod img{width:76px;height:76px;border-radius:12px}
+  .btns .btn{flex:1 1 100%}
+  .toc a{font-size:12px}
+}
+.pick-box{border:1px solid var(--line);border-radius:16px;background:var(--card);padding:16px 18px;margin:14px 0}
+.pick-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.pick-item{border:1px solid var(--line);border-radius:12px;background:var(--bg);padding:12px;min-width:0}
+.pick-item .pill{margin:0 0 6px}
+.pick-item b{display:block;font-size:14px;line-height:1.45;margin:0 0 4px}
+.pick-price{display:block;font-size:15px;font-weight:800;letter-spacing:-.01em}
+.pick-item .small{display:block;margin-top:3px}
+.pick-note{margin:10px 0 0}
+@media (max-width:560px){.pick-grid{grid-template-columns:1fr}}
+</style>
+<!-- BUILD:GA4_START · v25.5 GA4(gtag.js) 알뜰마켓 웹 스트림 · 비동기 로드(CLS 영향 0) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-Y08EGM8ENF"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag("js", new Date());
+gtag("config", "G-Y08EGM8ENF");
+window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag === "function") gtag("event", name, params || {}); } catch(e){} };
+</script>
+<!-- BUILD:GA4_END -->
+<!-- hp-subpage-font:start -->
+<style id="hp-subpage-font">
+html.font-lg body{font-size:17.5px;line-height:1.6}html.font-xl body{font-size:19.5px;line-height:1.62}html.font-lg .top-disclosure{font-size:15px}html.font-lg .crumb{font-size:15px}html.font-lg h1{font-size:34.5px}html.font-lg h2{font-size:24px}html.font-lg h3{font-size:19.5px}html.font-lg .meta{font-size:15px}html.font-lg .lead{font-size:18.5px}html.font-lg .toc a{font-size:15px}html.font-lg table{font-size:16px}html.font-lg th{font-size:15px}html.font-lg .price{font-size:22px}html.font-lg .pill{font-size:14px}html.font-lg .fit{font-size:16px}html.font-lg .pass{font-size:16px}html.font-lg .small{font-size:15px}html.font-lg .btn{font-size:16px}html.font-lg .callout{font-size:16px}html.font-lg .support h2{font-size:19.5px}html.font-lg footer{font-size:15px}html.font-lg .related span{font-size:15px}html.font-lg .pick-item b{font-size:16px}html.font-lg .pick-price{font-size:17px}@media (max-width:480px){html.font-lg h1{font-size:27.5px}html.font-lg h2{font-size:22px}html.font-lg h3{font-size:18.5px}html.font-lg .toc a{font-size:14px}}html.font-xl .top-disclosure{font-size:17px}html.font-xl .crumb{font-size:17px}html.font-xl h1{font-size:39px}html.font-xl h2{font-size:27.5px}html.font-xl h3{font-size:22px}html.font-xl .meta{font-size:17px}html.font-xl .lead{font-size:21px}html.font-xl .toc a{font-size:17px}html.font-xl table{font-size:18px}html.font-xl th{font-size:17px}html.font-xl .price{font-size:24.5px}html.font-xl .pill{font-size:15.5px}html.font-xl .fit{font-size:18px}html.font-xl .pass{font-size:18px}html.font-xl .small{font-size:17px}html.font-xl .btn{font-size:18px}html.font-xl .callout{font-size:18px}html.font-xl .support h2{font-size:22px}html.font-xl footer{font-size:17px}html.font-xl .related span{font-size:17px}html.font-xl .pick-item b{font-size:18px}html.font-xl .pick-price{font-size:19.5px}@media (max-width:480px){html.font-xl h1{font-size:31px}html.font-xl h2{font-size:24.5px}html.font-xl h3{font-size:21px}html.font-xl .toc a{font-size:15.5px}}html.font-lg .btn{min-height:50px}html.font-xl .btn{min-height:54px}
+</style>
+<!-- hp-subpage-font:end -->
+</head>
+<body>
+<div class="wrap">
+<p class="top-disclosure" role="note"><b>광고 포함</b> · 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+<p class="crumb"><a href="/">알뜰마켓</a> · <a href="/guide/">꿀팁 노트</a> · 샴푸 4종 비교</p>
+<h1>샴푸 4종 비교: 100ml당 535~1,483원, 두피·향·대용량 구분</h1>
+<p class="lead">100ml당 단가를 낮추려면 케라시스 러블리 앤 로맨틱 980ml 15개(#335, 535원), 적은 결제 금액으로 시작하려면 케라시스 엘레강스 앤 센슈얼 980ml 4개(#468, 22,200원·566원), 두피 냄새·비듬 케어 멘솔은 헤드앤숄더(#284, 1,023원), 베이비파우더향 대용량은 쿤달(#577, 1,483원).</p>
+<p class="meta">작성 2027-01-02 · 가격·리뷰는 각 상품 카드의 확인일(2026-12-25) 기준이며 변동될 수 있습니다 · 100ml당 단가는 카드 표기 기준</p>
+
+<h2 id="pick">한눈에 고르는 3단 요약표 (무난 1등 · 가성비 픽 · 고급 픽)</h2>
+<div class="pick-box" role="region" aria-label="한눈에 고르는 3단 요약표: 무난 1등, 가성비 픽, 고급 픽">
+  <div class="pick-grid">
+<div class="pick-item">
+  <span class="pill good">무난 1등</span>
+  <b>#335 케라시스 퍼퓸 샴푸 러블리 앤 로맨틱향, 980ml, 15개</b>
+  <span class="pick-price">78,600원</span>
+  <span class="small">980ml × 15개 (100ml당 535원) · 리뷰 138,617개</span>
+  <span class="small">4종 중 100ml당 최저 단가(535원)에 리뷰 138,617개로 가장 많아요.</span>
+</div>
+<div class="pick-item">
+  <span class="pill tag">가성비 픽</span>
+  <b>#468 케라시스 퍼퓸 샴푸 엘레강스 앤 센슈얼, 980ml, 4개</b>
+  <span class="pick-price">22,200원</span>
+  <span class="small">980ml×4 · 100ml당 566원 · 리뷰 36,400개</span>
+  <span class="small">22,200원으로 4종 중 결제 금액이 가장 낮고 100ml당 566원이에요.</span>
+</div>
+<div class="pick-item">
+  <span class="pill gray">고급 픽</span>
+  <b>#577 쿤달 허니 앤드 마카다미아 네이처 샴푸 베이비파우더향, 718ml, 15개</b>
+  <span class="pick-price">159,750원</span>
+  <span class="small">718ml × 15개 · 100ml당 1,483원 · 리뷰 107,285개</span>
+  <span class="small">100ml당 1,483원 프리미엄 베이비파우더향, 718ml 15개 159,750원이에요.</span>
+</div>
+  </div>
+  <p class="small pick-note">두피 냄새·비듬 케어 멘솔이 필요하면 <a href="/?code=284">#284 헤드앤숄더</a>(26,080원·100ml당 약 1,023원·리뷰 116,093개)도 비교표에 있습니다.</p>
+</div>
+
+<ul class="toc">
+  <li><a href="#pick">3단 요약</a></li>
+  <li><a href="#check">고를 때 3가지</a></li>
+  <li><a href="#compare">4종 비교표</a></li>
+  <li><a href="#unit">100ml당 환산</a></li>
+  <li><a href="#products">제품 카드</a></li>
+  <li><a href="#excluded">뺀·보류 후보</a></li>
+  <li><a href="#faq">자주 묻는 질문</a></li>
+</ul>
+
+<h2 id="check">고를 때 딱 3가지 체크포인트</h2>
+<ol>
+  <li><b>100ml당 단가부터</b> — 4종 중 535원(#335)부터 1,483원(#577)까지 약 2.8배 차이입니다(계산: 1,483÷535≈2.77). 4종 모두 3개 이상 묶음 대용량이라 ‘한 통 가격’보다 <code>100ml당</code>으로 비교해야 합니다.</li>
+  <li><b>두피·향 표기 확인</b> — <code>두피 토탈 솔루션 쿨 멘솔</code>(#284), <code>러블리 앤 로맨틱향</code>(#335), <code>엘레강스 앤 센슈얼</code>(#468), <code>베이비파우더향</code>(#577)으로 이름에 향·용도가 붙어 있습니다. #284는 카드에 “멘솔 쿨링감이 강해 두피가 민감하면 따가울 수 있음”이라는 단점이 있습니다.</li>
+  <li><b>총량과 보관 자리</b> — 총량은 #284 2,550ml(850ml×3), #468 3,920ml(980ml×4), #577 10,770ml(718ml×15), #335 14,700ml(980ml×15)입니다. 15개 묶음(#335·#577)은 욕실·창고 보관 공간이 필요하다고 카드에 적혀 있습니다.</li>
+</ol>
+
+<h2 id="compare">알뜰마켓 실제 상품 4종 비교표</h2>
+<div class="table-wrap" role="region" aria-label="샴푸 4종 비교표" tabindex="0">
+<table>
+<thead>
+<tr><th>코드</th><th>상품명</th><th>확인일</th><th>가격</th><th>단위가격(카드 표기)</th><th>리뷰</th><th>핵심 장점(카드 pros 요약)</th></tr>
+</thead>
+<tbody>
+<tr><td class="nowrap">#284</td><td><strong>헤드앤숄더 두피 토탈 솔루션 쿨 멘솔 샴푸, 850ml, 3개</strong></td><td class="nowrap">2026-12-25 (12/25)</td><td class="nowrap"><span class="nowrap">26,080원</span></td><td>100ml당 약 1,023원</td><td class="nowrap"><span class="nowrap">116,093</span></td><td>100ml당 1,023원, 850ml 3개, 두피 케어 11만 후기</td></tr>
+<tr><td class="nowrap">#335</td><td><strong>케라시스 퍼퓸 샴푸 러블리 앤 로맨틱향, 980ml, 15개</strong></td><td class="nowrap">2026-12-25 (12/25)</td><td class="nowrap"><span class="nowrap">78,600원</span></td><td>980ml × 15개 (100ml당 535원)</td><td class="nowrap"><span class="nowrap">138,617</span></td><td>100ml당 535원, 980ml 15개 대용량, 후기 13만 건</td></tr>
+<tr><td class="nowrap">#468</td><td><strong>케라시스 퍼퓸 샴푸 엘레강스 앤 센슈얼, 980ml, 4개</strong></td><td class="nowrap">2026-12-25 (12/25)</td><td class="nowrap"><span class="nowrap">22,200원</span></td><td>980ml×4 · 100ml당 566원</td><td class="nowrap"><span class="nowrap">36,400</span></td><td>100ml당 566원, 980ml 4개, 후기 3만 건</td></tr>
+<tr><td class="nowrap">#577</td><td><strong>쿤달 허니 앤드 마카다미아 네이처 샴푸 베이비파우더향, 718ml, 15개</strong></td><td class="nowrap">2026-12-25 (12/25)</td><td class="nowrap"><span class="nowrap">159,750원</span></td><td>718ml × 15개 · 100ml당 1,483원</td><td class="nowrap"><span class="nowrap">107,285</span></td><td>100ml당 1,483원, 베이비파우더향 718ml 15개, 후기 10만 건</td></tr>
+</tbody>
+</table>
+</div>
+<p class="small">작성 2027-01-02 · 가격·리뷰는 각 상품 카드 확인일(2026-12-25) 기준이며 변동될 수 있습니다. 4종 모두 카드 meta에 ‘가격 변동 가능’ 표시는 없습니다.</p>
+
+<div class="callout">
+<strong>카드 단점·패스 (con 원문)</strong>
+<ul>
+  <li><strong>#284</strong>: 단점: 850ml×3개라 무겁고 멘솔 쿨링감이 강해 두피가 민감하면 따가울 수 있음 · 패스: 순한 샴푸를 찾으면</li>
+  <li><strong>#335</strong>: 단점: 15개라 욕실 보관 공간이 크게 필요함 · 패스: 1~2개 소량을 원하면</li>
+  <li><strong>#468</strong>: 단점: 3.9L 대용량이라 향이 취향에 안 맞으면 부담 · 패스: 1개 소용량을 원하면</li>
+  <li><strong>#577</strong>: 단점: 15개 대량이라 욕실·창고에 보관 공간이 필요함 · 패스: 1~2개만 필요하면</li>
+</ul>
+</div>
+
+<h2 id="unit">100ml당 단가로 다시 보기</h2>
+<div class="calcbox">
+<strong>같은 기준(100ml당)으로 맞춰 보기</strong> — 4종 모두 카드 단위가격이 ‘100ml당’으로 표기돼 있어 그대로 비교할 수 있습니다.<br>
+#335: <strong>100ml당 535원</strong> (980ml×15개=14.7L · 78,600원)<br>
+#468: <strong>100ml당 566원</strong> (980ml×4개=3.92L · 22,200원)<br>
+#284: <strong>100ml당 약 1,023원</strong> (850ml×3개=2.55L · 26,080원)<br>
+#577: <strong>100ml당 1,483원</strong> (718ml×15개=10.77L · 159,750원)<br><br>
+#335와 #468의 100ml당 차이는 31원입니다(566−535=31). #335는 15개(14.7L), #468은 4개(3.92L)라 총 결제 금액 차이는 56,400원입니다(78,600−22,200=56,400).
+</div>
+
+<h2 id="products">제품 카드 (4종)</h2>
+<p class="small">가격·리뷰·스펙은 알뜰마켓 카드(확인일 2026-12-25) 기준입니다. ‘쿠팡에서 현재가 확인’은 쿠팡 파트너스 링크입니다.</p>
+
+<article class="card">
+  <div class="prod">
+    <img src="../img/shampoo-headshoulders-cool-menthol-3.jpg" alt="헤드앤숄더 두피 토탈 솔루션 쿨 멘솔 샴푸, 850ml, 3개" loading="lazy" width="104" height="104" decoding="async">
+    <div class="prod-body">
+      <h3>헤드앤숄더 두피 토탈 솔루션 쿨 멘솔 샴푸, 850ml, 3개</h3>
+      <div class="pills"><span class="pill tag">빠른배송</span> <span class="pill tag">쿨 멘솔</span> <span class="pill tag">850ml×3개</span> <span class="pill gray">리뷰 116,093</span></div>
+      <div class="price">26,080원</div>
+      <p class="small">850ml×3개(총 2,550ml) · 100ml당 약 1,023원 · 빠른배송 · 확인일 12/25</p>
+      <p class="fit"><b>👍 추천:</b> 두피 냄새·비듬 케어 멘솔 샴푸 850ml 3개. 100ml당 약 1,023원, 두피 케어를 11만 후기가 검증해요.</p>
+      <p class="pass"><b>👎 패스:</b> 순한 샴푸를 찾으면 · <b class="weak">아쉬운 점:</b> 850ml×3개라 무겁고 멘솔 쿨링감이 강해 두피가 민감하면 따가울 수 있음</p>
+      <div class="btns">
+        <a class="btn primary" href="https://link.coupang.com/a/jK8qqu33V6" target="_blank" rel="sponsored noopener noreferrer">쿠팡에서 현재가 확인</a>
+        <a class="btn ghost" href="/?code=284">알뜰마켓 카드로 보기 →</a>
+      </div>
+    </div>
+  </div>
+</article>
+
+<article class="card">
+  <div class="prod">
+    <img src="../img/shampoo-kerasys-perfume-980x15.jpg" alt="케라시스 퍼퓸 샴푸 980ml 15개" loading="lazy" width="104" height="104" decoding="async">
+    <div class="prod-body">
+      <h3>케라시스 퍼퓸 샴푸 러블리 앤 로맨틱향, 980ml, 15개</h3>
+      <div class="pills"><span class="pill tag">빠른배송</span> <span class="pill tag">980ml×15</span> <span class="pill tag">퍼퓸 샴푸</span> <span class="pill tag">대용량</span> <span class="pill gray">리뷰 138,617</span></div>
+      <div class="price">78,600원</div>
+      <p class="small">980ml×15개(총 14.7L) · 100ml당 535원 · 빠른배송 · 확인일 12/25</p>
+      <p class="fit"><b>👍 추천:</b> 온 가족 오래 쓰는 980ml 샴푸 15개. 100ml당 535원, 13만 후기로 검증된 대용량이에요.</p>
+      <p class="pass"><b>👎 패스:</b> 1~2개 소량을 원하면 · <b class="weak">아쉬운 점:</b> 15개라 욕실 보관 공간이 크게 필요함</p>
+      <div class="btns">
+        <a class="btn primary" href="https://link.coupang.com/a/jK9FILGGDQ" target="_blank" rel="sponsored noopener noreferrer">쿠팡에서 현재가 확인</a>
+        <a class="btn ghost" href="/?code=335">알뜰마켓 카드로 보기 →</a>
+      </div>
+    </div>
+  </div>
+</article>
+
+<article class="card">
+  <div class="prod">
+    <img src="../img/shampoo-kerasys-elegance-4.jpg" alt="케라시스 퍼퓸 샴푸 980ml 4개" loading="lazy" width="104" height="104" decoding="async">
+    <div class="prod-body">
+      <h3>케라시스 퍼퓸 샴푸 엘레강스 앤 센슈얼, 980ml, 4개</h3>
+      <div class="pills"><span class="pill tag">빠른배송</span> <span class="pill tag">샴푸</span> <span class="pill tag">대용량</span> <span class="pill tag">980ml×4</span> <span class="pill gray">리뷰 36,400</span></div>
+      <div class="price">22,200원</div>
+      <p class="small">980ml×4개(총 3.92L) · 100ml당 566원 · 빠른배송 · 확인일 12/25</p>
+      <p class="fit"><b>👍 추천:</b> 은은한 향 남는 케라시스 샴푸 980ml 4개. 100ml당 566원, 3만 후기로 검증된 케라시스예요.</p>
+      <p class="pass"><b>👎 패스:</b> 1개 소용량을 원하면 · <b class="weak">아쉬운 점:</b> 3.9L 대용량이라 향이 취향에 안 맞으면 부담</p>
+      <div class="btns">
+        <a class="btn primary" href="https://link.coupang.com/a/jLcfBf36gS" target="_blank" rel="sponsored noopener noreferrer">쿠팡에서 현재가 확인</a>
+        <a class="btn ghost" href="/?code=468">알뜰마켓 카드로 보기 →</a>
+      </div>
+    </div>
+  </div>
+</article>
+
+<article class="card">
+  <div class="prod">
+    <img src="../img/shampoo-kundal-babypowder-718-15.jpg" alt="쿤달 네이처 샴푸" loading="lazy" width="104" height="104" decoding="async">
+    <div class="prod-body">
+      <h3>쿤달 허니 앤드 마카다미아 네이처 샴푸 베이비파우더향, 718ml, 15개</h3>
+      <div class="pills"><span class="pill tag">빠른배송</span> <span class="pill tag">샴푸</span> <span class="pill tag">쿤달</span> <span class="pill tag">718ml×15</span> <span class="pill gray">리뷰 107,285</span></div>
+      <div class="price">159,750원</div>
+      <p class="small">718ml×15개(총 10.77L) · 100ml당 1,483원 · 빠른배송 · 확인일 12/25</p>
+      <p class="fit"><b>👍 추천:</b> 온 가족 같이 쓰는 베이비파우더향 샴푸 15개. 100ml당 1,483원, 10만 후기 검증.</p>
+      <p class="pass"><b>👎 패스:</b> 1~2개만 필요하면 · <b class="weak">아쉬운 점:</b> 15개 대량이라 욕실·창고에 보관 공간이 필요함</p>
+      <div class="btns">
+        <a class="btn primary" href="https://link.coupang.com/a/jLeei7X81s" target="_blank" rel="sponsored noopener noreferrer">쿠팡에서 현재가 확인</a>
+        <a class="btn ghost" href="/?code=577">알뜰마켓 카드로 보기 →</a>
+      </div>
+    </div>
+  </div>
+</article>
+
+<h2 id="excluded">같이 봤지만 뺀·보류한 후보 (이유)</h2>
+<p class="small">가격·단위가격·리뷰는 각 상품 카드의 확인일 기준입니다. 표에 넣지 않은 후보와 뺀 이유만 정리했습니다.</p>
+<div class="table-wrap" role="region" aria-label="같이 봤지만 뺀·보류한 후보 (이유)" tabindex="0">
+<table>
+<thead>
+<tr><th>코드</th><th>제품명</th><th>확인일</th><th>가격</th><th>단위가격(카드 표기)</th><th>리뷰</th><th>뺀 이유</th></tr>
+</thead>
+<tbody>
+<tr><td class="nowrap">#975</td><td><strong>쿤달 허니 앤드 마카다미아 네이처 샴푸 일랑일랑향, 500ml, 25개</strong></td><td class="nowrap">2026-12-26 (12/26)</td><td class="nowrap"><span class="nowrap">176,750원</span></td><td>500ml×25 · 100ml당 1,414원</td><td class="nowrap"><span class="nowrap">12,537</span></td><td>100ml당 1,414원으로 #577(1,483원)보다 69원 낮지만 25개·176,750원으로 결제·보관 부담이 가장 커 보류(2026-12-26 기준).</td></tr>
+<tr><td class="nowrap">#190</td><td><strong>울샴푸 오리지널 리필, 1.5L, 4개</strong></td><td class="nowrap">2026-12-25 (12/25)</td><td class="nowrap"><span class="nowrap">14,700원</span></td><td>100ml당 약 245원</td><td class="nowrap"><span class="nowrap">49,731</span></td><td>울·섬유 세탁용 세제(울샴푸)라 모발용 샴푸 비교에서 제외.</td></tr>
+<tr><td class="nowrap">#859</td><td><strong>울샴푸 오리지널 본품, 3L, 2개</strong></td><td class="nowrap">2026-12-25 (12/25)</td><td class="nowrap"><span class="nowrap">16,210원</span></td><td>3L×2 · 100ml당 270원</td><td class="nowrap"><span class="nowrap">114,969</span></td><td>위와 같은 울·섬유 세탁용 세제(본품)라 제외.</td></tr>
+<tr><td class="nowrap">#580</td><td><strong>온더바디 코튼풋 발을씻자 풋샴푸 레몬민트향, 1개입, 40개, 385ml</strong></td><td class="nowrap">2026-12-25 (12/25)</td><td class="nowrap"><span class="nowrap">157,200원</span></td><td>385ml × 40개 · 100ml당 1,020원</td><td class="nowrap"><span class="nowrap">75,858</span></td><td>발 전용 풋샴푸(385ml×40개·157,200원)라 두피 샴푸 비교에서 제외.</td></tr>
+<tr><td class="nowrap">#469</td><td><strong>케라시스 데미지 클리닉 단백질 컨디셔너, 980ml, 4개</strong></td><td class="nowrap">2026-12-25 (12/25)</td><td class="nowrap"><span class="nowrap">19,480원</span></td><td>980ml×4 · 100ml당 500원</td><td class="nowrap"><span class="nowrap">37,203</span></td><td>샴푸가 아닌 단백질 컨디셔너(980ml×4·100ml당 500원)라 제외.</td></tr>
+<tr><td class="nowrap">#334</td><td><strong>미쟝센 헬로 버블 염색제, 8MB매트브라운, 4개</strong></td><td class="nowrap">2026-12-25 (12/25)</td><td class="nowrap"><span class="nowrap">29,460원</span></td><td>8MB 매트브라운 · 4개 (100g당 8,180원)</td><td class="nowrap"><span class="nowrap">200,705</span></td><td>염색제(미쟝센 헬로 버블 8MB 매트브라운, 4개)라 제외.</td></tr>
+<tr><td class="nowrap">#1019</td><td><strong>닥터블랭크 저자극 강아지 샴푸 베이비파우더향</strong></td><td class="nowrap">2026-12-30 (12/30)</td><td class="nowrap"><span class="nowrap">14,900원</span></td><td>—</td><td class="nowrap"><span class="nowrap">0</span></td><td>반려견 전용 샴푸(리뷰 0건·단위가격 미표기)라 제외.</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2 id="faq">자주 묻는 질문</h2>
+<dl class="faq">
+  <dt>Q. #335(535원)와 #468(566원)은 같은 케라시스 980ml인데 뭐가 다른가요?</dt>
+  <dd>둘 다 980ml 케라시스 퍼퓸 샴푸지만 구성 수량과 향이 다릅니다. #335는 <code>러블리 앤 로맨틱향</code> 15개(78,600원·100ml당 535원), #468은 <code>엘레강스 앤 센슈얼</code> 4개(22,200원·100ml당 566원)입니다. 100ml당 차이는 31원이고, 총 결제 금액은 #468이 56,400원 낮습니다. 한 번에 적게 사고 싶으면 4개(#468), 100ml당 단가를 조금이라도 낮추려면 15개(#335)입니다.</dd>
+  <dt>Q. 두피가 민감한데 #284를 써도 되나요?</dt>
+  <dd>#284는 카드에 “두피 냄새·비듬 케어 멘솔 샴푸”로 소개돼 있고, 단점에 “멘솔 쿨링감이 강해 두피가 민감하면 따가울 수 있음”, 패스 조건에 “순한 샴푸를 찾으면”이 적혀 있습니다. 카드 기준으로는 민감한 두피라면 #284를 피하고, 나머지 3종(#335·#468·#577)은 카드 단점에 두피 자극 관련 문구가 없습니다.</dd>
+</dl>
+
+<p class="small" style="margin-top:28px"><a href="/guide/">← 꿀팁 노트</a></p>
+
+<h2>함께 보면 좋은 꿀팁 노트</h2>
+<ul class="related">
+  <li><a href="/guide/hand-wash.html"><b>핸드워시 4종 비교: 100ml당 298~859원 →</b> <span>같은 100ml당 단가로 보는 손 씻기 제품 4종과 리필·펌프형 구분</span></a></li>
+  <li><a href="/guide/"><b>알아두면 좋은 꿀팁 노트 →</b> <span>청소기·난방템·생필품, 사기 전에 읽으면 돈 아끼는 꿀팁을 한곳에서</span></a></li>
+</ul>
+
+<section class="support" id="support" aria-labelledby="supportTitle">
+  <h2 id="supportTitle">고객센터 · 피드백 · 협업 문의</h2>
+  <p class="small" style="margin:0">가격·링크 오류 제보, 상품 추천, 제휴·협업 문의는 전용 문의 폼으로 남겨 주세요. (이메일 비공개 · 익명 가능)</p>
+  <a class="support-btn" href="https://forms.gle/VxDvQ4DoahFLjwPcA" target="_blank" rel="noopener noreferrer">문의·협업 폼 열기 →</a>
+</section>
+
+<footer>
+  <div class="disclosure">
+    <strong>광고·제휴 안내</strong>
+    <p>이 페이지의 상품 링크는 <strong>쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</strong> 가격·리뷰·재고·배송 조건은 카드에 표기된 확인일 기준이며 변동될 수 있으니 링크에서 최신 정보를 확인해 주세요. (최근 업데이트: 2027-01-02)</p>
+  </div>
+  <p>© 2027 알뜰마켓 · <a href="/">알뜰마켓</a> · <a href="/guide/">꿀팁 노트</a></p>
+</footer>
+</div>
+<!-- BUILD:AFF_TRACK_START · v26.13 GA4 affiliate_click (p·vs·guide·en·zh 공통) · PII 없음 -->
+<script>
+(function(){try{
+  var PLACEMENT="guide_page",PID="",LINKS={"https://link.coupang.com/a/jK8qqu33V6":"shampoo-headshoulders-cool-menthol-3","https://link.coupang.com/a/jK9FILGGDQ":"shampoo-kerasys-perfume-980x15","https://link.coupang.com/a/jLcfBf36gS":"shampoo-kerasys-elegance-4","https://link.coupang.com/a/jLeei7X81s":"shampoo-kundal-babypowder-718-15"};
+  document.addEventListener("click",function(e){
+    var t=e.target;if(!t||!t.closest)return;
+    var a=t.closest("a[href]");if(!a)return;
+    var href=a.getAttribute("href")||"";
+    var ds=a.getAttribute("data-store")||"";
+    var store="";
+    if(ds==="coupang"||href.indexOf("link.coupang.com")>=0)store="coupang";
+    else if(ds==="toss"||href.indexOf("toss.shopping")>=0)store="toss";
+    if(!store)return;
+    var pid=LINKS[href]||LINKS[a.href]||a.getAttribute("data-id")||"";
+    if(!pid){var box=a.closest("[data-id]");if(box)pid=box.getAttribute("data-id")||"";}
+    if(!pid)pid=PID;
+    if(typeof window.hpTrack==="function")window.hpTrack("affiliate_click",{store:store,product_id:pid||"",page_location:(location&&location.pathname)||"",placement:PLACEMENT});
+  },true);
+}catch(err){}})();
+</script>
+<!-- BUILD:AFF_TRACK_END -->
+</body>
+</html>

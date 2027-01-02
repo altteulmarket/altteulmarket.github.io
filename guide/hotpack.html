@@ -52,7 +52,7 @@ html[data-theme="dark"] .btn.primary,html[data-theme="dark"] .support-btn{color:
   "description": "알뜰마켓 카드 기준 핫팩 4종을 개당 가격·용도·보관 기준으로 비교했습니다. 해피데이 포켓형 100g 100개 36,150원(개당 362원), 해피데이 150g 100개 43,900원(439원), 불곰하사 붙이는 50g 200개 33,020원(165원), 리빙공식 발난로 30세트 9,800원(163원).",
   "image": "https://altteulmarket.github.io/img/og-cover.png?v=5",
   "datePublished": "2027-01-01",
-  "dateModified": "2027-01-01",
+  "dateModified": "2027-01-02",
   "inLanguage": "ko-KR",
   "author": { "@type": "Organization", "name": "알뜰마켓", "url": "https://altteulmarket.github.io/" },
   "publisher": { "@type": "Organization", "name": "알뜰마켓", "logo": { "@type": "ImageObject", "url": "https://altteulmarket.github.io/img/logo.png" } },
@@ -145,6 +145,15 @@ footer .disclosure strong{color:#555}
   .btns .btn{flex:1 1 100%}
   .toc a{font-size:12px}
 }
+.pick-box{border:1px solid var(--line);border-radius:16px;background:var(--card);padding:16px 18px;margin:14px 0}
+.pick-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.pick-item{border:1px solid var(--line);border-radius:12px;background:var(--bg);padding:12px;min-width:0}
+.pick-item .pill{margin:0 0 6px}
+.pick-item b{display:block;font-size:14px;line-height:1.45;margin:0 0 4px}
+.pick-price{display:block;font-size:15px;font-weight:800;letter-spacing:-.01em}
+.pick-item .small{display:block;margin-top:3px}
+.pick-note{margin:10px 0 0}
+@media (max-width:560px){.pick-grid{grid-template-columns:1fr}}
 </style>
 <!-- BUILD:GA4_START · v25.5 GA4(gtag.js) 알뜰마켓 웹 스트림 · 비동기 로드(CLS 영향 0) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-Y08EGM8ENF"></script>
@@ -158,7 +167,7 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
 <!-- BUILD:GA4_END -->
 <!-- hp-subpage-font:start -->
 <style id="hp-subpage-font">
-html.font-lg body{font-size:17.5px;line-height:1.6}html.font-xl body{font-size:19.5px;line-height:1.62}html.font-lg .top-disclosure{font-size:15px}html.font-lg .crumb{font-size:15px}html.font-lg h1{font-size:34.5px}html.font-lg h2{font-size:24px}html.font-lg h3{font-size:19.5px}html.font-lg .meta{font-size:15px}html.font-lg .lead{font-size:18.5px}html.font-lg .toc a{font-size:15px}html.font-lg table{font-size:16px}html.font-lg th{font-size:15px}html.font-lg .price{font-size:22px}html.font-lg .pill{font-size:14px}html.font-lg .fit{font-size:16px}html.font-lg .pass{font-size:16px}html.font-lg .small{font-size:15px}html.font-lg .btn{font-size:16px}html.font-lg .callout{font-size:16px}html.font-lg .support h2{font-size:19.5px}html.font-lg footer{font-size:15px}html.font-lg .related span{font-size:15px}@media (max-width:480px){html.font-lg h1{font-size:27.5px}html.font-lg h2{font-size:22px}html.font-lg h3{font-size:18.5px}html.font-lg .toc a{font-size:14px}}html.font-xl .top-disclosure{font-size:17px}html.font-xl .crumb{font-size:17px}html.font-xl h1{font-size:39px}html.font-xl h2{font-size:27.5px}html.font-xl h3{font-size:22px}html.font-xl .meta{font-size:17px}html.font-xl .lead{font-size:21px}html.font-xl .toc a{font-size:17px}html.font-xl table{font-size:18px}html.font-xl th{font-size:17px}html.font-xl .price{font-size:24.5px}html.font-xl .pill{font-size:15.5px}html.font-xl .fit{font-size:18px}html.font-xl .pass{font-size:18px}html.font-xl .small{font-size:17px}html.font-xl .btn{font-size:18px}html.font-xl .callout{font-size:18px}html.font-xl .support h2{font-size:22px}html.font-xl footer{font-size:17px}html.font-xl .related span{font-size:17px}@media (max-width:480px){html.font-xl h1{font-size:31px}html.font-xl h2{font-size:24.5px}html.font-xl h3{font-size:21px}html.font-xl .toc a{font-size:15.5px}}html.font-lg .btn{min-height:50px}html.font-xl .btn{min-height:54px}
+html.font-lg body{font-size:17.5px;line-height:1.6}html.font-xl body{font-size:19.5px;line-height:1.62}html.font-lg .top-disclosure{font-size:15px}html.font-lg .crumb{font-size:15px}html.font-lg h1{font-size:34.5px}html.font-lg h2{font-size:24px}html.font-lg h3{font-size:19.5px}html.font-lg .meta{font-size:15px}html.font-lg .lead{font-size:18.5px}html.font-lg .toc a{font-size:15px}html.font-lg table{font-size:16px}html.font-lg th{font-size:15px}html.font-lg .price{font-size:22px}html.font-lg .pill{font-size:14px}html.font-lg .fit{font-size:16px}html.font-lg .pass{font-size:16px}html.font-lg .small{font-size:15px}html.font-lg .btn{font-size:16px}html.font-lg .callout{font-size:16px}html.font-lg .support h2{font-size:19.5px}html.font-lg footer{font-size:15px}html.font-lg .related span{font-size:15px}html.font-lg .pick-item b{font-size:16px}html.font-lg .pick-price{font-size:17px}@media (max-width:480px){html.font-lg h1{font-size:27.5px}html.font-lg h2{font-size:22px}html.font-lg h3{font-size:18.5px}html.font-lg .toc a{font-size:14px}}html.font-xl .top-disclosure{font-size:17px}html.font-xl .crumb{font-size:17px}html.font-xl h1{font-size:39px}html.font-xl h2{font-size:27.5px}html.font-xl h3{font-size:22px}html.font-xl .meta{font-size:17px}html.font-xl .lead{font-size:21px}html.font-xl .toc a{font-size:17px}html.font-xl table{font-size:18px}html.font-xl th{font-size:17px}html.font-xl .price{font-size:24.5px}html.font-xl .pill{font-size:15.5px}html.font-xl .fit{font-size:18px}html.font-xl .pass{font-size:18px}html.font-xl .small{font-size:17px}html.font-xl .btn{font-size:18px}html.font-xl .callout{font-size:18px}html.font-xl .support h2{font-size:22px}html.font-xl footer{font-size:17px}html.font-xl .related span{font-size:17px}html.font-xl .pick-item b{font-size:18px}html.font-xl .pick-price{font-size:19.5px}@media (max-width:480px){html.font-xl h1{font-size:31px}html.font-xl h2{font-size:24.5px}html.font-xl h3{font-size:21px}html.font-xl .toc a{font-size:15.5px}}html.font-lg .btn{min-height:50px}html.font-xl .btn{min-height:54px}
 </style>
 <!-- hp-subpage-font:end -->
 </head>
@@ -170,10 +179,40 @@ html.font-lg body{font-size:17.5px;line-height:1.6}html.font-xl body{font-size:1
 <p class="lead">주머니용은 해피데이 포켓형 100g(#299)이나 150g 대형(#824), 옷 안쪽에 붙이려면 불곰하사 쏘핫(#825), 신발 안이면 리빙공식 발난로(#301) — 어디에 쓰는지 먼저 정하면 4종 중 하나로 좁혀집니다.</p>
 <p class="meta">작성 2027-01-01 · 가격·리뷰는 각 상품 카드의 확인일(2026-12-25~12-31) 기준이며 변동될 수 있습니다 · 카드 표기 기준</p>
 
+<h2 id="pick">한눈에 고르는 3단 요약표 (무난 1등 · 가성비 픽 · 고급 픽)</h2>
+<div class="pick-box" role="region" aria-label="한눈에 고르는 3단 요약표: 무난 1등, 가성비 픽, 고급 픽">
+  <div class="pick-grid">
+<div class="pick-item">
+  <span class="pill good">무난 1등</span>
+  <b>#299 해피데이 포켓형 핫팩 100g, 100개</b>
+  <span class="pick-price">36,150원</span>
+  <span class="small">1개당 약 362원 · 리뷰 89,391개</span>
+  <span class="small">주머니 포켓형 100개, 리뷰 89,391개로 4종 중 가장 많아요.</span>
+</div>
+<div class="pick-item">
+  <span class="pill tag">가성비 픽</span>
+  <b>#301 리빙공식 부착형 발난로 따뜻 핫팩 29.9g 2p, 30개</b>
+  <span class="pick-price">9,800원</span>
+  <span class="small">1개당 약 163원 · 리뷰 20,970개</span>
+  <span class="small">9,800원·1개당 약 163원으로 4종 중 결제·단가 모두 최저예요. 신발 전용.</span>
+</div>
+<div class="pick-item">
+  <span class="pill gray">고급 픽</span>
+  <b>#824 해피데이 포켓용 대용량 핫팩 150g, 100개</b>
+  <span class="pick-price">43,900원</span>
+  <span class="small">150g×100 · 1개당 439원 · 리뷰 62,910개</span>
+  <span class="small">150g 대형 포켓형 100개, 개당 439원·리뷰 62,910개예요.</span>
+</div>
+  </div>
+  <p class="small pick-note">옷 안쪽에 붙이는 파스형은 <a href="/?code=825">#825 불곰하사 쏘핫</a>(33,020원·1개당 165원·리뷰 23,926개)이 있습니다.</p>
+</div>
+
 <ul class="toc">
+  <li><a href="#pick">3단 요약</a></li>
   <li><a href="#check">고를 때 3가지</a></li>
   <li><a href="#compare">4종 비교표</a></li>
   <li><a href="#products">제품 카드</a></li>
+  <li><a href="#excluded">뺀·보류 후보</a></li>
   <li><a href="#faq">자주 묻는 질문</a></li>
 </ul>
 
@@ -285,6 +324,22 @@ html.font-lg body{font-size:17.5px;line-height:1.6}html.font-xl body{font-size:1
   </div>
 </article>
 
+<h2 id="excluded">같이 봤지만 뺀·보류한 후보 (이유)</h2>
+<p class="small">가격·단위가격·리뷰는 각 상품 카드의 확인일 기준입니다. 표에 넣지 않은 후보와 뺀 이유만 정리했습니다.</p>
+<div class="table-wrap" role="region" aria-label="같이 봤지만 뺀·보류한 후보 (이유)" tabindex="0">
+<table>
+<thead>
+<tr><th>코드</th><th>제품명</th><th>확인일</th><th>가격</th><th>단위가격(카드 표기)</th><th>리뷰</th><th>뺀 이유</th></tr>
+</thead>
+<tbody>
+<tr><td class="nowrap">#898</td><td><strong>충성 포켓용 핫팩 대형 160g, 30개</strong></td><td class="nowrap">2027-01-02 (1/2)</td><td class="nowrap"><span class="nowrap">16,500원</span></td><td>160g×30 · 1개당 550원</td><td class="nowrap"><span class="nowrap">21,643</span></td><td>충성 포켓용 핫팩 대형 160g×30(1개당 550원·2027-01-02). 150g #824(439원)보다 111원 높고 30개 소량이라 보류.</td></tr>
+<tr><td class="nowrap">#300</td><td><strong>하루온 붙이는 핫팩 50g 10개입, 18개</strong></td><td class="nowrap">2026-12-25 (12/25)</td><td class="nowrap"><span class="nowrap">60,180원</span></td><td>1팩(10매)당 약 3,343원 · 1매당 약 334원</td><td class="nowrap"><span class="nowrap">54,336</span></td><td>하루온 붙이는 핫팩 50g 10개입×18(1매당 약 334원·180매·60,180원). #825(165원)보다 169원 높고 대용량이라 보류.</td></tr>
+<tr><td class="nowrap">#826</td><td><strong>불곰하사 깔창핫팩 260mm, 40개</strong></td><td class="nowrap">2026-12-25 (12/25)</td><td class="nowrap"><span class="nowrap">25,320원</span></td><td>260mm×40 · 1개당 633원</td><td class="nowrap"><span class="nowrap">22,869</span></td><td>불곰하사 깔창핫팩 260mm×40(1개당 633원). 신발 깔창형으로 #301 발난로(163원)보다 470원 높아 보류.</td></tr>
+<tr><td class="nowrap">#213</td><td><strong>인라이프 국내 제조 ZooPark 포켓형 핫팩 40개입, 12개</strong></td><td class="nowrap">2026-12-25 (12/25)</td><td class="nowrap"><span class="nowrap">103,920원</span></td><td>1개당 약 217원</td><td class="nowrap"><span class="nowrap">3,520</span></td><td>인라이프 ZooPark 포켓형 핫팩 40개입×12(1개당 약 217원·480개·103,920원). 1개당은 낮지만 결제 부담이 커 보류.</td></tr>
+</tbody>
+</table>
+</div>
+
 <h2 id="faq">자주 묻는 질문</h2>
 <dl class="faq">
   <dt>Q. 100g(#299)과 150g(#824)은 뭐가 다른가요?</dt>
@@ -311,7 +366,7 @@ html.font-lg body{font-size:17.5px;line-height:1.6}html.font-xl body{font-size:1
 <footer>
   <div class="disclosure">
     <strong>광고·제휴 안내</strong>
-    <p>이 페이지의 상품 링크는 <strong>쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</strong> 가격·리뷰·재고·배송 조건은 카드에 표기된 확인일 기준이며 변동될 수 있으니 링크에서 최신 정보를 확인해 주세요. (최근 업데이트: 2027-01-01)</p>
+    <p>이 페이지의 상품 링크는 <strong>쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</strong> 가격·리뷰·재고·배송 조건은 카드에 표기된 확인일 기준이며 변동될 수 있으니 링크에서 최신 정보를 확인해 주세요. (최근 업데이트: 2027-01-02)</p>
   </div>
   <p>© 2027 알뜰마켓 · <a href="/">알뜰마켓</a> · <a href="/guide/">꿀팁 노트</a></p>
 </footer>

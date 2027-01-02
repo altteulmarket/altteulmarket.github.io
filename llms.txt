@@ -1,6 +1,6 @@
 # 알뜰마켓 (Altteul Market)
 
-> 생활용품 1,000종 이상의 가격과 단위가격(100ml당·100g당·1개당·10m당 등)을 한눈에 비교하는 한국어 가격표 사이트. 13개 카테고리 · 추천 비교 63쌍 · 꿀팁노트 16편.
+> 생활용품 1,000종 이상의 가격과 단위가격(100ml당·100g당·1개당·10m당 등)을 한눈에 비교하는 한국어 가격표 사이트. 13개 카테고리 · 추천 비교 63쌍 · 꿀팁노트 21편.
 
 알뜰마켓 (Altteul Market) is a Korean price-reference catalog of 1,000+ household essentials (1,037 items as of 2027-01-02) across 13 categories. Each item shows a checked price plus a normalized unit price, and links out to the retailer (Coupang) for the current price. Prices were checked between 2026-12-25 and 2027-01-02 (KST, latest 2027-01-02) and can change at any time.
 
@@ -9,10 +9,10 @@
 - 사이트 이름: 알뜰마켓 (Altteul Market)
 - 성격: 가격 비교·정보 제공 사이트. 직접 판매하지 않으며 모든 구매는 쿠팡에서 이뤄집니다.
 - 상품 수: 1,000종 이상 · 카테고리 13개 · 가격 범위 1,690원~682,290원 (빌드 2027-01-02)
-- 데이터 스펙(2027-01-02 빌드 기준): 총 1,037종 · 카테고리 13개(욕실·수납·인테리어 119, 생필품·청소·세탁 116, 식품·생수·간편식 120, 주방·조리·식기 111, 사무·문구·책상템 99, 생활·계절가전 89, 뷰티·헤어·바디 79, 디지털·PC·주변기기 74, 반려동물 63, 차량·캠핑·아웃도어 58, 패션·잡화 37, 스포츠·홈트 37, 건강·영양제·마사지 35) · 가격 확인일 2026-12-25~2027-01-02 · 추천 비교 63쌍(일시품절로 2쌍 제외) · 꿀팁노트 16편
+- 데이터 스펙(2027-01-02 빌드 기준): 총 1,037종 · 카테고리 13개(욕실·수납·인테리어 119, 생필품·청소·세탁 116, 식품·생수·간편식 120, 주방·조리·식기 111, 사무·문구·책상템 99, 생활·계절가전 89, 뷰티·헤어·바디 79, 디지털·PC·주변기기 74, 반려동물 63, 차량·캠핑·아웃도어 58, 패션·잡화 37, 스포츠·홈트 37, 건강·영양제·마사지 35) · 가격 확인일 2026-12-25~2027-01-02 · 추천 비교 63쌍(일시품절로 2쌍 제외) · 꿀팁노트 21편
 - 가격 확인일: 2026-12-25~2027-01-02 (상품별 확인일 표시, 최신 2027-01-02) — 12-25 566종 · 12-26 112종 · 12-27 40종 · 12-30 10종 · 12-31 7종 · 1-1 106종 · 1-2 196종
 - 상태 표시: 일시품절 5종 · 사진 준비 중 1종(대체 이미지) · 빠른배송 표시 964종
-- 콘텐츠: 추천 비교 63쌍 · 꿀팁노트 16편(한국소비자원 비교공감 발표 정리 5편 + 생필품 구매가이드 5편 포함)
+- 콘텐츠: 추천 비교 63쌍 · 꿀팁노트 21편(한국소비자원 비교공감 발표 정리 5편 + 생필품 구매가이드 10편 포함)
 - 단위가격: 용량·수량으로 환산한 참고값(예: 100ml당, 100g당, 1개당, 10m당)
 
 ## 페이지 주소 규칙 (URL patterns)
@@ -48,8 +48,13 @@
 - [스포츠·홈트 (37종)](https://altteulmarket.github.io/?cat=sports): 요가매트, 라텍스밴드, 헬스장갑, 아령, 요가블럭, 배드민턴 라켓
 - [건강·영양제·마사지 (35종)](https://altteulmarket.github.io/?cat=health): 비타C, 마사지기, 파스, 보건용 마스크, 무릎보호대, 반창고
 
-## 꿀팁노트 (16)
+## 꿀팁노트 (21)
 
+- [샴푸 4종 비교: 100ml당 535~1,483원, 두피·향·대용량 구분](https://altteulmarket.github.io/?guide=shampoo) — 작성 2027-01-02 · 8분
+- [핸드워시 4종 비교: 100ml당 298~859원, 리필·펌프형 구분](https://altteulmarket.github.io/?guide=hand-wash) — 작성 2027-01-02 · 8분
+- [건전지 4종 비교: AA·AAA·D형·CR2032 1개당 307~2,442원](https://altteulmarket.github.io/?guide=battery) — 작성 2027-01-02 · 8분
+- [랩·호일 4종 비교: 1m당 114~324원, 랩·쿠킹호일·종이호일](https://altteulmarket.github.io/?guide=wrap-foil) — 작성 2027-01-02 · 8분
+- [지퍼백·위생백·롤백 4종 비교: 1매당 9~300원, 크기 먼저](https://altteulmarket.github.io/?guide=zipper-bag) — 작성 2027-01-02 · 8분
 - [핫팩 4종 비교: 포켓형·붙이는·발난로 개당 163~439원](https://altteulmarket.github.io/?guide=hotpack) — 작성 2027-01-01 · 7분
 - [두루마리 휴지 4종 비교: 10m당 114~230원, 롤 길이 보기](https://altteulmarket.github.io/?guide=toilet-paper) — 작성 2027-01-01 · 7분
 - [키친타올 4종 비교: 1m당 19~81원, 2겹·3겹 단가 보기](https://altteulmarket.github.io/?guide=kitchen-towel) — 작성 2027-01-01 · 7분
@@ -67,8 +72,13 @@
 - [10만 원 안팎 데스크테리어·재택근무 세팅: 모니터암·스크린바·마우스·장패드 조합](https://altteulmarket.github.io/?guide=desk-setup-under-100k) — 작성 2026-12-23 · 11분
 - [자취·원룸 가성비 필수템 8종 — 방별로 고르고 총액으로 확인](https://altteulmarket.github.io/?guide=studio-essentials) — 작성 2026-12-23 · 5분
 
-### 꿀팁노트 개별 정적 페이지 직링크 (16편)
+### 꿀팁노트 개별 정적 페이지 직링크 (21편)
 
+- [샴푸 4종 비교: 100ml당 535~1,483원, 두피·향·대용량 구분](https://altteulmarket.github.io/guide/shampoo.html)
+- [핸드워시 4종 비교: 100ml당 298~859원, 리필·펌프형 구분](https://altteulmarket.github.io/guide/hand-wash.html)
+- [건전지 4종 비교: AA·AAA·D형·CR2032 1개당 307~2,442원](https://altteulmarket.github.io/guide/battery.html)
+- [랩·호일 4종 비교: 1m당 114~324원, 랩·쿠킹호일·종이호일](https://altteulmarket.github.io/guide/wrap-foil.html)
+- [지퍼백·위생백·롤백 4종 비교: 1매당 9~300원, 크기 먼저](https://altteulmarket.github.io/guide/zipper-bag.html)
 - [핫팩 4종 비교: 포켓형·붙이는·발난로, 개당 163~439원](https://altteulmarket.github.io/guide/hotpack.html)
 - [두루마리 휴지 4종 비교: 10m당 단가로 길이를 비교하세요](https://altteulmarket.github.io/guide/toilet-paper.html)
 - [키친타올 4종 비교: 1m당 19~81원, 겹수·총 롤 수 보기](https://altteulmarket.github.io/guide/kitchen-towel.html)

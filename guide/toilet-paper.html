@@ -52,7 +52,7 @@ html[data-theme="dark"] .btn.primary,html[data-theme="dark"] .support-btn{color:
   "description": "알뜰마켓 카드 기준 두루마리 휴지 4종을 10m당 단가·롤 길이·총 롤 수로 비교했습니다. 코디 라벤더 90롤 30,800원(10m당 114원), 잘풀리는집 30롤 13,980원(1롤당 466원), 크리넥스 데코앤소프트 48롤 36,480원(10m당 230원), 크리넥스 울트라클린 90롤 53,810원(10m당 221원).",
   "image": "https://altteulmarket.github.io/img/og-cover.png?v=5",
   "datePublished": "2027-01-01",
-  "dateModified": "2027-01-01",
+  "dateModified": "2027-01-02",
   "inLanguage": "ko-KR",
   "author": { "@type": "Organization", "name": "알뜰마켓", "url": "https://altteulmarket.github.io/" },
   "publisher": { "@type": "Organization", "name": "알뜰마켓", "logo": { "@type": "ImageObject", "url": "https://altteulmarket.github.io/img/logo.png" } },
@@ -145,6 +145,15 @@ footer .disclosure strong{color:#555}
   .btns .btn{flex:1 1 100%}
   .toc a{font-size:12px}
 }
+.pick-box{border:1px solid var(--line);border-radius:16px;background:var(--card);padding:16px 18px;margin:14px 0}
+.pick-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.pick-item{border:1px solid var(--line);border-radius:12px;background:var(--bg);padding:12px;min-width:0}
+.pick-item .pill{margin:0 0 6px}
+.pick-item b{display:block;font-size:14px;line-height:1.45;margin:0 0 4px}
+.pick-price{display:block;font-size:15px;font-weight:800;letter-spacing:-.01em}
+.pick-item .small{display:block;margin-top:3px}
+.pick-note{margin:10px 0 0}
+@media (max-width:560px){.pick-grid{grid-template-columns:1fr}}
 </style>
 <!-- BUILD:GA4_START · v25.5 GA4(gtag.js) 알뜰마켓 웹 스트림 · 비동기 로드(CLS 영향 0) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-Y08EGM8ENF"></script>
@@ -158,7 +167,7 @@ window.hpTrack = window.hpTrack || function(name, params){ try { if(typeof gtag 
 <!-- BUILD:GA4_END -->
 <!-- hp-subpage-font:start -->
 <style id="hp-subpage-font">
-html.font-lg body{font-size:17.5px;line-height:1.6}html.font-xl body{font-size:19.5px;line-height:1.62}html.font-lg .top-disclosure{font-size:15px}html.font-lg .crumb{font-size:15px}html.font-lg h1{font-size:34.5px}html.font-lg h2{font-size:24px}html.font-lg h3{font-size:19.5px}html.font-lg .meta{font-size:15px}html.font-lg .lead{font-size:18.5px}html.font-lg .toc a{font-size:15px}html.font-lg table{font-size:16px}html.font-lg th{font-size:15px}html.font-lg .price{font-size:22px}html.font-lg .pill{font-size:14px}html.font-lg .fit{font-size:16px}html.font-lg .pass{font-size:16px}html.font-lg .small{font-size:15px}html.font-lg .btn{font-size:16px}html.font-lg .callout{font-size:16px}html.font-lg .support h2{font-size:19.5px}html.font-lg footer{font-size:15px}html.font-lg .related span{font-size:15px}@media (max-width:480px){html.font-lg h1{font-size:27.5px}html.font-lg h2{font-size:22px}html.font-lg h3{font-size:18.5px}html.font-lg .toc a{font-size:14px}}html.font-xl .top-disclosure{font-size:17px}html.font-xl .crumb{font-size:17px}html.font-xl h1{font-size:39px}html.font-xl h2{font-size:27.5px}html.font-xl h3{font-size:22px}html.font-xl .meta{font-size:17px}html.font-xl .lead{font-size:21px}html.font-xl .toc a{font-size:17px}html.font-xl table{font-size:18px}html.font-xl th{font-size:17px}html.font-xl .price{font-size:24.5px}html.font-xl .pill{font-size:15.5px}html.font-xl .fit{font-size:18px}html.font-xl .pass{font-size:18px}html.font-xl .small{font-size:17px}html.font-xl .btn{font-size:18px}html.font-xl .callout{font-size:18px}html.font-xl .support h2{font-size:22px}html.font-xl footer{font-size:17px}html.font-xl .related span{font-size:17px}@media (max-width:480px){html.font-xl h1{font-size:31px}html.font-xl h2{font-size:24.5px}html.font-xl h3{font-size:21px}html.font-xl .toc a{font-size:15.5px}}html.font-lg .btn{min-height:50px}html.font-xl .btn{min-height:54px}
+html.font-lg body{font-size:17.5px;line-height:1.6}html.font-xl body{font-size:19.5px;line-height:1.62}html.font-lg .top-disclosure{font-size:15px}html.font-lg .crumb{font-size:15px}html.font-lg h1{font-size:34.5px}html.font-lg h2{font-size:24px}html.font-lg h3{font-size:19.5px}html.font-lg .meta{font-size:15px}html.font-lg .lead{font-size:18.5px}html.font-lg .toc a{font-size:15px}html.font-lg table{font-size:16px}html.font-lg th{font-size:15px}html.font-lg .price{font-size:22px}html.font-lg .pill{font-size:14px}html.font-lg .fit{font-size:16px}html.font-lg .pass{font-size:16px}html.font-lg .small{font-size:15px}html.font-lg .btn{font-size:16px}html.font-lg .callout{font-size:16px}html.font-lg .support h2{font-size:19.5px}html.font-lg footer{font-size:15px}html.font-lg .related span{font-size:15px}html.font-lg .pick-item b{font-size:16px}html.font-lg .pick-price{font-size:17px}@media (max-width:480px){html.font-lg h1{font-size:27.5px}html.font-lg h2{font-size:22px}html.font-lg h3{font-size:18.5px}html.font-lg .toc a{font-size:14px}}html.font-xl .top-disclosure{font-size:17px}html.font-xl .crumb{font-size:17px}html.font-xl h1{font-size:39px}html.font-xl h2{font-size:27.5px}html.font-xl h3{font-size:22px}html.font-xl .meta{font-size:17px}html.font-xl .lead{font-size:21px}html.font-xl .toc a{font-size:17px}html.font-xl table{font-size:18px}html.font-xl th{font-size:17px}html.font-xl .price{font-size:24.5px}html.font-xl .pill{font-size:15.5px}html.font-xl .fit{font-size:18px}html.font-xl .pass{font-size:18px}html.font-xl .small{font-size:17px}html.font-xl .btn{font-size:18px}html.font-xl .callout{font-size:18px}html.font-xl .support h2{font-size:22px}html.font-xl footer{font-size:17px}html.font-xl .related span{font-size:17px}html.font-xl .pick-item b{font-size:18px}html.font-xl .pick-price{font-size:19.5px}@media (max-width:480px){html.font-xl h1{font-size:31px}html.font-xl h2{font-size:24.5px}html.font-xl h3{font-size:21px}html.font-xl .toc a{font-size:15.5px}}html.font-lg .btn{min-height:50px}html.font-xl .btn{min-height:54px}
 </style>
 <!-- hp-subpage-font:end -->
 </head>
@@ -170,11 +179,41 @@ html.font-lg body{font-size:17.5px;line-height:1.6}html.font-xl body{font-size:1
 <p class="lead">같은 돈으로 길이를 더 사고 싶으면 코디 라벤더 90롤(#290, 10m당 114원), 30롤만 필요하면 잘풀리는집(#086, 13,980원), 후기가 많은 브랜드는 크리넥스 데코앤소프트(#113), 천연펄프 고급 3겹은 크리넥스 울트라클린(#291) — 1롤 가격이 아니라 10m당 단가로 비교하세요.</p>
 <p class="meta">작성 2027-01-01 · 가격·리뷰는 각 상품 카드의 확인일(2026-12-25~12-27) 기준이며 변동될 수 있습니다 · 10m당 단가는 카드 표기 기준</p>
 
+<h2 id="pick">한눈에 고르는 3단 요약표 (무난 1등 · 가성비 픽 · 고급 픽)</h2>
+<div class="pick-box" role="region" aria-label="한눈에 고르는 3단 요약표: 무난 1등, 가성비 픽, 고급 픽">
+  <div class="pick-grid">
+<div class="pick-item">
+  <span class="pill good">무난 1등</span>
+  <b>#113 크리넥스 3겹 천연펄프 데코앤소프트 와이드 고급 롤 화장지, 33m, 24개입, 2개</b>
+  <span class="pick-price">36,480원</span>
+  <span class="small">10m당 약 230원 · 리뷰 335,619개</span>
+  <span class="small">천연펄프 3겹 48롤, 리뷰 335,619개로 4종 중 가장 많아요.</span>
+</div>
+<div class="pick-item">
+  <span class="pill tag">가성비 픽</span>
+  <b>#290 코디 라벤더 스페셜 3겹 롤화장지, 30m, 30롤, 3개</b>
+  <span class="pick-price">30,800원</span>
+  <span class="small">10m당 약 114원 · 리뷰 218,467개</span>
+  <span class="small">10m당 114원으로 4종 중 최저 단가, 90롤 30,800원이에요.</span>
+</div>
+<div class="pick-item">
+  <span class="pill gray">고급 픽</span>
+  <b>#291 크리넥스 울트라클린 천연펄프 3겹 고급롤화장지, 27m, 30개입, 3개</b>
+  <span class="pick-price">53,810원</span>
+  <span class="small">10m당 약 221원 · 리뷰 105,300개</span>
+  <span class="small">천연펄프 고급 3겹 27m 90롤, 10m당 221원·리뷰 105,300개예요.</span>
+</div>
+  </div>
+  <p class="small pick-note">30롤만 필요하면 <a href="/?code=086">#086 잘풀리는집 두툼이화장지</a>(13,980원·1롤당 약 466원·10m당 약 155원 계산·리뷰 2,490개)가 있습니다.</p>
+</div>
+
 <ul class="toc">
+  <li><a href="#pick">3단 요약</a></li>
   <li><a href="#check">고를 때 3가지</a></li>
   <li><a href="#compare">4종 비교표</a></li>
   <li><a href="#unit">10m당 환산</a></li>
   <li><a href="#products">제품 카드</a></li>
+  <li><a href="#excluded">뺀·보류 후보</a></li>
   <li><a href="#faq">자주 묻는 질문</a></li>
 </ul>
 
@@ -298,6 +337,20 @@ html.font-lg body{font-size:17.5px;line-height:1.6}html.font-xl body{font-size:1
   </div>
 </article>
 
+<h2 id="excluded">같이 봤지만 뺀·보류한 후보 (이유)</h2>
+<p class="small">가격·단위가격·리뷰는 각 상품 카드의 확인일 기준입니다. 표에 넣지 않은 후보와 뺀 이유만 정리했습니다.</p>
+<div class="table-wrap" role="region" aria-label="같이 봤지만 뺀·보류한 후보 (이유)" tabindex="0">
+<table>
+<thead>
+<tr><th>코드</th><th>제품명</th><th>확인일</th><th>가격</th><th>단위가격(카드 표기)</th><th>리뷰</th><th>뺀 이유</th></tr>
+</thead>
+<tbody>
+<tr><td class="nowrap">#282</td><td><strong>코멧 프리미엄 부드러운 천연펄프 미용티슈, 280매, 36개</strong></td><td class="nowrap">2026-12-25 (12/25)</td><td class="nowrap"><span class="nowrap">48,740원</span></td><td>10매당 약 48원</td><td class="nowrap"><span class="nowrap">153,775</span></td><td>코멧 프리미엄 천연펄프 미용티슈 280매×36(10매당 약 48원·리뷰 153,775). 미용티슈(각티슈)라 두루마리 롤화장지와 단위(매 vs m)가 달라 제외.</td></tr>
+<tr><td class="nowrap">#292</td><td><strong>모나리자 천연펄프 미용티슈, 300매, 12개</strong></td><td class="nowrap">2026-12-25 (12/25)</td><td class="nowrap"><span class="nowrap">16,970원</span></td><td>10매당 약 47원</td><td class="nowrap"><span class="nowrap">49,147</span></td><td>모나리자 천연펄프 미용티슈 300매×12(10매당 약 47원·리뷰 49,147). 미용티슈라 제외.</td></tr>
+</tbody>
+</table>
+</div>
+
 <h2 id="faq">자주 묻는 질문</h2>
 <dl class="faq">
   <dt>Q. 1롤당 466원인 #086이 가장 싼 건가요?</dt>
@@ -324,7 +377,7 @@ html.font-lg body{font-size:17.5px;line-height:1.6}html.font-xl body{font-size:1
 <footer>
   <div class="disclosure">
     <strong>광고·제휴 안내</strong>
-    <p>이 페이지의 상품 링크는 <strong>쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</strong> 가격·리뷰·재고·배송 조건은 카드에 표기된 확인일 기준이며 변동될 수 있으니 링크에서 최신 정보를 확인해 주세요. (최근 업데이트: 2027-01-01)</p>
+    <p>이 페이지의 상품 링크는 <strong>쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</strong> 가격·리뷰·재고·배송 조건은 카드에 표기된 확인일 기준이며 변동될 수 있으니 링크에서 최신 정보를 확인해 주세요. (최근 업데이트: 2027-01-02)</p>
   </div>
   <p>© 2027 알뜰마켓 · <a href="/">알뜰마켓</a> · <a href="/guide/">꿀팁 노트</a></p>
 </footer>
