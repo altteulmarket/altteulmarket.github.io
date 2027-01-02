@@ -1,10 +1,10 @@
 {
   "version": 1,
   "updatedAt": "2027-01-02",
-  "count": 492,
+  "count": 511,
   "readyCount": 0,
-  "heldCount": 104,
-  "appliedCount": 388,
+  "heldCount": 106,
+  "appliedCount": 405,
   "proposals": [
     {
       "code": "001",
@@ -94,14 +94,14 @@
       "name": "홈플래닛 핸디형 스탠드 스팀다리미 MW-801",
       "status": "applied",
       "change_type": "unchanged",
-      "verified": 2,
+      "verified": 1,
       "first_observed_date": "2027-01-02",
       "confirmed_date": "2027-01-02",
       "product_id": "310080038",
       "match_method": "product_id",
       "current": {
         "price": 26990,
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 53884
@@ -122,11 +122,12 @@
         "productName": "홈플래닛 핸디형 스탠드 스팀다리미"
       },
       "price_diff": 0,
-      "reason": null,
-      "reason_code": null,
+      "reason": "동일가 1회 확인(핀 productId 일치) — 가격·배송·품절·리뷰 변동 없음, 기준일만 오늘로 갱신",
+      "reason_code": "same_price_confirmed_once",
       "applied": true,
-      "applied_at": "2027-01-02T11:49:51+09:00",
-      "applied_date": "2027-01-02"
+      "applied_at": "2027-01-02T23:34:00+09:00",
+      "applied_date": "2027-01-02",
+      "same_price_instant": true
     },
     {
       "code": "004",
@@ -134,7 +135,7 @@
       "name": "듀플렉스 제습기 11L, D11",
       "status": "applied",
       "change_type": "unchanged",
-      "verified": 2,
+      "verified": 1,
       "first_observed_date": "2027-01-02",
       "confirmed_date": "2027-01-02",
       "product_id": "8104066792",
@@ -162,11 +163,12 @@
         "productName": "듀플렉스 제습기 11L"
       },
       "price_diff": 0,
-      "reason": null,
-      "reason_code": null,
+      "reason": "동일가 1회 확인(핀 productId 일치) — 가격·배송·품절·리뷰 변동 없음, 기준일만 오늘로 갱신",
+      "reason_code": "same_price_confirmed_once",
       "applied": true,
-      "applied_at": "2027-01-02T17:47:15+09:00",
-      "applied_date": "2027-01-02"
+      "applied_at": "2027-01-02T23:34:00+09:00",
+      "applied_date": "2027-01-02",
+      "same_price_instant": true
     },
     {
       "code": "006",
@@ -174,14 +176,14 @@
       "name": "미홀 M22 무선청소기 화이트에디션",
       "status": "applied",
       "change_type": "unchanged",
-      "verified": 2,
+      "verified": 1,
       "first_observed_date": "2027-01-02",
       "confirmed_date": "2027-01-02",
       "product_id": "9396032989",
       "match_method": "product_id",
       "current": {
         "price": 141550,
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 180
@@ -199,14 +201,15 @@
         "soldout": null,
         "reviews": null,
         "productId": "9396032989",
-        "productName": "미홀 무선청소기 화이트에디션, White, M22"
+        "productName": "미홀 무선청소기 화이트에디션"
       },
       "price_diff": 0,
-      "reason": null,
-      "reason_code": null,
+      "reason": "동일가 1회 확인(핀 productId 일치) — 가격·배송·품절·리뷰 변동 없음, 기준일만 오늘로 갱신",
+      "reason_code": "same_price_confirmed_once",
       "applied": true,
-      "applied_at": "2027-01-02T11:49:51+09:00",
-      "applied_date": "2027-01-02"
+      "applied_at": "2027-01-02T23:34:00+09:00",
+      "applied_date": "2027-01-02",
+      "same_price_instant": true
     },
     {
       "code": "007",
@@ -214,14 +217,14 @@
       "name": "코멧 홈 접이식 대형 빨래건조대",
       "status": "applied",
       "change_type": "unchanged",
-      "verified": 2,
+      "verified": 1,
       "first_observed_date": "2027-01-02",
       "confirmed_date": "2027-01-02",
       "product_id": "7180955044",
       "match_method": "product_id",
       "current": {
         "price": 15210,
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 24040
@@ -242,11 +245,12 @@
         "productName": "코멧 홈 접이식 대형 빨래건조대"
       },
       "price_diff": 0,
-      "reason": null,
-      "reason_code": null,
+      "reason": "동일가 1회 확인(핀 productId 일치) — 가격·배송·품절·리뷰 변동 없음, 기준일만 오늘로 갱신",
+      "reason_code": "same_price_confirmed_once",
       "applied": true,
-      "applied_at": "2027-01-02T11:49:51+09:00",
-      "applied_date": "2027-01-02"
+      "applied_at": "2027-01-02T23:34:00+09:00",
+      "applied_date": "2027-01-02",
+      "same_price_instant": true
     },
     {
       "code": "008",
@@ -254,7 +258,7 @@
       "name": "신일 전기 석영관 히터 SEH-W800S 화이트",
       "status": "applied",
       "change_type": "unchanged",
-      "verified": 2,
+      "verified": 1,
       "first_observed_date": "2027-01-02",
       "confirmed_date": "2027-01-02",
       "product_id": "7790267623",
@@ -282,11 +286,12 @@
         "productName": "신일 전기 석영관 히터"
       },
       "price_diff": 0,
-      "reason": null,
-      "reason_code": null,
+      "reason": "동일가 1회 확인(핀 productId 일치) — 가격·배송·품절·리뷰 변동 없음, 기준일만 오늘로 갱신",
+      "reason_code": "same_price_confirmed_once",
       "applied": true,
-      "applied_at": "2027-01-02T17:47:15+09:00",
-      "applied_date": "2027-01-02"
+      "applied_at": "2027-01-02T23:34:00+09:00",
+      "applied_date": "2027-01-02",
+      "same_price_instant": true
     },
     {
       "code": "011",
@@ -334,14 +339,14 @@
       "id": "heater-ab992ph",
       "name": "에어보나 판넬식 접이식 파티션 히터 AB-992PH",
       "status": "applied",
-      "change_type": "price_down",
-      "verified": 2,
+      "change_type": "unchanged",
+      "verified": 1,
       "first_observed_date": "2027-01-02",
       "confirmed_date": "2027-01-02",
       "product_id": "6774858421",
       "match_method": "product_id",
       "current": {
-        "price": 37720,
+        "price": 37710,
         "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
@@ -362,12 +367,13 @@
         "productId": "6774858421",
         "productName": "에어보나 판넬식 접이식 파티션 히터"
       },
-      "price_diff": -10,
-      "reason": null,
-      "reason_code": null,
+      "price_diff": 0,
+      "reason": "동일가 1회 확인(핀 productId 일치) — 가격·배송·품절·리뷰 변동 없음, 기준일만 오늘로 갱신",
+      "reason_code": "same_price_confirmed_once",
       "applied": true,
-      "applied_at": "2027-01-02T17:47:15+09:00",
-      "applied_date": "2027-01-02"
+      "applied_at": "2027-01-02T23:34:00+09:00",
+      "applied_date": "2027-01-02",
+      "same_price_instant": true
     },
     {
       "code": "014",
@@ -416,14 +422,14 @@
       "name": "한일 PTC 미니 온풍기 HEF-1000UE",
       "status": "applied",
       "change_type": "unchanged",
-      "verified": 2,
+      "verified": 1,
       "first_observed_date": "2027-01-02",
       "confirmed_date": "2027-01-02",
       "product_id": "9136657663",
       "match_method": "product_id",
       "current": {
         "price": 79900,
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 488
@@ -444,11 +450,12 @@
         "productName": "한일 PTC 미니 온풍기, 화이트, HEF-1000UE"
       },
       "price_diff": 0,
-      "reason": null,
-      "reason_code": null,
+      "reason": "동일가 1회 확인(핀 productId 일치) — 가격·배송·품절·리뷰 변동 없음, 기준일만 오늘로 갱신",
+      "reason_code": "same_price_confirmed_once",
       "applied": true,
-      "applied_at": "2027-01-02T11:49:51+09:00",
-      "applied_date": "2027-01-02"
+      "applied_at": "2027-01-02T23:34:00+09:00",
+      "applied_date": "2027-01-02",
+      "same_price_instant": true
     },
     {
       "code": "016",
@@ -1095,6 +1102,47 @@
       "applied_date": "2027-01-02"
     },
     {
+      "code": "045",
+      "id": "mouse-logitech-m331",
+      "name": "로지텍 무소음 무선 마우스 M331 블랙",
+      "status": "applied",
+      "change_type": "unchanged",
+      "verified": 1,
+      "first_observed_date": "2027-01-02",
+      "confirmed_date": "2027-01-02",
+      "product_id": "6159950381",
+      "match_method": "product_id",
+      "current": {
+        "price": 24870,
+        "date": "2026-12-26",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 27560
+      },
+      "proposed": {
+        "price": 24870,
+        "date": "2027-01-02",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 27560
+      },
+      "observation": {
+        "price": 24870,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "6159950381",
+        "productName": "로지텍 무소음 무선 마우스"
+      },
+      "price_diff": 0,
+      "reason": "동일가 1회 확인(핀 productId 일치) — 가격·배송·품절·리뷰 변동 없음, 기준일만 오늘로 갱신",
+      "reason_code": "same_price_confirmed_once",
+      "applied": true,
+      "applied_at": "2027-01-02T23:34:00+09:00",
+      "applied_date": "2027-01-02",
+      "same_price_instant": true
+    },
+    {
       "code": "046",
       "id": "monitorarm-nb-f80",
       "name": "노스바유 싱글 모니터암 NB F80 화이트",
@@ -1338,6 +1386,88 @@
       "same_price_instant": true
     },
     {
+      "code": "058",
+      "id": "multitap-sseazio",
+      "name": "써지오 개별 멀티탭 3구 DH-2039-RT + 안전커버 1p",
+      "status": "applied",
+      "change_type": "unchanged",
+      "verified": 1,
+      "first_observed_date": "2027-01-02",
+      "confirmed_date": "2027-01-02",
+      "product_id": "19136228",
+      "match_method": "product_id",
+      "current": {
+        "price": 11500,
+        "date": "2026-12-26",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 95380
+      },
+      "proposed": {
+        "price": 11500,
+        "date": "2027-01-02",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 95380
+      },
+      "observation": {
+        "price": 11500,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "19136228",
+        "productName": "써지오 개별 멀티탭 3구 DH-2039-RT + 안전커버 랜덤발송 1p"
+      },
+      "price_diff": 0,
+      "reason": "동일가 1회 확인(핀 productId 일치) — 가격·배송·품절·리뷰 변동 없음, 기준일만 오늘로 갱신",
+      "reason_code": "same_price_confirmed_once",
+      "applied": true,
+      "applied_at": "2027-01-02T23:34:00+09:00",
+      "applied_date": "2027-01-02",
+      "same_price_instant": true
+    },
+    {
+      "code": "059",
+      "id": "toothbrush-utorex-utc83uv",
+      "name": "유토렉스 UV LED 칫솔 살균기 UTC-83UV 블랙 (스탠드·벽걸이)",
+      "status": "applied",
+      "change_type": "unchanged",
+      "verified": 1,
+      "first_observed_date": "2027-01-02",
+      "confirmed_date": "2027-01-02",
+      "product_id": "8816691785",
+      "match_method": "product_id",
+      "current": {
+        "price": 49900,
+        "date": "2026-12-26",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 766
+      },
+      "proposed": {
+        "price": 49900,
+        "date": "2027-01-02",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 766
+      },
+      "observation": {
+        "price": 49900,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "8816691785",
+        "productName": "유토렉스 가정용 UV LED 살균 세라믹 히팅 건조기 소독 스탠드 벽걸이 블랙 미러 칫솔 살균기 UTC-83UV"
+      },
+      "price_diff": 0,
+      "reason": "동일가 1회 확인(핀 productId 일치) — 가격·배송·품절·리뷰 변동 없음, 기준일만 오늘로 갱신",
+      "reason_code": "same_price_confirmed_once",
+      "applied": true,
+      "applied_at": "2027-01-02T23:34:00+09:00",
+      "applied_date": "2027-01-02",
+      "same_price_instant": true
+    },
+    {
       "code": "061",
       "id": "steamiron-tefal-dt2026",
       "name": "테팔 핸디형 스팀다리미 퓨어 팝 DT2026K0",
@@ -1416,6 +1546,47 @@
       "applied": true,
       "applied_at": "2027-01-02T11:49:51+09:00",
       "applied_date": "2027-01-02"
+    },
+    {
+      "code": "064",
+      "id": "blanket-kurua",
+      "name": "KURUA 두툼포근 극세사 겨울 이불",
+      "status": "applied",
+      "change_type": "unchanged",
+      "verified": 1,
+      "first_observed_date": "2027-01-02",
+      "confirmed_date": "2027-01-02",
+      "product_id": "9716803611",
+      "match_method": "product_id",
+      "current": {
+        "price": 22100,
+        "date": "2026-12-26",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 1540
+      },
+      "proposed": {
+        "price": 22100,
+        "date": "2027-01-02",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 1540
+      },
+      "observation": {
+        "price": 22100,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "9716803611",
+        "productName": "KURUA 겨울 심플한 두툼포근 먼지없는 극세사 겨울 이불"
+      },
+      "price_diff": 0,
+      "reason": "동일가 1회 확인(핀 productId 일치) — 가격·배송·품절·리뷰 변동 없음, 기준일만 오늘로 갱신",
+      "reason_code": "same_price_confirmed_once",
+      "applied": true,
+      "applied_at": "2027-01-02T23:34:00+09:00",
+      "applied_date": "2027-01-02",
+      "same_price_instant": true
     },
     {
       "code": "065",
@@ -2221,6 +2392,47 @@
       "applied": true,
       "applied_at": "2027-01-02T11:49:51+09:00",
       "applied_date": "2027-01-02"
+    },
+    {
+      "code": "099",
+      "id": "waterflosser-aquapick-aq207",
+      "name": "아쿠아픽 구강세정기 AQ-207",
+      "status": "applied",
+      "change_type": "unchanged",
+      "verified": 1,
+      "first_observed_date": "2027-01-02",
+      "confirmed_date": "2027-01-02",
+      "product_id": "7675575166",
+      "match_method": "product_id",
+      "current": {
+        "price": 64900,
+        "date": "2026-12-26",
+        "rocket": 0,
+        "soldout": 0,
+        "reviews": 578
+      },
+      "proposed": {
+        "price": 64900,
+        "date": "2027-01-02",
+        "rocket": 0,
+        "soldout": 0,
+        "reviews": 578
+      },
+      "observation": {
+        "price": 64900,
+        "rocket": false,
+        "soldout": null,
+        "reviews": null,
+        "productId": "7675575166",
+        "productName": "아쿠아픽 코드리스 구강세정기, AQ-207, 화이트"
+      },
+      "price_diff": 0,
+      "reason": "동일가 1회 확인(핀 productId 일치) — 가격·배송·품절·리뷰 변동 없음, 기준일만 오늘로 갱신",
+      "reason_code": "same_price_confirmed_once",
+      "applied": true,
+      "applied_at": "2027-01-02T23:34:00+09:00",
+      "applied_date": "2027-01-02",
+      "same_price_instant": true
     },
     {
       "code": "1002",
@@ -3607,6 +3819,46 @@
       "applied_at": "2027-01-02T21:08:56+09:00",
       "applied_date": "2027-01-02",
       "same_price_instant": true
+    },
+    {
+      "code": "110",
+      "id": "massager-hyuplus-c11",
+      "name": "휴플러스 프리미엄 커브건 C11 마사지기, CORDZERO-C11, 네이비",
+      "status": "applied",
+      "change_type": "price_down",
+      "verified": 2,
+      "first_observed_date": "2027-01-02",
+      "confirmed_date": "2027-01-02",
+      "product_id": "8549965027",
+      "match_method": "product_id",
+      "current": {
+        "price": 85000,
+        "date": "2026-12-26",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 1126
+      },
+      "proposed": {
+        "price": 80750,
+        "date": "2027-01-02",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 1126
+      },
+      "observation": {
+        "price": 80750,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "8549965027",
+        "productName": "휴플러스 프리미엄 커브건 C11 마사지기"
+      },
+      "price_diff": -4250,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2027-01-02T23:34:00+09:00",
+      "applied_date": "2027-01-02"
     },
     {
       "code": "111",
@@ -11107,6 +11359,47 @@
       "applied_date": "2026-12-31"
     },
     {
+      "code": "374",
+      "id": "sunglasses-oklanz-q320",
+      "name": "오클랜즈 스포츠 선글라스 Q320, 블랙프레임 + 블루밀러편광, 1개",
+      "status": "applied",
+      "change_type": "unchanged",
+      "verified": 1,
+      "first_observed_date": "2027-01-02",
+      "confirmed_date": "2027-01-02",
+      "product_id": "62321887",
+      "match_method": "product_id",
+      "current": {
+        "price": 22800,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 6643
+      },
+      "proposed": {
+        "price": 22800,
+        "date": "2027-01-02",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 6643
+      },
+      "observation": {
+        "price": 22800,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "62321887",
+        "productName": "오클랜즈 스포츠 선글라스 Q320"
+      },
+      "price_diff": 0,
+      "reason": "동일가 1회 확인(핀 productId 일치) — 가격·배송·품절·리뷰 변동 없음, 기준일만 오늘로 갱신",
+      "reason_code": "same_price_confirmed_once",
+      "applied": true,
+      "applied_at": "2027-01-02T23:34:00+09:00",
+      "applied_date": "2027-01-02",
+      "same_price_instant": true
+    },
+    {
       "code": "375",
       "id": "yogablock-daehan-eva-8",
       "name": "대한 아이부터 함께쓰는 EVA 요가블럭 필라테스 스트레칭 폼블럭, 퍼플, 8개",
@@ -11265,6 +11558,46 @@
       "applied": true,
       "applied_at": "2026-12-31T13:54:11+09:00",
       "applied_date": "2026-12-31"
+    },
+    {
+      "code": "381",
+      "id": "mayo-ottogi-gold-500",
+      "name": "오뚜기 고소한 골드 마요네스, 500g, 1개",
+      "status": "held_review_required",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2027-01-02",
+      "confirmed_date": "2027-01-02",
+      "product_id": "7677600227",
+      "match_method": "product_id",
+      "current": {
+        "price": 5010,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 214783
+      },
+      "proposed": {
+        "price": 11640,
+        "date": "2027-01-02",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 214783
+      },
+      "observation": {
+        "price": 11640,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "7677600227",
+        "productName": "오뚜기 고소한 골드 마요네스"
+      },
+      "price_diff": 6630,
+      "reason": "가격 급변 가드: 5,010원 → 11,640원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "reason_code": "price_jump",
+      "applied": false,
+      "applied_at": null,
+      "applied_date": null
     },
     {
       "code": "382",
@@ -11505,6 +11838,47 @@
       "applied": false,
       "applied_at": null,
       "applied_date": null
+    },
+    {
+      "code": "394",
+      "id": "slicer-locknlock-veg-gray",
+      "name": "락앤락 야채 슬라이서, 그레이, 1개",
+      "status": "applied",
+      "change_type": "unchanged",
+      "verified": 1,
+      "first_observed_date": "2027-01-02",
+      "confirmed_date": "2027-01-02",
+      "product_id": "1740931491",
+      "match_method": "product_id",
+      "current": {
+        "price": 7280,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 8678
+      },
+      "proposed": {
+        "price": 7280,
+        "date": "2027-01-02",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 8678
+      },
+      "observation": {
+        "price": 7280,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "1740931491",
+        "productName": "락앤락 야채 슬라이서"
+      },
+      "price_diff": 0,
+      "reason": "동일가 1회 확인(핀 productId 일치) — 가격·배송·품절·리뷰 변동 없음, 기준일만 오늘로 갱신",
+      "reason_code": "same_price_confirmed_once",
+      "applied": true,
+      "applied_at": "2027-01-02T23:34:00+09:00",
+      "applied_date": "2027-01-02",
+      "same_price_instant": true
     },
     {
       "code": "396",
@@ -12511,6 +12885,46 @@
       "applied_date": "2026-12-31"
     },
     {
+      "code": "431",
+      "id": "phosphatidylserine-drrutem",
+      "name": "닥터루템 정품 이시형박사 두뇌엔 PS 포스파티딜세린, 15회분, 1개",
+      "status": "held_review_required",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2027-01-02",
+      "confirmed_date": "2027-01-02",
+      "product_id": "8082796415",
+      "match_method": "product_id",
+      "current": {
+        "price": 18010,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 21193
+      },
+      "proposed": {
+        "price": 104700,
+        "date": "2027-01-02",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 21193
+      },
+      "observation": {
+        "price": 104700,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "8082796415",
+        "productName": "닥터루템 정품 이시형박사 두뇌엔 PS 포스파티딜세린 분말 스틱"
+      },
+      "price_diff": 86690,
+      "reason": "가격 급변 가드: 18,010원 → 104,700원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "reason_code": "price_jump",
+      "applied": false,
+      "applied_at": null,
+      "applied_date": null
+    },
+    {
       "code": "432",
       "id": "protein-flymil-choco-630",
       "name": "플라이밀 초코 고단백 쉐이크, 630g, 1개",
@@ -12875,6 +13289,87 @@
       "applied_date": "2026-12-31"
     },
     {
+      "code": "448",
+      "id": "yogamat-tratac-tpe-reversible",
+      "name": "트라택 TPE 리버서블 요가매트, 올리브그레이 + 브라운, 1개",
+      "status": "applied",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2027-01-02",
+      "confirmed_date": "2027-01-02",
+      "product_id": "6890690736",
+      "match_method": "product_id",
+      "current": {
+        "price": 15200,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 2431
+      },
+      "proposed": {
+        "price": 18810,
+        "date": "2027-01-02",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 2431
+      },
+      "observation": {
+        "price": 18810,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "6890690736",
+        "productName": "트라택 TPE 리버서블 요가매트"
+      },
+      "price_diff": 3610,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2027-01-02T23:34:00+09:00",
+      "applied_date": "2027-01-02"
+    },
+    {
+      "code": "449",
+      "id": "socks-dubalro-lock-fake-12",
+      "name": "두발로 여성용 안벗겨짐 자물쇠 페이크삭스 실속형 12켤레",
+      "status": "applied",
+      "change_type": "unchanged",
+      "verified": 1,
+      "first_observed_date": "2027-01-02",
+      "confirmed_date": "2027-01-02",
+      "product_id": "174997928",
+      "match_method": "product_id",
+      "current": {
+        "price": 8900,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 34945
+      },
+      "proposed": {
+        "price": 8900,
+        "date": "2027-01-02",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 34945
+      },
+      "observation": {
+        "price": 8900,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "174997928",
+        "productName": "두발로 여성용 안벗겨짐 자물쇠 페이크삭스 실속형 12켤레"
+      },
+      "price_diff": 0,
+      "reason": "동일가 1회 확인(핀 productId 일치) — 가격·배송·품절·리뷰 변동 없음, 기준일만 오늘로 갱신",
+      "reason_code": "same_price_confirmed_once",
+      "applied": true,
+      "applied_at": "2027-01-02T23:34:00+09:00",
+      "applied_date": "2027-01-02",
+      "same_price_instant": true
+    },
+    {
       "code": "451",
       "id": "socks-roji-color-mid-10",
       "name": "ROJI 여성용 컬러 중목 양말 10종 세트",
@@ -12953,6 +13448,47 @@
       "reason_code": "same_price_confirmed_once",
       "applied": true,
       "applied_at": "2027-01-02T21:34:09+09:00",
+      "applied_date": "2027-01-02",
+      "same_price_instant": true
+    },
+    {
+      "code": "454",
+      "id": "umbrella-dubalro-uv-3fold",
+      "name": "두발로 UV차단 암막 접이식 3단 자동 우산 양산",
+      "status": "applied",
+      "change_type": "unchanged",
+      "verified": 1,
+      "first_observed_date": "2027-01-02",
+      "confirmed_date": "2027-01-02",
+      "product_id": "5849696640",
+      "match_method": "product_id",
+      "current": {
+        "price": 9100,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 10442
+      },
+      "proposed": {
+        "price": 9100,
+        "date": "2027-01-02",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 10442
+      },
+      "observation": {
+        "price": 9100,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "5849696640",
+        "productName": "두발로 UV차단 암막 접이식 3단 자동 우산 양산"
+      },
+      "price_diff": 0,
+      "reason": "동일가 1회 확인(핀 productId 일치) — 가격·배송·품절·리뷰 변동 없음, 기준일만 오늘로 갱신",
+      "reason_code": "same_price_confirmed_once",
+      "applied": true,
+      "applied_at": "2027-01-02T23:34:00+09:00",
       "applied_date": "2027-01-02",
       "same_price_instant": true
     },
@@ -13985,22 +14521,22 @@
         "reviews": 59931
       },
       "proposed": {
-        "price": 29380,
+        "price": 33890,
         "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 59931
       },
       "observation": {
-        "price": 29380,
+        "price": 33890,
         "rocket": true,
         "soldout": null,
         "reviews": null,
         "productId": "7912980214",
         "productName": "하림펫푸드밥이보약 고양이 기능성 사료"
       },
-      "price_diff": -41810,
-      "reason": "가격 급변 가드: 71,190원 → 29,380원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
+      "price_diff": -37300,
+      "reason": "가격 급변 가드: 71,190원 → 33,890원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
       "reason_code": "price_jump",
       "applied": false,
       "applied_at": null,
@@ -15056,6 +15592,47 @@
       "applied_date": "2026-12-31"
     },
     {
+      "code": "533",
+      "id": "electricblanket-hanil-bear-single",
+      "name": "HanilMedical 고급 전기요 곰인형, 그레이, 싱글(1000 x 1800 mm)",
+      "status": "applied",
+      "change_type": "unchanged",
+      "verified": 1,
+      "first_observed_date": "2027-01-02",
+      "confirmed_date": "2027-01-02",
+      "product_id": "8646136846",
+      "match_method": "product_id",
+      "current": {
+        "price": 25900,
+        "date": "2026-12-25",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 3800
+      },
+      "proposed": {
+        "price": 25900,
+        "date": "2027-01-02",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 3800
+      },
+      "observation": {
+        "price": 25900,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "8646136846",
+        "productName": "HanilMedical 고급 전기요 곰인형"
+      },
+      "price_diff": 0,
+      "reason": "동일가 1회 확인(핀 productId 일치) — 가격·배송·품절·리뷰 변동 없음, 기준일만 오늘로 갱신",
+      "reason_code": "same_price_confirmed_once",
+      "applied": true,
+      "applied_at": "2027-01-02T23:34:00+09:00",
+      "applied_date": "2027-01-02",
+      "same_price_instant": true
+    },
+    {
       "code": "534",
       "id": "carbonmat-caboni-largeking",
       "name": "본사 공식 카보니 IOT 탄소매트 카본 전기매트, 라지킹 기본형, 극세사그레이",
@@ -15865,14 +16442,14 @@
       "name": "페락 스케이트보드, 멘체스터, 1개",
       "status": "applied",
       "change_type": "unchanged",
-      "verified": 2,
+      "verified": 1,
       "first_observed_date": "2027-01-02",
       "confirmed_date": "2027-01-02",
       "product_id": "30303356",
       "match_method": "product_id",
       "current": {
         "price": 39000,
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 1902
@@ -15893,11 +16470,12 @@
         "productName": "페락 스케이트보드"
       },
       "price_diff": 0,
-      "reason": null,
-      "reason_code": null,
+      "reason": "동일가 1회 확인(핀 productId 일치) — 가격·배송·품절·리뷰 변동 없음, 기준일만 오늘로 갱신",
+      "reason_code": "same_price_confirmed_once",
       "applied": true,
-      "applied_at": "2027-01-02T09:42:59+09:00",
-      "applied_date": "2027-01-02"
+      "applied_at": "2027-01-02T23:34:00+09:00",
+      "applied_date": "2027-01-02",
+      "same_price_instant": true
     },
     {
       "code": "630",
@@ -15905,7 +16483,7 @@
       "name": "에버넷 보조키형 도어락 번호전용, EN250-N, 고객직접설치",
       "status": "applied",
       "change_type": "unchanged",
-      "verified": 2,
+      "verified": 1,
       "first_observed_date": "2027-01-02",
       "confirmed_date": "2027-01-02",
       "product_id": "42151113",
@@ -15933,27 +16511,28 @@
         "productName": "에버넷 보조키형 도어락 번호전용"
       },
       "price_diff": 0,
-      "reason": null,
-      "reason_code": null,
+      "reason": "동일가 1회 확인(핀 productId 일치) — 가격·배송·품절·리뷰 변동 없음, 기준일만 오늘로 갱신",
+      "reason_code": "same_price_confirmed_once",
       "applied": true,
-      "applied_at": "2027-01-02T17:47:15+09:00",
-      "applied_date": "2027-01-02"
+      "applied_at": "2027-01-02T23:34:00+09:00",
+      "applied_date": "2027-01-02",
+      "same_price_instant": true
     },
     {
       "code": "631",
       "id": "beautydevice-clo-medisonic",
       "name": "CLO 메디소닉 갈바닉 마사지기 얼굴 고주파 피부관리기 뷰티디바이스 가정용, ZHX-CM01, 화이트",
       "status": "applied",
-      "change_type": "updated_other",
-      "verified": 2,
+      "change_type": "unchanged",
+      "verified": 1,
       "first_observed_date": "2027-01-02",
       "confirmed_date": "2027-01-02",
       "product_id": "7881275663",
       "match_method": "product_id",
       "current": {
         "price": 69500,
-        "date": "2027-01-01",
-        "rocket": 1,
+        "date": "2027-01-02",
+        "rocket": 0,
         "soldout": 0,
         "reviews": 1537
       },
@@ -15973,11 +16552,12 @@
         "productName": "CLO 메디소닉 갈바닉 마사지기 얼굴 고주파 피부관리기 뷰티디바이스 가정용"
       },
       "price_diff": 0,
-      "reason": null,
-      "reason_code": null,
+      "reason": "동일가 1회 확인(핀 productId 일치) — 가격·배송·품절·리뷰 변동 없음, 기준일만 오늘로 갱신",
+      "reason_code": "same_price_confirmed_once",
       "applied": true,
-      "applied_at": "2027-01-02T09:42:59+09:00",
-      "applied_date": "2027-01-02"
+      "applied_at": "2027-01-02T23:34:00+09:00",
+      "applied_date": "2027-01-02",
+      "same_price_instant": true
     },
     {
       "code": "634",
@@ -15985,14 +16565,14 @@
       "name": "라이프그래피 막대풍선, 랜덤 발송, 200개",
       "status": "applied",
       "change_type": "unchanged",
-      "verified": 2,
+      "verified": 1,
       "first_observed_date": "2027-01-02",
       "confirmed_date": "2027-01-02",
       "product_id": "7440305311",
       "match_method": "product_id",
       "current": {
         "price": 10900,
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 2553
@@ -16013,11 +16593,12 @@
         "productName": "라이프그래피 막대풍선, 랜덤 발송, 200개"
       },
       "price_diff": 0,
-      "reason": null,
-      "reason_code": null,
+      "reason": "동일가 1회 확인(핀 productId 일치) — 가격·배송·품절·리뷰 변동 없음, 기준일만 오늘로 갱신",
+      "reason_code": "same_price_confirmed_once",
       "applied": true,
-      "applied_at": "2027-01-02T09:42:59+09:00",
-      "applied_date": "2027-01-02"
+      "applied_at": "2027-01-02T23:34:00+09:00",
+      "applied_date": "2027-01-02",
+      "same_price_instant": true
     },
     {
       "code": "648",
@@ -16105,14 +16686,14 @@
       "name": "프라카 폴란드풍 원형 3절 나눔 찬통, 피오니아, 1개",
       "status": "applied",
       "change_type": "unchanged",
-      "verified": 2,
+      "verified": 1,
       "first_observed_date": "2027-01-02",
       "confirmed_date": "2027-01-02",
       "product_id": "8610712850",
       "match_method": "product_id",
       "current": {
         "price": 15760,
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 4179
@@ -16133,11 +16714,12 @@
         "productName": "프라카 폴란드풍 원형 3절 나눔 찬통"
       },
       "price_diff": 0,
-      "reason": null,
-      "reason_code": null,
+      "reason": "동일가 1회 확인(핀 productId 일치) — 가격·배송·품절·리뷰 변동 없음, 기준일만 오늘로 갱신",
+      "reason_code": "same_price_confirmed_once",
       "applied": true,
-      "applied_at": "2027-01-02T09:42:59+09:00",
-      "applied_date": "2027-01-02"
+      "applied_at": "2027-01-02T23:34:00+09:00",
+      "applied_date": "2027-01-02",
+      "same_price_instant": true
     },
     {
       "code": "674",
@@ -16184,15 +16766,15 @@
       "id": "pot-cookin-wood-ceramic-20",
       "name": "쿠킨 인덕션 우드 세라믹 편수 냄비, 20cm, 그린, 1개",
       "status": "applied",
-      "change_type": "price_down",
-      "verified": 2,
+      "change_type": "unchanged",
+      "verified": 1,
       "first_observed_date": "2027-01-02",
       "confirmed_date": "2027-01-02",
       "product_id": "6847585107",
       "match_method": "product_id",
       "current": {
-        "price": 17900,
-        "date": "2027-01-01",
+        "price": 15900,
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 1996
@@ -16212,12 +16794,13 @@
         "productId": "6847585107",
         "productName": "쿠킨 인덕션 우드 세라믹 편수 냄비"
       },
-      "price_diff": -2000,
-      "reason": null,
-      "reason_code": null,
+      "price_diff": 0,
+      "reason": "동일가 1회 확인(핀 productId 일치) — 가격·배송·품절·리뷰 변동 없음, 기준일만 오늘로 갱신",
+      "reason_code": "same_price_confirmed_once",
       "applied": true,
-      "applied_at": "2027-01-02T17:47:15+09:00",
-      "applied_date": "2027-01-02"
+      "applied_at": "2027-01-02T23:34:00+09:00",
+      "applied_date": "2027-01-02",
+      "same_price_instant": true
     },
     {
       "code": "684",
@@ -16345,14 +16928,14 @@
       "name": "칸탐 갤럭시워치 클래식 메탈 스트랩, 티타늄, 1개",
       "status": "applied",
       "change_type": "unchanged",
-      "verified": 2,
+      "verified": 1,
       "first_observed_date": "2027-01-02",
       "confirmed_date": "2027-01-02",
       "product_id": "8847585334",
       "match_method": "product_id",
       "current": {
         "price": 20800,
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 4156
@@ -16373,11 +16956,12 @@
         "productName": "칸탐 갤럭시워치 클래식 메탈 스트랩"
       },
       "price_diff": 0,
-      "reason": null,
-      "reason_code": null,
+      "reason": "동일가 1회 확인(핀 productId 일치) — 가격·배송·품절·리뷰 변동 없음, 기준일만 오늘로 갱신",
+      "reason_code": "same_price_confirmed_once",
       "applied": true,
-      "applied_at": "2027-01-02T09:42:59+09:00",
-      "applied_date": "2027-01-02"
+      "applied_at": "2027-01-02T23:34:00+09:00",
+      "applied_date": "2027-01-02",
+      "same_price_instant": true
     },
     {
       "code": "703",
@@ -16385,7 +16969,7 @@
       "name": "큐센 무선 키보드 + 마우스 + 키스킨 세트, MK450, 화이트, 일반형",
       "status": "applied",
       "change_type": "unchanged",
-      "verified": 2,
+      "verified": 1,
       "first_observed_date": "2027-01-02",
       "confirmed_date": "2027-01-02",
       "product_id": "6713579162",
@@ -16413,11 +16997,12 @@
         "productName": "큐센 무선 키보드 + 마우스 + 키스킨 세트"
       },
       "price_diff": 0,
-      "reason": null,
-      "reason_code": null,
+      "reason": "동일가 1회 확인(핀 productId 일치) — 가격·배송·품절·리뷰 변동 없음, 기준일만 오늘로 갱신",
+      "reason_code": "same_price_confirmed_once",
       "applied": true,
-      "applied_at": "2027-01-02T17:47:15+09:00",
-      "applied_date": "2027-01-02"
+      "applied_at": "2027-01-02T23:34:00+09:00",
+      "applied_date": "2027-01-02",
+      "same_price_instant": true
     },
     {
       "code": "704",
@@ -16425,7 +17010,7 @@
       "name": "COX CK01 교체축 사이드 RGB 게이밍 기계식 유선 일반형 키보드, 네이비, CK01NV(적축), 적축",
       "status": "applied",
       "change_type": "unchanged",
-      "verified": 2,
+      "verified": 1,
       "first_observed_date": "2027-01-02",
       "confirmed_date": "2027-01-02",
       "product_id": "5065431750",
@@ -16453,11 +17038,12 @@
         "productName": "COX CK01 교체축 사이드 RGB 게이밍 기계식 유선 일반형 키보드"
       },
       "price_diff": 0,
-      "reason": null,
-      "reason_code": null,
+      "reason": "동일가 1회 확인(핀 productId 일치) — 가격·배송·품절·리뷰 변동 없음, 기준일만 오늘로 갱신",
+      "reason_code": "same_price_confirmed_once",
       "applied": true,
-      "applied_at": "2027-01-02T17:47:15+09:00",
-      "applied_date": "2027-01-02"
+      "applied_at": "2027-01-02T23:34:00+09:00",
+      "applied_date": "2027-01-02",
+      "same_price_instant": true
     },
     {
       "code": "708",
@@ -16465,14 +17051,14 @@
       "name": "에바핏 TPE 파스텔 6mm 매트, 퍼플, 1개",
       "status": "applied",
       "change_type": "unchanged",
-      "verified": 2,
+      "verified": 1,
       "first_observed_date": "2027-01-02",
       "confirmed_date": "2027-01-02",
       "product_id": "4848459479",
       "match_method": "product_id",
       "current": {
         "price": 13320,
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 2213
@@ -16493,11 +17079,12 @@
         "productName": "에바핏 TPE 파스텔 6mm 매트"
       },
       "price_diff": 0,
-      "reason": null,
-      "reason_code": null,
+      "reason": "동일가 1회 확인(핀 productId 일치) — 가격·배송·품절·리뷰 변동 없음, 기준일만 오늘로 갱신",
+      "reason_code": "same_price_confirmed_once",
       "applied": true,
-      "applied_at": "2027-01-02T09:42:59+09:00",
-      "applied_date": "2027-01-02"
+      "applied_at": "2027-01-02T23:34:00+09:00",
+      "applied_date": "2027-01-02",
+      "same_price_instant": true
     },
     {
       "code": "709",
@@ -16505,14 +17092,14 @@
       "name": "코마 아이언홀더 KM01, 혼합색상, 1개",
       "status": "applied",
       "change_type": "unchanged",
-      "verified": 2,
+      "verified": 1,
       "first_observed_date": "2027-01-02",
       "confirmed_date": "2027-01-02",
       "product_id": "191119804",
       "match_method": "product_id",
       "current": {
         "price": 17200,
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 2184
@@ -16533,11 +17120,12 @@
         "productName": "코마 아이언홀더 KM01"
       },
       "price_diff": 0,
-      "reason": null,
-      "reason_code": null,
+      "reason": "동일가 1회 확인(핀 productId 일치) — 가격·배송·품절·리뷰 변동 없음, 기준일만 오늘로 갱신",
+      "reason_code": "same_price_confirmed_once",
       "applied": true,
-      "applied_at": "2027-01-02T09:42:59+09:00",
-      "applied_date": "2027-01-02"
+      "applied_at": "2027-01-02T23:34:00+09:00",
+      "applied_date": "2027-01-02",
+      "same_price_instant": true
     },
     {
       "code": "714",
@@ -16545,14 +17133,14 @@
       "name": "휠라 헤어밴드, 화이트, 1개",
       "status": "applied",
       "change_type": "unchanged",
-      "verified": 2,
+      "verified": 1,
       "first_observed_date": "2027-01-02",
       "confirmed_date": "2027-01-02",
       "product_id": "8099572824",
       "match_method": "product_id",
       "current": {
         "price": 8900,
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 2773
@@ -16573,11 +17161,12 @@
         "productName": "휠라 헤어밴드"
       },
       "price_diff": 0,
-      "reason": null,
-      "reason_code": null,
+      "reason": "동일가 1회 확인(핀 productId 일치) — 가격·배송·품절·리뷰 변동 없음, 기준일만 오늘로 갱신",
+      "reason_code": "same_price_confirmed_once",
       "applied": true,
-      "applied_at": "2027-01-02T09:42:59+09:00",
-      "applied_date": "2027-01-02"
+      "applied_at": "2027-01-02T23:34:00+09:00",
+      "applied_date": "2027-01-02",
+      "same_price_instant": true
     },
     {
       "code": "715",
@@ -16585,14 +17174,14 @@
       "name": "21st 뉴 페인팅 접이식 아동용 킥보드, 블랙, 1개",
       "status": "applied",
       "change_type": "unchanged",
-      "verified": 2,
+      "verified": 1,
       "first_observed_date": "2027-01-02",
       "confirmed_date": "2027-01-02",
       "product_id": "181204088",
       "match_method": "product_id",
       "current": {
         "price": 46150,
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 1760
@@ -16613,11 +17202,12 @@
         "productName": "21st 뉴 페인팅 접이식 아동용 킥보드"
       },
       "price_diff": 0,
-      "reason": null,
-      "reason_code": null,
+      "reason": "동일가 1회 확인(핀 productId 일치) — 가격·배송·품절·리뷰 변동 없음, 기준일만 오늘로 갱신",
+      "reason_code": "same_price_confirmed_once",
       "applied": true,
-      "applied_at": "2027-01-02T09:42:59+09:00",
-      "applied_date": "2027-01-02"
+      "applied_at": "2027-01-02T23:34:00+09:00",
+      "applied_date": "2027-01-02",
+      "same_price_instant": true
     },
     {
       "code": "717",
@@ -16625,14 +17215,14 @@
       "name": "NUNUHANA USB충전팬 휴대용 탁상용 목걸이 핸디 선풍기, 블루",
       "status": "applied",
       "change_type": "unchanged",
-      "verified": 2,
+      "verified": 1,
       "first_observed_date": "2027-01-02",
       "confirmed_date": "2027-01-02",
       "product_id": "7415491590",
       "match_method": "product_id",
       "current": {
         "price": 8540,
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 2407
@@ -16653,11 +17243,12 @@
         "productName": "NUNUHANA USB충전팬 휴대용 탁상용 목걸이 핸디 선풍기"
       },
       "price_diff": 0,
-      "reason": null,
-      "reason_code": null,
+      "reason": "동일가 1회 확인(핀 productId 일치) — 가격·배송·품절·리뷰 변동 없음, 기준일만 오늘로 갱신",
+      "reason_code": "same_price_confirmed_once",
       "applied": true,
-      "applied_at": "2027-01-02T09:42:59+09:00",
-      "applied_date": "2027-01-02"
+      "applied_at": "2027-01-02T23:34:00+09:00",
+      "applied_date": "2027-01-02",
+      "same_price_instant": true
     },
     {
       "code": "719",
@@ -16865,7 +17456,7 @@
       "name": "아이몰 갤럭시워치 초경량 에어핏 실리콘 마그네틱 스트랩, 블랙차콜, 1개",
       "status": "applied",
       "change_type": "unchanged",
-      "verified": 2,
+      "verified": 1,
       "first_observed_date": "2027-01-02",
       "confirmed_date": "2027-01-02",
       "product_id": "8405025558",
@@ -16893,11 +17484,12 @@
         "productName": "아이몰 갤럭시워치 초경량 에어핏 실리콘 마그네틱 스트랩"
       },
       "price_diff": 0,
-      "reason": null,
-      "reason_code": null,
+      "reason": "동일가 1회 확인(핀 productId 일치) — 가격·배송·품절·리뷰 변동 없음, 기준일만 오늘로 갱신",
+      "reason_code": "same_price_confirmed_once",
       "applied": true,
-      "applied_at": "2027-01-02T17:47:15+09:00",
-      "applied_date": "2027-01-02"
+      "applied_at": "2027-01-02T23:34:00+09:00",
+      "applied_date": "2027-01-02",
+      "same_price_instant": true
     },
     {
       "code": "786",
@@ -16945,7 +17537,7 @@
       "name": "스킨플레이어 내셔널지오그래픽 러기드 범퍼 오토 락 케이스, 에어팟프로3, 토프, 1개",
       "status": "applied",
       "change_type": "unchanged",
-      "verified": 2,
+      "verified": 1,
       "first_observed_date": "2027-01-02",
       "confirmed_date": "2027-01-02",
       "product_id": "7970107901",
@@ -16973,11 +17565,12 @@
         "productName": "스킨플레이어 내셔널지오그래픽 러기드 범퍼 오토 락 케이스"
       },
       "price_diff": 0,
-      "reason": null,
-      "reason_code": null,
+      "reason": "동일가 1회 확인(핀 productId 일치) — 가격·배송·품절·리뷰 변동 없음, 기준일만 오늘로 갱신",
+      "reason_code": "same_price_confirmed_once",
       "applied": true,
-      "applied_at": "2027-01-02T17:47:15+09:00",
-      "applied_date": "2027-01-02"
+      "applied_at": "2027-01-02T23:34:00+09:00",
+      "applied_date": "2027-01-02",
+      "same_price_instant": true
     },
     {
       "code": "788",
@@ -17065,7 +17658,7 @@
       "name": "레드빈 무소음 충전식 듀얼리시버 마우스, 매트블랙, A37R",
       "status": "applied",
       "change_type": "unchanged",
-      "verified": 2,
+      "verified": 1,
       "first_observed_date": "2027-01-02",
       "confirmed_date": "2027-01-02",
       "product_id": "196821795",
@@ -17093,11 +17686,12 @@
         "productName": "레드빈 무소음 충전식 듀얼리시버 마우스"
       },
       "price_diff": 0,
-      "reason": null,
-      "reason_code": null,
+      "reason": "동일가 1회 확인(핀 productId 일치) — 가격·배송·품절·리뷰 변동 없음, 기준일만 오늘로 갱신",
+      "reason_code": "same_price_confirmed_once",
       "applied": true,
-      "applied_at": "2027-01-02T17:47:15+09:00",
-      "applied_date": "2027-01-02"
+      "applied_at": "2027-01-02T23:34:00+09:00",
+      "applied_date": "2027-01-02",
+      "same_price_instant": true
     },
     {
       "code": "791",
@@ -17304,14 +17898,14 @@
       "id": "oven-mydear-conventional-35l",
       "name": "마이디어 컨벤셔널 오븐 35L 고객직접설치, PT3540(LA)",
       "status": "applied",
-      "change_type": "price_down",
-      "verified": 2,
+      "change_type": "unchanged",
+      "verified": 1,
       "first_observed_date": "2027-01-02",
       "confirmed_date": "2027-01-02",
       "product_id": "6511908960",
       "match_method": "product_id",
       "current": {
-        "price": 67900,
+        "price": 61110,
         "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
@@ -17332,12 +17926,13 @@
         "productId": "6511908960",
         "productName": "마이디어 컨벤셔널 오븐 35L 고객직접설치"
       },
-      "price_diff": -6790,
-      "reason": null,
-      "reason_code": null,
+      "price_diff": 0,
+      "reason": "동일가 1회 확인(핀 productId 일치) — 가격·배송·품절·리뷰 변동 없음, 기준일만 오늘로 갱신",
+      "reason_code": "same_price_confirmed_once",
       "applied": true,
-      "applied_at": "2027-01-02T17:47:15+09:00",
-      "applied_date": "2027-01-02"
+      "applied_at": "2027-01-02T23:34:00+09:00",
+      "applied_date": "2027-01-02",
+      "same_price_instant": true
     },
     {
       "code": "823",
@@ -17345,7 +17940,7 @@
       "name": "필립스 소닉케어 3100 시리즈 더블핸들 전동칫솔 2종 세트, HX4039/23, 블랙, 화이트, 1세트",
       "status": "applied",
       "change_type": "unchanged",
-      "verified": 2,
+      "verified": 1,
       "first_observed_date": "2027-01-02",
       "confirmed_date": "2027-01-02",
       "product_id": "6136644207",
@@ -17373,11 +17968,12 @@
         "productName": "필립스 소닉케어 3100 시리즈 더블핸들 전동칫솔 2종 세트"
       },
       "price_diff": 0,
-      "reason": null,
-      "reason_code": null,
+      "reason": "동일가 1회 확인(핀 productId 일치) — 가격·배송·품절·리뷰 변동 없음, 기준일만 오늘로 갱신",
+      "reason_code": "same_price_confirmed_once",
       "applied": true,
-      "applied_at": "2027-01-02T17:47:15+09:00",
-      "applied_date": "2027-01-02"
+      "applied_at": "2027-01-02T23:34:00+09:00",
+      "applied_date": "2027-01-02",
+      "same_price_instant": true
     },
     {
       "code": "830",
@@ -17545,7 +18141,7 @@
       "name": "메종드아야 심플 물빠짐 목욕가방, 매트그레이",
       "status": "applied",
       "change_type": "unchanged",
-      "verified": 2,
+      "verified": 1,
       "first_observed_date": "2027-01-02",
       "confirmed_date": "2027-01-02",
       "product_id": "7972093411",
@@ -17573,11 +18169,12 @@
         "productName": "메종드아야 심플 물빠짐 목욕가방"
       },
       "price_diff": 0,
-      "reason": null,
-      "reason_code": null,
+      "reason": "동일가 1회 확인(핀 productId 일치) — 가격·배송·품절·리뷰 변동 없음, 기준일만 오늘로 갱신",
+      "reason_code": "same_price_confirmed_once",
       "applied": true,
-      "applied_at": "2027-01-02T17:47:15+09:00",
-      "applied_date": "2027-01-02"
+      "applied_at": "2027-01-02T23:34:00+09:00",
+      "applied_date": "2027-01-02",
+      "same_price_instant": true
     },
     {
       "code": "837",
@@ -17624,15 +18221,15 @@
       "id": "basket-isopum-damda-foldable-pink",
       "name": "이소품 담다 접이식 바스켓, 핑크, 1개",
       "status": "applied",
-      "change_type": "price_down",
-      "verified": 2,
+      "change_type": "unchanged",
+      "verified": 1,
       "first_observed_date": "2027-01-02",
       "confirmed_date": "2027-01-02",
       "product_id": "1310053378",
       "match_method": "product_id",
       "current": {
-        "price": 16300,
-        "date": "2026-12-25",
+        "price": 10940,
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 1713
@@ -17652,12 +18249,13 @@
         "productId": "1310053378",
         "productName": "이소품 담다 접이식 바스켓"
       },
-      "price_diff": -5360,
-      "reason": null,
-      "reason_code": null,
+      "price_diff": 0,
+      "reason": "동일가 1회 확인(핀 productId 일치) — 가격·배송·품절·리뷰 변동 없음, 기준일만 오늘로 갱신",
+      "reason_code": "same_price_confirmed_once",
       "applied": true,
-      "applied_at": "2027-01-02T17:47:15+09:00",
-      "applied_date": "2027-01-02"
+      "applied_at": "2027-01-02T23:34:00+09:00",
+      "applied_date": "2027-01-02",
+      "same_price_instant": true
     },
     {
       "code": "855",
@@ -17744,7 +18342,7 @@
       "id": "detergent-atosafe-dustmite-25l-4",
       "name": "아토세이프 집먼지 진드기 세탁 액상세제 본품, 2.5L, 4개",
       "status": "applied",
-      "change_type": "unchanged",
+      "change_type": "price_down",
       "verified": 2,
       "first_observed_date": "2027-01-02",
       "confirmed_date": "2027-01-02",
@@ -17752,31 +18350,31 @@
       "match_method": "product_id",
       "current": {
         "price": 18400,
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 72018
       },
       "proposed": {
-        "price": 18400,
+        "price": 18080,
         "date": "2027-01-02",
         "rocket": 1,
         "soldout": 0,
         "reviews": 72018
       },
       "observation": {
-        "price": 18400,
+        "price": 18080,
         "rocket": true,
         "soldout": null,
         "reviews": null,
         "productId": "7150103173",
         "productName": "아토세이프 집먼지 진드기 세탁 액상세제 본품, 2.5L, 4개"
       },
-      "price_diff": 0,
+      "price_diff": -320,
       "reason": null,
       "reason_code": null,
       "applied": true,
-      "applied_at": "2027-01-02T09:42:59+09:00",
+      "applied_at": "2027-01-02T23:34:00+09:00",
       "applied_date": "2027-01-02"
     },
     {
@@ -17825,7 +18423,7 @@
       "name": "아망떼 뉴데이즈 먼지없는 무소음 침대패드, 베이지",
       "status": "applied",
       "change_type": "unchanged",
-      "verified": 2,
+      "verified": 1,
       "first_observed_date": "2027-01-02",
       "confirmed_date": "2027-01-02",
       "product_id": "7077720988",
@@ -17853,11 +18451,12 @@
         "productName": "아망떼 뉴데이즈 먼지없는 무소음 침대패드"
       },
       "price_diff": 0,
-      "reason": null,
-      "reason_code": null,
+      "reason": "동일가 1회 확인(핀 productId 일치) — 가격·배송·품절·리뷰 변동 없음, 기준일만 오늘로 갱신",
+      "reason_code": "same_price_confirmed_once",
       "applied": true,
-      "applied_at": "2027-01-02T17:47:15+09:00",
-      "applied_date": "2027-01-02"
+      "applied_at": "2027-01-02T23:34:00+09:00",
+      "applied_date": "2027-01-02",
+      "same_price_instant": true
     },
     {
       "code": "866",
@@ -18065,7 +18664,7 @@
       "name": "조우니 모모독 롱 바디필로우, 블루",
       "status": "applied",
       "change_type": "unchanged",
-      "verified": 2,
+      "verified": 1,
       "first_observed_date": "2027-01-02",
       "confirmed_date": "2027-01-02",
       "product_id": "1414547072",
@@ -18093,11 +18692,12 @@
         "productName": "조우니 모모독 바디필로우"
       },
       "price_diff": 0,
-      "reason": null,
-      "reason_code": null,
+      "reason": "동일가 1회 확인(핀 productId 일치) — 가격·배송·품절·리뷰 변동 없음, 기준일만 오늘로 갱신",
+      "reason_code": "same_price_confirmed_once",
       "applied": true,
-      "applied_at": "2027-01-02T17:47:15+09:00",
-      "applied_date": "2027-01-02"
+      "applied_at": "2027-01-02T23:34:00+09:00",
+      "applied_date": "2027-01-02",
+      "same_price_instant": true
     },
     {
       "code": "872",
@@ -18145,7 +18745,7 @@
       "name": "하우디가구 칼라 박스, 엔틱옹이, 4단",
       "status": "applied",
       "change_type": "unchanged",
-      "verified": 2,
+      "verified": 1,
       "first_observed_date": "2027-01-02",
       "confirmed_date": "2027-01-02",
       "product_id": "25860539",
@@ -18173,11 +18773,12 @@
         "productName": "하우디가구 칸높은 DIY 칼라박스"
       },
       "price_diff": 0,
-      "reason": null,
-      "reason_code": null,
+      "reason": "동일가 1회 확인(핀 productId 일치) — 가격·배송·품절·리뷰 변동 없음, 기준일만 오늘로 갱신",
+      "reason_code": "same_price_confirmed_once",
       "applied": true,
-      "applied_at": "2027-01-02T17:47:15+09:00",
-      "applied_date": "2027-01-02"
+      "applied_at": "2027-01-02T23:34:00+09:00",
+      "applied_date": "2027-01-02",
+      "same_price_instant": true
     },
     {
       "code": "882",
@@ -18340,6 +18941,47 @@
       "applied_date": "2027-01-02"
     },
     {
+      "code": "897",
+      "id": "heatpad-zispa-cozy-sjh610z1l2",
+      "name": "제스파 코지 전기 온열 찜질기, SJH610Z1L2, 그린",
+      "status": "applied",
+      "change_type": "unchanged",
+      "verified": 1,
+      "first_observed_date": "2027-01-02",
+      "confirmed_date": "2027-01-02",
+      "product_id": "5623849873",
+      "match_method": "product_id",
+      "current": {
+        "price": 37800,
+        "date": "2026-12-26",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 3444
+      },
+      "proposed": {
+        "price": 37800,
+        "date": "2027-01-02",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 3444
+      },
+      "observation": {
+        "price": 37800,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "5623849873",
+        "productName": "제스파 코지 전기 온열 찜질기"
+      },
+      "price_diff": 0,
+      "reason": "동일가 1회 확인(핀 productId 일치) — 가격·배송·품절·리뷰 변동 없음, 기준일만 오늘로 갱신",
+      "reason_code": "same_price_confirmed_once",
+      "applied": true,
+      "applied_at": "2027-01-02T23:34:00+09:00",
+      "applied_date": "2027-01-02",
+      "same_price_instant": true
+    },
+    {
       "code": "898",
       "id": "hotpack-chungseong-large-160g-30",
       "name": "충성 포켓용 핫팩 대형 160g, 30개",
@@ -18410,7 +19052,7 @@
         "soldout": null,
         "reviews": null,
         "productId": "34357682",
-        "productName": "뽁순이 3중 뽁뽁이 단열에어캡, 1개"
+        "productName": "뽁순이 3중 뽁뽁이 단열에어캡"
       },
       "price_diff": 12000,
       "reason": "가격 급변 가드: 5,900원 → 17,900원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
@@ -18418,6 +19060,47 @@
       "applied": false,
       "applied_at": null,
       "applied_date": null
+    },
+    {
+      "code": "902",
+      "id": "wallpaper-comet-silk-foam-pearlwhite",
+      "name": "코멧 국내생산 쉽게붙이는 접착식 실크 단열 폼 벽지, 펄 화이트",
+      "status": "applied",
+      "change_type": "unchanged",
+      "verified": 1,
+      "first_observed_date": "2027-01-02",
+      "confirmed_date": "2027-01-02",
+      "product_id": "6974256693",
+      "match_method": "product_id",
+      "current": {
+        "price": 23490,
+        "date": "2026-12-26",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 10070
+      },
+      "proposed": {
+        "price": 23490,
+        "date": "2027-01-02",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 10070
+      },
+      "observation": {
+        "price": 23490,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "6974256693",
+        "productName": "코멧 국내생산 쉽게붙이는 접착식 실크 단열 폼 벽지"
+      },
+      "price_diff": 0,
+      "reason": "동일가 1회 확인(핀 productId 일치) — 가격·배송·품절·리뷰 변동 없음, 기준일만 오늘로 갱신",
+      "reason_code": "same_price_confirmed_once",
+      "applied": true,
+      "applied_at": "2027-01-02T23:34:00+09:00",
+      "applied_date": "2027-01-02",
+      "same_price_instant": true
     },
     {
       "code": "903",
@@ -18498,6 +19181,47 @@
       "applied": true,
       "applied_at": "2027-01-02T19:38:30+09:00",
       "applied_date": "2027-01-02"
+    },
+    {
+      "code": "905",
+      "id": "socks-sakpiens-golgi-mid-8",
+      "name": "삭피엔스 여성용 발목이 가늘어 보이는 골지 중목 양말 8켤레 세트",
+      "status": "applied",
+      "change_type": "unchanged",
+      "verified": 1,
+      "first_observed_date": "2027-01-02",
+      "confirmed_date": "2027-01-02",
+      "product_id": "2269709378",
+      "match_method": "product_id",
+      "current": {
+        "price": 12900,
+        "date": "2026-12-26",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 18751
+      },
+      "proposed": {
+        "price": 12900,
+        "date": "2027-01-02",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 18751
+      },
+      "observation": {
+        "price": 12900,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "2269709378",
+        "productName": "삭피엔스 여성용 발목이 가늘어 보이는 골지 중목 양말 8켤레"
+      },
+      "price_diff": 0,
+      "reason": "동일가 1회 확인(핀 productId 일치) — 가격·배송·품절·리뷰 변동 없음, 기준일만 오늘로 갱신",
+      "reason_code": "same_price_confirmed_once",
+      "applied": true,
+      "applied_at": "2027-01-02T23:34:00+09:00",
+      "applied_date": "2027-01-02",
+      "same_price_instant": true
     },
     {
       "code": "906",
@@ -19105,6 +19829,46 @@
       "same_price_instant": true
     },
     {
+      "code": "951",
+      "id": "softener-downy-deodor-lemongrass-26l",
+      "name": "다우니 탈취파워 고농축 섬유유연제 레몬그라스와 라일락 리필, 2.6L, 1개",
+      "status": "applied",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2027-01-02",
+      "confirmed_date": "2027-01-02",
+      "product_id": "6851224056",
+      "match_method": "product_id",
+      "current": {
+        "price": 13170,
+        "date": "2026-12-26",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 40426
+      },
+      "proposed": {
+        "price": 19700,
+        "date": "2027-01-02",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 40426
+      },
+      "observation": {
+        "price": 19700,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "6851224056",
+        "productName": "다우니 7일 지속 탈취파워 초고농축 섬유유연제 레몬그라스와 라일락 리필"
+      },
+      "price_diff": 6530,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2027-01-02T23:34:00+09:00",
+      "applied_date": "2027-01-02"
+    },
+    {
       "code": "953",
       "id": "heatseat-dinus-star-2p-navy",
       "name": "디누스 별 2인용 극세사 전기방석 JH2018A, 네이비, 45 x 87 cm",
@@ -19226,6 +19990,46 @@
       "applied_at": "2027-01-02T21:08:56+09:00",
       "applied_date": "2027-01-02",
       "same_price_instant": true
+    },
+    {
+      "code": "957",
+      "id": "mattresscover-bodrae-cotton",
+      "name": "보드래 순면 매트리스 커버",
+      "status": "applied",
+      "change_type": "price_up",
+      "verified": 2,
+      "first_observed_date": "2027-01-02",
+      "confirmed_date": "2027-01-02",
+      "product_id": "140089652",
+      "match_method": "product_id",
+      "current": {
+        "price": 17760,
+        "date": "2026-12-26",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 11682
+      },
+      "proposed": {
+        "price": 24700,
+        "date": "2027-01-02",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 11682
+      },
+      "observation": {
+        "price": 24700,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "140089652",
+        "productName": "보드래 순면 매트리스 커버"
+      },
+      "price_diff": 6940,
+      "reason": null,
+      "reason_code": null,
+      "applied": true,
+      "applied_at": "2027-01-02T23:34:00+09:00",
+      "applied_date": "2027-01-02"
     },
     {
       "code": "958",

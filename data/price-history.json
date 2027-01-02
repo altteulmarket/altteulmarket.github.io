@@ -4,7 +4,7 @@
   "currency": "KRW",
   "site": "https://altteulmarket.github.io",
   "source": "index.html",
-  "updatedAt": "2027-01-02T21:34:09+09:00",
+  "updatedAt": "2027-01-02T23:34:00+09:00",
   "dates": [
     "2026-12-23",
     "2026-12-24",
@@ -7117,7 +7117,7 @@
         "reviews": 4274
       },
       "detergent-atosafe-dustmite-25l-4": {
-        "price": 18400,
+        "price": 18080,
         "reviews": 72018
       },
       "softener-snuggle-huggablecotton-4l": {
@@ -8055,6 +8055,74 @@
       "cattreat-kkot-catmille-chicken-12": {
         "price": 173640,
         "reviews": 10957
+      },
+      "mouse-logitech-m331": {
+        "price": 24870,
+        "reviews": 27560
+      },
+      "multitap-sseazio": {
+        "price": 11500,
+        "reviews": 95380
+      },
+      "toothbrush-utorex-utc83uv": {
+        "price": 49900,
+        "reviews": 766
+      },
+      "blanket-kurua": {
+        "price": 22100,
+        "reviews": 1540
+      },
+      "waterflosser-aquapick-aq207": {
+        "price": 64900,
+        "reviews": 578
+      },
+      "massager-hyuplus-c11": {
+        "price": 80750,
+        "reviews": 1126
+      },
+      "sunglasses-oklanz-q320": {
+        "price": 22800,
+        "reviews": 6643
+      },
+      "slicer-locknlock-veg-gray": {
+        "price": 7280,
+        "reviews": 8678
+      },
+      "yogamat-tratac-tpe-reversible": {
+        "price": 18810,
+        "reviews": 2431
+      },
+      "socks-dubalro-lock-fake-12": {
+        "price": 8900,
+        "reviews": 34945
+      },
+      "umbrella-dubalro-uv-3fold": {
+        "price": 9100,
+        "reviews": 10442
+      },
+      "electricblanket-hanil-bear-single": {
+        "price": 25900,
+        "reviews": 3800
+      },
+      "heatpad-zispa-cozy-sjh610z1l2": {
+        "price": 37800,
+        "reviews": 3444
+      },
+      "wallpaper-comet-silk-foam-pearlwhite": {
+        "price": 23490,
+        "reviews": 10070
+      },
+      "socks-sakpiens-golgi-mid-8": {
+        "price": 12900,
+        "reviews": 18751
+      },
+      "softener-downy-deodor-lemongrass-26l": {
+        "price": 19700,
+        "reviews": 40426
+      },
+      "mattresscover-bodrae-cotton": {
+        "price": 24700,
+        "reviews": 11682
       }
     }
   },

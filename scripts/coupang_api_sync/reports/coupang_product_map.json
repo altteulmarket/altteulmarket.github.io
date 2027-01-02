@@ -221,7 +221,7 @@
     },
     "036": {
       "productId": "9480757022",
-      "productName": "스피디 슬림핏 PD 20W 고속 보조배터리 10000mAh + C타입 케이블, SPE-B2PA10DPQ, 블랙",
+      "productName": "스피디 슬림핏 PD 20W 고속 보조배터리 10000mAh + C타입 케이블",
       "matchedAt": "2027-01-02",
       "seedSource": "verify_cache_redirect",
       "seededAt": "2027-01-02"
@@ -263,7 +263,7 @@
     },
     "042": {
       "productId": "158868681",
-      "productName": "삼성전자 USB FIT Plus 128GB",
+      "productName": "삼성전자 USB메모리 3.1 FIT PLUS MUF-128AB/APC",
       "matchedAt": "2027-01-02",
       "seedSource": "verify_cache_redirect",
       "seededAt": "2027-01-02"
@@ -282,7 +282,7 @@
     },
     "045": {
       "productId": "6159950381",
-      "productName": "로지텍 무소음 무선 마우스 M331 블랙",
+      "productName": "로지텍 무소음 무선 마우스",
       "matchedAt": "2027-01-02",
       "seedSource": "verify_cache_redirect",
       "seededAt": "2027-01-02"
@@ -306,7 +306,7 @@
     },
     "049": {
       "productId": "7687816904",
-      "productName": "로지텍 K380S 키보드",
+      "productName": "로지텍 무선 텐키리스 키보드",
       "matchedAt": "2027-01-02",
       "seedSource": "verify_cache_redirect",
       "seededAt": "2027-01-02"
@@ -327,7 +327,7 @@
     },
     "052": {
       "productId": "1203602742",
-      "productName": "로지텍 H390 헤드셋",
+      "productName": "로지텍 헤드셋",
       "matchedAt": "2027-01-02",
       "pinSource": "re_pin_2027-01-02_link_redirect",
       "correctedFrom": "7262670795",
@@ -369,14 +369,14 @@
     },
     "059": {
       "productId": "8816691785",
-      "productName": "유토렉스 UV LED 칫솔 살균기 UTC-83UV 블랙 (스탠드·벽걸이)",
+      "productName": "유토렉스 가정용 UV LED 살균 세라믹 히팅 건조기 소독 스탠드 벽걸이 블랙 미러 칫솔 살균기 UTC-83UV",
       "matchedAt": "2027-01-02",
       "seedSource": "verify_cache_redirect",
       "seededAt": "2027-01-02"
     },
     "060": {
       "productId": "8072962430",
-      "productName": "파나소닉 헤어드라이어 EH-NA0J",
+      "productName": "파나소닉 나노이 모이스처 플러스 헤어 드라이어 + 노즐 4종 EH-NA0J",
       "matchedAt": "2027-01-02",
       "seedSource": "verify_cache_redirect",
       "seededAt": "2027-01-02"
@@ -402,7 +402,7 @@
     },
     "064": {
       "productId": "9716803611",
-      "productName": "KURUA 두툼포근 극세사 겨울 이불",
+      "productName": "KURUA 겨울 심플한 두툼포근 먼지없는 극세사 겨울 이불",
       "matchedAt": "2027-01-02",
       "pinSource": "re_pin_2027-01-02_link_redirect",
       "correctedFrom": "9713202409",
@@ -432,7 +432,7 @@
     },
     "069": {
       "productId": "6853662410",
-      "productName": "필립스 휴 화이트 전구 9W",
+      "productName": "필립스휴 화이트 앰비언스 벌브 1100 루멘 LED전구 9W 9290035385",
       "matchedAt": "2027-01-02",
       "seedSource": "verify_cache_redirect",
       "seededAt": "2027-01-02"
@@ -478,7 +478,7 @@
     },
     "077": {
       "productId": "8616947875",
-      "productName": "콜맨 하드쿨러 28L",
+      "productName": "콜맨 퍼스널 하드쿨러",
       "matchedAt": "2027-01-02",
       "seedSource": "verify_cache_redirect",
       "seededAt": "2027-01-02"
@@ -601,21 +601,21 @@
     },
     "098": {
       "productId": "6239624318",
-      "productName": "필립스 소닉케어 3100 HX4031/21",
+      "productName": "필립스 소닉케어 3100 시리즈 전동칫솔",
       "matchedAt": "2027-01-02",
       "seedSource": "verify_cache_redirect",
       "seededAt": "2027-01-02"
     },
     "099": {
       "productId": "7675575166",
-      "productName": "아쿠아픽 구강세정기 AQ-207",
+      "productName": "아쿠아픽 코드리스 구강세정기, AQ-207, 화이트",
       "matchedAt": "2027-01-02",
       "seedSource": "verify_cache_redirect",
       "seededAt": "2027-01-02"
     },
     "100": {
       "productId": "6126213465",
-      "productName": "오랄비 전동칫솔 Pro 1000",
+      "productName": "오랄비 전동칫솔",
       "matchedAt": "2027-01-02",
       "seedSource": "verify_cache_redirect",
       "seededAt": "2027-01-02"
@@ -2571,7 +2571,7 @@
     },
     "374": {
       "productId": "62321887",
-      "productName": "오클랜즈 스포츠 선글라스 Q320, 블랙프레임 + 블루밀러편광, 1개",
+      "productName": "오클랜즈 스포츠 선글라스 Q320",
       "matchedAt": "2027-01-02",
       "seedSource": "products_json_productId+verify_cache_redirect",
       "seededAt": "2027-01-02"
@@ -2705,7 +2705,7 @@
     },
     "394": {
       "productId": "1740931491",
-      "productName": "락앤락 야채 슬라이서, 그레이, 1개",
+      "productName": "락앤락 야채 슬라이서",
       "matchedAt": "2027-01-02",
       "seedSource": "products_json_productId+verify_cache_redirect",
       "seededAt": "2027-01-02"
@@ -2738,7 +2738,7 @@
     },
     "399": {
       "productId": "72989678",
-      "productName": "수지씨앤엘 PC 본체받침대 일반형, 그레이, 1개",
+      "productName": "수지씨앤엘 PC 본체받침대 일반형, 블랙, 1개",
       "matchedAt": "2027-01-02",
       "seedSource": "products_json_productId+verify_cache_redirect",
       "seededAt": "2027-01-02"
@@ -2845,7 +2845,7 @@
     },
     "416": {
       "productId": "1973911312",
-      "productName": "시스맥스 EL 3 서류받침, COOLGRAY, 3단",
+      "productName": "시스맥스 EL 3서류받침",
       "matchedAt": "2027-01-02",
       "seedSource": "products_json_productId+verify_cache_redirect",
       "seededAt": "2027-01-02"
@@ -3030,7 +3030,7 @@
     },
     "445": {
       "productId": "6638354515",
-      "productName": "아디다스피트니스 풀핑거 에센셜 러닝 장갑, 블랙, 1세트",
+      "productName": "아디다스피트니스 풀핑거 에센셜 러닝 장갑",
       "matchedAt": "2027-01-02",
       "seedSource": "products_json_productId+verify_cache_redirect",
       "seededAt": "2027-01-02"
@@ -3075,7 +3075,7 @@
     },
     "452": {
       "productId": "1268725285",
-      "productName": "베이스알파에센셜 레이스 전체 실리콘 면 덧신 10켤레",
+      "productName": "베이스알파에센셜 레이스 논슬립 벗겨짐방지 면 페이크 삭스 덧신 10켤레",
       "matchedAt": "2027-01-02",
       "seedSource": "products_json_productId+verify_cache_redirect",
       "seededAt": "2027-01-02"
@@ -3094,7 +3094,7 @@
     },
     "455": {
       "productId": "208056828",
-      "productName": "브라이튼 브이 하드 캐리어",
+      "productName": "브라이튼 브이 여행용 확장형 캐리어 20인치 24인치 28인치",
       "matchedAt": "2027-01-02",
       "seedSource": "products_json_productId+verify_cache_redirect",
       "seededAt": "2027-01-02"
@@ -3109,14 +3109,14 @@
     },
     "457": {
       "productId": "5079386127",
-      "productName": "SBAND 헤어밴드",
+      "productName": "인조이박스 고탄력 헤어밴드 SBAND 2p",
       "matchedAt": "2027-01-02",
       "seedSource": "products_json_productId+verify_cache_redirect",
       "seededAt": "2027-01-02"
     },
     "458": {
       "productId": "113166378",
-      "productName": "두발로 여성용 스니커즈 발목 양말 10켤레",
+      "productName": "두발로 여성용 프리미엄 스니커즈 발목 양말 10켤레",
       "matchedAt": "2027-01-02",
       "seedSource": "products_json_productId+verify_cache_redirect",
       "seededAt": "2027-01-02"
@@ -3236,7 +3236,7 @@
     },
     "478": {
       "productId": "7853426780",
-      "productName": "아이오페 맨 올데이 퍼펙트 올인원, 120ml, 1개",
+      "productName": "아이오페 맨 올데이 퍼펙트 올인원",
       "matchedAt": "2027-01-02",
       "seedSource": "products_json_productId+verify_cache_redirect",
       "seededAt": "2027-01-02"
@@ -3415,7 +3415,7 @@
     },
     "505": {
       "productId": "1515025716",
-      "productName": "썬파인 5색 8합사 낚시줄 500M, 혼합색상, 1개",
+      "productName": "썬파인 5색 8합사 낚싯줄 500m",
       "matchedAt": "2027-01-02",
       "seedSource": "products_json_productId+verify_cache_redirect",
       "seededAt": "2027-01-02"
@@ -3480,7 +3480,7 @@
     },
     "516": {
       "productId": "23163489",
-      "productName": "PN풍년 마레 경질 압력솥 8인용, 4L, 혼합색상, 1개",
+      "productName": "PN풍년 마레 경질 압력솥 8인용",
       "matchedAt": "2027-01-02",
       "seedSource": "products_json_productId+verify_cache_redirect",
       "seededAt": "2027-01-02"
@@ -3572,7 +3572,7 @@
     },
     "530": {
       "productId": "8692762432",
-      "productName": "캐치웰 CX PRO 매직타워 N 무선청소기, 알리숨 화이트, CX PRO N",
+      "productName": "캐치웰 CX PRO 매직타워 N 무선청소기",
       "matchedAt": "2027-01-02",
       "seedSource": "products_json_productId+verify_cache_redirect",
       "seededAt": "2027-01-02"
@@ -3591,7 +3591,7 @@
     },
     "533": {
       "productId": "8646136846",
-      "productName": "HanilMedical 고급 전기요 곰인형, 그레이, 싱글(1000 x 1800 mm)",
+      "productName": "HanilMedical 고급 전기요 곰인형",
       "matchedAt": "2027-01-02",
       "seedSource": "products_json_productId+verify_cache_redirect",
       "seededAt": "2027-01-02"
@@ -4564,7 +4564,7 @@
     },
     "680": {
       "productId": "7093246964",
-      "productName": "내추럴발란스 고양이 오리지날 울트라 레시피 기능성 사료, 닭+연어, 6.8kg, 1개",
+      "productName": "네추럴발란스 전연령 고양이 오리지날 울트라 레시피 드라이 사료",
       "matchedAt": "2027-01-02",
       "pinSource": "re_pin_2027-01-02_link_redirect",
       "correctedFrom": "9395265929",
@@ -5758,7 +5758,7 @@
     },
     "862": {
       "productId": "1703093047",
-      "productName": "스너글 초고농축 섬유유연제 허거블 코튼 본품, 4L, 1개",
+      "productName": "스너글 초고농축 섬유유연제 오리지널 허거블 코튼 본품",
       "matchedAt": "2027-01-02",
       "pinSource": "re_pin_2027-01-02_link_redirect",
       "correctedFrom": "6715891271",
@@ -5973,7 +5973,7 @@
     },
     "897": {
       "productId": "5623849873",
-      "productName": "제스파 코지 전기 온열 찜질기, SJH610Z1L2, 그린",
+      "productName": "제스파 코지 전기 온열 찜질기",
       "matchedAt": "2027-01-02",
       "seedSource": "products_json_productId+verify_cache_redirect",
       "seededAt": "2027-01-02"
@@ -5985,14 +5985,14 @@
     },
     "899": {
       "productId": "143905596",
-      "productName": "마이핫 보온대 160g, 40개",
+      "productName": "마이핫 보온대 + 파우치, 40개",
       "matchedAt": "2027-01-02",
       "seedSource": "products_json_productId+verify_cache_redirect",
       "seededAt": "2027-01-02"
     },
     "900": {
       "productId": "34357682",
-      "productName": "뽁순이 3중 뽁뽁이 단열에어캡, 1개",
+      "productName": "뽁순이 3중 뽁뽁이 단열에어캡",
       "matchedAt": "2027-01-02"
     },
     "901": {
@@ -6019,7 +6019,7 @@
     },
     "905": {
       "productId": "2269709378",
-      "productName": "삭피엔스 여성용 발목이 가늘어 보이는 골지 중목 양말 8켤레 세트",
+      "productName": "삭피엔스 여성용 발목이 가늘어 보이는 골지 중목 양말 8켤레",
       "matchedAt": "2027-01-02",
       "seedSource": "products_json_productId+verify_cache_redirect",
       "seededAt": "2027-01-02"
@@ -6031,7 +6031,7 @@
     },
     "907": {
       "productId": "1343373066",
-      "productName": "휠라 오크먼트 TR 운동화 1JM00801E",
+      "productName": "휠라 오크먼트 TR 운동화",
       "matchedAt": "2027-01-02",
       "seedSource": "products_json_productId+verify_cache_redirect",
       "seededAt": "2027-01-02"
@@ -6043,7 +6043,7 @@
     },
     "909": {
       "productId": "322493622",
-      "productName": "논슬립 멀티 방수 주방화 AB-01",
+      "productName": "에이블팩토리 방수 다용도 주방화",
       "matchedAt": "2027-01-02",
       "seedSource": "products_json_productId+verify_cache_redirect",
       "seededAt": "2027-01-02"
