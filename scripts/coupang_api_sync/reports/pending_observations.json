@@ -1,20 +1,8 @@
 {
   "version": 1,
   "updatedAt": "2027-01-02",
-  "count": 161,
+  "count": 154,
   "observations": {
-    "001": {
-      "price": 4290,
-      "rocket": true,
-      "soldout": null,
-      "reviews": null,
-      "productId": "6485384010",
-      "productName": "홈플래닛 2in1 유선 청소기 MC607B 전용필터",
-      "observedAt": "2027-01-02",
-      "firstSeenAt": "2027-01-02",
-      "count": 1,
-      "matchMethod": "product_id"
-    },
     "003": {
       "price": 26990,
       "rocket": true,
@@ -771,18 +759,6 @@
       "count": 1,
       "matchMethod": "product_id"
     },
-    "244": {
-      "price": 38880,
-      "rocket": true,
-      "soldout": null,
-      "reviews": null,
-      "productId": "8989816517",
-      "productName": "에이센트 퍼퓸드 디퓨저, 시그니처솝, 200ml, 8개",
-      "observedAt": "2027-01-02",
-      "firstSeenAt": "2027-01-02",
-      "count": 1,
-      "matchMethod": "product_id"
-    },
     "251": {
       "price": 28400,
       "rocket": true,
@@ -862,18 +838,6 @@
       "reviews": null,
       "productId": "5913419687",
       "productName": "한샘 UV C LED USB 충전형 휴대용 칫솔살균기",
-      "observedAt": "2027-01-02",
-      "firstSeenAt": "2027-01-02",
-      "count": 1,
-      "matchMethod": "product_id"
-    },
-    "350": {
-      "price": 15960,
-      "rocket": true,
-      "soldout": null,
-      "reviews": null,
-      "productId": "1380963",
-      "productName": "뉴트리나건강백서 강아지 기능성 사료",
       "observedAt": "2027-01-02",
       "firstSeenAt": "2027-01-02",
       "count": 1,
@@ -1042,18 +1006,6 @@
       "reviews": null,
       "productId": "8213767478",
       "productName": "젤로젤로 프리미엄 젤 폴리쉬",
-      "observedAt": "2027-01-02",
-      "firstSeenAt": "2027-01-02",
-      "count": 1,
-      "matchMethod": "product_id"
-    },
-    "484": {
-      "price": 29550,
-      "rocket": true,
-      "soldout": null,
-      "reviews": null,
-      "productId": "8596108828",
-      "productName": "now 어덜트 강아지 그레인프리 스몰브리드 건식사료",
       "observedAt": "2027-01-02",
       "firstSeenAt": "2027-01-02",
       "count": 1,
@@ -1251,18 +1203,6 @@
       "count": 1,
       "matchMethod": "product_id"
     },
-    "680": {
-      "price": 94700,
-      "rocket": true,
-      "soldout": null,
-      "reviews": null,
-      "productId": "9395265929",
-      "productName": "내추럴발란스 고양이 오리지날 울트라 그레인프리 레시피 기능성 사료",
-      "observedAt": "2027-01-02",
-      "firstSeenAt": "2027-01-02",
-      "count": 1,
-      "matchMethod": "product_id"
-    },
     "684": {
       "price": 58000,
       "rocket": false,
@@ -1414,18 +1354,6 @@
       "reviews": null,
       "productId": "1238087073",
       "productName": "WD My Passport 휴대용 외장하드 + 파우치 WDBYVG0020BBK-WESN",
-      "observedAt": "2027-01-02",
-      "firstSeenAt": "2027-01-02",
-      "count": 1,
-      "matchMethod": "product_id"
-    },
-    "784": {
-      "price": 39500,
-      "rocket": false,
-      "soldout": null,
-      "reviews": null,
-      "productId": "9793817997",
-      "productName": "닌텐도 스위치2 마인크래프트 한글판",
       "observedAt": "2027-01-02",
       "firstSeenAt": "2027-01-02",
       "count": 1,
@@ -1666,18 +1594,6 @@
       "reviews": null,
       "productId": "9098453107",
       "productName": "원그리드 DIY 명화그리기 세트 캔버스 유화 그림그리기",
-      "observedAt": "2027-01-02",
-      "firstSeenAt": "2027-01-02",
-      "count": 1,
-      "matchMethod": "product_id"
-    },
-    "886": {
-      "price": 30900,
-      "rocket": false,
-      "soldout": null,
-      "reviews": null,
-      "productId": "5196952895",
-      "productName": "인텍스 듀라빔 에어매트 베이직",
       "observedAt": "2027-01-02",
       "firstSeenAt": "2027-01-02",
       "count": 1,

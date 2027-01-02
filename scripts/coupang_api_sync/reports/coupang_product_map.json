@@ -4,9 +4,12 @@
   "productCount": 1037,
   "products": {
     "001": {
-      "productId": "6485384010",
-      "productName": "홈플래닛 2in1 유선 청소기 MC607B 전용필터",
-      "matchedAt": "2027-01-02"
+      "productId": "5225707661",
+      "productName": "홈플래닛 2IN1 유선 청소기 MC607B",
+      "matchedAt": "2027-01-02",
+      "pinSource": "re_pin_2027-01-02_link_redirect",
+      "correctedFrom": "6485384010",
+      "correctedAt": "2027-01-02"
     },
     "002": {
       "productId": "5234137115",
@@ -323,9 +326,12 @@
       "seededAt": "2027-01-02"
     },
     "052": {
-      "productId": "7262670795",
+      "productId": "1203602742",
       "productName": "로지텍 H390 헤드셋",
-      "matchedAt": "2026-12-31"
+      "matchedAt": "2027-01-02",
+      "pinSource": "re_pin_2027-01-02_link_redirect",
+      "correctedFrom": "7262670795",
+      "correctedAt": "2027-01-02"
     },
     "053": {
       "productId": "22891102",
@@ -395,9 +401,12 @@
       "matchedAt": "2027-01-02"
     },
     "064": {
-      "productId": "9713202409",
-      "productName": "KURUA 겨울 심플한 극세사 두툼포근 이불 세트",
-      "matchedAt": "2026-12-31"
+      "productId": "9716803611",
+      "productName": "KURUA 두툼포근 극세사 겨울 이불",
+      "matchedAt": "2027-01-02",
+      "pinSource": "re_pin_2027-01-02_link_redirect",
+      "correctedFrom": "9713202409",
+      "correctedAt": "2027-01-02"
     },
     "065": {
       "productId": "4705808410",
@@ -1038,9 +1047,12 @@
       "matchedAt": "2027-01-02"
     },
     "139": {
-      "productId": "7075579844",
-      "productName": "한일의료기 탄소우드 거실용 온돌마루 전기매트 난초",
-      "matchedAt": "2027-01-02"
+      "productId": "7075593686",
+      "productName": "한일의료기 거실용 온돌마루 전기매트 난초, 미니(70x183cm)",
+      "matchedAt": "2027-01-02",
+      "pinSource": "re_pin_2027-01-02_link_redirect",
+      "correctedFrom": "7075579844",
+      "correctedAt": "2027-01-02"
     },
     "140": {
       "productId": "310774469",
@@ -1122,9 +1134,12 @@
       "matchedAt": "2027-01-02"
     },
     "155": {
-      "productId": "6137101349",
-      "productName": "카시오 일반 계산기 JS-40B",
-      "matchedAt": "2027-01-02"
+      "productId": "62716578",
+      "productName": "카시오 일반 계산기 JS-40B, 블랙, 1개",
+      "matchedAt": "2027-01-02",
+      "pinSource": "re_pin_2027-01-02_link_redirect",
+      "correctedFrom": "6137101349",
+      "correctedAt": "2027-01-02"
     },
     "156": {
       "productId": "9006939493",
@@ -1485,9 +1500,12 @@
       "matchedAt": "2027-01-02"
     },
     "212": {
-      "productId": "7778820177",
-      "productName": "로티캠프 에어 매트 자충 캠핑 침대 매트리스 텐트 휴대용",
-      "matchedAt": "2027-01-02"
+      "productId": "7742335895",
+      "productName": "로티캠프 매트리스 침대 캠핑 자충 에어매트, 카키",
+      "matchedAt": "2027-01-02",
+      "pinSource": "re_pin_2027-01-02_link_redirect",
+      "correctedFrom": "7778820177",
+      "correctedAt": "2027-01-02"
     },
     "213": {
       "productId": "9093082547",
@@ -1695,9 +1713,12 @@
       "seededAt": "2027-01-02"
     },
     "244": {
-      "productId": "8989816517",
-      "productName": "에이센트 퍼퓸드 디퓨저, 시그니처솝, 200ml, 8개",
-      "matchedAt": "2027-01-02"
+      "productId": "8284045219",
+      "productName": "에이센트 퍼퓸드 디퓨저, 그린에어리, 200ml, 8개",
+      "matchedAt": "2027-01-02",
+      "pinSource": "re_pin_2027-01-02_link_redirect",
+      "correctedFrom": "8989816517",
+      "correctedAt": "2027-01-02"
     },
     "245": {
       "productId": "8491565182",
@@ -1774,9 +1795,12 @@
       "matchedAt": "2027-01-02"
     },
     "257": {
-      "productId": "9574817980",
-      "productName": "노루페인트 팬톤 멀티 에그쉘광 페인트",
-      "matchedAt": "2027-01-02"
+      "productId": "2369405",
+      "productName": "노루페인트 팬톤 멀티 에그쉘광 페인트, Egret (11-0103), 4L, 1개",
+      "matchedAt": "2027-01-02",
+      "pinSource": "re_pin_2027-01-02_link_redirect",
+      "correctedFrom": "9574817980",
+      "correctedAt": "2027-01-02"
     },
     "258": {
       "productId": "6372462774",
@@ -1934,9 +1958,12 @@
       "matchedAt": "2027-01-02"
     },
     "281": {
-      "productId": "9888340448",
-      "productName": "백화상점 클위너 붓으로 바르는 곰팡이제거제",
-      "matchedAt": "2026-12-31"
+      "productId": "9489289015",
+      "productName": "백화상점 클위너 붓으로 바르는 곰팡이제거제, 1개, 300g",
+      "matchedAt": "2027-01-02",
+      "pinSource": "re_pin_2027-01-02_link_redirect",
+      "correctedFrom": "9888340448",
+      "correctedAt": "2027-01-02"
     },
     "282": {
       "productId": "169280601",
@@ -2212,9 +2239,12 @@
       "seededAt": "2027-01-02"
     },
     "325": {
-      "productId": "9642165645",
-      "productName": "도블레 칼집나지 않는 항균도마, 1세트, 살몬 소 1개 + 말린장미 중 1개",
-      "matchedAt": "2027-01-02"
+      "productId": "127817014",
+      "productName": "도블레 칼집나지 않는 항균 도마, 세이지그린, 1개",
+      "matchedAt": "2027-01-02",
+      "pinSource": "re_pin_2027-01-02_link_redirect",
+      "correctedFrom": "9642165645",
+      "correctedAt": "2027-01-02"
     },
     "326": {
       "productId": "6925510246",
@@ -2286,9 +2316,12 @@
       "seededAt": "2027-01-02"
     },
     "337": {
-      "productId": "8204719456",
+      "productId": "7261408597",
       "productName": "닥터지 약산성 레드 블레미쉬 클리어 수딩 폼, 200ml, 3개",
-      "matchedAt": "2027-01-02"
+      "matchedAt": "2027-01-02",
+      "pinSource": "re_pin_2027-01-02_link_redirect",
+      "correctedFrom": "8204719456",
+      "correctedAt": "2027-01-02"
     },
     "338": {
       "productId": "6802099036",
@@ -2373,9 +2406,12 @@
       "seededAt": "2027-01-02"
     },
     "350": {
-      "productId": "1380963",
-      "productName": "뉴트리나건강백서 강아지 기능성 사료",
-      "matchedAt": "2027-01-02"
+      "productId": "392378",
+      "productName": "뉴트리나건강백서 강아지 기능성 사료, 뼈/관절강화, 1.2kg, 1개",
+      "matchedAt": "2027-01-02",
+      "pinSource": "re_pin_2027-01-02_link_redirect",
+      "correctedFrom": "1380963",
+      "correctedAt": "2027-01-02"
     },
     "351": {
       "productId": "8595572766",
@@ -2406,9 +2442,12 @@
       "seededAt": "2027-01-02"
     },
     "355": {
-      "productId": "8135359063",
-      "productName": "슈퍼츄 강아지 일킬로그램 가득담은 껌",
-      "matchedAt": "2026-12-31"
+      "productId": "2155509062",
+      "productName": "슈퍼츄 강아지 일킬로그램 가득담은 껌, 혼합맛(오리/우유), 1kg, 1개",
+      "matchedAt": "2027-01-02",
+      "pinSource": "re_pin_2027-01-02_link_redirect",
+      "correctedFrom": "8135359063",
+      "correctedAt": "2027-01-02"
     },
     "356": {
       "productId": "175968",
@@ -3061,9 +3100,12 @@
       "seededAt": "2027-01-02"
     },
     "456": {
-      "productId": "7973255737",
+      "productId": "6595829212",
       "productName": "천사소녀 여성용 엘라스틱 무지 머리끈",
-      "matchedAt": "2027-01-02"
+      "matchedAt": "2027-01-02",
+      "pinSource": "re_pin_2027-01-02_link_redirect",
+      "correctedFrom": "7973255737",
+      "correctedAt": "2027-01-02"
     },
     "457": {
       "productId": "5079386127",
@@ -3235,9 +3277,12 @@
       "seededAt": "2027-01-02"
     },
     "484": {
-      "productId": "8596108828",
-      "productName": "now 어덜트 강아지 그레인프리 스몰브리드 건식사료",
-      "matchedAt": "2027-01-02"
+      "productId": "7912980135",
+      "productName": "now 어덜트 강아지 그레인프리 스몰브리드 건식사료, 칠면조, 2kg, 1개",
+      "matchedAt": "2027-01-02",
+      "pinSource": "re_pin_2027-01-02_link_redirect",
+      "correctedFrom": "8596108828",
+      "correctedAt": "2027-01-02"
     },
     "485": {
       "productId": "5696057697",
@@ -3351,9 +3396,12 @@
       "seededAt": "2027-01-02"
     },
     "502": {
-      "productId": "9809128817",
+      "productId": "5263281347",
       "productName": "투랩 어반 헬멧 자전거 전동킥보드 인라인 운동 보호 안전장비 경량헬멧, 블랙, 1개",
-      "matchedAt": "2027-01-02"
+      "matchedAt": "2027-01-02",
+      "pinSource": "re_pin_2027-01-02_link_redirect",
+      "correctedFrom": "9809128817",
+      "correctedAt": "2027-01-02"
     },
     "503": {
       "productId": "4326521790",
@@ -3808,9 +3856,12 @@
       "matchedAt": "2026-12-31"
     },
     "573": {
-      "productId": "6850315736",
-      "productName": "바닐라코 커버리셔스 얼티밋 화이트 쿠션 파운데이션 리필 14g",
-      "matchedAt": "2027-01-02"
+      "productId": "6850315695",
+      "productName": "바닐라코 커버리셔스 얼티밋 화이트 쿠션 파운데이션 14g, 19라이트, 1개",
+      "matchedAt": "2027-01-02",
+      "pinSource": "re_pin_2027-01-02_link_redirect",
+      "correctedFrom": "6850315736",
+      "correctedAt": "2027-01-02"
     },
     "574": {
       "productId": "6789669237",
@@ -3876,9 +3927,12 @@
       "seededAt": "2027-01-02"
     },
     "583": {
-      "productId": "8636140352",
-      "productName": "한스킨 클렌징오일 앤 블랙헤드 PHA",
-      "matchedAt": "2026-12-31"
+      "productId": "8398291616",
+      "productName": "한스킨 클렌징오일 앤 블랙헤드 PHA, 300ml, 1개",
+      "matchedAt": "2027-01-02",
+      "pinSource": "re_pin_2027-01-02_link_redirect",
+      "correctedFrom": "8636140352",
+      "correctedAt": "2027-01-02"
     },
     "584": {
       "productId": "4881873573",
@@ -3956,9 +4010,12 @@
       "seededAt": "2027-01-02"
     },
     "595": {
-      "productId": "8256524005",
-      "productName": "목우촌펫 강아지 펫9단 기능성 사료",
-      "matchedAt": "2027-01-01"
+      "productId": "6480222331",
+      "productName": "목우촌펫 강아지 펫9단 기능성 사료, 푸들, 1.8kg, 1개",
+      "matchedAt": "2027-01-02",
+      "pinSource": "re_pin_2027-01-02_link_redirect",
+      "correctedFrom": "8256524005",
+      "correctedAt": "2027-01-02"
     },
     "596": {
       "productId": "7243355702",
@@ -4027,9 +4084,12 @@
       "seededAt": "2027-01-02"
     },
     "606": {
-      "productId": "9052451901",
-      "productName": "커버팩토리 프리미엄 유리대용 테이블매트, 반투명",
-      "matchedAt": "2027-01-02"
+      "productId": "8389516563",
+      "productName": "커버팩토리 유리대용 테이블 매트, 투명, 90 x 90 cm x 3mm, 1개",
+      "matchedAt": "2027-01-02",
+      "pinSource": "re_pin_2027-01-02_link_redirect",
+      "correctedFrom": "9052451901",
+      "correctedAt": "2027-01-02"
     },
     "607": {
       "productId": "6979113813",
@@ -4503,9 +4563,12 @@
       "seededAt": "2027-01-02"
     },
     "680": {
-      "productId": "9395265929",
-      "productName": "내추럴발란스 고양이 오리지날 울트라 그레인프리 레시피 기능성 사료",
-      "matchedAt": "2027-01-02"
+      "productId": "7093246964",
+      "productName": "내추럴발란스 고양이 오리지날 울트라 레시피 기능성 사료, 닭+연어, 6.8kg, 1개",
+      "matchedAt": "2027-01-02",
+      "pinSource": "re_pin_2027-01-02_link_redirect",
+      "correctedFrom": "9395265929",
+      "correctedAt": "2027-01-02"
     },
     "681": {
       "productId": "234414223",
@@ -5017,9 +5080,12 @@
       "matchedAt": "2027-01-02"
     },
     "758": {
-      "productId": "8636125362",
+      "productId": "6842222561",
       "productName": "닥터지 레드 블레미쉬 쿨 수딩 마스크, 10개입, 2개",
-      "matchedAt": "2027-01-02"
+      "matchedAt": "2027-01-02",
+      "pinSource": "re_pin_2027-01-02_link_redirect",
+      "correctedFrom": "8636125362",
+      "correctedAt": "2027-01-02"
     },
     "759": {
       "productId": "7251679199",
@@ -5137,9 +5203,12 @@
       "seededAt": "2027-01-02"
     },
     "776": {
-      "productId": "9896442388",
-      "productName": "글라스락 강화유리 쉐이커 세트 500ml, 2개, 그린",
-      "matchedAt": "2027-01-02"
+      "productId": "321751030",
+      "productName": "글라스락 강화유리 쉐이커, 그린, 500ml, 2개",
+      "matchedAt": "2027-01-02",
+      "pinSource": "re_pin_2027-01-02_link_redirect",
+      "correctedFrom": "9896442388",
+      "correctedAt": "2027-01-02"
     },
     "777": {
       "productId": "8275173031",
@@ -5185,9 +5254,12 @@
       "matchedAt": "2027-01-02"
     },
     "784": {
-      "productId": "9793817997",
-      "productName": "닌텐도 스위치2 마인크래프트 한글판",
-      "matchedAt": "2027-01-02"
+      "productId": "5007636737",
+      "productName": "닌텐도 스위치 마인크래프트 한글판",
+      "matchedAt": "2027-01-02",
+      "pinSource": "re_pin_2027-01-02_link_redirect",
+      "correctedFrom": "9793817997",
+      "correctedAt": "2027-01-02"
     },
     "785": {
       "productId": "8405025558",
@@ -5530,9 +5602,12 @@
       "seededAt": "2027-01-02"
     },
     "839": {
-      "productId": "8693223549",
-      "productName": "더착한원이스토리 선염 스퀘어 호텔 수건 타올 200g 40수 코마사, 라이트그레이, 5개",
-      "matchedAt": "2027-01-02"
+      "productId": "7915397329",
+      "productName": "더착한원이스토리 헤링본 호텔 수건 타올 200g 40수 코마사, 포레스트그린, 5개",
+      "matchedAt": "2027-01-02",
+      "pinSource": "re_pin_2027-01-02_link_redirect",
+      "correctedFrom": "8693223549",
+      "correctedAt": "2027-01-02"
     },
     "840": {
       "productId": "1387664141",
@@ -5603,9 +5678,12 @@
       "seededAt": "2027-01-02"
     },
     "850": {
-      "productId": "7735518128",
-      "productName": "유한락스 오리지날",
-      "matchedAt": "2027-01-01"
+      "productId": "14545700",
+      "productName": "유한락스 오리지날, 15kg, 1개",
+      "matchedAt": "2027-01-02",
+      "pinSource": "re_pin_2027-01-02_link_redirect",
+      "correctedFrom": "7735518128",
+      "correctedAt": "2027-01-02"
     },
     "851": {
       "productId": "6939933269",
@@ -5679,9 +5757,12 @@
       "matchedAt": "2027-01-02"
     },
     "862": {
-      "productId": "6715891271",
-      "productName": "스너글 초고농축 섬유유연제 허거블 코튼",
-      "matchedAt": "2027-01-02"
+      "productId": "1703093047",
+      "productName": "스너글 초고농축 섬유유연제 허거블 코튼 본품, 4L, 1개",
+      "matchedAt": "2027-01-02",
+      "pinSource": "re_pin_2027-01-02_link_redirect",
+      "correctedFrom": "6715891271",
+      "correctedAt": "2027-01-02"
     },
     "863": {
       "productId": "4605032130",
@@ -5819,9 +5900,12 @@
       "seededAt": "2027-01-02"
     },
     "886": {
-      "productId": "5196952895",
-      "productName": "인텍스 듀라빔 에어매트 베이직",
-      "matchedAt": "2027-01-02"
+      "productId": "8582731638",
+      "productName": "인텍스 듀라빔 베이직 에어매트",
+      "matchedAt": "2027-01-02",
+      "pinSource": "re_pin_2027-01-02_link_redirect",
+      "correctedFrom": "5196952895",
+      "correctedAt": "2027-01-02"
     },
     "887": {
       "productId": "4961924516",
@@ -6065,9 +6149,12 @@
       "seededAt": "2027-01-02"
     },
     "926": {
-      "productId": "9768458308",
-      "productName": "홈스타 핑크파워 클리너 750ml x 3개 (욕실 찌든때1+샤워부스 찌든물때1+주방 기름 찌든때1), 750mL",
-      "matchedAt": "2027-01-01"
+      "productId": "8165713116",
+      "productName": "홈스타 핑크파워 욕실 찌든때 클리너, 750ml, 3개",
+      "matchedAt": "2027-01-02",
+      "pinSource": "re_pin_2027-01-02_link_redirect",
+      "correctedFrom": "9768458308",
+      "correctedAt": "2027-01-02"
     },
     "927": {
       "productId": "5314158952",
@@ -6077,9 +6164,12 @@
       "seededAt": "2027-01-02"
     },
     "928": {
-      "productId": "9479735310",
-      "productName": "세이프 주방세제 천연미네랄 오리지널 리필 1L 3개 + 용기 385ml",
-      "matchedAt": "2027-01-01"
+      "productId": "53667649",
+      "productName": "세이프 천연미네랄 주방세제 오리지널 리필, 1L, 3개",
+      "matchedAt": "2027-01-02",
+      "pinSource": "re_pin_2027-01-02_link_redirect",
+      "correctedFrom": "9479735310",
+      "correctedAt": "2027-01-02"
     },
     "929": {
       "productId": "8489158331",
@@ -6237,9 +6327,12 @@
       "matchedAt": "2027-01-02"
     },
     "954": {
-      "productId": "9788624144",
+      "productId": "9814808700",
       "productName": "애프터식스 교체가 편리한 패밀리 밴드형 누빔 패밀리 피그먼트 순면 베개커버",
-      "matchedAt": "2027-01-02"
+      "matchedAt": "2027-01-02",
+      "pinSource": "re_pin_2027-01-02_link_redirect",
+      "correctedFrom": "9788624144",
+      "correctedAt": "2027-01-02"
     },
     "955": {
       "productId": "27653965",
@@ -6294,9 +6387,12 @@
       "matchedAt": "2027-01-02"
     },
     "965": {
-      "productId": "7973090141",
-      "productName": "댕댕스타 강아지 덴탈프렌즈 껌, 딸기, 300g, 2개",
-      "matchedAt": "2027-01-02"
+      "productId": "6346043058",
+      "productName": "댕댕스타 강아지 덴탈프랜즈 간식, 혼합맛(밀크/치즈), 300g, 2개",
+      "matchedAt": "2027-01-02",
+      "pinSource": "re_pin_2027-01-02_link_redirect",
+      "correctedFrom": "7973090141",
+      "correctedAt": "2027-01-02"
     },
     "966": {
       "productId": "5353421958",
@@ -6437,9 +6533,12 @@
       "seededAt": "2027-01-02"
     },
     "988": {
-      "productId": "6963772698",
-      "productName": "홈스타 락스와세제 750ml x 6개 (후로랄파인3+허벌시트러스3), 6개, 750ml",
-      "matchedAt": "2027-01-01"
+      "productId": "1257264889",
+      "productName": "홈스타 락스와 세제 후로랄파인, 750ml, 6개",
+      "matchedAt": "2027-01-02",
+      "pinSource": "re_pin_2027-01-02_link_redirect",
+      "correctedFrom": "6963772698",
+      "correctedAt": "2027-01-02"
     },
     "989": {
       "productId": "4898878822",
@@ -6473,9 +6572,12 @@
       "seededAt": "2027-01-02"
     },
     "994": {
-      "productId": "7642930351",
-      "productName": "홈스타 락스와세제 750ml x 4개 (허벌시트러스2+후로랄파인2), 4개, 750ml",
-      "matchedAt": "2027-01-01"
+      "productId": "26405",
+      "productName": "홈스타 락스와 세제 허벌시트러스, 750ml, 4개",
+      "matchedAt": "2027-01-02",
+      "pinSource": "re_pin_2027-01-02_link_redirect",
+      "correctedFrom": "7642930351",
+      "correctedAt": "2027-01-02"
     },
     "995": {
       "productId": "1708593575",

@@ -1,51 +1,11 @@
 {
   "version": 1,
   "updatedAt": "2027-01-02",
-  "count": 492,
+  "count": 466,
   "readyCount": 0,
-  "heldCount": 106,
-  "appliedCount": 386,
+  "heldCount": 102,
+  "appliedCount": 364,
   "proposals": [
-    {
-      "code": "001",
-      "id": "mc607b",
-      "name": "홈플래닛 2IN1 유선 청소기 MC607B",
-      "status": "held_review_required",
-      "change_type": "price_down",
-      "verified": 2,
-      "first_observed_date": "2027-01-02",
-      "confirmed_date": "2027-01-02",
-      "product_id": "6485384010",
-      "match_method": "product_id",
-      "current": {
-        "price": 21990,
-        "date": "2026-12-26",
-        "rocket": 1,
-        "soldout": 0,
-        "reviews": 22042
-      },
-      "proposed": {
-        "price": 4290,
-        "date": "2027-01-02",
-        "rocket": 1,
-        "soldout": 0,
-        "reviews": 22042
-      },
-      "observation": {
-        "price": 4290,
-        "rocket": true,
-        "soldout": null,
-        "reviews": null,
-        "productId": "6485384010",
-        "productName": "홈플래닛 2in1 유선 청소기 MC607B 전용필터"
-      },
-      "price_diff": -17700,
-      "reason": "가격 급변 가드: 21,990원 → 4,290원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
-      "reason_code": "price_jump",
-      "applied": false,
-      "applied_at": null,
-      "applied_date": null
-    },
     {
       "code": "003",
       "id": "steam-mw801",
@@ -3410,46 +3370,6 @@
       "applied_date": "2027-01-02"
     },
     {
-      "code": "139",
-      "id": "mat-hanilmedical-ondol-lancho-mini",
-      "name": "한일의료기 거실용 온돌마루 전기매트 난초, 미니(70x183cm)",
-      "status": "held_review_required",
-      "change_type": "price_up",
-      "verified": 2,
-      "first_observed_date": "2027-01-02",
-      "confirmed_date": "2027-01-02",
-      "product_id": "7075579844",
-      "match_method": "product_id",
-      "current": {
-        "price": 77760,
-        "date": "2026-12-27",
-        "rocket": 1,
-        "soldout": 0,
-        "reviews": 10623
-      },
-      "proposed": {
-        "price": 179000,
-        "date": "2027-01-02",
-        "rocket": 0,
-        "soldout": 0,
-        "reviews": 10623
-      },
-      "observation": {
-        "price": 179000,
-        "rocket": false,
-        "soldout": null,
-        "reviews": null,
-        "productId": "7075579844",
-        "productName": "한일의료기 탄소우드 거실용 온돌마루 전기매트 난초"
-      },
-      "price_diff": 101240,
-      "reason": "가격 급변 가드: 77,760원 → 179,000원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
-      "reason_code": "price_jump",
-      "applied": false,
-      "applied_at": null,
-      "applied_date": null
-    },
-    {
       "code": "140",
       "id": "mouse-homeplanet-hp01",
       "name": "홈플래닛 저소음 조약돌 슬림디자인 무선마우스, HP-01, 블랙",
@@ -3961,46 +3881,6 @@
         "reviews": null,
         "productId": "2532098",
         "productName": "시스맥스 서랍 책꽂이 42300"
-      },
-      "price_diff": 0,
-      "reason": null,
-      "reason_code": null,
-      "applied": true,
-      "applied_at": "2027-01-02T15:42:19+09:00",
-      "applied_date": "2027-01-02"
-    },
-    {
-      "code": "155",
-      "id": "calculator-casio-js40b",
-      "name": "카시오 일반 계산기 JS-40B, 블랙, 1개",
-      "status": "applied",
-      "change_type": "unchanged",
-      "verified": 2,
-      "first_observed_date": "2027-01-02",
-      "confirmed_date": "2027-01-02",
-      "product_id": "6137101349",
-      "match_method": "product_id",
-      "current": {
-        "price": 42930,
-        "date": "2027-01-01",
-        "rocket": 1,
-        "soldout": 0,
-        "reviews": 1457
-      },
-      "proposed": {
-        "price": 42930,
-        "date": "2027-01-02",
-        "rocket": 1,
-        "soldout": 0,
-        "reviews": 1457
-      },
-      "observation": {
-        "price": 42930,
-        "rocket": true,
-        "soldout": null,
-        "reviews": null,
-        "productId": "6137101349",
-        "productName": "카시오 일반 계산기 JS-40B"
       },
       "price_diff": 0,
       "reason": null,
@@ -5770,46 +5650,6 @@
       "applied_date": "2027-01-02"
     },
     {
-      "code": "212",
-      "id": "airmat-loticamp-selfinflate",
-      "name": "로티캠프 매트리스 침대 캠핑 자충 에어매트, 카키",
-      "status": "applied",
-      "change_type": "unchanged",
-      "verified": 2,
-      "first_observed_date": "2027-01-02",
-      "confirmed_date": "2027-01-02",
-      "product_id": "7778820177",
-      "match_method": "product_id",
-      "current": {
-        "price": 64900,
-        "date": "2027-01-01",
-        "rocket": 0,
-        "soldout": 0,
-        "reviews": 1018
-      },
-      "proposed": {
-        "price": 64900,
-        "date": "2027-01-02",
-        "rocket": 0,
-        "soldout": 0,
-        "reviews": 1018
-      },
-      "observation": {
-        "price": 64900,
-        "rocket": false,
-        "soldout": null,
-        "reviews": null,
-        "productId": "7778820177",
-        "productName": "로티캠프 에어 매트 자충 캠핑 침대 매트리스 텐트 휴대용"
-      },
-      "price_diff": 0,
-      "reason": null,
-      "reason_code": null,
-      "applied": true,
-      "applied_at": "2027-01-02T15:42:19+09:00",
-      "applied_date": "2027-01-02"
-    },
-    {
       "code": "214",
       "id": "hipass-tipass-tl720c",
       "name": "티패스 무선 하이패스 단말기 TL-720C, 화이트, 단품",
@@ -6770,46 +6610,6 @@
       "applied_date": "2026-12-30"
     },
     {
-      "code": "244",
-      "id": "diffuser-ascent-greenairy-8",
-      "name": "에이센트 퍼퓸드 디퓨저, 그린에어리, 200ml, 8개",
-      "status": "applied",
-      "change_type": "price_up",
-      "verified": 2,
-      "first_observed_date": "2027-01-01",
-      "confirmed_date": "2027-01-01",
-      "product_id": "8989816517",
-      "match_method": "product_id",
-      "current": {
-        "price": 36880,
-        "date": "2026-12-31",
-        "rocket": 1,
-        "soldout": 0,
-        "reviews": 26413
-      },
-      "proposed": {
-        "price": 38880,
-        "date": "2027-01-01",
-        "rocket": 1,
-        "soldout": 0,
-        "reviews": 26413
-      },
-      "observation": {
-        "price": 38880,
-        "rocket": true,
-        "soldout": null,
-        "reviews": null,
-        "productId": "8989816517",
-        "productName": "에이센트 퍼퓸드 디퓨저, 시그니처솝, 200ml, 8개"
-      },
-      "price_diff": 2000,
-      "reason": null,
-      "reason_code": null,
-      "applied": true,
-      "applied_at": "2027-01-01T23:54:19+09:00",
-      "applied_date": "2027-01-01"
-    },
-    {
       "code": "246",
       "id": "candle-cocodor-winterjasmine-6",
       "name": "코코도르 자 캔들 M, 윈터쟈스민, 340g, 6개",
@@ -7161,46 +6961,6 @@
         "reviews": null,
         "productId": "8909448516",
         "productName": "하루꿈 격자 오픈책장 대용량 다용도 수납 진열장 조립식 DIY 책꽂이 낮은책장 거실 침실 사무실 책장"
-      },
-      "price_diff": 0,
-      "reason": null,
-      "reason_code": null,
-      "applied": true,
-      "applied_at": "2027-01-02T15:42:19+09:00",
-      "applied_date": "2027-01-02"
-    },
-    {
-      "code": "257",
-      "id": "paint-noroo-pantone-egret-4l",
-      "name": "노루페인트 팬톤 멀티 에그쉘광 페인트, Egret (11-0103), 4L, 1개",
-      "status": "applied",
-      "change_type": "unchanged",
-      "verified": 2,
-      "first_observed_date": "2027-01-02",
-      "confirmed_date": "2027-01-02",
-      "product_id": "9574817980",
-      "match_method": "product_id",
-      "current": {
-        "price": 47710,
-        "date": "2027-01-01",
-        "rocket": 1,
-        "soldout": 0,
-        "reviews": 16143
-      },
-      "proposed": {
-        "price": 47710,
-        "date": "2027-01-02",
-        "rocket": 1,
-        "soldout": 0,
-        "reviews": 16143
-      },
-      "observation": {
-        "price": 47710,
-        "rocket": true,
-        "soldout": null,
-        "reviews": null,
-        "productId": "9574817980",
-        "productName": "노루페인트 팬톤 멀티 에그쉘광 페인트"
       },
       "price_diff": 0,
       "reason": null,
@@ -7968,46 +7728,6 @@
       "applied": true,
       "applied_at": "2027-01-02T15:42:19+09:00",
       "applied_date": "2027-01-02"
-    },
-    {
-      "code": "281",
-      "id": "moldremover-baekhwa-brush-300",
-      "name": "백화상점 클위너 붓으로 바르는 곰팡이제거제, 1개, 300g",
-      "status": "applied",
-      "change_type": "price_up",
-      "verified": 2,
-      "first_observed_date": "2026-12-30",
-      "confirmed_date": "2026-12-31",
-      "product_id": "9888340448",
-      "match_method": "product_id",
-      "current": {
-        "price": 11900,
-        "date": "2026-12-25",
-        "rocket": 1,
-        "soldout": 0,
-        "reviews": 7363
-      },
-      "proposed": {
-        "price": 19900,
-        "date": "2026-12-31",
-        "rocket": 0,
-        "soldout": 0,
-        "reviews": 7363
-      },
-      "observation": {
-        "price": 19900,
-        "rocket": false,
-        "soldout": null,
-        "reviews": null,
-        "productId": "9888340448",
-        "productName": "백화상점 클위너 붓으로 바르는 곰팡이제거제"
-      },
-      "price_diff": 8000,
-      "reason": null,
-      "reason_code": null,
-      "applied": true,
-      "applied_at": "2026-12-31T01:34:55+09:00",
-      "applied_date": "2026-12-31"
     },
     {
       "code": "282",
@@ -9170,46 +8890,6 @@
       "applied_date": "2026-12-31"
     },
     {
-      "code": "325",
-      "id": "cuttingboard-doble-antibac",
-      "name": "도블레 칼집나지 않는 항균 도마, 세이지그린, 1개",
-      "status": "applied",
-      "change_type": "price_up",
-      "verified": 2,
-      "first_observed_date": "2026-12-31",
-      "confirmed_date": "2026-12-31",
-      "product_id": "9642165645",
-      "match_method": "product_id",
-      "current": {
-        "price": 17010,
-        "date": "2026-12-25",
-        "rocket": 1,
-        "soldout": 0,
-        "reviews": 29782
-      },
-      "proposed": {
-        "price": 29900,
-        "date": "2026-12-31",
-        "rocket": 1,
-        "soldout": 0,
-        "reviews": 29782
-      },
-      "observation": {
-        "price": 29900,
-        "rocket": true,
-        "soldout": null,
-        "reviews": null,
-        "productId": "9642165645",
-        "productName": "도블레 칼집나지 않는 항균도마, 1세트, 살몬 소 1개 + 말린장미 중 1개"
-      },
-      "price_diff": 12890,
-      "reason": null,
-      "reason_code": null,
-      "applied": true,
-      "applied_at": "2026-12-31T09:29:46+09:00",
-      "applied_date": "2026-12-31"
-    },
-    {
       "code": "327",
       "id": "drainstrainer-bluetrade-500",
       "name": "블루무역 배수구 거름망, 500개입, 1세트",
@@ -9810,46 +9490,6 @@
       "applied_date": "2027-01-02"
     },
     {
-      "code": "350",
-      "id": "dogfood-nutrena-health-12",
-      "name": "뉴트리나건강백서 강아지 기능성 사료, 뼈/관절강화, 1.2kg, 1개",
-      "status": "applied",
-      "change_type": "unchanged",
-      "verified": 2,
-      "first_observed_date": "2027-01-01",
-      "confirmed_date": "2027-01-01",
-      "product_id": "1380963",
-      "match_method": "product_id",
-      "current": {
-        "price": 15960,
-        "date": "2026-12-31",
-        "rocket": 1,
-        "soldout": 0,
-        "reviews": 43142
-      },
-      "proposed": {
-        "price": 15960,
-        "date": "2027-01-01",
-        "rocket": 1,
-        "soldout": 0,
-        "reviews": 43142
-      },
-      "observation": {
-        "price": 15960,
-        "rocket": true,
-        "soldout": null,
-        "reviews": null,
-        "productId": "1380963",
-        "productName": "뉴트리나건강백서 강아지 기능성 사료"
-      },
-      "price_diff": 0,
-      "reason": null,
-      "reason_code": null,
-      "applied": true,
-      "applied_at": "2027-01-01T23:54:19+09:00",
-      "applied_date": "2027-01-01"
-    },
-    {
       "code": "351",
       "id": "dogtreat-sujee-beefslice-70x15",
       "name": "더주스 수제의여왕 반려견을 위한 바른레시피 간식, 소고기슬라이스, 70g, 15개",
@@ -9888,46 +9528,6 @@
       "applied": false,
       "applied_at": null,
       "applied_date": null
-    },
-    {
-      "code": "355",
-      "id": "doggum-superchew-1kg",
-      "name": "슈퍼츄 강아지 일킬로그램 가득담은 껌, 혼합맛(오리/우유), 1kg, 1개",
-      "status": "applied",
-      "change_type": "price_up",
-      "verified": 2,
-      "first_observed_date": "2026-12-31",
-      "confirmed_date": "2026-12-31",
-      "product_id": "8135359063",
-      "match_method": "product_id",
-      "current": {
-        "price": 18210,
-        "date": "2026-12-25",
-        "rocket": 1,
-        "soldout": 0,
-        "reviews": 31906
-      },
-      "proposed": {
-        "price": 22690,
-        "date": "2026-12-31",
-        "rocket": 1,
-        "soldout": 0,
-        "reviews": 31906
-      },
-      "observation": {
-        "price": 22690,
-        "rocket": true,
-        "soldout": null,
-        "reviews": null,
-        "productId": "8135359063",
-        "productName": "슈퍼츄 강아지 일킬로그램 가득담은 껌"
-      },
-      "price_diff": 4480,
-      "reason": null,
-      "reason_code": null,
-      "applied": true,
-      "applied_at": "2026-12-31T11:49:03+09:00",
-      "applied_date": "2026-12-31"
     },
     {
       "code": "360",
@@ -12290,46 +11890,6 @@
       "applied_date": "2027-01-02"
     },
     {
-      "code": "456",
-      "id": "hairtie-cheonsasonyeo-elastic",
-      "name": "천사소녀 여성용 엘라스틱 무지 머리끈",
-      "status": "applied",
-      "change_type": "unchanged",
-      "verified": 2,
-      "first_observed_date": "2027-01-02",
-      "confirmed_date": "2027-01-02",
-      "product_id": "7973255737",
-      "match_method": "product_id",
-      "current": {
-        "price": 4410,
-        "date": "2027-01-01",
-        "rocket": 1,
-        "soldout": 0,
-        "reviews": 6854
-      },
-      "proposed": {
-        "price": 4410,
-        "date": "2027-01-02",
-        "rocket": 1,
-        "soldout": 0,
-        "reviews": 6854
-      },
-      "observation": {
-        "price": 4410,
-        "rocket": true,
-        "soldout": null,
-        "reviews": null,
-        "productId": "7973255737",
-        "productName": "천사소녀 여성용 엘라스틱 무지 머리끈"
-      },
-      "price_diff": 0,
-      "reason": null,
-      "reason_code": null,
-      "applied": true,
-      "applied_at": "2027-01-02T15:42:19+09:00",
-      "applied_date": "2027-01-02"
-    },
-    {
       "code": "459",
       "id": "socks-dubalro-golji-mid-10",
       "name": "두발로 여성용 감성 골지 중목 양말 10켤레",
@@ -13170,46 +12730,6 @@
       "applied_date": null
     },
     {
-      "code": "484",
-      "id": "dogfood-now-adult-2kg",
-      "name": "now 어덜트 강아지 그레인프리 스몰브리드 건식사료, 칠면조, 2kg, 1개",
-      "status": "applied",
-      "change_type": "unchanged",
-      "verified": 2,
-      "first_observed_date": "2027-01-01",
-      "confirmed_date": "2027-01-01",
-      "product_id": "8596108828",
-      "match_method": "product_id",
-      "current": {
-        "price": 29550,
-        "date": "2027-01-01",
-        "rocket": 1,
-        "soldout": 0,
-        "reviews": 26608
-      },
-      "proposed": {
-        "price": 29550,
-        "date": "2027-01-01",
-        "rocket": 1,
-        "soldout": 0,
-        "reviews": 26608
-      },
-      "observation": {
-        "price": 29550,
-        "rocket": true,
-        "soldout": null,
-        "reviews": null,
-        "productId": "8596108828",
-        "productName": "now 어덜트 강아지 그레인프리 스몰브리드 건식사료"
-      },
-      "price_diff": 0,
-      "reason": null,
-      "reason_code": null,
-      "applied": true,
-      "applied_at": "2027-01-01T23:54:19+09:00",
-      "applied_date": "2027-01-01"
-    },
-    {
       "code": "485",
       "id": "dogfood-naturallab-joint-5",
       "name": "네츄럴랩 강아지 케어 유기농 기능성 사료, 관절+눈건강, 2.5kg, 2개",
@@ -13567,46 +13087,6 @@
       "reason_code": null,
       "applied": true,
       "applied_at": "2027-01-02T09:42:59+09:00",
-      "applied_date": "2027-01-02"
-    },
-    {
-      "code": "502",
-      "id": "helmet-tourap-urban",
-      "name": "투랩 어반 헬멧 자전거 전동킥보드 인라인 운동 보호 안전장비 경량헬멧, 블랙, 1개",
-      "status": "applied",
-      "change_type": "unchanged",
-      "verified": 2,
-      "first_observed_date": "2027-01-02",
-      "confirmed_date": "2027-01-02",
-      "product_id": "9809128817",
-      "match_method": "product_id",
-      "current": {
-        "price": 35910,
-        "date": "2027-01-01",
-        "rocket": 0,
-        "soldout": 0,
-        "reviews": 3234
-      },
-      "proposed": {
-        "price": 35910,
-        "date": "2027-01-02",
-        "rocket": 0,
-        "soldout": 0,
-        "reviews": 3234
-      },
-      "observation": {
-        "price": 35910,
-        "rocket": false,
-        "soldout": null,
-        "reviews": null,
-        "productId": "9809128817",
-        "productName": "투랩 어반 헬멧 자전거 전동킥보드 인라인 운동 보호 안전장비 경량헬멧, 블랙, 1개"
-      },
-      "price_diff": 0,
-      "reason": null,
-      "reason_code": null,
-      "applied": true,
-      "applied_at": "2027-01-02T15:42:19+09:00",
       "applied_date": "2027-01-02"
     },
     {
@@ -14810,46 +14290,6 @@
       "applied_date": "2027-01-02"
     },
     {
-      "code": "573",
-      "id": "cushion-vanic-ultimate-19",
-      "name": "바닐라코 커버리셔스 얼티밋 화이트 쿠션 파운데이션 14g, 19라이트, 1개",
-      "status": "applied",
-      "change_type": "unchanged",
-      "verified": 2,
-      "first_observed_date": "2027-01-02",
-      "confirmed_date": "2027-01-02",
-      "product_id": "6850315736",
-      "match_method": "product_id",
-      "current": {
-        "price": 12600,
-        "date": "2027-01-02",
-        "rocket": 1,
-        "soldout": 0,
-        "reviews": 9320
-      },
-      "proposed": {
-        "price": 12600,
-        "date": "2027-01-02",
-        "rocket": 1,
-        "soldout": 0,
-        "reviews": 9320
-      },
-      "observation": {
-        "price": 12600,
-        "rocket": true,
-        "soldout": null,
-        "reviews": null,
-        "productId": "6850315736",
-        "productName": "바닐라코 커버리셔스 얼티밋 화이트 쿠션 파운데이션 리필 14g"
-      },
-      "price_diff": 0,
-      "reason": null,
-      "reason_code": null,
-      "applied": true,
-      "applied_at": "2027-01-02T19:38:30+09:00",
-      "applied_date": "2027-01-02"
-    },
-    {
       "code": "596",
       "id": "dogfood-willopet-senior-3",
       "name": "월로펫 시니어 강아지 뉴트리탑 소프트사료, 닭, 3kg, 1개",
@@ -14928,46 +14368,6 @@
       "applied": true,
       "applied_at": "2027-01-02T03:39:49+09:00",
       "applied_date": "2027-01-02"
-    },
-    {
-      "code": "606",
-      "id": "mat-coverfactory-clear-90",
-      "name": "커버팩토리 유리대용 테이블 매트, 투명, 90 x 90 cm x 3mm, 1개",
-      "status": "held_review_required",
-      "change_type": "price_up",
-      "verified": 2,
-      "first_observed_date": "2027-01-02",
-      "confirmed_date": "2027-01-02",
-      "product_id": "9052451901",
-      "match_method": "product_id",
-      "current": {
-        "price": 19700,
-        "date": "2026-12-25",
-        "rocket": 1,
-        "soldout": 0,
-        "reviews": 7767
-      },
-      "proposed": {
-        "price": 157930,
-        "date": "2027-01-02",
-        "rocket": 1,
-        "soldout": 0,
-        "reviews": 7767
-      },
-      "observation": {
-        "price": 157930,
-        "rocket": true,
-        "soldout": null,
-        "reviews": null,
-        "productId": "9052451901",
-        "productName": "커버팩토리 프리미엄 유리대용 테이블매트, 반투명"
-      },
-      "price_diff": 138230,
-      "reason": "가격 급변 가드: 19,700원 → 157,930원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
-      "reason_code": "price_jump",
-      "applied": false,
-      "applied_at": null,
-      "applied_date": null
     },
     {
       "code": "608",
@@ -15690,46 +15090,6 @@
       "applied_date": "2027-01-02"
     },
     {
-      "code": "680",
-      "id": "catfood-naturalbalance-ultra-68",
-      "name": "내추럴발란스 고양이 오리지날 울트라 레시피 기능성 사료, 닭+연어, 6.8kg, 1개",
-      "status": "applied",
-      "change_type": "unchanged",
-      "verified": 2,
-      "first_observed_date": "2027-01-02",
-      "confirmed_date": "2027-01-02",
-      "product_id": "9395265929",
-      "match_method": "product_id",
-      "current": {
-        "price": 94700,
-        "date": "2027-01-01",
-        "rocket": 1,
-        "soldout": 0,
-        "reviews": 14066
-      },
-      "proposed": {
-        "price": 94700,
-        "date": "2027-01-02",
-        "rocket": 1,
-        "soldout": 0,
-        "reviews": 14066
-      },
-      "observation": {
-        "price": 94700,
-        "rocket": true,
-        "soldout": null,
-        "reviews": null,
-        "productId": "9395265929",
-        "productName": "내추럴발란스 고양이 오리지날 울트라 그레인프리 레시피 기능성 사료"
-      },
-      "price_diff": 0,
-      "reason": null,
-      "reason_code": null,
-      "applied": true,
-      "applied_at": "2027-01-02T09:42:59+09:00",
-      "applied_date": "2027-01-02"
-    },
-    {
       "code": "684",
       "id": "dogfood-naturalcore-eco2-7",
       "name": "네츄럴코어 전연령 강아지 에코2 하이포알러제닉 작은입자, 오리, 7kg, 1개",
@@ -16250,46 +15610,6 @@
       "applied_date": "2027-01-02"
     },
     {
-      "code": "758",
-      "id": "mask-drg-red-blemish-10-2",
-      "name": "닥터지 레드 블레미쉬 쿨 수딩 마스크, 10개입, 2개",
-      "status": "applied",
-      "change_type": "unchanged",
-      "verified": 2,
-      "first_observed_date": "2027-01-02",
-      "confirmed_date": "2027-01-02",
-      "product_id": "8636125362",
-      "match_method": "product_id",
-      "current": {
-        "price": 23000,
-        "date": "2027-01-01",
-        "rocket": 1,
-        "soldout": 0,
-        "reviews": 5435
-      },
-      "proposed": {
-        "price": 23000,
-        "date": "2027-01-02",
-        "rocket": 1,
-        "soldout": 0,
-        "reviews": 5435
-      },
-      "observation": {
-        "price": 23000,
-        "rocket": true,
-        "soldout": null,
-        "reviews": null,
-        "productId": "8636125362",
-        "productName": "닥터지 레드 블레미쉬 쿨 수딩 마스크, 10개입, 2개"
-      },
-      "price_diff": 0,
-      "reason": null,
-      "reason_code": null,
-      "applied": true,
-      "applied_at": "2027-01-02T19:38:30+09:00",
-      "applied_date": "2027-01-02"
-    },
-    {
       "code": "782",
       "id": "icetray-honsul-8hole-3",
       "name": "혼술반려 8구 실리콘 사각 왕얼음틀 하이볼 온더락 얼음트레이, 3개, 블랙",
@@ -16367,46 +15687,6 @@
       "reason_code": null,
       "applied": true,
       "applied_at": "2027-01-02T11:49:51+09:00",
-      "applied_date": "2027-01-02"
-    },
-    {
-      "code": "784",
-      "id": "game-nintendo-switch-minecraft",
-      "name": "닌텐도 스위치 마인크래프트 한글판",
-      "status": "applied",
-      "change_type": "unchanged",
-      "verified": 2,
-      "first_observed_date": "2027-01-02",
-      "confirmed_date": "2027-01-02",
-      "product_id": "9793817997",
-      "match_method": "product_id",
-      "current": {
-        "price": 39500,
-        "date": "2027-01-01",
-        "rocket": 0,
-        "soldout": 0,
-        "reviews": 4274
-      },
-      "proposed": {
-        "price": 39500,
-        "date": "2027-01-02",
-        "rocket": 0,
-        "soldout": 0,
-        "reviews": 4274
-      },
-      "observation": {
-        "price": 39500,
-        "rocket": false,
-        "soldout": null,
-        "reviews": null,
-        "productId": "9793817997",
-        "productName": "닌텐도 스위치2 마인크래프트 한글판"
-      },
-      "price_diff": 0,
-      "reason": null,
-      "reason_code": null,
-      "applied": true,
-      "applied_at": "2027-01-02T09:42:59+09:00",
       "applied_date": "2027-01-02"
     },
     {
@@ -17170,46 +16450,6 @@
       "applied_date": "2027-01-02"
     },
     {
-      "code": "839",
-      "id": "towel-deochakhan-herringbone-200g-5",
-      "name": "더착한원이스토리 헤링본 호텔 수건 타올 200g 40수 코마사, 포레스트그린, 5개",
-      "status": "applied",
-      "change_type": "unchanged",
-      "verified": 2,
-      "first_observed_date": "2027-01-02",
-      "confirmed_date": "2027-01-02",
-      "product_id": "8693223549",
-      "match_method": "product_id",
-      "current": {
-        "price": 24500,
-        "date": "2027-01-01",
-        "rocket": 1,
-        "soldout": 0,
-        "reviews": 1325
-      },
-      "proposed": {
-        "price": 24500,
-        "date": "2027-01-02",
-        "rocket": 1,
-        "soldout": 0,
-        "reviews": 1325
-      },
-      "observation": {
-        "price": 24500,
-        "rocket": true,
-        "soldout": null,
-        "reviews": null,
-        "productId": "8693223549",
-        "productName": "더착한원이스토리 선염 스퀘어 호텔 수건 타올 200g 40수 코마사, 라이트그레이, 5개"
-      },
-      "price_diff": 0,
-      "reason": null,
-      "reason_code": null,
-      "applied": true,
-      "applied_at": "2027-01-02T11:49:51+09:00",
-      "applied_date": "2027-01-02"
-    },
-    {
       "code": "846",
       "id": "basket-isopum-damda-foldable-pink",
       "name": "이소품 담다 접이식 바스켓, 핑크, 1개",
@@ -17363,46 +16603,6 @@
         "productName": "아토세이프 집먼지 진드기 세탁 액상세제 본품, 2.5L, 4개"
       },
       "price_diff": 0,
-      "reason": null,
-      "reason_code": null,
-      "applied": true,
-      "applied_at": "2027-01-02T09:42:59+09:00",
-      "applied_date": "2027-01-02"
-    },
-    {
-      "code": "862",
-      "id": "softener-snuggle-huggablecotton-4l",
-      "name": "스너글 초고농축 섬유유연제 허거블 코튼 본품, 4L, 1개",
-      "status": "applied",
-      "change_type": "price_up",
-      "verified": 2,
-      "first_observed_date": "2027-01-02",
-      "confirmed_date": "2027-01-02",
-      "product_id": "6715891271",
-      "match_method": "product_id",
-      "current": {
-        "price": 16450,
-        "date": "2026-12-25",
-        "rocket": 1,
-        "soldout": 0,
-        "reviews": 51791
-      },
-      "proposed": {
-        "price": 21520,
-        "date": "2027-01-02",
-        "rocket": 1,
-        "soldout": 0,
-        "reviews": 51791
-      },
-      "observation": {
-        "price": 21520,
-        "rocket": true,
-        "soldout": null,
-        "reviews": null,
-        "productId": "6715891271",
-        "productName": "스너글 초고농축 섬유유연제 허거블 코튼"
-      },
-      "price_diff": 5070,
       "reason": null,
       "reason_code": null,
       "applied": true,
@@ -17887,46 +17087,6 @@
       "reason_code": null,
       "applied": true,
       "applied_at": "2027-01-02T17:47:15+09:00",
-      "applied_date": "2027-01-02"
-    },
-    {
-      "code": "886",
-      "id": "airmat-intex-durabim-basic",
-      "name": "인텍스 듀라빔 베이직 에어매트",
-      "status": "applied",
-      "change_type": "unchanged",
-      "verified": 2,
-      "first_observed_date": "2027-01-02",
-      "confirmed_date": "2027-01-02",
-      "product_id": "5196952895",
-      "match_method": "product_id",
-      "current": {
-        "price": 30900,
-        "date": "2027-01-01",
-        "rocket": 0,
-        "soldout": 0,
-        "reviews": 1647
-      },
-      "proposed": {
-        "price": 30900,
-        "date": "2027-01-02",
-        "rocket": 0,
-        "soldout": 0,
-        "reviews": 1647
-      },
-      "observation": {
-        "price": 30900,
-        "rocket": false,
-        "soldout": null,
-        "reviews": null,
-        "productId": "5196952895",
-        "productName": "인텍스 듀라빔 에어매트 베이직"
-      },
-      "price_diff": 0,
-      "reason": null,
-      "reason_code": null,
-      "applied": true,
-      "applied_at": "2027-01-02T11:49:51+09:00",
       "applied_date": "2027-01-02"
     },
     {
@@ -18490,46 +17650,6 @@
       "applied_date": "2027-01-02"
     },
     {
-      "code": "928",
-      "id": "dishsoap-safe-mineral-refill-1l-3",
-      "name": "세이프 천연미네랄 주방세제 오리지널 리필, 1L, 3개",
-      "status": "held_review_required",
-      "change_type": "price_up",
-      "verified": 2,
-      "first_observed_date": "2027-01-01",
-      "confirmed_date": "2027-01-01",
-      "product_id": "9479735310",
-      "match_method": "product_id",
-      "current": {
-        "price": 14280,
-        "date": "2026-12-26",
-        "rocket": 1,
-        "soldout": 0,
-        "reviews": 19033
-      },
-      "proposed": {
-        "price": 32210,
-        "date": "2027-01-01",
-        "rocket": 0,
-        "soldout": 0,
-        "reviews": 19033
-      },
-      "observation": {
-        "price": 32210,
-        "rocket": false,
-        "soldout": null,
-        "reviews": null,
-        "productId": "9479735310",
-        "productName": "세이프 주방세제 천연미네랄 오리지널 리필 1L 3개 + 용기 385ml"
-      },
-      "price_diff": 17930,
-      "reason": "가격 급변 가드: 14,280원 → 32,210원 (기준 2배 이상 — 자동 반영 보류, 사람 확인 필요)",
-      "reason_code": "price_jump",
-      "applied": false,
-      "applied_at": null,
-      "applied_date": null
-    },
-    {
       "code": "931",
       "id": "coloredpencil-dongapms-72",
       "name": "동아피엠에스 전문가용 고급 색연필, 72색, 1개",
@@ -18848,46 +17968,6 @@
       "applied": true,
       "applied_at": "2027-01-01T21:50:19+09:00",
       "applied_date": "2027-01-01"
-    },
-    {
-      "code": "954",
-      "id": "pillowcover-aftersix-band-pigment",
-      "name": "애프터식스 교체가 편리한 패밀리 밴드형 누빔 패밀리 피그먼트 순면 베개커버",
-      "status": "applied",
-      "change_type": "unchanged",
-      "verified": 2,
-      "first_observed_date": "2027-01-02",
-      "confirmed_date": "2027-01-02",
-      "product_id": "9788624144",
-      "match_method": "product_id",
-      "current": {
-        "price": 16620,
-        "date": "2027-01-01",
-        "rocket": 0,
-        "soldout": 0,
-        "reviews": 6522
-      },
-      "proposed": {
-        "price": 16620,
-        "date": "2027-01-02",
-        "rocket": 0,
-        "soldout": 0,
-        "reviews": 6522
-      },
-      "observation": {
-        "price": 16620,
-        "rocket": false,
-        "soldout": null,
-        "reviews": null,
-        "productId": "9788624144",
-        "productName": "애프터식스 교체가 편리한 패밀리 밴드형 누빔 패밀리 피그먼트 순면 베개커버"
-      },
-      "price_diff": 0,
-      "reason": null,
-      "reason_code": null,
-      "applied": true,
-      "applied_at": "2027-01-02T13:49:41+09:00",
-      "applied_date": "2027-01-02"
     },
     {
       "code": "955",
@@ -19210,46 +18290,6 @@
       "applied_date": "2027-01-01"
     },
     {
-      "code": "965",
-      "id": "dogtreat-daengdaengstar-dental-300x2",
-      "name": "댕댕스타 강아지 덴탈프랜즈 간식, 혼합맛(밀크/치즈), 300g, 2개",
-      "status": "applied",
-      "change_type": "unchanged",
-      "verified": 2,
-      "first_observed_date": "2027-01-02",
-      "confirmed_date": "2027-01-02",
-      "product_id": "7973090141",
-      "match_method": "product_id",
-      "current": {
-        "price": 12470,
-        "date": "2027-01-01",
-        "rocket": 1,
-        "soldout": 0,
-        "reviews": 8971
-      },
-      "proposed": {
-        "price": 12470,
-        "date": "2027-01-02",
-        "rocket": 1,
-        "soldout": 0,
-        "reviews": 8971
-      },
-      "observation": {
-        "price": 12470,
-        "rocket": true,
-        "soldout": null,
-        "reviews": null,
-        "productId": "7973090141",
-        "productName": "댕댕스타 강아지 덴탈프렌즈 껌, 딸기, 300g, 2개"
-      },
-      "price_diff": 0,
-      "reason": null,
-      "reason_code": null,
-      "applied": true,
-      "applied_at": "2027-01-02T13:49:41+09:00",
-      "applied_date": "2027-01-02"
-    },
-    {
       "code": "967",
       "id": "catgum-harim-bobiyak-yanggaeng",
       "name": "하림펫푸드밥이보약 캣 하루양갱, 걱정없는 유리너리, 224g, 1개",
@@ -19531,46 +18571,6 @@
       "applied_date": "2027-01-02"
     },
     {
-      "code": "988",
-      "id": "cleaner-homestar-bleach-floralpine-750x6",
-      "name": "홈스타 락스와 세제 후로랄파인, 750ml, 6개",
-      "status": "applied",
-      "change_type": "price_up",
-      "verified": 2,
-      "first_observed_date": "2026-12-31",
-      "confirmed_date": "2027-01-01",
-      "product_id": "6963772698",
-      "match_method": "product_id",
-      "current": {
-        "price": 14040,
-        "date": "2026-12-26",
-        "rocket": 1,
-        "soldout": 0,
-        "reviews": 69813
-      },
-      "proposed": {
-        "price": 18030,
-        "date": "2027-01-01",
-        "rocket": 0,
-        "soldout": 0,
-        "reviews": 69813
-      },
-      "observation": {
-        "price": 18030,
-        "rocket": false,
-        "soldout": null,
-        "reviews": null,
-        "productId": "6963772698",
-        "productName": "홈스타 락스와세제 750ml x 6개 (후로랄파인3+허벌시트러스3), 6개, 750ml"
-      },
-      "price_diff": 3990,
-      "reason": null,
-      "reason_code": null,
-      "applied": true,
-      "applied_at": "2027-01-01T05:43:30+09:00",
-      "applied_date": "2027-01-01"
-    },
-    {
       "code": "989",
       "id": "detergent-acts-powergel-floral-14l",
       "name": "액츠 파워젤 액상세제 플로럴향 본품, 14L, 1개입, 1개",
@@ -19649,46 +18649,6 @@
       "applied": false,
       "applied_at": null,
       "applied_date": null
-    },
-    {
-      "code": "994",
-      "id": "cleaner-homestar-bleach-herbalcitrus-750x4",
-      "name": "홈스타 락스와 세제 허벌시트러스, 750ml, 4개",
-      "status": "applied",
-      "change_type": "price_up",
-      "verified": 2,
-      "first_observed_date": "2026-12-31",
-      "confirmed_date": "2027-01-01",
-      "product_id": "7642930351",
-      "match_method": "product_id",
-      "current": {
-        "price": 10390,
-        "date": "2026-12-26",
-        "rocket": 1,
-        "soldout": 0,
-        "reviews": 15708
-      },
-      "proposed": {
-        "price": 11810,
-        "date": "2027-01-01",
-        "rocket": 0,
-        "soldout": 0,
-        "reviews": 15708
-      },
-      "observation": {
-        "price": 11810,
-        "rocket": false,
-        "soldout": null,
-        "reviews": null,
-        "productId": "7642930351",
-        "productName": "홈스타 락스와세제 750ml x 4개 (허벌시트러스2+후로랄파인2), 4개, 750ml"
-      },
-      "price_diff": 1420,
-      "reason": null,
-      "reason_code": null,
-      "applied": true,
-      "applied_at": "2027-01-01T05:43:30+09:00",
-      "applied_date": "2027-01-01"
     }
   ]
 }
