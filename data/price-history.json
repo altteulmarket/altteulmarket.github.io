@@ -4,7 +4,7 @@
   "currency": "KRW",
   "site": "https://altteulmarket.github.io",
   "source": "index.html",
-  "updatedAt": "2027-01-02T09:42:59+09:00",
+  "updatedAt": "2027-01-02T11:49:51+09:00",
   "dates": [
     "2026-12-23",
     "2026-12-24",
@@ -7127,6 +7127,242 @@
       "hotpack-chungseong-large-160g-30": {
         "price": 16500,
         "reviews": 21643
+      },
+      "steam-mw801": {
+        "price": 26990,
+        "reviews": 53884
+      },
+      "vacuum-mihol-m22": {
+        "price": 141550,
+        "reviews": 180
+      },
+      "dryrack-comet": {
+        "price": 15210,
+        "reviews": 24040
+      },
+      "heater-hanil-hef1000ue": {
+        "price": 79900,
+        "reviews": 488
+      },
+      "hygrometer-bruma-bt11": {
+        "price": 13800,
+        "reviews": 2478
+      },
+      "airfryer-oyeah": {
+        "price": 49800,
+        "reviews": 6152
+      },
+      "scale-homeplanet-1kg": {
+        "price": 6590,
+        "reviews": 44959
+      },
+      "monitorstand-hp": {
+        "price": 12730,
+        "reviews": 2425
+      },
+      "monitorlight-homeplanet": {
+        "price": 16730,
+        "reviews": 837
+      },
+      "shelf-janbio": {
+        "price": 16900,
+        "reviews": 1608
+      },
+      "moodlight-hp": {
+        "price": 9890,
+        "reviews": 3546
+      },
+      "lamp-homeplanet": {
+        "price": 22270,
+        "reviews": 20527
+      },
+      "sensorlight-hizn": {
+        "price": 8790,
+        "reviews": 8211
+      },
+      "lantern-kometh": {
+        "price": 8290,
+        "reviews": 2691
+      },
+      "charger-sinjimoru": {
+        "price": 9900,
+        "reviews": 1402
+      },
+      "airgun-freelabel": {
+        "price": 26900,
+        "reviews": 9585
+      },
+      "carmount-sinjimoru": {
+        "price": 34900,
+        "reviews": 2539
+      },
+      "socks-duballo": {
+        "price": 12900,
+        "reviews": 18059
+      },
+      "detergent-touch": {
+        "price": 17860,
+        "reviews": 2318
+      },
+      "nuts-ugorabbit": {
+        "price": 52900,
+        "reviews": 3395
+      },
+      "cupbap-ottogi": {
+        "price": 32680,
+        "reviews": 3206
+      },
+      "massager-zepa": {
+        "price": 39900,
+        "reviews": 18491
+      },
+      "heater-lzen-lzhb100": {
+        "price": 20800,
+        "reviews": 5265
+      },
+      "pantshanger-natureliving": {
+        "price": 9900,
+        "reviews": 53171
+      },
+      "firewood-comet": {
+        "price": 19490,
+        "reviews": 25593
+      },
+      "speaker-pleigo-bs15": {
+        "price": 11200,
+        "reviews": 5222
+      },
+      "catcan-sajo-loveit-160x24": {
+        "price": 22000,
+        "reviews": 46158
+      },
+      "airpurifier-alwanking-a89": {
+        "price": 18330,
+        "reviews": 1366
+      },
+      "sunstick-kimjm-aloe-uv-20": {
+        "price": 10150,
+        "reviews": 4910
+      },
+      "hdd-wd-mypassport-2tb-blue": {
+        "price": 169000,
+        "reviews": 9081
+      },
+      "lancable-venson-cat8-3m": {
+        "price": 8900,
+        "reviews": 2735
+      },
+      "cable-itslife-pd-ctype-short-2": {
+        "price": 9250,
+        "reviews": 2474
+      },
+      "keyboard-inote-bluetooth-k608rb": {
+        "price": 29800,
+        "reviews": 1919
+      },
+      "shuttlecock-sportaholic-led-4": {
+        "price": 6400,
+        "reviews": 4041
+      },
+      "induction-cuchen-ih-black-3400-3": {
+        "price": 305970,
+        "reviews": 2215
+      },
+      "heatingtent-comet-onetouch": {
+        "price": 29990,
+        "reviews": 9058
+      },
+      "heater-haanheeh-p5000m": {
+        "price": 49900,
+        "reviews": 2116
+      },
+      "bathmat-natureliving-memoryfoam-gray": {
+        "price": 8400,
+        "reviews": 4947
+      },
+      "bathmat-forestpeople-goldentree": {
+        "price": 17900,
+        "reviews": 2816
+      },
+      "towel-deochakhan-herringbone-200g-5": {
+        "price": 24500,
+        "reviews": 1325
+      },
+      "dryrack-panmulsan-stainless-foldable": {
+        "price": 15220,
+        "reviews": 3304
+      },
+      "pillow-nemoline-zipper-cloud": {
+        "price": 10820,
+        "reviews": 14538
+      },
+      "pillow-marcellin-allershield-white": {
+        "price": 15900,
+        "reviews": 4184
+      },
+      "curtain-homenest-blackout-3layer-1plus1": {
+        "price": 39900,
+        "reviews": 10538
+      },
+      "curtain-shezhome-trudy-blackout": {
+        "price": 12300,
+        "reviews": 6305
+      },
+      "topper-lapomme-nordic-fleece-gray": {
+        "price": 36800,
+        "reviews": 5390
+      },
+      "duvetcover-lapomme-nordic-hotel-beige": {
+        "price": 21900,
+        "reviews": 5444
+      },
+      "painting-kit-wongrid-lemon-splash": {
+        "price": 11900,
+        "reviews": 1371
+      },
+      "airmat-intex-durabim-basic": {
+        "price": 30900,
+        "reviews": 1647
+      },
+      "coolerbag-estebanhof-waterproof-27l": {
+        "price": 28350,
+        "reviews": 1312
+      },
+      "runningbelt-smallishop-waterproof": {
+        "price": 9170,
+        "reviews": 1582
+      },
+      "humidifier-haanhee-hd700m": {
+        "price": 29900,
+        "reviews": 4691
+      },
+      "sneakers-lemouton-mate-merino": {
+        "price": 118100,
+        "reviews": 27249
+      },
+      "sneakers-snrd-running-sn192": {
+        "price": 19900,
+        "reviews": 19373
+      },
+      "ricecooker-cuckoo-egg-6-cr0675fw": {
+        "price": 69900,
+        "reviews": 22164
+      },
+      "multitap-beongae-3-switch-5m": {
+        "price": 11900,
+        "reviews": 45537
+      },
+      "steamer-philips-travel-sth3010": {
+        "price": 38810,
+        "reviews": 3876
+      },
+      "socks-nike-crew-sx7664-3": {
+        "price": 12700,
+        "reviews": 27930
+      },
+      "sneakers-lecaf-torino-le4r001": {
+        "price": 40900,
+        "reviews": 1975
       }
     }
   },

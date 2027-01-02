@@ -1,7 +1,7 @@
 {
   "version": 1,
   "updatedAt": "2027-01-02",
-  "productCount": 349,
+  "productCount": 350,
   "products": {
     "001": {
       "productId": "6485384010",
@@ -1115,7 +1115,7 @@
     },
     "614": {
       "productId": "6724024507",
-      "productName": "엘라고 GW2 갤럭시워치 충전거치대, 화이트, 1개",
+      "productName": "엘라고 GW2 갤럭시워치 충전거치대",
       "matchedAt": "2027-01-02"
     },
     "615": {
@@ -1281,12 +1281,17 @@
     "758": {
       "productId": "8636125362",
       "productName": "닥터지 레드 블레미쉬 쿨 수딩 마스크, 10개입, 2개",
-      "matchedAt": "2027-01-01"
+      "matchedAt": "2027-01-02"
     },
     "768": {
       "productId": "6927497653",
       "productName": "본아페티 강아지 기능성 사료, 눈물개선/눈건강, 1kg, 1개",
       "matchedAt": "2026-12-31"
+    },
+    "776": {
+      "productId": "9896442388",
+      "productName": "글라스락 강화유리 쉐이커 세트 500ml, 2개, 그린",
+      "matchedAt": "2027-01-02"
     },
     "777": {
       "productId": "8275173031",
