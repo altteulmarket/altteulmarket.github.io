@@ -1,7 +1,7 @@
 {
   "version": 1,
   "updatedAt": "2027-01-02",
-  "count": 144,
+  "count": 145,
   "observations": {
     "003": {
       "price": 26990,
@@ -950,6 +950,18 @@
       "firstSeenAt": "2027-01-02",
       "count": 1,
       "matchMethod": "name_fuzzy"
+    },
+    "584": {
+      "price": 22500,
+      "rocket": true,
+      "soldout": null,
+      "reviews": null,
+      "productId": "4881873573",
+      "productName": "닥터지 브라이트닝 필링 젤 120g + 60g x 2p 기획세트, 240g, 1개",
+      "observedAt": "2027-01-02",
+      "firstSeenAt": "2027-01-02",
+      "count": 1,
+      "matchMethod": "product_id"
     },
     "595": {
       "price": 25000,
