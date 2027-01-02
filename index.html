@@ -2589,6 +2589,89 @@ html[data-font="lg"] .d-avg-ref { font-size: 13px; }
   .am-loading span, .s-loading span, .vs-loading span, .guide-loading span { font-size: 13px; opacity: .8; }
   .s-loading { padding: 26px 18px; text-align: center; color: var(--sub); font-size: 15px; line-height: 1.7; }
   .vs-loading, .guide-loading { padding: 28px 18px; text-align: center; color: var(--sub); font-size: 15px; line-height: 1.7; margin: 0; }
+
+/* ===== v4.0.31 — 모바일 1열/2열 보기 토글 · 마지막 본 카드 하이라이트 ===== */
+.bar-right { display: flex; align-items: center; gap: 6px; flex: none; }
+.gc-seg { display: inline-flex; flex: none; border-radius: 12px; overflow: hidden; border: 1px solid var(--line-strong); background: var(--surface); }
+.gc-btn { min-width: 40px; min-height: 40px; height: 40px; padding: 0 5px; font-size: 12.5px; font-weight: 800; letter-spacing: -0.02em; color: var(--sub); white-space: nowrap; transition: background-color 150ms ease, color 150ms ease; }
+.gc-btn + .gc-btn { border-left: 1px solid var(--line); }
+.gc-btn[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+.gc-btn:active { transform: scale(.97); }
+.gc-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+@media (min-width: 900px) { .gc-seg { display: none !important; } }
+
+/* 마지막 본 카드 — 은은한 테두리 하이라이트 (1.5s fade) */
+.card.last-seen, .t-card.last-seen { animation: amLastSeen 1.5s ease-out 1; }
+@keyframes amLastSeen {
+  0% { border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent), 0 0 0 6px var(--accent-soft); }
+  55% { border-color: var(--accent); box-shadow: 0 0 0 2px color-mix(in srgb, var(--accent) 55%, transparent), 0 0 0 6px color-mix(in srgb, var(--accent-soft) 45%, transparent); }
+  100% { border-color: var(--line); box-shadow: 0 0 0 0 transparent; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .card.last-seen, .t-card.last-seen { animation: none; border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent); }
+}
+
+/* 모바일·소형 태블릿(≤899px) 1열 보기 — 사진 왼쪽 + 오른쪽에 번호/배송/제목/장점/가격/단가가 크게 보이는 가로형 카드 */
+@media (max-width: 899px) {
+  html .grid.cols-1 { --gc-thumb: clamp(100px, 30vw, 132px); grid-template-columns: minmax(0, 1fr); gap: 10px; }
+
+  /* 일반 카드 */
+  html .grid.cols-1 .card:not(.t-card) { display: grid; grid-template-columns: var(--gc-thumb) minmax(0, 1fr); grid-template-rows: 1fr auto; }
+  html .grid.cols-1 .card:not(.t-card) .c-media { grid-column: 1; grid-row: 1 / span 2; align-self: start; width: var(--gc-thumb); height: auto; aspect-ratio: 1 / 1; border-bottom: 0; border-right: 1px solid var(--line); }
+  html .grid.cols-1 .card .c-hit { padding: 8px; }
+  html .grid.cols-1 .card .c-tag { top: 6px; left: 6px; height: 20px; padding: 0 5px; font-size: 10.5px; border-radius: 6px; }
+  html .grid.cols-1 .card .c-badge { top: 6px; right: 6px; height: 20px; padding: 0 5px; font-size: 10.5px; border-radius: 6px; }
+  html .grid.cols-1 .card .c-wish { width: 34px; height: 34px; right: 6px; bottom: 6px; }
+  html .grid.cols-1 .card .c-wish .heart-ic { width: 18px; height: 18px; }
+  html .grid.cols-1 .card:not(.t-card) .c-body { grid-column: 2; grid-row: 1; padding: 10px 10px 4px; gap: 5px; }
+  html .grid.cols-1 .card .c-title { font-size: calc(var(--f-title) + 1px); min-height: 0; line-height: 1.4; }
+  html .grid.cols-1 .c-pc { margin: 0; width: 100%; gap: 3px; }
+  html .grid.cols-1 .c-pc .pc-row { font-size: 12.5px; line-height: 1.48; letter-spacing: -0.02em; }
+  html .grid.cols-1 .c-pc .pc-ic { width: 11px; height: 11px; margin-right: 2px; }
+  html .grid.cols-1 .c-pc .pc-lbl { margin-right: 1px; }
+  html .grid.cols-1 .c-pc .pc-con { display: none; }
+  html .grid.cols-1 .c-pc .pc-pro { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  html .grid.cols-1 .card .c-price { font-size: var(--f-price-g); }
+  html .grid.cols-1 .card .c-unit { font-size: var(--f-unit); border-radius: 10px; }
+  html .grid.cols-1 .card:not(.t-card) .c-foot { grid-column: 2; grid-row: 2; padding: 6px 8px 10px 10px; }
+
+  /* TOP 10 카드 (.t-card) */
+  html .grid.cols-1 .t-card { display: grid; grid-template-columns: var(--gc-thumb) minmax(0, 1fr); grid-template-rows: auto auto auto; column-gap: 10px; padding: 8px; }
+  html .grid.cols-1 .t-card .t-media { grid-column: 1; grid-row: 1 / span 3; align-self: start; width: var(--gc-thumb); height: auto; aspect-ratio: 1 / 1; }
+  html .grid.cols-1 .t-card .t-hit { padding: 8px; }
+  html .grid.cols-1 .t-card .t-code { top: 6px; left: 6px; height: 20px; padding: 0 5px; font-size: 10.5px; border-radius: 6px; }
+  html .grid.cols-1 .t-card .t-rank { left: 6px; bottom: 6px; height: 22px; padding: 0 7px; gap: 2px; border-radius: 7px; }
+  html .grid.cols-1 .t-card .t-rank .t-rk { font-size: 8.5px; letter-spacing: .04em; }
+  html .grid.cols-1 .t-card .t-rank b { font-size: 12px; }
+  html .grid.cols-1 .t-card .t-wish { width: 34px; height: 34px; right: 6px; bottom: 6px; }
+  html .grid.cols-1 .t-card .t-wish .heart-ic { width: 18px; height: 18px; }
+  html .grid.cols-1 .t-card .t-body { grid-column: 2; grid-row: 1; padding: 0 2px; gap: 4px; }
+  html .grid.cols-1 .t-card .t-name { font-size: calc(var(--f-title) + 1px); line-height: 1.4; }
+  html .grid.cols-1 .t-card .t-pc { margin: 0; width: 100%; gap: 3px; }
+  html .grid.cols-1 .t-card .t-pc .pc-row { font-size: 12.5px; line-height: 1.48; letter-spacing: -0.02em; }
+  html .grid.cols-1 .t-card .t-pc .pc-ic { width: 11px; height: 11px; margin-right: 2px; }
+  html .grid.cols-1 .t-card .t-pc .pc-lbl { margin-right: 1px; }
+  html .grid.cols-1 .t-card .t-pc .pc-con { display: none; }
+  html .grid.cols-1 .t-card .t-pc .pc-pro { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  html .grid.cols-1 .t-card .t-pricing { grid-column: 2; grid-row: 2; margin-top: 0; padding: 6px 2px 0; gap: 5px; }
+  html .grid.cols-1 .t-card .t-price { font-size: var(--f-price-g); }
+  html .grid.cols-1 .t-card .t-unit { white-space: normal; overflow: visible; text-overflow: clip; border-radius: 10px; }
+  html .grid.cols-1 .t-card .t-foot { grid-column: 2; grid-row: 3; padding: 8px 2px 2px; }
+
+  /* 큰 글자 모드(data-font="lg") — 장점 줄만 키우고 나머지는 토큰(var)이 이미 키운다 */
+  html[data-font="lg"] .grid.cols-1 .c-pc .pc-row,
+  html[data-font="lg"] .grid.cols-1 .t-pc .pc-row { font-size: 14.5px; }
+  html[data-font="lg"] .grid.cols-1 .c-pc .pc-ic,
+  html[data-font="lg"] .grid.cols-1 .t-pc .pc-ic { width: 13px; height: 13px; }
+
+  /* 필터·정렬 줄: 좁은 화면에서 토글이 밀려 넘지 않도록 줄바꿈 허용 */
+  #pBar { flex-wrap: wrap; row-gap: 6px; gap: 6px; }
+  #pBar .bar-right { margin-left: auto; gap: 5px; }
+  /* TOP 10 모드: 제목·선정일과 같은 줄에 토글이 올라가도록 폭·세로 여백을 슬림하게 (pBar 높이 증가 최소화) */
+  .bar.top-bar .bar-left { gap: 6px; }
+  .bar.top-bar .top-date { height: 22px; padding: 0 5px; font-size: 10px; }
+  .bar.top-bar .gc-seg { margin: -8px 0; }
+}
 </style>
 </head>
 <body>
@@ -2665,15 +2748,22 @@ html[data-font="lg"] .d-avg-ref { font-size: 13px; }
         <span class="hint" id="hint" hidden></span>
         <button type="button" class="wish-pill" id="wishPill" aria-haspopup="dialog" aria-controls="wishSheet" aria-label="찜한 상품 보기, 0개"><svg class="heart-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.4c-.4 0-.8-.1-1.1-.4C8.2 17.8 3.6 14 3.6 9.4 3.6 6.5 5.7 4.5 8.4 4.5c1.5 0 2.8.7 3.6 1.9.8-1.2 2.1-1.9 3.6-1.9 2.7 0 4.8 2 4.8 4.9 0 4.6-4.6 8.4-7.3 10.6-.3.3-.7.4-1.1.4z"/></svg><span>찜한 상품</span> <b id="wishPillN">(0)</b></button>
       </div>
-      <label class="sort" id="sortWrap">
-        <span class="sr">정렬</span>
-        <select id="sort" aria-label="정렬">
-          <option value="rec">추천순</option>
-          <option value="low">낮은 가격순</option>
-          <option value="rev">후기순</option>
-        </select>
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      </label>
+      <div class="bar-right">
+        <label class="sort" id="sortWrap">
+          <span class="sr">정렬</span>
+          <select id="sort" aria-label="정렬">
+            <option value="rec">추천순</option>
+            <option value="low">낮은 가격순</option>
+            <option value="rev">후기순</option>
+          </select>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </label>
+        <!-- v4.0.31 — 모바일 1열/2열 보기 토글 (900px+ 숨김 · sm_grid_cols_v1 저장) -->
+        <div class="gc-seg" id="gridCols" role="group" aria-label="상품 보기 열 수">
+          <button type="button" class="gc-btn" data-cols="2" aria-pressed="true" aria-label="2열로 보기">2열</button>
+          <button type="button" class="gc-btn" data-cols="1" aria-pressed="false" aria-label="1열로 크게 보기">1열</button>
+        </div>
+      </div>
     </div>
     <div class="ttabs" id="topTabs" role="tablist" aria-label="TOP 10 분류" hidden></div>
     <div class="grid" id="grid"></div>
@@ -3484,6 +3574,189 @@ window.hpTrack = window.hpTrack || function (name, params) {
   var hotChips = $('hotChips');
   var sSort = $('sSort');
   var topTabs = $('topTabs');
+
+  /* ---------- v4.0.31 — 모바일 1열/2열 보기 토글 (localStorage sm_grid_cols_v1 · 기본 2열) ---------- */
+  var GRID_COLS_KEY = 'sm_grid_cols_v1';
+  var gcSeg = $('gridCols');
+  var gcBtns = gcSeg ? gcSeg.querySelectorAll('.gc-btn') : [];
+  function gridColsPref() { return stored(GRID_COLS_KEY) === '1' ? '1' : '2'; }
+  function applyGridCols(v, save) {
+    var cols = v === '1' ? '1' : '2';
+    if (grid) grid.classList.toggle('cols-1', cols === '1');
+    if (save) { try { localStorage.setItem(GRID_COLS_KEY, cols); } catch (e) {} }
+    for (var i = 0; i < gcBtns.length; i++) {
+      gcBtns[i].setAttribute('aria-pressed', gcBtns[i].getAttribute('data-cols') === cols ? 'true' : 'false');
+    }
+  }
+  if (gcSeg) {
+    gcSeg.addEventListener('click', function (e) {
+      var b = e.target.closest ? e.target.closest('.gc-btn') : null;
+      if (!b) return;
+      var cur = (grid && grid.classList.contains('cols-1')) ? '1' : '2';
+      var next = b.getAttribute('data-cols') === '1' ? '1' : '2';
+      if (cur === next) return;
+      applyGridCols(next, true);
+      showToast(next === '1' ? '1열로 크게 볼게요' : '2열로 볼게요');
+    });
+  }
+
+  /* ---------- v4.0.31 — 마지막 본 위치 기억 (sessionStorage sm_last_scroll_v1 · 최근 30분) ----------
+     · 페이지를 떠날 때(pagehide/숨김): {url, cat, q, sort, scrollY, cardId, ts, ...} 저장
+     · 홈으로 돌아왔을 때(단순 첫 방문·?code= 착지·명시적 홈 리셋이 아니고 30분 이내): 상태·스크롤 복원 + 카드 하이라이트
+     · 상세 모달을 열었다 닫을 때: 연 직전 scrollY 로 흔들림 없이 복귀 */
+  var LAST_SCROLL_KEY = 'sm_last_scroll_v1';
+  var LAST_SCROLL_TTL = 30 * 60 * 1000;
+  var detailReturnY = 0, detailReturnCode = '';
+  var restorePending = null;
+  var restoreAnimId = 0;
+  var activeHighlight = null;   // {code, until, timer} — renderProducts 가 grid 를 다시 그려도 하이라이트가 유지되도록
+  try { if ('scrollRestoration' in history) history.scrollRestoration = 'manual'; } catch (e) {}
+
+  function homeKeyOf(path) {
+    var p = String(path || '/');
+    p = p.replace(/index\.html$/, '');
+    return p || '/';
+  }
+  function readLastScroll() {
+    try { var r = JSON.parse(sessionStorage.getItem(LAST_SCROLL_KEY) || 'null'); return (r && typeof r === 'object') ? r : null; } catch (e) { return null; }
+  }
+  function cancelRestoreAnim() {
+    if (restoreAnimId) { try { cancelAnimationFrame(restoreAnimId); } catch (e) {} restoreAnimId = 0; }
+  }
+  function clearLastScroll() {
+    restorePending = null;
+    cancelRestoreAnim();
+    try { sessionStorage.removeItem(LAST_SCROLL_KEY); } catch (e) {}
+  }
+  function prefersReducedMotion() {
+    try { return !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches); } catch (e) { return false; }
+  }
+  function visibleCardCode() {
+    if (!grid || grid.hidden) return '';
+    var topLine = ((hd && hd.offsetHeight) || 0) + 8;
+    var cards = grid.querySelectorAll('article[data-card]');
+    for (var i = 0; i < cards.length; i++) {
+      var r = cards[i].getBoundingClientRect();
+      if (r.bottom > topLine + 6) return cards[i].getAttribute('data-card') || '';
+    }
+    return cards.length ? (cards[cards.length - 1].getAttribute('data-card') || '') : '';
+  }
+  function saveLastScroll() {
+    var rec = {
+      url: homeKeyOf(location.pathname),
+      cat: state.category || 'all',
+      q: state.query.trim(),
+      sort: state.sort || 'rec',
+      scrollY: Math.max(0, Math.round(window.scrollY || 0)),
+      cardId: visibleCardCode(),
+      ts: Date.now(),
+      tab: state.tab || 'products',
+      showAll: !!state.showAll,
+      catSet: (state.catSet && state.catSet.length) ? state.catSet.slice() : null,
+      catSetName: state.catSetName || '',
+      limit: state.limit || PAGE_SIZE
+    };
+    try { sessionStorage.setItem(LAST_SCROLL_KEY, JSON.stringify(rec)); } catch (e) {}
+  }
+  function smoothScrollToY(y, dur) {
+    cancelRestoreAnim();
+    var startY = window.scrollY || 0;
+    if (prefersReducedMotion() || dur <= 0 || Math.abs(y - startY) < 3) { try { window.scrollTo(0, y); } catch (e) {} return; }
+    var t0 = (window.performance && performance.now) ? performance.now() : Date.now();
+    function step(now) {
+      var p = Math.min(1, (now - t0) / dur);
+      var e = 1 - Math.pow(1 - p, 3);
+      window.scrollTo(0, Math.round(startY + (y - startY) * e));
+      if (p < 1) restoreAnimId = requestAnimationFrame(step);
+      else { restoreAnimId = 0; window.scrollTo(0, y); }
+    }
+    restoreAnimId = requestAnimationFrame(step);
+  }
+  function paintHighlight() {
+    if (!grid) return;
+    if (!activeHighlight) return;
+    var left = activeHighlight.until - Date.now();
+    if (left <= 0) {
+      var olds = grid.querySelectorAll('article.last-seen');
+      for (var i = 0; i < olds.length; i++) olds[i].classList.remove('last-seen');
+      activeHighlight = null;
+      return;
+    }
+    var el = grid.querySelector('article[data-card="' + activeHighlight.code + '"]');
+    if (el && !el.classList.contains('last-seen')) el.classList.add('last-seen');
+    if (activeHighlight.timer) clearTimeout(activeHighlight.timer);
+    activeHighlight.timer = setTimeout(function () {
+      if (!activeHighlight) return;
+      var els = grid.querySelectorAll('article.last-seen');
+      for (var j = 0; j < els.length; j++) els[j].classList.remove('last-seen');
+      activeHighlight = null;
+    }, left);
+  }
+  function highlightCard(code, ms) {
+    var sel = String(code || '').replace(/[^0-9A-Za-z_-]/g, '');
+    if (!sel || !grid) return;
+    if (activeHighlight && activeHighlight.timer) clearTimeout(activeHighlight.timer);
+    activeHighlight = { code: sel, until: Date.now() + (ms || 1500), timer: null };
+    paintHighlight();
+  }
+  if (window.MutationObserver && grid) {
+    try { new MutationObserver(function () { if (activeHighlight) paintHighlight(); }).observe(grid, { childList: true }); } catch (e) {}
+  }
+  function applyRestoreState() {
+    /*? code= 착지·?cat=·?q=·?tab= 등 명시적 딥링크로 들어온 경우는 방해하지 않는다 */
+    if (QS) {
+      var dl = ['code', 'cat', 'tab', 'pair', 'guide', 'q', 'search', 'top', 'wish', 'install'];
+      for (var di = 0; di < dl.length; di++) { if (QS.get(dl[di])) return; }
+    }
+    var rec = readLastScroll();
+    if (!rec) return;
+    if (rec.tab && rec.tab !== 'products') return;
+    if (homeKeyOf(rec.url) !== homeKeyOf(location.pathname)) return;
+    var age = Date.now() - (Number(rec.ts) || 0);
+    if (!(age >= -60000 && age <= LAST_SCROLL_TTL)) return;
+    if (typeof rec.scrollY !== 'number' || !isFinite(rec.scrollY) || rec.scrollY < 0) return;
+    var q = String(rec.q || '').trim().slice(0, 60);
+    if (q) {
+      qInput.value = q; state.query = q; qClear.hidden = false;
+      state.category = 'all'; state.catSet = null; state.catSetName = '';
+    } else {
+      if (rec.cat && rec.cat !== 'all' && CATMAP[rec.cat]) state.category = rec.cat;
+      if (Array.isArray(rec.catSet) && rec.catSet.length) { state.catSet = rec.catSet.slice(); state.catSetName = String(rec.catSetName || ''); }
+      if (rec.sort && /^(rec|low|rev)$/.test(rec.sort)) { state.sort = rec.sort; sortSel.value = state.sort; }
+      state.showAll = !!rec.showAll || state.category !== 'all' || state.sort !== 'rec' || !!state.catSet;
+      if (state.sort === 'rec' && state.category === 'all' && !state.catSet && !rec.showAll) state.showAll = false;
+    }
+    state.quickApply = false;
+    state.limit = Math.max(PAGE_SIZE, Math.min(4000, parseInt(rec.limit, 10) || PAGE_SIZE));
+    restorePending = rec;
+  }
+  function restoreScrollNow() {
+    var rec = restorePending;
+    if (!rec || state.tab !== 'products') return;
+    restorePending = null;
+    /* 목표 위치까지 카드가 렌더되도록 '더 보기' 한도를 늘린다 */
+    var guard = 0;
+    while (guard++ < 24) {
+      var docH = document.documentElement.scrollHeight;
+      if (rec.scrollY + window.innerHeight <= docH - 24) break;
+      if (moreBtn.hidden) break;
+      var before = state.limit;
+      state.limit = Math.min(state.limit + PAGE_SIZE, 4000);
+      if (state.limit === before) break;
+      renderProducts();
+    }
+    var maxY = Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
+    var y = Math.min(rec.scrollY, maxY);
+    var dur = Math.min(520, Math.max(180, Math.round(Math.abs(y - (window.scrollY || 0)) * 0.35)));
+    smoothScrollToY(y, dur);
+    if (rec.cardId) highlightCard(rec.cardId, 1600);
+  }
+  ['wheel', 'touchstart', 'keydown', 'mousedown'].forEach(function (ev) {
+    window.addEventListener(ev, function () { if (restoreAnimId) cancelRestoreAnim(); }, { passive: true });
+  });
+  window.addEventListener('pagehide', saveLastScroll);
+  document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'hidden') saveLastScroll(); });
+  window.addEventListener('pageshow', function (e) { if (e && e.persisted) { try { sessionStorage.removeItem(LAST_SCROLL_KEY); } catch (err) {} } });
 
   /* ---------- Preferences state ---------- */
   function stored(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
@@ -5737,7 +6010,7 @@ window.hpTrack = window.hpTrack || function (name, params) {
     var pc = pcListHTML(p, 't-pc');
     var rk = rank <= 1 ? ' t-r1' : (rank <= 3 ? ' t-r2' : ' t-r3');
     var on = wishHas(p.code);
-    return '<article class="card t-card"' + (rank <= 3 ? ' data-podium="' + rank + '"' : '') + '>' +
+    return '<article class="card t-card" data-card="' + esc(p.code) + '"' + (rank <= 3 ? ' data-podium="' + rank + '"' : '') + '>' +
       '<div class="t-media">' +
         '<button type="button" class="t-hit" data-code="' + esc(p.code) + '" aria-label="' + esc(p.name) + ', ' + fmt(p.price) + '원 자세히 보기">' +
           '<img src="' + esc(p.img) + '" alt="" width="300" height="300" loading="lazy" decoding="async">' +
@@ -5770,7 +6043,7 @@ window.hpTrack = window.hpTrack || function (name, params) {
       : (p.rocket ? '<span class="c-badge fast">빠른배송</span>' : '');
     var pc = pcListHTML(p, 'c-pc');
     var link = p.link || '#';
-    return '<article class="card' + (p.soldout ? ' out' : '') + '">' +
+    return '<article class="card' + (p.soldout ? ' out' : '') + '" data-card="' + esc(p.code) + '">' +
       '<div class="c-media">' +
         '<button type="button" class="c-hit" data-code="' + esc(p.code) + '" aria-label="' + esc(p.name) + ', ' + fmt(p.price) + '원 자세히 보기">' +
           '<img src="' + esc(p.img) + '" alt="" width="300" height="300" loading="lazy" decoding="async">' +
@@ -6170,6 +6443,12 @@ window.hpTrack = window.hpTrack || function (name, params) {
     var p = BY_CODE[key];
     if (!p) return;
     if (closeTimer) { clearTimeout(closeTimer); closeTimer = null; }
+    /* v4.0.31 — 모달을 열기 직전 스크롤 위치 기억 (모달 안에서 다른 상품으로 갈아탈 때는 유지) */
+    if (modal.hidden) {
+      detailReturnY = Math.max(0, Math.round(window.scrollY || 0));
+      detailReturnCode = landing ? '' : key;
+      cancelRestoreAnim();
+    }
     currentDetail = p;
     addRecent(p.code);
     if (bsOpen === 'wish' && wishTab === 'recent') renderWishSheet();
@@ -6189,10 +6468,15 @@ window.hpTrack = window.hpTrack || function (name, params) {
   }
   function closeDetail() {
     if (modal.hidden) return;
+    /* v4.0.31 — 열기 전 보던 위치로 흔들림 없이 복귀 + 방금 연 카드 은은한 하이라이트 */
+    var retY = detailReturnY, retCode = detailReturnCode;
+    detailReturnCode = '';
+    if (Math.abs((window.scrollY || 0) - retY) > 1) window.scrollTo(0, retY);
+    if (retCode) highlightCard(retCode, 1500);
     modal.classList.remove('open');
     currentDetail = null;
     syncUrlCode('');
-    closeTimer = setTimeout(function () { modal.hidden = true; closeTimer = null; syncLock(); }, 240);
+    closeTimer = setTimeout(function () { modal.hidden = true; closeTimer = null; syncLock(); if (Math.abs((window.scrollY || 0) - retY) > 1) window.scrollTo(0, retY); }, 240);
   }
 
   /* ---------- Views: home / compare / guides ---------- */
@@ -6277,6 +6561,7 @@ window.hpTrack = window.hpTrack || function (name, params) {
     closeSearchSheet(true);
     closeCatSheet(true);
     closeWishSheet(true);
+    clearLastScroll();
     state.query = '';
     qInput.value = '';
     qClear.hidden = true;
@@ -7250,6 +7535,7 @@ window.hpTrack = window.hpTrack || function (name, params) {
       openDetail(pc, true);
     }
     applyFullDeepLinks();
+    if (restorePending && state.tab === 'products') restoreScrollNow();
     return true;
   }
   function applyFullDeepLinks() {
@@ -7285,6 +7571,8 @@ window.hpTrack = window.hpTrack || function (name, params) {
 
   /* ---------- Init ---------- */
   state.rocketOnly = stored('sm_rocket') === '1';
+  applyGridCols(gridColsPref(), false);
+  applyRestoreState();
   syncHdHeight();
   buildCustomizer();
   applyAllToDOM();
@@ -7315,6 +7603,8 @@ window.hpTrack = window.hpTrack || function (name, params) {
   setPalPreview(false);
   syncChipArrows();
   loadCoupangDeeplinks();
+  /* v4.0.31 — 첫 화면이 바로 그려질 수 있는 TOP 10 모드면 지금 복원, 전체 목록이 필요하면 data.js 도착 후 applyFullData 안에서 복원 */
+  if (restorePending && state.tab === 'products' && (FULL || isTopMode())) restoreScrollNow();
   /* v4.0.27 — 전체 카탈로그(data.js)는 첫 화면·첫 사진 뒤 비동기로 받는다(첫 화면·모달을 막지 않음).
      검색·카테고리·꿀팁노트·비교처럼 전체 데이터가 필요한 동작을 하면 ensureFullData()가 곧바로 시작한다. */
   if (!(QS && QS.get('code'))) {
