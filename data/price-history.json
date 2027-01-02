@@ -4,7 +4,7 @@
   "currency": "KRW",
   "site": "https://altteulmarket.github.io",
   "source": "index.html",
-  "updatedAt": "2027-01-02T21:08:56+09:00",
+  "updatedAt": "2027-01-02T21:34:09+09:00",
   "dates": [
     "2026-12-23",
     "2026-12-24",
@@ -6989,7 +6989,7 @@
         "reviews": 4679
       },
       "lintremover-philips-gc026": {
-        "price": 12900,
+        "price": 12740,
         "reviews": 43598
       },
       "vacuum-catchwell-thc1000": {
@@ -7061,7 +7061,7 @@
         "reviews": 62836
       },
       "oven-mydear-3in1-multicooker-23l": {
-        "price": 154000,
+        "price": 164000,
         "reviews": 1518
       },
       "overgrip-spony-n1000-100": {
@@ -8019,6 +8019,42 @@
       "detergent-acts-powergel-floral-14l": {
         "price": 26920,
         "reviews": 35451
+      },
+      "mc607b": {
+        "price": 21990,
+        "reviews": 22042
+      },
+      "wl05": {
+        "price": 27990,
+        "reviews": 7747
+      },
+      "microwave-cuckoo": {
+        "price": 52820,
+        "reviews": 52364
+      },
+      "vacuumsealer-oku": {
+        "price": 35190,
+        "reviews": 315
+      },
+      "lunchbox-glasslock-1300": {
+        "price": 39010,
+        "reviews": 366
+      },
+      "hanger-solve-living-20": {
+        "price": 8690,
+        "reviews": 3235
+      },
+      "socks-basealpha-mid-10": {
+        "price": 9430,
+        "reviews": 48490
+      },
+      "umbrella-armerex-3fold": {
+        "price": 9900,
+        "reviews": 20005
+      },
+      "cattreat-kkot-catmille-chicken-12": {
+        "price": 173640,
+        "reviews": 10957
       }
     }
   },

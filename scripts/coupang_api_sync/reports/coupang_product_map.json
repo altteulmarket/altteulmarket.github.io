@@ -5,7 +5,7 @@
   "products": {
     "001": {
       "productId": "5225707661",
-      "productName": "홈플래닛 2IN1 유선 청소기 MC607B",
+      "productName": "홈플래닛 2 IN 1 유선 청소기",
       "matchedAt": "2027-01-02",
       "pinSource": "re_pin_2027-01-02_link_redirect",
       "correctedFrom": "6485384010",
@@ -13,7 +13,7 @@
     },
     "002": {
       "productId": "5234137115",
-      "productName": "홈플래닛 무선 핸디 청소기 WL05",
+      "productName": "홈플래닛 무선 핸디 청소기",
       "matchedAt": "2027-01-02",
       "seedSource": "verify_cache_redirect",
       "seededAt": "2027-01-02"
@@ -30,7 +30,7 @@
     },
     "005": {
       "productId": "8037402239",
-      "productName": "틴도우 스마트 물걸레 로봇청소기 BR151",
+      "productName": "틴도우 스마트 물걸레 로봇청소기+자동충전+1년보증",
       "matchedAt": "2027-01-02",
       "seedSource": "verify_cache_redirect",
       "seededAt": "2027-01-02"
@@ -52,14 +52,14 @@
     },
     "009": {
       "productId": "9150828084",
-      "productName": "한일의료기 탄소열선 고급 전기요 HL-D205(25)",
+      "productName": "HanilMedical 탄소열선 고급 전기요 HL-D205(25)",
       "matchedAt": "2027-01-02",
       "seedSource": "verify_cache_redirect",
       "seededAt": "2027-01-02"
     },
     "010": {
       "productId": "324788226",
-      "productName": "홈플래닛 초음파 가습기 4L RD210",
+      "productName": "홈플래닛 초음파 가습기 4L",
       "matchedAt": "2027-01-02",
       "seedSource": "verify_cache_redirect",
       "seededAt": "2027-01-02"
@@ -105,7 +105,7 @@
     },
     "018": {
       "productId": "4751183934",
-      "productName": "쿠쿠 전기보온 소담밥솥 1인용 CR-0155MG 매트그린",
+      "productName": "쿠쿠 전기보온 소담밥솥 1인용",
       "matchedAt": "2027-01-02",
       "seedSource": "verify_cache_redirect",
       "seededAt": "2027-01-02"
@@ -117,7 +117,7 @@
     },
     "020": {
       "productId": "6784715012",
-      "productName": "쿠쿠 전자레인지 다이얼식 20L CMW-A201DW",
+      "productName": "쿠쿠 전자레인지 다이얼식 20L",
       "matchedAt": "2027-01-02",
       "seedSource": "verify_cache_redirect",
       "seededAt": "2027-01-02"
@@ -129,14 +129,14 @@
     },
     "022": {
       "productId": "286139632",
-      "productName": "필립스 데일리 컬렉션 토스터기 HD2582/00",
+      "productName": "필립스 토스터기 데일리 컬렉션 시리즈 화이트",
       "matchedAt": "2027-01-02",
       "seedSource": "verify_cache_redirect",
       "seededAt": "2027-01-02"
     },
     "023": {
       "productId": "1947444077",
-      "productName": "돌체구스토 지니오S 베이직 캡슐 커피머신 그라파이트",
+      "productName": "돌체구스토 지니오S 베이직 캡슐 커피머신",
       "matchedAt": "2027-01-02",
       "seedSource": "verify_cache_redirect",
       "seededAt": "2027-01-02"
@@ -155,7 +155,7 @@
     },
     "026": {
       "productId": "8411097530",
-      "productName": "글라스락 플레인 보온도시락 세트 1300mL (가방·수저 포함)",
+      "productName": "글라스락 플레인 보온도시락 세트 1300mL",
       "matchedAt": "2027-01-02",
       "seedSource": "verify_cache_redirect",
       "seededAt": "2027-01-02"
@@ -1210,14 +1210,14 @@
     },
     "167": {
       "productId": "1074277210",
-      "productName": "코멧 홈 프리미엄 방수 매트리스 커버, 화이트",
+      "productName": "코멧 홈 프리미엄 방수 매트리스 커버",
       "matchedAt": "2027-01-02",
       "seedSource": "products_json_productId+verify_cache_redirect",
       "seededAt": "2027-01-02"
     },
     "168": {
       "productId": "284748034",
-      "productName": "더자리 데일리 프레쉬 누빔 침대패드 고정밴드형, 밀키블루",
+      "productName": "더자리 데일리 프레쉬 누빔 침대패드 고정밴드형",
       "matchedAt": "2027-01-02"
     },
     "169": {
@@ -1305,7 +1305,7 @@
     },
     "182": {
       "productId": "2252098611",
-      "productName": "데일리라이크 타포린 분리수거함 세트, 혼합색상, 1세트",
+      "productName": "데일리라이크 타포린 분리수거함 세트",
       "matchedAt": "2027-01-02",
       "seedSource": "products_json_productId+verify_cache_redirect",
       "seededAt": "2027-01-02"
@@ -1477,7 +1477,7 @@
     },
     "208": {
       "productId": "8109253423",
-      "productName": "아머렉스 UV자외선차단 3단자동우산 접이식 암막 우양산 자동 3단 우산",
+      "productName": "아머렉스 자외선차단 3단자동우산 우양산 우산",
       "matchedAt": "2027-01-02",
       "seedSource": "products_json_productId+verify_cache_redirect",
       "seededAt": "2027-01-02"
@@ -1501,7 +1501,7 @@
     },
     "212": {
       "productId": "7742335895",
-      "productName": "로티캠프 매트리스 침대 캠핑 자충 에어매트, 카키",
+      "productName": "로티캠프 에어매트리스 에어침대 캠핑 자충 에어 매트 B타입",
       "matchedAt": "2027-01-02",
       "pinSource": "re_pin_2027-01-02_link_redirect",
       "correctedFrom": "7778820177",
@@ -1604,7 +1604,7 @@
     },
     "228": {
       "productId": "5346479704",
-      "productName": "쁘리엘르 보들보들 자카드 미끄럼방지 발매트, 마루베이지",
+      "productName": "쁘리엘르 브릭 자카드 키친매트",
       "matchedAt": "2027-01-02",
       "seedSource": "products_json_productId+verify_cache_redirect",
       "seededAt": "2027-01-02"
@@ -2156,7 +2156,7 @@
     },
     "311": {
       "productId": "14459695",
-      "productName": "파나소닉 코털정리기, ER-GN30, 혼합색상",
+      "productName": "파나소닉 코털정리기",
       "matchedAt": "2027-01-02",
       "seedSource": "products_json_productId+verify_cache_redirect",
       "seededAt": "2027-01-02"
@@ -2202,7 +2202,7 @@
     },
     "319": {
       "productId": "6120334482",
-      "productName": "필립스 소닉케어 무선 파워플로서 3000 구강세정기, HX3826/34",
+      "productName": "필립스 소닉케어 무선 파워플로서 3000 구강세정기",
       "matchedAt": "2027-01-02",
       "seedSource": "products_json_productId+verify_cache_redirect",
       "seededAt": "2027-01-02"
@@ -2310,7 +2310,7 @@
     },
     "336": {
       "productId": "8330725092",
-      "productName": "에스트라 아토베리어365 크림 플러스, 90ml, 1개",
+      "productName": "에스트라 아토베리어365 크림 플러스",
       "matchedAt": "2027-01-02",
       "seedSource": "products_json_productId+verify_cache_redirect",
       "seededAt": "2027-01-02"
@@ -2429,14 +2429,14 @@
     },
     "353": {
       "productId": "5998144736",
-      "productName": "닥터도비 강아지 이지투다이제스트 기능성 사료, 장건강/유산균, 5kg, 1개",
+      "productName": "닥터도비 강아지 이지투다이제스트 기능성 사료",
       "matchedAt": "2027-01-02",
       "seedSource": "products_json_productId+verify_cache_redirect",
       "seededAt": "2027-01-02"
     },
     "354": {
       "productId": "7912980162",
-      "productName": "하림펫푸드밥이보약 강아지 기능성 사료, 닭, 3.4kg, 1개",
+      "productName": "하림펫푸드밥이보약 강아지 기능성 사료",
       "matchedAt": "2027-01-02",
       "seedSource": "products_json_productId+verify_cache_redirect",
       "seededAt": "2027-01-02"
@@ -2554,7 +2554,7 @@
     },
     "371": {
       "productId": "8508622987",
-      "productName": "아디다스피트니스 에센셜 벨크로 헬스장갑 좌우세트",
+      "productName": "아디다스피트니스 에센셜 벨크로 헬스장갑",
       "matchedAt": "2027-01-02"
     },
     "372": {
@@ -3082,7 +3082,7 @@
     },
     "453": {
       "productId": "1379447438",
-      "productName": "CM 심플베이직 자동 장우산",
+      "productName": "남녀공용 심플베이직 자동 장우산",
       "matchedAt": "2027-01-02"
     },
     "454": {
@@ -3101,7 +3101,7 @@
     },
     "456": {
       "productId": "6595829212",
-      "productName": "천사소녀 여성용 엘라스틱 무지 머리끈",
+      "productName": "천사소녀 엘라스틱 컬러헤어타이 50p 세트",
       "matchedAt": "2027-01-02",
       "pinSource": "re_pin_2027-01-02_link_redirect",
       "correctedFrom": "7973255737",
@@ -3148,7 +3148,7 @@
     },
     "464": {
       "productId": "7503367956",
-      "productName": "칼로볼 전자레인지 저당밥솥 자취생 저칼로리 밥솥",
+      "productName": "칼로볼 네이처그린라이프 전자레인지 저당밥솥 국산 다이어트 찜기 BOWL-0001, 버터옐로우, 1개",
       "matchedAt": "2027-01-02"
     },
     "465": {
@@ -3397,7 +3397,7 @@
     },
     "502": {
       "productId": "5263281347",
-      "productName": "투랩 어반 헬멧 자전거 전동킥보드 인라인 운동 보호 안전장비 경량헬멧, 블랙, 1개",
+      "productName": "투랩 어반 헬멧, 블랙, 1개",
       "matchedAt": "2027-01-02",
       "pinSource": "re_pin_2027-01-02_link_redirect",
       "correctedFrom": "9809128817",
@@ -5540,7 +5540,7 @@
     },
     "828": {
       "productId": "7778368",
-      "productName": "스코홈 북유럽 감성 뽁뽁이 5.5T, 슈퍼스타",
+      "productName": "스코홈 북유럽 감성 뽁뽁이 에어캡 빅트리",
       "matchedAt": "2027-01-02",
       "seedSource": "products_json_productId+verify_cache_redirect",
       "seededAt": "2027-01-02"
@@ -5562,7 +5562,7 @@
     },
     "832": {
       "productId": "2076600216",
-      "productName": "신일 EMF 전기요 SEB-H110CP, 혼합색상, 싱글 (100 x 180 cm)",
+      "productName": "신일 EMF 전기요 SEB-H110CP",
       "matchedAt": "2027-01-02",
       "seedSource": "products_json_productId+verify_cache_redirect",
       "seededAt": "2027-01-02"
@@ -5679,7 +5679,7 @@
     },
     "850": {
       "productId": "14545700",
-      "productName": "유한락스 오리지날, 15kg, 1개",
+      "productName": "유한락스 오리지날",
       "matchedAt": "2027-01-02",
       "pinSource": "re_pin_2027-01-02_link_redirect",
       "correctedFrom": "7735518128",
@@ -5701,7 +5701,7 @@
     },
     "853": {
       "productId": "7144288957",
-      "productName": "한샘 양날개 프레쉬 건조대, 크림화이트 + 라이트그레이",
+      "productName": "한샘 양날개 프레쉬 건조대",
       "matchedAt": "2027-01-02",
       "seedSource": "products_json_productId+verify_cache_redirect",
       "seededAt": "2027-01-02"
@@ -5894,7 +5894,7 @@
     },
     "885": {
       "productId": "318079991",
-      "productName": "마른파이브 여성용 히트터치 기모 내의 세트",
+      "productName": "마른파이브 여성용 히트터치 기모 발열내의 세트",
       "matchedAt": "2027-01-02",
       "seedSource": "products_json_productId+verify_cache_redirect",
       "seededAt": "2027-01-02"
