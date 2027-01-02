@@ -2512,6 +2512,28 @@ html[data-font="lg"] .drop-tag { font-size: 12px; height: 23px; }
 .modal[data-landing="1"] .d-pro p { margin-top: 7px; line-height: 1.5; }
 .wish-item .drop-tag { align-self: center; }
 
+/* ===== v4.0.30 · Wirecutter식 CTA 3요소 · Keepa식 '관측 평균 대비' 상태 배지 ===== */
+/* 상세 모달 CTA: '쿠팡에서 확인 · 36,150원 (1/2 기준)' — 한 줄 고정, 기대 가격·확인일은 살짝 작게 */
+.cta-txt { display: inline-block; min-width: 0; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.cta-txt .cta-dot { opacity: .72; }
+.cta-txt .cta-meta { font-size: .93em; font-weight: 800; letter-spacing: -0.02em; }
+.cta-txt .cta-date { font-size: .82em; font-weight: 700; letter-spacing: -0.01em; opacity: .94; }
+@media (max-width: 340px) {
+  .cta { font-size: 15.5px; }
+}
+/* 가격 관측 기록 카드 안 · 관측 평균 대비 상태 배지 (초록=평균보다 낮음 · 주황=평균보다 높음 · 중립=평균 수준) */
+.d-avg-row { display: flex; align-items: center; flex-wrap: wrap; gap: 5px 8px; margin: 9px 0 0; }
+.d-avg-badge { display: inline-flex; align-items: center; gap: 5px; height: 27px; padding: 0 10px; border-radius: 999px; font-size: 13px; font-weight: 800; line-height: 1; letter-spacing: -0.01em; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.d-avg-badge::before { content: ""; flex: none; width: 7px; height: 7px; border-radius: 50%; background: currentColor; }
+.d-avg-badge.down { background: #E4F4EA; color: #10633A; border: 1px solid #B5DDC5; }
+.d-avg-badge.up { background: #FCEEDC; color: #8A4A06; border: 1px solid #EFC999; }
+.d-avg-badge.flat { background: var(--surface-2); color: var(--ink-2); border: 1px solid var(--line); }
+html[data-tone="dark"] .d-avg-badge.down { background: rgba(52, 211, 153, .15); color: #8EE0B9; border-color: rgba(52, 211, 153, .36); }
+html[data-tone="dark"] .d-avg-badge.up { background: rgba(251, 146, 60, .17); color: #FBC58E; border-color: rgba(251, 146, 60, .40); }
+.d-avg-ref { font-size: 12px; font-weight: 700; color: var(--sub); white-space: nowrap; font-variant-numeric: tabular-nums; }
+html[data-font="lg"] .d-avg-badge { font-size: 14px; height: 29px; }
+html[data-font="lg"] .d-avg-ref { font-size: 13px; }
+
 /* ============================================================
    v4.0.26 — 모바일 첫 화면(above the fold) 정돈 (≤699px 전용 · PC 700px+ 무변경)
    ① 상단 카테고리 칩 바: 좌우 ‹ › 화살표 숨김 → #catChips 좌우 14px 풀폭(네이티브 스와이프 그대로)
@@ -3126,7 +3148,7 @@ html[data-font="lg"] .drop-tag { font-size: 12px; height: 23px; }
     <div class="sheet-scroll" id="sheetScroll"></div>
     <div class="sheet-foot">
       <p class="sheet-disc">쿠팡 파트너스 활동으로 수수료를 제공받습니다.</p>
-      <a class="cta" id="cta" href="#" target="_blank" rel="noopener noreferrer sponsored">쿠팡에서 현재가 확인
+      <a class="cta" id="cta" href="#" target="_blank" rel="noopener noreferrer sponsored"><span class="cta-txt" id="ctaTxt">쿠팡에서 현재가 확인</span>
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
       </a>
       <p class="sheet-safety" id="sheetSafety">구매 후 교환 · 반품 · A/S는 쿠팡 및 제조사 기준으로 처리돼요.</p>
@@ -3375,6 +3397,7 @@ window.hpTrack = window.hpTrack || function (name, params) {
   var sheetX = $('sheetX');
   var sheetScroll = $('sheetScroll');
   var cta = $('cta');
+  var ctaTxt = $('ctaTxt');
   var palScrim = $('palScrim');
   var palBd = $('palBd');
   var palPop = $('palPop');
@@ -3724,6 +3747,10 @@ window.hpTrack = window.hpTrack || function (name, params) {
   function mdOf(dateStr) {
     var parts = String(dateStr || '').split('-');
     return parseInt(parts[1] || '0', 10) + '.' + parseInt(parts[2] || '0', 10);
+  }
+  function mdSlashOf(dateStr) {
+    var parts = String(dateStr || '').split('-');
+    return parseInt(parts[1] || '0', 10) + '/' + parseInt(parts[2] || '0', 10);
   }
   function fullDate(dateStr) {
     var parts = String(dateStr || '').split('-');
@@ -5222,6 +5249,32 @@ window.hpTrack = window.hpTrack || function (name, params) {
     if (!d) return '';
     return '<span class="drop-tag' + (cls ? ' ' + cls : '') + '" title="관측 ' + esc(d.prev.d) + ' ' + fmt(d.prev.p) + '원 → ' + esc(d.last.d) + ' ' + fmt(d.last.p) + '원">관측 ↓ ' + phPctText(d.pct) + '%</span>';
   }
+  /* v4.0.30 — Keepa·구글 쇼핑식 '1초 가격 상태 배지': 관측 2회 이상 상품만, 관측 산술평균 대비 현재 표시가 차이율
+     · diff = Math.round((cur - avg) / avg * 100) · diff ≤ -1 → 초록(-N%) · diff ≥ +1 → 주황(+N%) · diff 0 → 중립(관측 평균 수준)
+     · 관측 0~1회 상품은 배지를 만들지 않는다(기존 '관측 데이터 수집 중' 안내만 유지 · 과장 금지) */
+  function phAvgInfo(p) {
+    if (!PH.loaded || !p || p.soldout) return null;
+    if (typeof p.price !== 'number' || !isFinite(p.price) || p.price <= 0) return null;
+    var s = phSeries(p);
+    if (s.length < 2) return null;
+    var sum = 0;
+    for (var i = 0; i < s.length; i++) sum += s[i].p;
+    var avg = sum / s.length;
+    if (!(avg > 0)) return null;
+    var diff = Math.round((p.price - avg) / avg * 100);
+    return { avg: avg, n: s.length, diff: diff };
+  }
+  function avgBadgeHTML(p) {
+    var a = phAvgInfo(p);
+    if (!a) return '';
+    var cls, txt;
+    if (a.diff <= -1) { cls = 'down'; txt = '관측 평균 대비 -' + Math.abs(a.diff) + '%'; }
+    else if (a.diff >= 1) { cls = 'up'; txt = '관측 평균 대비 +' + a.diff + '%'; }
+    else { cls = 'flat'; txt = '관측 평균 수준'; }
+    var avgR = Math.round(a.avg);
+    var tip = '관측 ' + a.n + '회 산술평균 ' + fmt(avgR) + '원 · 현재 표시가 ' + fmt(p.price) + '원';
+    return '<div class="d-avg-row"><span class="d-avg-badge ' + cls + '" title="' + esc(tip) + '" aria-label="' + esc(txt + ', ' + tip) + '">' + esc(txt) + '</span><span class="d-avg-ref">평균 ' + fmt(avgR) + '원</span></div>';
+  }
   function phLoad() {
     if (PH.loaded || PH.loading) return;
     PH.loading = true;
@@ -5309,6 +5362,7 @@ window.hpTrack = window.hpTrack || function (name, params) {
       ? '<p class="d-trend-note">현재 표시 가격 ' + fmt(p.price) + '원(' + fullDate(p.date) + ' 확인)은 마지막 관측(' + fullDate(last.d) + ')과 다를 수 있어요.</p>'
       : '';
     return head + '<span class="d-trend-meta">관측 ' + n + '회 · ' + fullDate(first.d) + ' ~ ' + fullDate(last.d) + '</span></div>' +
+      avgBadgeHTML(p) +
       '<svg class="d-trend-svg" viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="' + esc(aria) + '">' +
         '<path class="tr-area" d="' + area + '"/>' + grid +
         '<path class="tr-line" d="' + line + '"/>' + dots +
@@ -6075,8 +6129,31 @@ window.hpTrack = window.hpTrack || function (name, params) {
       '</div>' +
       simHTML +
       (checks ? '<div class="d-checks"><h3 class="d-checks-h">구매 전 체크 ' + checks.length + '줄</h3><ol>' + checks.map(function (t, idx) { return '<li><span class="d-check-n" aria-hidden="true">' + (idx + 1) + '</span><span>' + esc(t) + '</span></li>'; }).join('') + '</ol></div>' : '');
+    setDetailCta(p);
+  }
+
+  /* v4.0.30 — Wirecutter식 CTA 3요소: 가격·확인일이 있는 상품은 '쿠팡에서 확인 · 36,150원 (1/2 기준)'
+     품절·가격 미표기·확인일 없음 상품은 기존 '쿠팡에서 현재가 확인'으로 안전하게 폴백 */
+  function ctaPriceInfo(p) {
+    if (!p || p.soldout) return null;
+    if (typeof p.price !== 'number' || !isFinite(p.price) || p.price <= 0) return null;
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(String(p.date || ''))) return null;
+    return { price: fmt(p.price), md: mdSlashOf(p.date) };
+  }
+  function setDetailCta(p) {
     cta.href = p.link || '#';
-    cta.setAttribute('aria-label', p.name + ' 쿠팡에서 현재가 확인');
+    if (!ctaTxt) {
+      cta.setAttribute('aria-label', p.name + ' 쿠팡에서 현재가 확인');
+      return;
+    }
+    var ci = ctaPriceInfo(p);
+    if (ci) {
+      ctaTxt.innerHTML = '쿠팡에서 확인 <span class="cta-dot" aria-hidden="true">·</span> <span class="cta-meta">' + esc(ci.price) + '원 <span class="cta-date">(' + esc(ci.md) + ' 기준)</span></span>';
+      cta.setAttribute('aria-label', p.name + ' 쿠팡에서 확인, ' + ci.price + '원 (' + ci.md + ' 기준), 새 창 열림');
+    } else {
+      ctaTxt.textContent = '쿠팡에서 현재가 확인';
+      cta.setAttribute('aria-label', p.name + ' 쿠팡에서 현재가 확인');
+    }
   }
 
   function syncUrlCode(code) {
