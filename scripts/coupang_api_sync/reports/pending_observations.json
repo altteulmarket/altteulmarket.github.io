@@ -1,7 +1,7 @@
 {
   "version": 1,
   "updatedAt": "2027-01-02",
-  "count": 173,
+  "count": 161,
   "observations": {
     "001": {
       "price": 4290,
@@ -111,78 +111,6 @@
       "count": 1,
       "matchMethod": "product_id"
     },
-    "030": {
-      "price": 35810,
-      "rocket": true,
-      "soldout": null,
-      "reviews": null,
-      "productId": "6792297030",
-      "productName": "스탠리 퀜처 H2.0 플로우스테이트 텀블러",
-      "observedAt": "2027-01-02",
-      "firstSeenAt": "2027-01-02",
-      "count": 1,
-      "matchMethod": "product_id"
-    },
-    "031": {
-      "price": 77000,
-      "rocket": true,
-      "soldout": null,
-      "reviews": null,
-      "productId": "8710117109",
-      "productName": "AULA 독거미 펀키스 LEOBOG 세이야축 유무선 한글 기계식 키보드",
-      "observedAt": "2027-01-02",
-      "firstSeenAt": "2027-01-02",
-      "count": 1,
-      "matchMethod": "product_id"
-    },
-    "035": {
-      "price": 50700,
-      "rocket": true,
-      "soldout": null,
-      "reviews": null,
-      "productId": "8777756255",
-      "productName": "굿밸류 GaN 65W 멀티 3포트 초고속 충전기, 화이트, 3개",
-      "observedAt": "2027-01-02",
-      "firstSeenAt": "2027-01-02",
-      "count": 1,
-      "matchMethod": "product_id"
-    },
-    "037": {
-      "price": 68090,
-      "rocket": false,
-      "soldout": null,
-      "reviews": null,
-      "productId": "2006410705",
-      "productName": "샌디스크 익스트림 마이크로SD 카드 SDSQXA1-256G",
-      "observedAt": "2027-01-02",
-      "firstSeenAt": "2027-01-02",
-      "count": 1,
-      "matchMethod": "product_id"
-    },
-    "039": {
-      "price": 25400,
-      "rocket": true,
-      "soldout": null,
-      "reviews": null,
-      "productId": "7578218213",
-      "productName": "앤커 나노3 C타입 초고속 초소형 충전기 30W A2147",
-      "observedAt": "2027-01-02",
-      "firstSeenAt": "2027-01-02",
-      "count": 1,
-      "matchMethod": "product_id"
-    },
-    "040": {
-      "price": 19900,
-      "rocket": true,
-      "soldout": null,
-      "reviews": null,
-      "productId": "8999630644",
-      "productName": "벨킨 C타입-C타입 60W 브레이디드 고속 충전 케이블 CAB024fq2MWH2PK, 2m, 화이트, 2개",
-      "observedAt": "2027-01-02",
-      "firstSeenAt": "2027-01-02",
-      "count": 1,
-      "matchMethod": "product_id"
-    },
     "043": {
       "price": 12730,
       "rocket": true,
@@ -207,18 +135,6 @@
       "count": 1,
       "matchMethod": "product_id"
     },
-    "051": {
-      "price": 17070,
-      "rocket": true,
-      "soldout": null,
-      "reviews": null,
-      "productId": "84399458",
-      "productName": "펠로우즈 스탠다드 발 받침대",
-      "observedAt": "2027-01-02",
-      "firstSeenAt": "2027-01-02",
-      "count": 1,
-      "matchMethod": "product_id"
-    },
     "056": {
       "price": 10900,
       "rocket": true,
@@ -238,18 +154,6 @@
       "reviews": null,
       "productId": "19136228",
       "productName": "써지오 개별 멀티탭 3구 DH-2039-RT + 안전커버 랜덤발송 1p",
-      "observedAt": "2027-01-02",
-      "firstSeenAt": "2027-01-02",
-      "count": 1,
-      "matchMethod": "product_id"
-    },
-    "061": {
-      "price": 39970,
-      "rocket": false,
-      "soldout": null,
-      "reviews": null,
-      "productId": "8054709864",
-      "productName": "테팔 핸디형 스팀다리미 퓨어 팝",
       "observedAt": "2027-01-02",
       "firstSeenAt": "2027-01-02",
       "count": 1,
@@ -406,18 +310,6 @@
       "reviews": null,
       "productId": "1630536",
       "productName": "제스파 플러스 목어깨 등 허리 마사지기",
-      "observedAt": "2027-01-02",
-      "firstSeenAt": "2027-01-02",
-      "count": 1,
-      "matchMethod": "product_id"
-    },
-    "096": {
-      "price": 69000,
-      "rocket": false,
-      "soldout": null,
-      "reviews": null,
-      "productId": "9600307439",
-      "productName": "녹십자 자동 전자혈압계 MJ701f 가정용 팔뚝형 혈압측정기 불규칙맥파감지기능 2인메모리 평균값 원터치측정 SW",
       "observedAt": "2027-01-02",
       "firstSeenAt": "2027-01-02",
       "count": 1,
@@ -1575,30 +1467,6 @@
       "count": 1,
       "matchMethod": "product_id"
     },
-    "803": {
-      "price": 22900,
-      "rocket": true,
-      "soldout": null,
-      "reviews": null,
-      "productId": "6731316736",
-      "productName": "제로투히어로 히어로 헬스 팔꿈치보호대 타입2",
-      "observedAt": "2027-01-02",
-      "firstSeenAt": "2027-01-02",
-      "count": 1,
-      "matchMethod": "product_id"
-    },
-    "805": {
-      "price": 104540,
-      "rocket": true,
-      "soldout": null,
-      "reviews": null,
-      "productId": "120383485",
-      "productName": "휠러스 아동용 에이스2 인라인스케이트 + 가방 + 보호대 + 헬멧 콤보 세트",
-      "observedAt": "2027-01-02",
-      "firstSeenAt": "2027-01-02",
-      "count": 1,
-      "matchMethod": "product_id"
-    },
     "810": {
       "price": 305970,
       "rocket": true,
@@ -2062,18 +1930,6 @@
       "reviews": null,
       "productId": "4898878822",
       "productName": "액츠 파워젤 액상세제 플로럴향 본품",
-      "observedAt": "2027-01-02",
-      "firstSeenAt": "2027-01-02",
-      "count": 1,
-      "matchMethod": "product_id"
-    },
-    "991": {
-      "price": 6750,
-      "rocket": true,
-      "soldout": null,
-      "reviews": null,
-      "productId": "8090467307",
-      "productName": "피죤 고농축 강력탈취 오리지널 섬유유연제 오션 후레쉬 본품",
       "observedAt": "2027-01-02",
       "firstSeenAt": "2027-01-02",
       "count": 1,

@@ -4,7 +4,7 @@
   "currency": "KRW",
   "site": "https://altteulmarket.github.io",
   "source": "index.html",
-  "updatedAt": "2027-01-02T20:28:28+09:00",
+  "updatedAt": "2027-01-02T20:30:57+09:00",
   "dates": [
     "2026-12-23",
     "2026-12-24",
@@ -7839,6 +7839,42 @@
       "coffeemachine-dolce-genios-starbucks": {
         "price": 107000,
         "reviews": 5744
+      },
+      "tumbler-stanley-quencher-887": {
+        "price": 35810,
+        "reviews": 51582
+      },
+      "keyboard-aula": {
+        "price": 77000,
+        "reviews": 4708
+      },
+      "microsd-sandisk-256": {
+        "price": 68090,
+        "reviews": 3907
+      },
+      "charger-anker-nano3-30w": {
+        "price": 25400,
+        "reviews": 413
+      },
+      "cable-belkin-usbc-2m": {
+        "price": 19900,
+        "reviews": 1432
+      },
+      "footrest-fellowes": {
+        "price": 17070,
+        "reviews": 37
+      },
+      "steamiron-tefal-dt2026": {
+        "price": 39970,
+        "reviews": 899
+      },
+      "elbowpad-zerotohero-type2-grey": {
+        "price": 22900,
+        "reviews": 1538
+      },
+      "inlineskate-wheelus-ace2-combo": {
+        "price": 104540,
+        "reviews": 1598
       }
     }
   },
