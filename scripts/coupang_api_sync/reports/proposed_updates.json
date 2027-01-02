@@ -1,10 +1,10 @@
 {
   "version": 1,
   "updatedAt": "2027-01-02",
-  "count": 477,
+  "count": 481,
   "readyCount": 0,
   "heldCount": 104,
-  "appliedCount": 373,
+  "appliedCount": 377,
   "proposals": [
     {
       "code": "001",
@@ -245,6 +245,47 @@
       "applied": true,
       "applied_at": "2027-01-02T17:47:15+09:00",
       "applied_date": "2027-01-02"
+    },
+    {
+      "code": "011",
+      "id": "mat-hanil101",
+      "name": "한일의료기 탄소열선 전기방석 HL-100(20) 45×45 황토",
+      "status": "applied",
+      "change_type": "unchanged",
+      "verified": 1,
+      "first_observed_date": "2027-01-02",
+      "confirmed_date": "2027-01-02",
+      "product_id": "7415456989",
+      "match_method": "product_id",
+      "current": {
+        "price": 15790,
+        "date": "2026-12-27",
+        "rocket": 0,
+        "soldout": 0,
+        "reviews": 8033
+      },
+      "proposed": {
+        "price": 15790,
+        "date": "2027-01-02",
+        "rocket": 0,
+        "soldout": 0,
+        "reviews": 8033
+      },
+      "observation": {
+        "price": 15790,
+        "rocket": false,
+        "soldout": null,
+        "reviews": null,
+        "productId": "7415456989",
+        "productName": "한일의료기 건강누빔 방수 방오 전기방석 1인용 황토"
+      },
+      "price_diff": 0,
+      "reason": "동일가 1회 확인(핀 productId 일치) — 가격·배송·품절·리뷰 변동 없음, 기준일만 오늘로 갱신",
+      "reason_code": "same_price_confirmed_once",
+      "applied": true,
+      "applied_at": "2027-01-02T20:28:28+09:00",
+      "applied_date": "2027-01-02",
+      "same_price_instant": true
     },
     {
       "code": "012",
@@ -767,6 +808,47 @@
       "applied_date": "2027-01-02"
     },
     {
+      "code": "050",
+      "id": "webcam-logitech-c920",
+      "name": "로지텍 C920 웹캠",
+      "status": "applied",
+      "change_type": "unchanged",
+      "verified": 1,
+      "first_observed_date": "2027-01-02",
+      "confirmed_date": "2027-01-02",
+      "product_id": "6628649451",
+      "match_method": "product_id",
+      "current": {
+        "price": 142690,
+        "date": "2026-12-27",
+        "rocket": 0,
+        "soldout": 0,
+        "reviews": 712
+      },
+      "proposed": {
+        "price": 142690,
+        "date": "2027-01-02",
+        "rocket": 0,
+        "soldout": 0,
+        "reviews": 712
+      },
+      "observation": {
+        "price": 142690,
+        "rocket": false,
+        "soldout": null,
+        "reviews": null,
+        "productId": "6628649451",
+        "productName": "로지텍 C920 HD Pro 웹캠"
+      },
+      "price_diff": 0,
+      "reason": "동일가 1회 확인(핀 productId 일치) — 가격·배송·품절·리뷰 변동 없음, 기준일만 오늘로 갱신",
+      "reason_code": "same_price_confirmed_once",
+      "applied": true,
+      "applied_at": "2027-01-02T20:28:28+09:00",
+      "applied_date": "2027-01-02",
+      "same_price_instant": true
+    },
+    {
       "code": "056",
       "id": "shelf-janbio",
       "name": "잔비오 이동식 슬림 틈새 선반, 화이트",
@@ -1205,6 +1287,47 @@
       "applied": true,
       "applied_at": "2027-01-02T11:49:51+09:00",
       "applied_date": "2027-01-02"
+    },
+    {
+      "code": "075",
+      "id": "airpump-xiaomi-2",
+      "name": "샤오미 에어펌프 2",
+      "status": "applied",
+      "change_type": "unchanged",
+      "verified": 1,
+      "first_observed_date": "2027-01-02",
+      "confirmed_date": "2027-01-02",
+      "product_id": "8164459052",
+      "match_method": "product_id",
+      "current": {
+        "price": 39180,
+        "date": "2026-12-27",
+        "rocket": 0,
+        "soldout": 0,
+        "reviews": 55
+      },
+      "proposed": {
+        "price": 39180,
+        "date": "2027-01-02",
+        "rocket": 0,
+        "soldout": 0,
+        "reviews": 55
+      },
+      "observation": {
+        "price": 39180,
+        "rocket": false,
+        "soldout": null,
+        "reviews": null,
+        "productId": "8164459052",
+        "productName": "샤오미 미지아 3세대 에어펌프 2 MJCQB06QW"
+      },
+      "price_diff": 0,
+      "reason": "동일가 1회 확인(핀 productId 일치) — 가격·배송·품절·리뷰 변동 없음, 기준일만 오늘로 갱신",
+      "reason_code": "same_price_confirmed_once",
+      "applied": true,
+      "applied_at": "2027-01-02T20:28:28+09:00",
+      "applied_date": "2027-01-02",
+      "same_price_instant": true
     },
     {
       "code": "078",
@@ -18845,6 +18968,47 @@
       "applied": true,
       "applied_at": "2027-01-02T13:49:41+09:00",
       "applied_date": "2027-01-02"
+    },
+    {
+      "code": "981",
+      "id": "coffeemachine-dolce-genios-starbucks",
+      "name": "돌체구스토 지니오S 캡슐 커피머신 스타벅스 앳홈 팩, 1161, 쉐어블랙",
+      "status": "applied",
+      "change_type": "unchanged",
+      "verified": 1,
+      "first_observed_date": "2027-01-02",
+      "confirmed_date": "2027-01-02",
+      "product_id": "7496138686",
+      "match_method": "product_id",
+      "current": {
+        "price": 107000,
+        "date": "2026-12-26",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 5744
+      },
+      "proposed": {
+        "price": 107000,
+        "date": "2027-01-02",
+        "rocket": 1,
+        "soldout": 0,
+        "reviews": 5744
+      },
+      "observation": {
+        "price": 107000,
+        "rocket": true,
+        "soldout": null,
+        "reviews": null,
+        "productId": "7496138686",
+        "productName": "돌체구스토 지니오S 캡슐 커피머신 스타벅스 앳홈 팩"
+      },
+      "price_diff": 0,
+      "reason": "동일가 1회 확인(핀 productId 일치) — 가격·배송·품절·리뷰 변동 없음, 기준일만 오늘로 갱신",
+      "reason_code": "same_price_confirmed_once",
+      "applied": true,
+      "applied_at": "2027-01-02T20:28:28+09:00",
+      "applied_date": "2027-01-02",
+      "same_price_instant": true
     },
     {
       "code": "982",

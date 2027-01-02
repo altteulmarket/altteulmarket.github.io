@@ -63,7 +63,7 @@
     },
     "011": {
       "productId": "7415456989",
-      "productName": "한일의료기 탄소열선 전기방석 HL-100(20) 45×45 황토",
+      "productName": "한일의료기 건강누빔 방수 방오 전기방석 1인용 황토",
       "matchedAt": "2027-01-02",
       "seedSource": "verify_cache_redirect",
       "seededAt": "2027-01-02"
@@ -180,14 +180,14 @@
     },
     "030": {
       "productId": "6792297030",
-      "productName": "스탠리 퀜처 텀블러 887ml",
+      "productName": "스탠리 퀜처 H2.0 플로우스테이트 텀블러",
       "matchedAt": "2027-01-02",
       "seedSource": "verify_cache_redirect",
       "seededAt": "2027-01-02"
     },
     "031": {
       "productId": "8710117109",
-      "productName": "AULA 독거미 한글 유선 기계식 키보드 F108 세이야축",
+      "productName": "AULA 독거미 펀키스 LEOBOG 세이야축 유무선 한글 기계식 키보드",
       "matchedAt": "2027-01-02",
       "seedSource": "verify_cache_redirect",
       "seededAt": "2027-01-02"
@@ -225,7 +225,7 @@
     },
     "037": {
       "productId": "2006410705",
-      "productName": "샌디스크 microSD 256GB",
+      "productName": "샌디스크 익스트림 마이크로SD 카드 SDSQXA1-256G",
       "matchedAt": "2027-01-02",
       "seedSource": "verify_cache_redirect",
       "seededAt": "2027-01-02"
@@ -239,14 +239,14 @@
     },
     "039": {
       "productId": "7578218213",
-      "productName": "앤커 나노3 충전기 30W",
+      "productName": "앤커 나노3 C타입 초고속 초소형 충전기 30W A2147",
       "matchedAt": "2027-01-02",
       "seedSource": "verify_cache_redirect",
       "seededAt": "2027-01-02"
     },
     "040": {
       "productId": "8999630644",
-      "productName": "벨킨 USB-C 케이블 2m 2개",
+      "productName": "벨킨 C타입-C타입 60W 브레이디드 고속 충전 케이블 CAB024fq2MWH2PK, 2m, 화이트, 2개",
       "matchedAt": "2027-01-02",
       "seedSource": "verify_cache_redirect",
       "seededAt": "2027-01-02"
@@ -310,14 +310,14 @@
     },
     "050": {
       "productId": "6628649451",
-      "productName": "로지텍 C920 웹캠",
+      "productName": "로지텍 C920 HD Pro 웹캠",
       "matchedAt": "2027-01-02",
       "seedSource": "verify_cache_redirect",
       "seededAt": "2027-01-02"
     },
     "051": {
       "productId": "84399458",
-      "productName": "펠로우즈 발 받침대",
+      "productName": "펠로우즈 스탠다드 발 받침대",
       "matchedAt": "2027-01-02",
       "seedSource": "verify_cache_redirect",
       "seededAt": "2027-01-02"
@@ -377,7 +377,7 @@
     },
     "061": {
       "productId": "8054709864",
-      "productName": "테팔 핸디형 스팀다리미 퓨어 팝 DT2026K0",
+      "productName": "테팔 핸디형 스팀다리미 퓨어 팝",
       "matchedAt": "2027-01-02",
       "seedSource": "verify_cache_redirect",
       "seededAt": "2027-01-02"
@@ -455,7 +455,7 @@
     },
     "075": {
       "productId": "8164459052",
-      "productName": "샤오미 에어펌프 2",
+      "productName": "샤오미 미지아 3세대 에어펌프 2 MJCQB06QW",
       "matchedAt": "2027-01-02",
       "seedSource": "verify_cache_redirect",
       "seededAt": "2027-01-02"
@@ -580,7 +580,7 @@
     },
     "096": {
       "productId": "9600307439",
-      "productName": "[유준통상] 녹십자 로즈맥스 자동 전자 혈압계 MJ701f",
+      "productName": "녹십자 자동 전자혈압계 MJ701f 가정용 팔뚝형 혈압측정기 불규칙맥파감지기능 2인메모리 평균값 원터치측정 SW",
       "matchedAt": "2027-01-02",
       "seedSource": "verify_cache_redirect",
       "seededAt": "2027-01-02"
@@ -5303,7 +5303,7 @@
     },
     "803": {
       "productId": "6731316736",
-      "productName": "제로투히어로 헬스 팔꿈치보호대 세트 Type2, 1세트, GREY",
+      "productName": "제로투히어로 히어로 헬스 팔꿈치보호대 타입2",
       "matchedAt": "2027-01-02",
       "seedSource": "products_json_productId+verify_cache_redirect",
       "seededAt": "2027-01-02"
@@ -5317,7 +5317,7 @@
     },
     "805": {
       "productId": "120383485",
-      "productName": "휠러스 아동용 에이스2 인라인스케이트 + 가방 + 보호대 + 헬멧 콤보 세트, 블랙",
+      "productName": "휠러스 아동용 에이스2 인라인스케이트 + 가방 + 보호대 + 헬멧 콤보 세트",
       "matchedAt": "2027-01-02",
       "seedSource": "products_json_productId+verify_cache_redirect",
       "seededAt": "2027-01-02"
@@ -6395,7 +6395,7 @@
     },
     "981": {
       "productId": "7496138686",
-      "productName": "돌체구스토 지니오S 캡슐 커피머신 스타벅스 앳홈 팩, 1161, 쉐어블랙",
+      "productName": "돌체구스토 지니오S 캡슐 커피머신 스타벅스 앳홈 팩",
       "matchedAt": "2027-01-02",
       "seedSource": "products_json_productId+verify_cache_redirect",
       "seededAt": "2027-01-02"

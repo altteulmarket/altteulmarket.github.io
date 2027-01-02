@@ -4,7 +4,7 @@
   "currency": "KRW",
   "site": "https://altteulmarket.github.io",
   "source": "index.html",
-  "updatedAt": "2027-01-02T19:38:30+09:00",
+  "updatedAt": "2027-01-02T20:28:28+09:00",
   "dates": [
     "2026-12-23",
     "2026-12-24",
@@ -7823,6 +7823,22 @@
       "carfilter-bullsone-carbon-8-2": {
         "price": 19620,
         "reviews": 6319
+      },
+      "mat-hanil101": {
+        "price": 15790,
+        "reviews": 8033
+      },
+      "webcam-logitech-c920": {
+        "price": 142690,
+        "reviews": 712
+      },
+      "airpump-xiaomi-2": {
+        "price": 39180,
+        "reviews": 55
+      },
+      "coffeemachine-dolce-genios-starbucks": {
+        "price": 107000,
+        "reviews": 5744
       }
     }
   },
