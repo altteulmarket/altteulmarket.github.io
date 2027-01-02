@@ -4,7 +4,7 @@
   "currency": "KRW",
   "site": "https://altteulmarket.github.io",
   "source": "index.html",
-  "updatedAt": "2027-01-02T20:30:57+09:00",
+  "updatedAt": "2027-01-02T21:08:56+09:00",
   "dates": [
     "2026-12-23",
     "2026-12-24",
@@ -7875,6 +7875,150 @@
       "inlineskate-wheelus-ace2-combo": {
         "price": 104540,
         "reviews": 1598
+      },
+      "softener-downy": {
+        "price": 42200,
+        "reviews": 60835
+      },
+      "pochen-2tier-quartz-heater": {
+        "price": 10900,
+        "reviews": 0
+      },
+      "logitech-g102ic-lightsync-mouse": {
+        "price": 23100,
+        "reviews": 0
+      },
+      "cetaphil-moisturizing-lotion": {
+        "price": 12360,
+        "reviews": 0
+      },
+      "drblank-dog-shampoo-baby-powder": {
+        "price": 14900,
+        "reviews": 0
+      },
+      "tuppul-hanwoo-1plusplus-special-cut-1kg": {
+        "price": 86150,
+        "reviews": 0
+      },
+      "tuppul-hanwoo-1plusplus-grilling-12kg": {
+        "price": 99700,
+        "reviews": 0
+      },
+      "nh-ansim-hanwoo-1plusplus-grilling-gift": {
+        "price": 208900,
+        "reviews": 0
+      },
+      "cuckoo-4layer-slim-dishwasher-6p": {
+        "price": 376880,
+        "reviews": 0
+      },
+      "cuckoo-marshmallow-dishwasher-3p": {
+        "price": 264000,
+        "reviews": 0
+      },
+      "samsung-bespoke-countertop-dishwasher-6p": {
+        "price": 537240,
+        "reviews": 0
+      },
+      "pulio-calf-massager-v3": {
+        "price": 113990,
+        "reviews": 0
+      },
+      "cozima-cozyskinny-calf-air-massager": {
+        "price": 130820,
+        "reviews": 0
+      },
+      "cozima-runnable-3d-wireless-neck-massager": {
+        "price": 98000,
+        "reviews": 0
+      },
+      "navien-carbon-pad-sleep-mat-eme500-sp": {
+        "price": 217000,
+        "reviews": 0
+      },
+      "navien-dc-carbon-mat-eme510-qp": {
+        "price": 230000,
+        "reviews": 0
+      },
+      "navien-carbon-mat-eme521": {
+        "price": 235690,
+        "reviews": 0
+      },
+      "xiaomi-air-purifier-4-compact-48": {
+        "price": 115990,
+        "reviews": 0
+      },
+      "xiaomi-air-purifier-4-lite-43": {
+        "price": 158000,
+        "reviews": 0
+      },
+      "gaeseongsangin-nokyoung-hongsam-stick-1l-2set": {
+        "price": 110400,
+        "reviews": 0
+      },
+      "neckwarmer-incon": {
+        "price": 9600,
+        "reviews": 2441
+      },
+      "radiator-nico-whm05": {
+        "price": 26800,
+        "reviews": 2142
+      },
+      "hdd-wd-elements-2tb": {
+        "price": 175000,
+        "reviews": 10590
+      },
+      "bathmat-diatom-shiba": {
+        "price": 16020,
+        "reviews": 14972
+      },
+      "blender-uniq-unba9100": {
+        "price": 38900,
+        "reviews": 11329
+      },
+      "hub-iptime-h8005": {
+        "price": 12900,
+        "reviews": 3521
+      },
+      "gelpolish-jellojello-jc09": {
+        "price": 8280,
+        "reviews": 22651
+      },
+      "mug-stanley-togo-354": {
+        "price": 32370,
+        "reviews": 7565
+      },
+      "lunchbox-thermos-tklf1200": {
+        "price": 57960,
+        "reviews": 3727
+      },
+      "toothbrushsterilizer-oa-purepro": {
+        "price": 19120,
+        "reviews": 1483
+      },
+      "dogfood-naturalcore-eco2-7": {
+        "price": 58000,
+        "reviews": 5084
+      },
+      "coloredpencil-dongapms-72": {
+        "price": 16420,
+        "reviews": 2275
+      },
+      "detergent-pigeon-moracella-indoor-23l": {
+        "price": 27130,
+        "reviews": 19855
+      },
+      "heatseat-dinus-star-2p-navy": {
+        "price": 25900,
+        "reviews": 9535
+      },
+      "dogfood-anf-sixfree-indoor-9kg": {
+        "price": 85570,
+        "reviews": 32662
+      },
+      "detergent-acts-powergel-floral-14l": {
+        "price": 26920,
+        "reviews": 35451
       }
     }
   },
