@@ -4,7 +4,7 @@
   "currency": "KRW",
   "site": "https://altteulmarket.github.io",
   "source": "index.html",
-  "updatedAt": "2027-01-02T07:39:24+09:00",
+  "updatedAt": "2027-01-02T09:42:59+09:00",
   "dates": [
     "2026-12-23",
     "2026-12-24",
@@ -7063,6 +7063,70 @@
       "oven-mydear-3in1-multicooker-23l": {
         "price": 154000,
         "reviews": 1518
+      },
+      "overgrip-spony-n1000-100": {
+        "price": 59400,
+        "reviews": 1249
+      },
+      "skateboard-perak-manchester": {
+        "price": 39000,
+        "reviews": 1902
+      },
+      "beautydevice-clo-medisonic": {
+        "price": 69500,
+        "reviews": 1537
+      },
+      "balloon-lifegraphy-stick-200": {
+        "price": 10900,
+        "reviews": 2553
+      },
+      "banchan-praca-3section": {
+        "price": 15760,
+        "reviews": 4179
+      },
+      "catfood-naturalbalance-ultra-68": {
+        "price": 94700,
+        "reviews": 14066
+      },
+      "watchstrap-kantam-classic-metal": {
+        "price": 20800,
+        "reviews": 4156
+      },
+      "yogamat-evafit-tpe-6mm": {
+        "price": 13320,
+        "reviews": 2213
+      },
+      "ironcover-koma-km01": {
+        "price": 17200,
+        "reviews": 2184
+      },
+      "headband-fila-white": {
+        "price": 8900,
+        "reviews": 2773
+      },
+      "kickboard-21st-newpainting-black": {
+        "price": 46150,
+        "reviews": 1760
+      },
+      "fan-nunuhana-usb-mini": {
+        "price": 8540,
+        "reviews": 2407
+      },
+      "game-nintendo-switch-minecraft": {
+        "price": 39500,
+        "reviews": 4274
+      },
+      "detergent-atosafe-dustmite-25l-4": {
+        "price": 18400,
+        "reviews": 72018
+      },
+      "softener-snuggle-huggablecotton-4l": {
+        "price": 21520,
+        "reviews": 51791
+      },
+      "hotpack-chungseong-large-160g-30": {
+        "price": 16500,
+        "reviews": 21643
       }
     }
   },

@@ -3,18 +3,6 @@
   "updatedAt": "2027-01-02",
   "count": 225,
   "observations": {
-    "001": {
-      "price": 4290,
-      "rocket": true,
-      "soldout": null,
-      "reviews": null,
-      "productId": "6485384010",
-      "productName": "홈플래닛 2in1 유선 청소기 MC607B 전용필터",
-      "observedAt": "2027-01-02",
-      "firstSeenAt": "2027-01-02",
-      "count": 1,
-      "matchMethod": "product_id"
-    },
     "003": {
       "price": 26990,
       "rocket": true,
@@ -22,6 +10,18 @@
       "reviews": null,
       "productId": "310080038",
       "productName": "홈플래닛 핸디형 스탠드 스팀다리미",
+      "observedAt": "2027-01-02",
+      "firstSeenAt": "2027-01-02",
+      "count": 1,
+      "matchMethod": "product_id"
+    },
+    "004": {
+      "price": 143320,
+      "rocket": true,
+      "soldout": null,
+      "reviews": null,
+      "productId": "8104066792",
+      "productName": "듀플렉스 제습기 11L",
       "observedAt": "2027-01-02",
       "firstSeenAt": "2027-01-02",
       "count": 1,
@@ -46,6 +46,30 @@
       "reviews": null,
       "productId": "7180955044",
       "productName": "코멧 홈 접이식 대형 빨래건조대",
+      "observedAt": "2027-01-02",
+      "firstSeenAt": "2027-01-02",
+      "count": 1,
+      "matchMethod": "product_id"
+    },
+    "008": {
+      "price": 19460,
+      "rocket": true,
+      "soldout": null,
+      "reviews": null,
+      "productId": "7790267623",
+      "productName": "신일 전기 석영관 히터, SEH-W800S, 화이트",
+      "observedAt": "2027-01-02",
+      "firstSeenAt": "2027-01-02",
+      "count": 1,
+      "matchMethod": "product_id"
+    },
+    "012": {
+      "price": 37710,
+      "rocket": true,
+      "soldout": null,
+      "reviews": null,
+      "productId": "6774858421",
+      "productName": "에어보나 판넬식 접이식 파티션 히터",
       "observedAt": "2027-01-02",
       "firstSeenAt": "2027-01-02",
       "count": 1,
@@ -1635,18 +1659,6 @@
       "count": 1,
       "matchMethod": "product_id"
     },
-    "500": {
-      "price": 59400,
-      "rocket": false,
-      "soldout": null,
-      "reviews": null,
-      "productId": "18040108",
-      "productName": "스포니 소프트핏 배드민턴 오버그립 N-1000, 옐로우, 100개",
-      "observedAt": "2027-01-02",
-      "firstSeenAt": "2027-01-02",
-      "count": 1,
-      "matchMethod": "product_id"
-    },
     "502": {
       "price": 35910,
       "rocket": false,
@@ -1767,56 +1779,56 @@
       "count": 1,
       "matchMethod": "product_id"
     },
-    "625": {
-      "price": 39000,
+    "596": {
+      "price": 13900,
       "rocket": true,
       "soldout": null,
       "reviews": null,
-      "productId": "30303356",
-      "productName": "페락 스케이트보드",
+      "productId": "7243355702",
+      "productName": "뉴트리탑 시니어 강아지 소프트사료",
       "observedAt": "2027-01-02",
       "firstSeenAt": "2027-01-02",
       "count": 1,
       "matchMethod": "product_id"
     },
-    "631": {
-      "price": 69500,
+    "606": {
+      "price": 157930,
+      "rocket": true,
+      "soldout": null,
+      "reviews": null,
+      "productId": "9052451901",
+      "productName": "커버팩토리 프리미엄 유리대용 테이블매트, 반투명",
+      "observedAt": "2027-01-02",
+      "firstSeenAt": "2027-01-02",
+      "count": 1,
+      "matchMethod": "product_id"
+    },
+    "621": {
+      "price": 23970,
       "rocket": false,
       "soldout": null,
       "reviews": null,
-      "productId": "7881275663",
-      "productName": "CLO 메디소닉 갈바닉 마사지기 얼굴 고주파 피부관리기 뷰티디바이스 가정용",
+      "productId": "6804785819",
+      "productName": "우체국 택배박스 2호 소량 대량 이사박스 종이 박스 B골, 진갈색, 5개",
       "observedAt": "2027-01-02",
       "firstSeenAt": "2027-01-02",
       "count": 1,
       "matchMethod": "product_id"
     },
-    "634": {
-      "price": 10900,
+    "630": {
+      "price": 44800,
       "rocket": true,
       "soldout": null,
       "reviews": null,
-      "productId": "7440305311",
-      "productName": "라이프그래피 막대풍선, 랜덤 발송, 200개",
-      "observedAt": "2027-01-02",
-      "firstSeenAt": "2027-01-02",
-      "count": 1,
-      "matchMethod": "product_id"
-    },
-    "648": {
-      "price": 24980,
-      "rocket": true,
-      "soldout": null,
-      "reviews": null,
-      "productId": "1656825434",
-      "productName": "동원 연어훈제 슬라이스 (냉동)",
+      "productId": "42151113",
+      "productName": "에버넷 보조키형 도어락 번호전용",
       "observedAt": "2027-01-02",
       "firstSeenAt": "2027-01-02",
       "count": 1,
       "matchMethod": "product_id"
     },
     "671": {
-      "price": 12440,
+      "price": 17000,
       "rocket": false,
       "soldout": null,
       "reviews": null,
@@ -1827,49 +1839,25 @@
       "count": 1,
       "matchMethod": "product_id"
     },
-    "673": {
-      "price": 15760,
+    "674": {
+      "price": 10600,
       "rocket": true,
       "soldout": null,
       "reviews": null,
-      "productId": "8610712850",
-      "productName": "프라카 폴란드풍 원형 3절 나눔 찬통",
+      "productId": "8941344512",
+      "productName": "틸하우스 무소음 스테인리스304 수저 세트",
       "observedAt": "2027-01-02",
       "firstSeenAt": "2027-01-02",
       "count": 1,
       "matchMethod": "product_id"
     },
     "676": {
-      "price": 17900,
+      "price": 15900,
       "rocket": true,
       "soldout": null,
       "reviews": null,
       "productId": "6847585107",
       "productName": "쿠킨 인덕션 우드 세라믹 편수 냄비",
-      "observedAt": "2027-01-02",
-      "firstSeenAt": "2027-01-02",
-      "count": 1,
-      "matchMethod": "product_id"
-    },
-    "677": {
-      "price": 93900,
-      "rocket": true,
-      "soldout": null,
-      "reviews": null,
-      "productId": "4647963116",
-      "productName": "쉐프윈 인덕션 316 스테인레스 통5중 프라이팬",
-      "observedAt": "2027-01-02",
-      "firstSeenAt": "2027-01-02",
-      "count": 1,
-      "matchMethod": "product_id"
-    },
-    "680": {
-      "price": 94700,
-      "rocket": true,
-      "soldout": null,
-      "reviews": null,
-      "productId": "9395265929",
-      "productName": "내추럴발란스 고양이 오리지날 울트라 그레인프리 레시피 기능성 사료",
       "observedAt": "2027-01-02",
       "firstSeenAt": "2027-01-02",
       "count": 1,
@@ -1887,73 +1875,37 @@
       "count": 1,
       "matchMethod": "product_id"
     },
-    "702": {
-      "price": 20800,
+    "699": {
+      "price": 145800,
       "rocket": true,
       "soldout": null,
       "reviews": null,
-      "productId": "8847585334",
-      "productName": "칸탐 갤럭시워치 클래식 메탈 스트랩",
+      "productId": "6120297837",
+      "productName": "씨게이트 외장하드 Expansion 1TB STKM1000400+데이터복구+파우치",
       "observedAt": "2027-01-02",
       "firstSeenAt": "2027-01-02",
       "count": 1,
       "matchMethod": "product_id"
     },
-    "708": {
-      "price": 13320,
+    "703": {
+      "price": 19250,
       "rocket": true,
       "soldout": null,
       "reviews": null,
-      "productId": "4848459479",
-      "productName": "에바핏 TPE 파스텔 6mm 매트",
+      "productId": "6713579162",
+      "productName": "큐센 무선 키보드 + 마우스 + 키스킨 세트",
       "observedAt": "2027-01-02",
       "firstSeenAt": "2027-01-02",
       "count": 1,
       "matchMethod": "product_id"
     },
-    "709": {
-      "price": 17200,
+    "704": {
+      "price": 27620,
       "rocket": true,
       "soldout": null,
       "reviews": null,
-      "productId": "191119804",
-      "productName": "코마 아이언홀더 KM01",
-      "observedAt": "2027-01-02",
-      "firstSeenAt": "2027-01-02",
-      "count": 1,
-      "matchMethod": "product_id"
-    },
-    "714": {
-      "price": 8900,
-      "rocket": true,
-      "soldout": null,
-      "reviews": null,
-      "productId": "8099572824",
-      "productName": "휠라 헤어밴드",
-      "observedAt": "2027-01-02",
-      "firstSeenAt": "2027-01-02",
-      "count": 1,
-      "matchMethod": "product_id"
-    },
-    "715": {
-      "price": 46150,
-      "rocket": true,
-      "soldout": null,
-      "reviews": null,
-      "productId": "181204088",
-      "productName": "21st 뉴 페인팅 접이식 아동용 킥보드",
-      "observedAt": "2027-01-02",
-      "firstSeenAt": "2027-01-02",
-      "count": 1,
-      "matchMethod": "product_id"
-    },
-    "717": {
-      "price": 8540,
-      "rocket": true,
-      "soldout": null,
-      "reviews": null,
-      "productId": "7415491590",
-      "productName": "NUNUHANA USB충전팬 휴대용 탁상용 목걸이 핸디 선풍기",
+      "productId": "5065431750",
+      "productName": "COX CK01 교체축 사이드 RGB 게이밍 기계식 유선 일반형 키보드",
       "observedAt": "2027-01-02",
       "firstSeenAt": "2027-01-02",
       "count": 1,
@@ -2019,13 +1971,13 @@
       "count": 1,
       "matchMethod": "product_id"
     },
-    "784": {
-      "price": 39500,
-      "rocket": false,
+    "785": {
+      "price": 19800,
+      "rocket": true,
       "soldout": null,
       "reviews": null,
-      "productId": "9793817997",
-      "productName": "닌텐도 스위치2 마인크래프트 한글판",
+      "productId": "8405025558",
+      "productName": "아이몰 갤럭시워치 초경량 에어핏 실리콘 마그네틱 스트랩",
       "observedAt": "2027-01-02",
       "firstSeenAt": "2027-01-02",
       "count": 1,
@@ -2038,6 +1990,18 @@
       "reviews": null,
       "productId": "1060096037",
       "productName": "벤션 40기가비트 CAT8 랜선 랜케이블 3m, 혼합색상, 1개, 3m",
+      "observedAt": "2027-01-02",
+      "firstSeenAt": "2027-01-02",
+      "count": 1,
+      "matchMethod": "product_id"
+    },
+    "787": {
+      "price": 20310,
+      "rocket": true,
+      "soldout": null,
+      "reviews": null,
+      "productId": "7970107901",
+      "productName": "스킨플레이어 내셔널지오그래픽 러기드 범퍼 오토 락 케이스",
       "observedAt": "2027-01-02",
       "firstSeenAt": "2027-01-02",
       "count": 1,
@@ -2067,6 +2031,18 @@
       "count": 1,
       "matchMethod": "product_id"
     },
+    "790": {
+      "price": 26400,
+      "rocket": true,
+      "soldout": null,
+      "reviews": null,
+      "productId": "196821795",
+      "productName": "레드빈 무소음 충전식 듀얼리시버 마우스",
+      "observedAt": "2027-01-02",
+      "firstSeenAt": "2027-01-02",
+      "count": 1,
+      "matchMethod": "product_id"
+    },
     "791": {
       "price": 6400,
       "rocket": true,
@@ -2086,6 +2062,30 @@
       "reviews": null,
       "productId": "8487607453",
       "productName": "쿠첸 IH BLACK 3400 대화구 인덕션 3구 블랙 방문설치",
+      "observedAt": "2027-01-02",
+      "firstSeenAt": "2027-01-02",
+      "count": 1,
+      "matchMethod": "product_id"
+    },
+    "812": {
+      "price": 61110,
+      "rocket": true,
+      "soldout": null,
+      "reviews": null,
+      "productId": "6511908960",
+      "productName": "마이디어 컨벤셔널 오븐 35L 고객직접설치",
+      "observedAt": "2027-01-02",
+      "firstSeenAt": "2027-01-02",
+      "count": 1,
+      "matchMethod": "product_id"
+    },
+    "823": {
+      "price": 104940,
+      "rocket": true,
+      "soldout": null,
+      "reviews": null,
+      "productId": "6136644207",
+      "productName": "필립스 소닉케어 3100 시리즈 더블핸들 전동칫솔 2종 세트",
       "observedAt": "2027-01-02",
       "firstSeenAt": "2027-01-02",
       "count": 1,
@@ -2127,6 +2127,18 @@
       "count": 1,
       "matchMethod": "product_id"
     },
+    "835": {
+      "price": 9110,
+      "rocket": true,
+      "soldout": null,
+      "reviews": null,
+      "productId": "7972093411",
+      "productName": "메종드아야 심플 물빠짐 목욕가방",
+      "observedAt": "2027-01-02",
+      "firstSeenAt": "2027-01-02",
+      "count": 1,
+      "matchMethod": "product_id"
+    },
     "837": {
       "price": 17900,
       "rocket": false,
@@ -2151,6 +2163,18 @@
       "count": 1,
       "matchMethod": "product_id"
     },
+    "846": {
+      "price": 10940,
+      "rocket": true,
+      "soldout": null,
+      "reviews": null,
+      "productId": "1310053378",
+      "productName": "이소품 담다 접이식 바스켓",
+      "observedAt": "2027-01-02",
+      "firstSeenAt": "2027-01-02",
+      "count": 1,
+      "matchMethod": "product_id"
+    },
     "855": {
       "price": 15220,
       "rocket": true,
@@ -2163,42 +2187,6 @@
       "count": 1,
       "matchMethod": "product_id"
     },
-    "856": {
-      "price": 31000,
-      "rocket": true,
-      "soldout": null,
-      "reviews": null,
-      "productId": "21614346",
-      "productName": "러버메이드 커머셜 리빌 스프레이맙 밀대청소기 + 청소물통 + 극세사패드 3p",
-      "observedAt": "2027-01-02",
-      "firstSeenAt": "2027-01-02",
-      "count": 1,
-      "matchMethod": "product_id"
-    },
-    "861": {
-      "price": 18400,
-      "rocket": true,
-      "soldout": null,
-      "reviews": null,
-      "productId": "7150103173",
-      "productName": "아토세이프 집먼지 진드기 세탁 액상세제 본품, 2.5L, 4개",
-      "observedAt": "2027-01-02",
-      "firstSeenAt": "2027-01-02",
-      "count": 1,
-      "matchMethod": "product_id"
-    },
-    "862": {
-      "price": 21520,
-      "rocket": true,
-      "soldout": null,
-      "reviews": null,
-      "productId": "6715891271",
-      "productName": "스너글 초고농축 섬유유연제 허거블 코튼",
-      "observedAt": "2027-01-02",
-      "firstSeenAt": "2027-01-02",
-      "count": 1,
-      "matchMethod": "product_id"
-    },
     "864": {
       "price": 10820,
       "rocket": true,
@@ -2206,6 +2194,18 @@
       "reviews": null,
       "productId": "15254580",
       "productName": "네모라인 국내생산 지퍼형 구름베개솜",
+      "observedAt": "2027-01-02",
+      "firstSeenAt": "2027-01-02",
+      "count": 1,
+      "matchMethod": "product_id"
+    },
+    "865": {
+      "price": 23900,
+      "rocket": true,
+      "soldout": null,
+      "reviews": null,
+      "productId": "7077720988",
+      "productName": "아망떼 뉴데이즈 먼지없는 무소음 침대패드",
       "observedAt": "2027-01-02",
       "firstSeenAt": "2027-01-02",
       "count": 1,
@@ -2271,6 +2271,30 @@
       "count": 1,
       "matchMethod": "product_id"
     },
+    "871": {
+      "price": 21740,
+      "rocket": true,
+      "soldout": null,
+      "reviews": null,
+      "productId": "1414547072",
+      "productName": "조우니 모모독 바디필로우",
+      "observedAt": "2027-01-02",
+      "firstSeenAt": "2027-01-02",
+      "count": 1,
+      "matchMethod": "product_id"
+    },
+    "874": {
+      "price": 25120,
+      "rocket": true,
+      "soldout": null,
+      "reviews": null,
+      "productId": "25860539",
+      "productName": "하우디가구 칸높은 DIY 칼라박스",
+      "observedAt": "2027-01-02",
+      "firstSeenAt": "2027-01-02",
+      "count": 1,
+      "matchMethod": "product_id"
+    },
     "882": {
       "price": 11900,
       "rocket": true,
@@ -2284,7 +2308,7 @@
       "matchMethod": "product_id"
     },
     "883": {
-      "price": 9990,
+      "price": 10090,
       "rocket": true,
       "soldout": null,
       "reviews": null,
@@ -2326,30 +2350,6 @@
       "reviews": null,
       "productId": "8264879039",
       "productName": "스몰리샵 방수 런닝가방 등산 스포츠 물병 힙색 러닝벨트",
-      "observedAt": "2027-01-02",
-      "firstSeenAt": "2027-01-02",
-      "count": 1,
-      "matchMethod": "product_id"
-    },
-    "898": {
-      "price": 16500,
-      "rocket": true,
-      "soldout": null,
-      "reviews": null,
-      "productId": "9831242547",
-      "productName": "충성 포켓용 핫팩 대형 160g, 30개",
-      "observedAt": "2027-01-02",
-      "firstSeenAt": "2027-01-02",
-      "count": 1,
-      "matchMethod": "product_id"
-    },
-    "900": {
-      "price": 17900,
-      "rocket": true,
-      "soldout": null,
-      "reviews": null,
-      "productId": "34357682",
-      "productName": "뽁순이 3중 뽁뽁이 단열에어캡, 1개",
       "observedAt": "2027-01-02",
       "firstSeenAt": "2027-01-02",
       "count": 1,

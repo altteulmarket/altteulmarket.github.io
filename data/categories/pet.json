@@ -2,7 +2,7 @@
   "schema": "harupick.category",
   "version": 1,
   "site": "https://altteulmarket.github.io",
-  "updatedAt": "2027-01-01",
+  "updatedAt": "2027-01-02",
   "category": {
     "id": "pet",
     "label": "반려동물",
@@ -2183,7 +2183,7 @@
       "link": "https://link.coupang.com/a/jLf7Cc7YzI",
       "img": "img/catfood-naturalbalance-ultra-68.jpg",
       "imgUrl": "https://altteulmarket.github.io/img/catfood-naturalbalance-ultra-68.jpg",
-      "updatedAt": "2027-01-01",
+      "updatedAt": "2027-01-02",
       "tags": [
         "빠른배송",
         "고양이사료",
@@ -2192,7 +2192,7 @@
       ],
       "band": "high",
       "search": "내추럴발란스 고양이 오리지날 울트라 레시피 6.8kg",
-      "meta": "리뷰 14,066개 · 6.8kg · 1개 · 100g당 약 1,393원 · 빠른배송 · 1/1 기준",
+      "meta": "리뷰 14,066개 · 6.8kg · 1개 · 100g당 약 1,393원 · 빠른배송 · 1/2 기준",
       "imgAlt": "내추럴발란스 고양이 오리지날 울트라 6.8kg",
       "badges": [
         {
